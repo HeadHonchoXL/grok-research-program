@@ -1,0 +1,18 @@
+== research-cycle 'Find the latest cycle' step, run locally 2026-12-04 21:50 PST
+LAST=002
+ACTION=ping (cycle 002 open; GitHub run will comment on its issue)
+cycle-001 R4 last line: Status: complete
+== test-dispatch run step, claim body on stdin (C-001-08)
+found: CI needs one pull request or one branch
+RESULT: PASS
+rc=0
+== C-001-14 off GitHub (expected FAIL)
+not on GitHub Actions
+RESULT: FAIL (exit 1)
+rc=1
+== C-001-16 no test block (expected exit 2 -> agent-test)
+RESULT: NO-TEST-BLOCK
+rc=2
+== scratch copy without cycle-002: research-cycle decision
+LAST=001 ACTION=open NEXT=002
+scaffolded findings/cycle-002 and tests/cycle-002

@@ -1,0 +1,4 @@
+# C-001-02  ran_at=2026-12-04 21:50 PST  host=grok-bot-vm-562412892
+found: Authorization: Bearer header
+found: 200 means the routine accepted the request
+RESULT: PASS

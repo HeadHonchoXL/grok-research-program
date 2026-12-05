@@ -1,0 +1,61 @@
+name: research-cycle
+# Every 6 hours: if the latest cycle's R4 synthesis says "Status: complete", open the next cycle
+# (scaffold folders, carry questions over, commit, open a needs-research issue). Otherwise ping the open cycle.
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  cycle:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GROKBOT_WEBHOOK_URL: ${{ secrets.GROKBOT_WEBHOOK_URL }}
+      GROKBOT_WEBHOOK_KEY: ${{ secrets.GROKBOT_WEBHOOK_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Find the latest cycle
+        run: |
+          last="$(printf '%s\n' findings/cycle-* | sed 's/.*cycle-//' | sort -n | tail -1)"
+          echo "LAST=$last" >> "$GITHUB_ENV"
+          if tail -n 3 "findings/cycle-$last/R4-synthesis.md" | grep -q '^Status: complete'; then
+            echo "NEXT=$(printf '%03d' $((10#$last + 1)))" >> "$GITHUB_ENV"
+            echo "ACTION=open" >> "$GITHUB_ENV"
+          else
+            echo "ACTION=ping" >> "$GITHUB_ENV"
+          fi
+
+      - name: Open the next cycle
+        if: env.ACTION == 'open'
+        run: |
+          bash scripts/new-cycle.sh "$NEXT"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add findings tests
+          git commit -m "Open research cycle $NEXT"
+          git push
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Research cycle $NEXT" \
+            --label cycle --label needs-research --body-file "findings/cycle-$NEXT/README.md"
+
+      - name: Ping the open cycle
+        if: env.ACTION == 'ping'
+        run: |
+          num="$(gh issue list --repo "$GITHUB_REPOSITORY" --label cycle --state open --search "Research cycle $LAST in:title" --json number --jq '.[0].number')"
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --repo "$GITHUB_REPOSITORY" --body "research-cycle check $(date -u +%FT%TZ): cycle $LAST is still open. Group A, keep going; R4 sets \`Status: complete\` to open the next one."
+          else
+            echo "No open issue for cycle $LAST"
+          fi
+
+      - name: Wake Grok Bot research group (webhook)
+        if: env.GROKBOT_WEBHOOK_URL != ''
+        run: |
+          curl -sS -X POST "$GROKBOT_WEBHOOK_URL" \
+            -H "Authorization: Bearer $GROKBOT_WEBHOOK_KEY" -H "Content-Type: application/json" \
+            -d "{\"event\":\"research-cycle\",\"repo\":\"$GITHUB_REPOSITORY\",\"action\":\"$ACTION\",\"last\":\"$LAST\",\"next\":\"${NEXT:-}\"}"

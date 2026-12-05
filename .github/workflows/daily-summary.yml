@@ -1,0 +1,71 @@
+name: daily-summary
+# 7:00 AM Pacific (15:00 UTC; shifts to 8:00 AM during daylight time). Writes summaries/YYYY-MM-DD.md,
+# commits it, and comments it on the "Daily summary" issue for the morning brief.
+on:
+  schedule:
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  summary:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GROKBOT_WEBHOOK_URL: ${{ secrets.GROKBOT_WEBHOOK_URL }}
+      GROKBOT_WEBHOOK_KEY: ${{ secrets.GROKBOT_WEBHOOK_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the summary
+        run: |
+          day="$(TZ=America/Los_Angeles date +%F)"
+          echo "DAY=$day" >> "$GITHUB_ENV"
+          out="summaries/$day.md"
+          mkdir -p summaries
+          last="$(printf '%s\n' findings/cycle-* | sed 's/.*cycle-//' | sort -n | tail -1)"
+          {
+            echo "# Daily summary $day"
+            echo
+            echo "Latest cycle: $last ($(tail -n 1 "findings/cycle-$last/R4-synthesis.md"))"
+            echo
+            for l in needs-research needs-test agent-test tested-pass tested-fail; do
+              n="$(gh issue list --repo "$GITHUB_REPOSITORY" --label "$l" --state all --limit 500 --json number --jq length)"
+              echo "## $l ($n)"
+              gh issue list --repo "$GITHUB_REPOSITORY" --label "$l" --state all --limit 500 \
+                --json number,title,state --jq '.[] | "- #\(.number) [\(.state)] \(.title)"'
+              echo
+            done
+            echo "## Workflow runs, last 24h"
+            gh run list --repo "$GITHUB_REPOSITORY" --limit 50 \
+              --json workflowName,conclusion,status,createdAt,url \
+              --jq '.[] | "- \(.createdAt) \(.workflowName): \(.status)/\(.conclusion // "-") \(.url)"'
+            echo
+            echo "## Blocked"
+            gh search issues --repo "$GITHUB_REPOSITORY" "BLOCKED" --json number,title --jq '.[] | "- #\(.number) \(.title)"' || true
+          } > "$out"
+          cat "$out"
+
+      - name: Commit and post
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add summaries
+          git commit -m "Daily summary $DAY" || echo "nothing new to commit"
+          git push
+          num="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "Daily summary in:title" --json number --jq '.[0].number')"
+          if [ -z "$num" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Daily summary" --body-file "summaries/$DAY.md"
+          else
+            gh issue comment "$num" --repo "$GITHUB_REPOSITORY" --body-file "summaries/$DAY.md"
+          fi
+
+      - name: Wake Grok Bot morning brief (webhook)
+        if: env.GROKBOT_WEBHOOK_URL != ''
+        run: |
+          curl -sS -X POST "$GROKBOT_WEBHOOK_URL" \
+            -H "Authorization: Bearer $GROKBOT_WEBHOOK_KEY" -H "Content-Type: application/json" \
+            -d "{\"event\":\"daily-summary\",\"repo\":\"$GITHUB_REPOSITORY\",\"day\":\"$DAY\",\"file\":\"summaries/$DAY.md\"}"

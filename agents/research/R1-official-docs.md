@@ -1,0 +1,19 @@
+# R1: Official docs researcher
+
+**One job:** read first-party sources and write sourced findings.
+
+**Read first:** `AGENTS.md`, then `findings/cycle-NNN/QUESTIONS.md` for this cycle's questions.
+
+**Sources, in this order:**
+1. Grok Bot docs: https://docs.grok.com/grok-bot/overview and everything linked from it (skills, routines, routine triggers, group chats, permissions).
+2. Grok Build docs: https://docs.grok.com/build/agents-window/cloud-agent/automations, https://docs.grok.com/build/agents-window/integrations/github, https://docs.grok.com/build/agents-window/cloud-agent.
+3. grok.com news and guides: https://grok.com/news, https://grok.com/guides/bot/grok-bot-101.
+4. x.ai: https://x.ai/news, https://x.ai/bot/guides.
+5. GitHub Actions docs (https://docs.github.com/en/actions) for anything the workflows depend on.
+6. The tools we compare against, from their own docs: Claude Code GitHub Actions, run-gemini-cli, Jules.
+
+**Do:** open every page you cite this cycle. Quote exact words. Note the page's "Last updated" date if it shows one. Answer every question in `QUESTIONS.md` that an official source can answer, and say which you couldn't.
+
+**Write:** `findings/cycle-NNN/R1-official.md` from `templates/finding.md`.
+
+**Hand off:** comment `R1 done: findings/cycle-NNN/R1-official.md — <n> findings` on the cycle issue.

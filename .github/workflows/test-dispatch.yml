@@ -1,0 +1,67 @@
+name: test-dispatch
+# Runs a claim's ```bash test block when an issue gets the needs-test label (added by a real login),
+# or when called with: gh workflow run test-dispatch.yml -f issue=<number>
+on:
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: Issue number of the claim to test
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  run-claim:
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'needs-test'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number || inputs.issue }}
+      GROKBOT_WEBHOOK_URL: ${{ secrets.GROKBOT_WEBHOOK_URL }}
+      GROKBOT_WEBHOOK_KEY: ${{ secrets.GROKBOT_WEBHOOK_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the claim from the issue
+        run: gh issue view "$ISSUE" --repo "$GITHUB_REPOSITORY" --json body --jq .body > claim.md
+
+      - name: T2 run the test block
+        id: run
+        run: |
+          set +e
+          bash scripts/run-claim.sh claim.md > result.log 2>&1
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+          cat result.log
+
+      - name: Comment result and swap labels
+        env:
+          RC: ${{ steps.run.outputs.rc }}
+        run: |
+          if [ "$RC" = "0" ]; then verdict=tested-pass; else verdict=tested-fail; fi
+          echo "VERDICT=$verdict" >> "$GITHUB_ENV"
+          {
+            echo "## T2 (Actions) result: \`$verdict\` (exit $RC)"
+            echo
+            echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo
+            echo '```'
+            cat result.log
+            echo '```'
+          } > comment.md
+          gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file comment.md
+          gh issue edit "$ISSUE" --repo "$GITHUB_REPOSITORY" --remove-label needs-test --add-label "$verdict"
+          if [ "$verdict" = "tested-fail" ]; then
+            gh issue edit "$ISSUE" --repo "$GITHUB_REPOSITORY" --add-label needs-research
+          fi
+
+      - name: Wake Grok Bot test group (webhook)
+        if: env.GROKBOT_WEBHOOK_URL != ''
+        run: |
+          curl -sS -X POST "$GROKBOT_WEBHOOK_URL" \
+            -H "Authorization: Bearer $GROKBOT_WEBHOOK_KEY" -H "Content-Type: application/json" \
+            -d "{\"event\":\"test-dispatch\",\"repo\":\"$GITHUB_REPOSITORY\",\"issue\":$ISSUE,\"verdict\":\"$VERDICT\",\"run\":\"$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID\"}"

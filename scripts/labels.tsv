@@ -1,0 +1,7 @@
+needs-research	d93f0b	Group A must research this
+needs-test	fbca04	Claim ready for test-dispatch
+tested-pass	0e8a16	Test ran and passed
+tested-fail	b60205	Test ran and failed
+agent-test	5319e7	Needs a Grok Bot agent or a person to test
+claim	1d76db	One R3 claim
+cycle	0052cc	Tracks one research cycle
