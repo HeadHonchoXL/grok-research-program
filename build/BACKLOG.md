@@ -68,7 +68,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **hot-relabel-guard** — seen-again-count-label skips the `hot` label (and reopen) when the issue's `(from issue #N` backlog line is already checked, so hot-skips-built-lines' label removal sticks. Shipped in `build/receipts/2026-12-06-hot-relabel-guard.md` (commit e2f77f9, fixture hn-109 expect line).
 
-- [ ] **seen-again-skip-built-bump-wake** — For a Look at: issue whose backlog line is checked, have hn-watch-notify.sh also skip the bump and send `{event:'look-at-seen-again', built:true}` (or no wake), so a built story re-entering the top 10 (#109 woke the builder 10+ times) stops spending builder wakes. Prove it with the hn-109 fixture showing the skip and a `!seen-again bump` expect line.
+- [x] **seen-again-skip-built-bump-wake** — Shipped in `build/receipts/2026-12-06-seen-again-skip-built-bump-wake.md` (run 47686581681: "seen-again wake: skipped, #109 already built", comment https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462675862). Original: For a Look at: issue whose backlog line is checked, have hn-watch-notify.sh also skip the bump and send `{event:'look-at-seen-again', built:true}` (or no wake), so a built story re-entering the top 10 (#109 woke the builder 10+ times) stops spending builder wakes. Prove it with the hn-109 fixture showing the skip and a `!seen-again bump` expect line.
+
+- [ ] **fixture-dispatch-unbuilt-case** — Now that built #109 skips the wake, fixture-dispatch-check no longer proves the "seen-again webhook HTTP status: 200" path on Actions. Add a fixture for an open, unbuilt Look at: issue (or a `SEEN_AGAIN_FORCE_UNBUILT=1` env that ignores the checked line) and dispatch it too, expecting the 200 line, so both branches are tested end to end. Prove it with two child runs, one per branch.
+
+- [ ] **hn-snapshot-commit-conflict** — hn-frontpage run 47686529935 failed at "Commit snapshot" with a rebase conflict in data/hn-frontpage.json because a concurrent snapshot pushed first. On conflict, take the freshly fetched file, re-run the snapshot write on top, and commit, so a fixture dispatch never goes red over the data file. Prove it with one run whose log shows the conflict path.
 
 - [ ] **built-look-at-closes** — When a Look at: issue's backlog line is checked and its receipt is commented, close the issue as completed (dedupe still sees closed issues, and hot-relabel-guard keeps reopen off). Prove it on #109 with the close event.
 
