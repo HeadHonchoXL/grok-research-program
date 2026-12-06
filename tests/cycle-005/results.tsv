@@ -16,3 +16,8 @@ C-004-22	HOLD	-	tests/cycle-005/receipts/C-004-22-agent.md	2026-12-06 05:59 PST
 C-001-04	FAIL	1	tests/cycle-005/receipts/build-ci-47658335617-recheck.log	2026-12-06T06:03:13-08:00
 C-001-11	PASS	0	tests/cycle-005/receipts/build-ci-47658335617-recheck.log	2026-12-06T06:03:13-08:00
 C-002-06	PASS	0	tests/cycle-005/receipts/build-ci-47658335617-recheck.log	2026-12-06T06:03:13-08:00
+C-001-04	PASS	0	tests/cycle-005/receipts/build-ci-47658405365-recheck.md	2026-12-06T06:04:32-08:00
+C-001-11	PASS	0	tests/cycle-005/receipts/build-ci-47658405365-recheck.md	2026-12-06T06:04:32-08:00
+C-002-06	PASS	0	tests/cycle-005/receipts/build-ci-47658405365-recheck.md	2026-12-06T06:04:32-08:00
+C-002-11	PASS	0	tests/cycle-005/receipts/build-ci-47658405365-recheck.md	2026-12-06T06:04:32-08:00
+C-004-15	PASS	0	tests/cycle-005/receipts/build-ci-47658405365-recheck.md	2026-12-06T06:04:32-08:00

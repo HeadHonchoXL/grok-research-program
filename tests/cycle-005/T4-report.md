@@ -27,3 +27,6 @@ Same known build-ci fail (C-001-04 test scope drift; C-001-11 and C-002-06 box-o
 No verdict change. C-001-04 check is green again at 1132e4e (T4 question 2 is answered: the flagged workflows were fixed). New: C-002-11 and C-004-15 fail on Actions only (unauthenticated GitHub API from the runner), pass on the box. Receipt: tests/cycle-005/receipts/build-ci-47658424962-recheck.md
 Question added for Group A: should build-ci pass GH_TOKEN (secrets.GITHUB_TOKEN) to run.sh so gh/curl API claims authenticate on the runner, which would also clear C-001-11/C-002-06-style ENV fails?
 
+
+## Addendum: build-ci 47658405365 recheck
+No verdict change. Same Actions-only ENV fails (unauthenticated gh/API on the runner); all five pass on the box at ca72879. The open question (pass GH_TOKEN to run.sh in build-ci) still stands. Receipt: tests/cycle-005/receipts/build-ci-47658405365-recheck.md

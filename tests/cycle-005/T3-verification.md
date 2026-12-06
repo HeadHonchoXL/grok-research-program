@@ -28,3 +28,6 @@ Same three fails (C-001-04 exit 1, C-001-11 exit 4, C-002-06 exit 1; pass=38 fai
 ## Addendum: build-ci 47658424962 (sha f02e513) woke Group B with result=fail
 Five Actions fails: C-001-04, C-001-11, C-002-06, C-002-11, C-004-15. Box recheck: all five PASS at HEAD 1132e4e. C-001-04's lint scope drift is fixed (actionlint 0 problems). C-002-11 and C-004-15 are new Actions-only fails from unauthenticated api.github.com calls (passed two minutes earlier in 47658234527): FLAKY/ENV. No verdict or label changes. Receipt: tests/cycle-005/receipts/build-ci-47658424962-recheck.md
 
+
+## Addendum: build-ci 47658405365 (sha f3ed73f) woke Group B with result=fail
+Same five Actions fails as 47658424962 (C-001-04, C-001-11, C-002-06, C-002-11, C-004-15). Box recheck: all five PASS at HEAD ca72879 (C-001-04 failed once on a transient duplicate "issues" key in github-status.yml, gone at ca72879). All open claim issues already carry a T3 comment. No verdict or label changes. Receipt: tests/cycle-005/receipts/build-ci-47658405365-recheck.md
