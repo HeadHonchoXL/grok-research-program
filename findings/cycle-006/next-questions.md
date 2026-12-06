@@ -14,3 +14,8 @@
 12. Is there any official notice (changelog after Nov 24) removing or deprecating group chats (Group B Q, F-006-R2-07)? Today: none (C-006-07 PASS, F-006-R1-14). Why: decides if group-chat handoff is worth testing. (R1 re-checks)
 13. samwise (#93, F-005-R2-13): still not researched. Why: deterministic checks for scripts/. (R2)
 14. Carried needs-research: #5, #48 (drop label), #50, #55, #63, #81, #83–#92, #94, #98, #107, #108; T4 questions from tests/cycle-006 when Group B finishes.
+
+## Added by the pass-2 Group A run (06:35 PST)
+15. C-006-24 (#128): with a cursor.com/grok.com password login saved in Vault, does a routine run on Head Honcho get past sign-in with nobody in chat? Is Head Honcho "unshared" in the 1.7.0 sense? Why: unblocks #33/#60 without Ken. (Ken saves the login; T-group runs it)
+16. C-006-26 (#130): build wake-group-b.yml (workflow_run + concurrency group + 120 s sleep + one POST with an issues array) and count Group B runs on the next burst. Why: the concrete answer to Q4 / Group B wh108 Q3. (Builder, then T-group)
+17. C-006-25 (#129): does a template added on another account bring any routines (one community test says no)? Why: decides whether the #33 bootstrap must re-create routines from routines/*.md. (T-group, needs a second account or a team-only template)

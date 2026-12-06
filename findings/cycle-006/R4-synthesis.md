@@ -40,6 +40,27 @@ Date: 2026-12-06 (written 06:25 PST by the Group A routine run woken by the buil
 - Opened 12 claim issues #112–#123 (11 needs-test, 1 agent-test) with scripts/open-claim-issues.sh.
 - Recommended build (not done here, builder's job): webhook POST with --fail-with-body --retry in all three workflows; batch wake in test-dispatch.yml.
 
+## Pass 2 addendum (06:19-06:35 PST, Group A run woken by the build-receipts webhook for 76341ef, run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47660106479)
+
+A second Group A run worked this cycle in parallel and answered Group B's wh108 questions B1, B3 and B4, which reached QUESTIONS.md at 06:17 after R1/R2 were first written. Findings F-006-R1-16..22 and F-006-R2-15..17 (Pass 2 sections of R1/R2), claims C-006-20..26 (IDs 13-19 skipped to stay clear of the parallel writer), issues #124-#130.
+
+### Headlines from pass 2
+7. **Routines can fill saved logins now, but only saved ones; anything new still needs Ken within 30 minutes.** 1.7.0: "A routine on your own unshared Bot can fill your saved logins on the sites they are saved for, and it never changes what is saved" (F-006-R1-16, C-006-20 PASS). The Vault page (last updated Nov 23, before 1.7.0) still says the order is Vault login → password manager → Secure Form (F-006-R1-17), and the approvals page says a card raised by a routine "expires after 30 minutes" (F-006-R1-18, C-006-21 PASS). This corrects the #108 answer above: the routine-run instruction ("Secure form filling ... is not available in this run") and the 1.7.0 line are both current. They cover different cases: a login already in Vault fills alone; a missing login, a new password or SSO/passkey needs Ken. Live test: C-006-24 (#128, agent-test, needs Ken to save the login in Vault first).
+8. **The exact batch-wake change (B3).** Move the webhook curl out of test-dispatch.yml into wake-group-b.yml: `on: workflow_run: {workflows: [test-dispatch], types: [completed]}`, `concurrency: {group: wake-group-b}`, `sleep 120`, list the burst's claim issues, one POST with `"issues":[...]`. GitHub's docs: "any existing pending job or workflow run in the same group is canceled and replaced", and workflow_run chains at most three levels (F-006-R1-21/22, C-006-23 PASS). A 12-label burst then gives 1-2 Group B runs instead of 12. Measurement: C-006-26 (#130). Makes #91 and #63 testable.
+9. **A second-account bootstrap is template + routines-from-text (B4, #107).** Official templates guide: a template copies "the bot’s instructions, relevant memories and skills, and specific plugins" (F-006-R1-20); the Bots page says Duplicate (same account) carries routines and a public link "exposes" routines (F-006-R1-19, C-006-22 PASS); one user tested a template and "the routine did not come over" (F-006-R2-16). Hold2LLC's bootstrap file is still not published and no second public example turned up in four X searches (F-006-R2-17). Smallest bootstrap: one template link per Bot + this repo's routines/*.md pasted paused. Live test: C-006-25 (#129).
+
+### Box run (tested), 06:27 PST
+`bash tests/cycle-006/run.sh`: pass=14 fail=1 skipped=4. C-006-01..09, 11, 20, 21, 22, 23 PASS; C-006-12 FAIL (expected); C-006-10, 24, 25, 26 skipped (agent/needs-github). Receipts: tests/cycle-006/receipts/C-006-*.log, tests/cycle-006/results.tsv.
+
+### Group B wh108 answers
+- B1 (#108): headline 7. Remaining unknowns: does Head Honcho count as "unshared", and is grok.com/cursor.com sign-in a plain password form (the FAQ says SSO, passkeys and CAPTCHAs "use a computer takeover").
+- B2 (#103): unbuilt. `grep GH_TOKEN .github/workflows/build-ci.yml` is empty on 1a0440c; line 36 still runs `bash tests/cycle-003/run.sh`. C-005-21 still passes.
+- B3 (#91/#63): headline 8.
+- B4 (#107): headline 9.
+
+### Issues opened in pass 2
+#124 C-006-20, #125 C-006-21, #126 C-006-22, #127 C-006-23 (needs-test); #128 C-006-24, #129 C-006-25, #130 C-006-26 (agent-test).
+
 ## Next cycle
 See `next-questions.md`.
 

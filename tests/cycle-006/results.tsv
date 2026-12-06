@@ -1,20 +1,20 @@
 claim_id	verdict	exit_code	receipt_path	ran_at
-C-006-01	PASS	0	tests/cycle-006/receipts/C-006-01.log	2026-12-06 06:23 PST
-C-006-02	PASS	0	tests/cycle-006/receipts/C-006-02.log	2026-12-06 06:23 PST
-C-006-03	PASS	0	tests/cycle-006/receipts/C-006-03.log	2026-12-06 06:23 PST
-C-006-04	PASS	0	tests/cycle-006/receipts/C-006-04.log	2026-12-06 06:23 PST
-C-006-05	PASS	0	tests/cycle-006/receipts/C-006-05.log	2026-12-06 06:23 PST
-C-006-06	PASS	0	tests/cycle-006/receipts/C-006-06.log	2026-12-06 06:23 PST
-C-006-07	PASS	0	tests/cycle-006/receipts/C-006-07.log	2026-12-06 06:23 PST
-C-006-08	PASS	0	tests/cycle-006/receipts/C-006-08.log	2026-12-06 06:23 PST
-C-006-09	PASS	0	tests/cycle-006/receipts/C-006-09.log	2026-12-06 06:23 PST
+C-006-01	PASS	0	tests/cycle-006/receipts/C-006-01.log	2026-12-06 06:24 PST
+C-006-02	PASS	0	tests/cycle-006/receipts/C-006-02.log	2026-12-06 06:24 PST
+C-006-03	PASS	0	tests/cycle-006/receipts/C-006-03.log	2026-12-06 06:24 PST
+C-006-04	PASS	0	tests/cycle-006/receipts/C-006-04.log	2026-12-06 06:24 PST
+C-006-05	PASS	0	tests/cycle-006/receipts/C-006-05.log	2026-12-06 06:24 PST
+C-006-06	PASS	0	tests/cycle-006/receipts/C-006-06.log	2026-12-06 06:24 PST
+C-006-07	PASS	0	tests/cycle-006/receipts/C-006-07.log	2026-12-06 06:24 PST
+C-006-08	PASS	0	tests/cycle-006/receipts/C-006-08.log	2026-12-06 06:24 PST
+C-006-09	PASS	0	tests/cycle-006/receipts/C-006-09.log	2026-12-06 06:24 PST
 C-006-10	skipped (needs-grokbot-ui)	-	-	-
-C-006-11	PASS	0	tests/cycle-006/receipts/C-006-11.log	2026-12-06 06:23 PST
-C-006-12	FAIL	1	tests/cycle-006/receipts/C-006-12.log	2026-12-06 06:23 PST
-C-006-20	PASS	0	tests/cycle-006/receipts/C-006-20.log	2026-12-06 06:23 PST
-C-006-21	PASS	0	tests/cycle-006/receipts/C-006-21.log	2026-12-06 06:23 PST
-C-006-22	PASS	0	tests/cycle-006/receipts/C-006-22.log	2026-12-06 06:23 PST
-C-006-23	PASS	0	tests/cycle-006/receipts/C-006-23.log	2026-12-06 06:23 PST
+C-006-11	PASS	0	tests/cycle-006/receipts/C-006-11.log	2026-12-06 06:24 PST
+C-006-12	FAIL	1	tests/cycle-006/receipts/C-006-12.log	2026-12-06 06:24 PST
+C-006-20	PASS	0	tests/cycle-006/receipts/C-006-20.log	2026-12-06 06:24 PST
+C-006-21	PASS	0	tests/cycle-006/receipts/C-006-21.log	2026-12-06 06:24 PST
+C-006-22	PASS	0	tests/cycle-006/receipts/C-006-22.log	2026-12-06 06:24 PST
+C-006-23	PASS	0	tests/cycle-006/receipts/C-006-23.log	2026-12-06 06:24 PST
 C-006-24	skipped (needs-grokbot-ui)	-	-	-
 C-006-25	skipped (needs-grokbot-ui)	-	-	-
 C-006-26	skipped (needs-github)	-	-	-
