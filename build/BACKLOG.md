@@ -44,7 +44,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **hn-in-chain** — Add `hn-frontpage.yml` as a second child in `build-chain.yml` next to `github-status` (both via `workflow_call`), so one chain run refreshes both snapshots. Prove it with one chain run where both child jobs succeed.
 
-- [ ] **dashboard-snapshots-section** — Extend `scripts/build-dashboard.sh` with a "Snapshots" section: the HN top 3 (title, score, link) from `data/hn-frontpage.json`, the `data/chain-last.md` child conclusion, and the age of each `data/*.json` file, flagging any older than 2 hours as stale. Prove it with one dispatch and the resulting dashboard section.
+- [x] **dashboard-snapshots-section** — Extend `scripts/build-dashboard.sh` with a "Snapshots" section: the HN top 3 (title, score, link) from `data/hn-frontpage.json`, the `data/chain-last.md` child conclusion, and the age of each `data/*.json` file, flagging any older than 2 hours as stale. Prove it with one dispatch and the resulting dashboard section. Shipped in `build/receipts/2026-12-06-dashboard-snapshots-section.md` (run 47658982549).
 
 - [ ] **dashboard-in-chain** — Add `build-dashboard.yml` as a final `workflow_call` job in `build-chain.yml` (`needs:` the snapshot jobs), so one chain run refreshes the snapshots and then the dashboard. Prove it with one chain run where every job succeeds.
 
@@ -120,3 +120,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **chain-webhook-fans-group-a** — Have the build-chain POST step also send the same body to `GROKBOT_WEBHOOK_URL` (bearer `GROKBOT_WEBHOOK_KEY`) when `conclusion` is `success`, so Group A research picks up fresh snapshots (status, HN, pulse) every 3 hours. Prove both HTTP statuses in one run log.
 
 - [ ] **issue-ops-ack-smoke** — Smoke test for issue-ops-ack: this comment should get a rocket reaction and a reply with the new backlog line and commit link. Filed by the HH builder; safe to check off once the reply is shown. (from issue #40: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458736076)
+
+- [ ] **stale-snapshot-wake** — When the dashboard's Snapshot age table has any **STALE** row, have `build-dashboard.yml` POST `{event:'snapshot-stale', files:[{file,age_min}], run_url}` to `BUILD_HH_WEBHOOK_URL` and dispatch `build-chain.yml` to refresh them. Prove it with a dispatch input that sets the stale threshold to 0 minutes and the HTTP status plus the dispatched chain run URL in the log.
+
+- [ ] **dashboard-ages-for-logs** — Extend the Snapshot age table to cover `data/*.md` and `data/*.log` too (chain-last, green-check, heartbeat, research-cycle-kick), with a per-file stale threshold (heartbeat 75 min, green-check 26 h, others 2 h). Prove it with one dashboard dispatch showing every data file.
