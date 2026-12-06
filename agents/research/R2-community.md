@@ -15,3 +15,5 @@
 **Write:** `findings/cycle-NNN/R2-community.md` from `templates/finding.md`.
 
 **Hand off:** comment `R2 done: findings/cycle-NNN/R2-community.md — <n> findings` on the cycle issue.
+
+**X tool note (cycle 005):** `search_posts_recent` is not available on the shared X access. Use `search_posts_all` with a `start_time` of about two weeks back and `post.fields` created_at, author_id (add `note_tweet` text when a post is long).

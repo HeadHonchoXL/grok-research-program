@@ -1,0 +1,6 @@
+# C-005-05  ran_at=2026-12-06 06:07 PST  host=grok-bot-vm-562412892
+found: GitHub can send many events for one pull request within a fe
+found: cursorAccount reuses that connection for events and API call
+absent: Premium
+absent: paid plan
+RESULT: PASS

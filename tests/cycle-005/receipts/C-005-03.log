@@ -1,0 +1,7 @@
+# C-005-03  ran_at=2026-12-06 06:07 PST  host=grok-bot-vm-562412892
+found: an issue is assigned
+absent: issue is labeled
+absent: issue labeled
+absent: label is added
+absent: issue comment
+RESULT: PASS

@@ -1,4 +1,15 @@
 claim_id	verdict	exit_code	receipt_path	ran_at
+C-005-01	PASS	0	tests/cycle-005/receipts/C-005-01.log	2026-12-06 06:07 PST
+C-005-02	PASS	0	tests/cycle-005/receipts/C-005-02.log	2026-12-06 06:07 PST
+C-005-03	PASS	0	tests/cycle-005/receipts/C-005-03.log	2026-12-06 06:07 PST
+C-005-04	PASS	0	tests/cycle-005/receipts/C-005-04.log	2026-12-06 06:07 PST
+C-005-05	PASS	0	tests/cycle-005/receipts/C-005-05.log	2026-12-06 06:07 PST
+C-005-06	PASS	0	tests/cycle-005/receipts/C-005-06.log	2026-12-06 06:07 PST
+C-005-07	PASS	0	tests/cycle-005/receipts/C-005-07.log	2026-12-06 06:07 PST
+C-005-08	PASS	0	tests/cycle-005/receipts/C-005-08.log	2026-12-06 06:07 PST
+C-005-09	PASS	0	tests/cycle-005/receipts/C-005-09.log	2026-12-06 06:07 PST
+C-005-10	skipped (needs-github)	-	-	-
+C-005-11	skipped (needs-grokbot-ui)	-	-	-
 C-001-04	FAIL	1	tests/cycle-005/receipts/C-001-04.log	2026-12-06 05:59 PST
 C-001-11	PASS	0	tests/cycle-005/receipts/C-001-11.log	2026-12-06 05:59 PST
 C-002-06	PASS	0	tests/cycle-005/receipts/C-002-06.log	2026-12-06 05:59 PST
