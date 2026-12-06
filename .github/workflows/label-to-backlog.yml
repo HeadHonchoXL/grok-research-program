@@ -1,0 +1,70 @@
+name: label-to-backlog
+# Labeling an issue "build" appends its title and body to build/BACKLOG.md as a new unchecked item,
+# commits it, and wakes the HH builder webhook with {event:'label-to-backlog', issue, title}.
+on:
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "Issue number to append as if it was just labeled build"
+        required: true
+
+permissions:
+  contents: write
+  issues: read
+
+jobs:
+  label-to-backlog:
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'build'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read issue
+        id: issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUM: ${{ github.event.issue.number || inputs.issue }}
+        run: |
+          gh issue view "$NUM" --repo "$GITHUB_REPOSITORY" --json number,title,body,url > /tmp/issue.json
+          cat /tmp/issue.json
+          echo "number=$(jq -r .number /tmp/issue.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Append issue to backlog
+        id: append
+        run: |
+          export ISSUE_NUMBER="$(jq -r .number /tmp/issue.json)"
+          export ISSUE_TITLE="$(jq -r .title /tmp/issue.json)"
+          export ISSUE_BODY="$(jq -r '.body // ""' /tmp/issue.json)"
+          export ISSUE_URL="$(jq -r .url /tmp/issue.json)"
+          bash scripts/label-to-backlog.sh
+          echo "--- tail of build/BACKLOG.md ---"
+          tail -n 2 build/BACKLOG.md
+
+      - name: Commit backlog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add build/BACKLOG.md
+          git commit -m "backlog: label build on issue #${{ steps.issue.outputs.number }}"
+          git pull --rebase
+          git push
+          echo "commit: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$(git rev-parse HEAD)"
+
+      - name: Wake HH builder (webhook)
+        env:
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+        run: |
+          BODY="$(jq -n --arg event "label-to-backlog" \
+            --argjson issue "$(jq .number /tmp/issue.json)" \
+            --arg title "$(jq -r .title /tmp/issue.json)" \
+            --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            '{event: $event, issue: $issue, title: $title, run_url: $run_url}')"
+          code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+            -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" \
+            -H "Content-Type: application/json" \
+            -d "$BODY")"
+          echo "webhook HTTP status: $code"
+          [ "$code" = "200" ]
