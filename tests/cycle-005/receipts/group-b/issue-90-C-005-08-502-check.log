@@ -1,0 +1,5 @@
+# C-005-08 (#90) T3 extra check, 2026-12-06 06:12 PST
+The test block checks 'on forward failure' but not the 502 the claim names. Raw README grep:
+33:4. The worker responds `200` when the Grok webhook accepted the call (Grok Bot
+34:   returns `200` when it starts a run), `502` on forward failure — so failures
+35:   are visible in GitHub's "Recent Deliveries" for redelivery.

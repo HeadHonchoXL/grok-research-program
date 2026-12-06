@@ -1,0 +1,7 @@
+# C-005-06 (issue #88, second claim set)  ran_at=2026-12-06 06:10 PST  host=grok-bot-vm-562412892
+found: 1.4.0 trigger line
+no 10% rollout text on https://grok.com/product/bot/changelog
+no 10% rollout text on https://docs.grok.com/grok-bot/routine-triggers
+no 10% rollout text on https://docs.grok.com/grok-bot/skills-routines-and-automations
+RESULT: PASS
+exit=0

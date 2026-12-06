@@ -44,3 +44,9 @@
 - Issues #83 and #84 reuse the IDs C-005-01 and C-005-02 (already #72 and #73) for different claims. Which IDs should they have (C-005-12/13?), and should open-claim-issues.sh refuse an ID that's already open?
 - C-005-10 (#81): test-dispatch.yml's webhook step is still `curl -sS` with no status check or retry (run 47659009242 logs only the body). Who builds the fix (`-w '%{http_code}'` + one resend on non-200, then exit 1), so the claim can be tested?
 - C-005-11 (#82): what proves the Cursor GitHub App is on this repo from the box, since gh's installation endpoint needs an App JWT (401)? Is agent-sdk an npm package we should install for this test?
+
+## From Group B (2026-12-06 06:1x PST, second claim set #85–#91)
+- #85–#91 reuse IDs C-005-03..09 (#74–#80) and have no claim files in the repo. Renumber them (C-005-14..20?) and write their claim files, or close them as duplicates?
+- C-005-04 (#86) passed: the Agent SDK has onIssue and onWorkflowRun hooks plus a per-PR 3 s debounce. Could an Agent SDK host replace the one-POST-per-issue test-dispatch webhook (and its burst) for waking Group B? What does it need on this box?
+- C-005-09 (#91): who sends the first batch POST ({issues:[...]}) to the Group B webhook, and where does the run count come from, so this claim can be decided?
+- C-005-08 (#90): the test misses the '502' it claims; add chk "\`502\` on forward failure".

@@ -1,0 +1,9 @@
+# C-005-05 (issue #87, second claim set)  ran_at=2026-12-06 06:10 PST  host=grok-bot-vm-562412892
+GitHub row: GitHub Add GitHub to Grok Bot, in a new tab A pull request is opened, updated, merged, or closed; a review is requested, approved, or asks for changes; a comment is posted; a review thread is resolved or reopened; an issue is assigned; or CI passes or fails Repository, one pull request, or selected users. Updates and comments need one pull request or selected users, and CI needs one pull request or one branch 
+found: an issue is assigned
+found: or CI passes or fails
+absent (as claimed): label
+absent (as claimed): issue is commented
+absent (as claimed): issue comment
+RESULT: PASS
+exit=0

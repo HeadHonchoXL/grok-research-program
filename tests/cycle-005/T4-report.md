@@ -35,3 +35,16 @@ No verdict change. Same Actions-only ENV fails (unauthenticated gh/API on the ru
 All 11 cycle-005 claims with a test block are CONFIRMED tested-pass on the box and on Actions (C-005-01..09 plus the duplicate-ID #83/#84). C-005-10 and C-005-11 HOLD. No verdict changed.
 Safe to build on: routine webhook 200 = run started; past-limit runs fail without retry; validate.sh is green; the three named workflows lint clean.
 Questions appended to findings/cycle-005/QUESTIONS.md (## From Group B); needs-research added to #81, #83, #84.
+
+## Second claim set #85–#91 (2026-12-06, woken by test-dispatch #86)
+| Issue | Claim | Verdict |
+| --- | --- | --- |
+| #85 | Agent SDK GitHub guide: connect GitHub first; cursorAccount reuses it; no plan named | PASS |
+| #86 | Agent SDK guide coalesces per PR (3_000 ms) and has onIssue/onWorkflowRun hooks | PASS |
+| #87 | Routine GitHub trigger: issue-assigned + CI pass/fail, no issue-comment/labeled | PASS |
+| #88 | 1.4.0 changelog line present, no 10% rollout text | PASS |
+| #89 | Bots hand off by async message; Bot-to-Bot messages count toward usage | PASS |
+| #90 | doitian forwarder returns 200 on accept, 502 on forward failure | PASS |
+| #91 | one webhook POST with several issues = one Group B run | HOLD |
+Safe to build on: the Agent SDK path has issue and workflow-run hooks the routine trigger list lacks, and its guide shows per-PR debounce; a forwarder can surface failed webhook calls as 502 in Recent Deliveries.
+Nothing broke. needs-research added to #85–#91 (duplicate IDs, and #91 needs a batch POST).

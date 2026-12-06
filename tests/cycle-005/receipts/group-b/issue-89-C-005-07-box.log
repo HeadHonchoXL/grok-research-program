@@ -1,0 +1,6 @@
+# C-005-07 (issue #89, second claim set)  ran_at=2026-12-06 06:10 PST  host=grok-bot-vm-562412892
+found: A Bot can send an asynchronous message to another Bot. The receiving Bot wakes, handles the request, and can reply later.
+found: Every Bot reply counts toward your usage, including replies in a group and messages between Bots
+found: In the To: field, add two to six Bots.
+RESULT: PASS
+exit=0

@@ -1,0 +1,6 @@
+# C-005-08 (issue #90, second claim set)  ran_at=2026-12-06 06:10 PST  host=grok-bot-vm-562412892
+found: when the Grok webhook accepted the call
+found: on forward failure
+found: Recent Deliveries
+RESULT: PASS
+exit=0

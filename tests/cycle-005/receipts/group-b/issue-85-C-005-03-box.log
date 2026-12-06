@@ -1,0 +1,6 @@
+# C-005-03 (issue #85, second claim set)  ran_at=2026-12-06 06:10 PST  host=grok-bot-vm-562412892
+found: Connect GitHub for the repos you care about (Grok Build Settings or grok.com/dashboard ), then sign the host in with agent-sdk login
+found: cursorAccount reuses that connection for events and API calls, so you don't need a public webhook URL, a GitHub App, or a personal access token
+found: page does not mention Premium
+RESULT: PASS
+exit=0

@@ -13,3 +13,6 @@ Actions: no issue had needs-test, so no re-label was done and no test-dispatch r
 
 ## Group B pass on cycle-005 claims (2026-12-06 06:10 PST)
 11 box runs, all RESULT: PASS (receipts in tests/cycle-005/receipts/group-b/). All 11 Actions T2 comments also tested-pass. #81 C-005-10 HOLD: fix not built (curl has no status check or retry). #82 C-005-11 HOLD: no agent-sdk on box, app install unproven.
+
+## Second claim set #85–#91 (2026-12-06 06:10 PST)
+#85–#90 ran on the box with scripts/run-claim.sh from each issue body: 6 ran, 6 PASS (exit 0). Actions runs (test-dispatch): 47659063413, 47659069440, 47659075608, 47659081425, 47659087669, 47659092250, all tested-pass. #91 agent test: HOLD (receipts/group-b/issue-91-C-005-09-agent.md).

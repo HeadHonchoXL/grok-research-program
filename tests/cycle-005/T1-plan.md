@@ -15,3 +15,10 @@ Receipt must contain: command, ran_at, host, raw output, RESULT line.
 
 ## Group B pass on cycle-005 claims (2026-12-06 06:10 PST, woken by test-dispatch issue #80)
 Plan: issues #72-#80, #83, #84 have bash test blocks: rerun each on the box with `gh issue view N --json body -q .body | bash scripts/run-claim.sh -` and compare with the Actions T2 comment; pass = RESULT: PASS and the receipt shows the claim's Pass-means lines. #81 (C-005-10): inspect test-dispatch.yml and the live run log for an HTTP-status check and retry. #82 (C-005-11): check for agent-sdk on the box and proof the Cursor GitHub App is on the repo.
+
+## Second claim set #85–#91 (woken by test-dispatch #86, run 47659069440)
+These issues have no claim files in findings/cycle-005/claims (the files hold the #72–#82 set); the plan uses each issue body's `bash test` block and Pass-means line.
+| Issue | ID | Where | Command | Pass |
+| --- | --- | --- | --- | --- |
+| #85–#90 | C-005-03..08 (dup ids) | box + Actions | `gh issue view N --json body --jq .body \| bash scripts/run-claim.sh -` | exit 0 and every Pass-means phrase in the receipt |
+| #91 | C-005-09 (dup id) | agent | one webhook POST listing several issues, then count runs | one run, a result per issue — not runnable now (no batch POST exists) |

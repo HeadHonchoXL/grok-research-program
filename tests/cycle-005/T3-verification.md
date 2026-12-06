@@ -50,3 +50,16 @@ Same five Actions fails as 47658424962 (C-001-04, C-001-11, C-002-06, C-002-11, 
 | C-005-11 | #82 | agent-test | HOLD | HOLD | no agent-sdk on box; app install on repo unproven (issue-82 receipt). |
 
 Totals: 11 confirmed, 0 overturned, 2 HOLD. No label changes. Note: #83 and #84 reuse the IDs C-005-01 and C-005-02 (already #72 and #73) with different claims.
+
+## Second claim set #85–#91 (woken by test-dispatch #86, 2026-12-06 06:1x PST)
+| Claim | Issue | Label before | T2 | T3 | Why |
+| --- | --- | --- | --- | --- | --- |
+| C-005-03 (dup id) | #85 | tested-pass | PASS (box) + Actions 47659063413 | CONFIRMED | connect-first and cursorAccount sentences found; no 'Premium' on the page |
+| C-005-04 (dup id) | #86 | tested-pass | PASS (box) + Actions 47659069440 | CONFIRMED | coalesce sentence, 3_000 and the full hook list (onIssue, onWorkflowRun) found. The "routine list doesn't have them" half rests on #87's receipt: the routine GitHub row has only issue-assigned and CI passes/fails |
+| C-005-05 (dup id) | #87 | tested-pass | PASS (box) + Actions 47659075608 | CONFIRMED | GitHub row has 'an issue is assigned' and 'CI passes or fails'; no label/issue-comment event |
+| C-005-06 (dup id) | #88 | tested-pass | PASS (box) + Actions 47659081425 | CONFIRMED | 1.4.0 line found; no 10% text on 3 pages (absence only shows the docs don't say it) |
+| C-005-07 (dup id) | #89 | tested-pass | PASS (box) + Actions 47659087669 | CONFIRMED | all three phrases found |
+| C-005-08 (dup id) | #90 | tested-pass | PASS (box) + Actions 47659092250 | CONFIRMED | test doesn't check '502'; T3 grep of the raw README line 34 shows "`502` on forward failure" (issue-90-C-005-08-502-check.log) |
+| C-005-09 (dup id) | #91 | agent-test | HOLD | HOLD | no batch webhook POST has been sent; no run count available |
+
+Totals: 6 confirmed, 0 overturned, 1 HOLD. No label changes. #85–#91 reuse IDs C-005-03..09 (already #74–#80).
