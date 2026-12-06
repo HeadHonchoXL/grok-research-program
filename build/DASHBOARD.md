@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-06 09:26:54 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 10:24:31 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -72,54 +72,54 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
+- [2026-12-06-pulse-in-dashboard.md](receipts/2026-12-06-pulse-in-dashboard.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-hn-keywords-file.md](receipts/2026-12-06-hn-keywords-file.md)
-- [2026-12-06-bump-look-at-in-ci.md](receipts/2026-12-06-bump-look-at-in-ci.md)
-- [2026-12-06-chain-result-webhook.md](receipts/2026-12-06-chain-result-webhook.md)
-- [2026-12-06-daily-green-check.md](receipts/2026-12-06-daily-green-check.md)
-- [2026-12-06-dashboard-in-chain.md](receipts/2026-12-06-dashboard-in-chain.md)
-- [2026-12-06-dashboard-snapshots-section.md](receipts/2026-12-06-dashboard-snapshots-section.md)
-- [2026-12-06-github-events-snapshot.md](receipts/2026-12-06-github-events-snapshot.md)
+- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
+- [2026-12-06-sticky-build-issue.md](receipts/2026-12-06-sticky-build-issue.md)
+- [2026-12-06-status-sticky-comment.md](receipts/2026-12-06-status-sticky-comment.md)
+- [2026-12-06-seen-again-wake-handler.md](receipts/2026-12-06-seen-again-wake-handler.md)
+- [2026-12-06-seen-again-wake-event.md](receipts/2026-12-06-seen-again-wake-event.md)
+- [2026-12-06-seen-again-count-label.md](receipts/2026-12-06-seen-again-count-label.md)
+- [2026-12-06-repo-pulse.md](receipts/2026-12-06-repo-pulse.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-06T17:26:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47679157953 |
+| build-dashboard | in_progress |  | schedule | 2026-12-06T18:24:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47685065580 |
+| event-search | completed | success | schedule | 2026-12-06T18:18:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47684458341 |
+| event-log | completed | success | schedule | 2026-12-06T17:56:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47682154469 |
+| hn-frontpage | completed | success | schedule | 2026-12-06T17:53:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47681827944 |
+| heartbeat | completed | success | schedule | 2026-12-06T17:37:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47680195951 |
+| github-status | completed | success | schedule | 2026-12-06T17:33:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47679789492 |
+| repo-pulse | completed | success | schedule | 2026-12-06T17:28:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47679333000 |
+| github-events | completed | success | schedule | 2026-12-06T17:28:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47679306775 |
+| build-dashboard | completed | success | schedule | 2026-12-06T17:26:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47679157953 |
 | event-search | completed | success | schedule | 2026-12-06T17:22:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47678773934 |
-| daily-green-check | completed | success | schedule | 2026-12-06T17:04:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47676829731 |
-| event-log | completed | success | schedule | 2026-12-06T16:59:53Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47676381754 |
-| hn-frontpage | completed | success | schedule | 2026-12-06T16:55:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47675976013 |
-| heartbeat | completed | success | schedule | 2026-12-06T16:38:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47674222414 |
-| github-status | completed | success | schedule | 2026-12-06T16:33:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47673796767 |
-| repo-pulse | completed | success | schedule | 2026-12-06T16:29:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47673321114 |
-| github-events | completed | success | schedule | 2026-12-06T16:28:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47673227883 |
-| build-dashboard | completed | success | schedule | 2026-12-06T16:27:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47673117672 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-06 08:33:55 PST
+- Snapshot fetched: 2026-12-06 09:33:11 PST
 
 ## Pulse
 
 - Open issues: 118
-- Latest commit: `208cc36` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-06T16:28:27Z)
+- Latest commit: `4183655` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-06T17:28:28Z)
 - Latest tag: none
 - Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-06 08:29:29 PST
+- Pulse fetched: 2026-12-06 09:28:43 PST
 
 ## Snapshots
 
 ### HN top 3
 
-- #1 [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en) — 167 points
-- #2 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 25 points
-- #3 [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria) — 181 points
-- Snapshot fetched: 2026-12-06 08:55:40 PST
+- #1 [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en) — 363 points
+- #2 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 103 points
+- #3 [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/) — 80 points
+- Snapshot fetched: 2026-12-06 09:53:21 PST
 
 ### Last chain
 
@@ -134,7 +134,7 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/github-events.json` | 2026-12-06 08:28 PST | 58 min | fresh |
-| `data/github-status.json` | 2026-12-06 08:33 PST | 53 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-06 08:55 PST | 31 min | fresh |
-| `data/repo-pulse.json` | 2026-12-06 08:29 PST | 57 min | fresh |
+| `data/github-events.json` | 2026-12-06 09:28 PST | 56 min | fresh |
+| `data/github-status.json` | 2026-12-06 09:33 PST | 51 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-06 09:53 PST | 31 min | fresh |
+| `data/repo-pulse.json` | 2026-12-06 09:28 PST | 55 min | fresh |
