@@ -3,7 +3,8 @@
 # Usage: scripts/ship-build.sh <slug>        (ships /workspace/hh-builds/<slug>)
 #        scripts/ship-build.sh .             (ships the current checkout)
 # Gate: tests/validate-test.sh (actionlint + shellcheck, YAML parse, bash -n) and tests/workflow-dup-keys-test.sh,
-# plus FIXTURE_OFFLINE=1 tests/run-fixtures.sh when scripts/hn-*.sh or tests/fixtures/ changed.
+# plus FIXTURE_OFFLINE=1 tests/run-fixtures.sh when scripts/hn-*.sh or tests/fixtures/ changed,
+# plus tests/salvage-receipt-test.sh when scripts/unshipped-builds.sh, salvage-receipt.sh or builder-worktree.sh changed.
 # SHIP_DRY=1 runs the gate and prints what it would push without pushing.
 set -uo pipefail
 slug="${1:?usage: ship-build.sh <slug>|.}"
@@ -43,6 +44,24 @@ if [ -n "$hn_hits" ] || [ "${SHIP_FORCE_FIXTURES:-}" = 1 ]; then
   fi
 else
   echo "ship-build: no scripts/hn-*.sh or tests/fixtures/ change, fixtures skipped"
+fi
+# salvage-test-in-ship-gate: when this push touches the sweep/salvage scripts, also run tests/salvage-receipt-test.sh
+# (temp bare origin + planted folder, unshipped-builds.sh --drop-shipped end to end) and refuse on FAIL.
+# SHIP_FORCE_SALVAGE=1 runs it even when none of those scripts changed.
+# SHIP_DRY is unset for the test so its inner salvage really pushes to the temp origin.
+sv_hits="$(printf '%s\n' "$changed" | grep -E '^scripts/(unshipped-builds|salvage-receipt|builder-worktree)\.sh$' || true)"
+if [ -f tests/salvage-receipt-test.sh ] && { [ -n "$sv_hits" ] || [ "${SHIP_FORCE_SALVAGE:-}" = 1 ]; }; then
+  echo "ship-build: sweep/salvage path touched, running tests/salvage-receipt-test.sh:"; printf '%s\n' "${sv_hits:-(forced by SHIP_FORCE_SALVAGE=1)}" | sed 's/^/  /'
+  sout="$(env -u SHIP_DRY -u SHIP_FORCE_SALVAGE bash tests/salvage-receipt-test.sh 2>&1)"; src=$?
+  if [ "$src" = 0 ]; then
+    echo "ship-build: tests/salvage-receipt-test.sh PASS"
+  else
+    fail=1
+    echo "ship-build: tests/salvage-receipt-test.sh FAIL (exit $src)"
+    printf '%s\n' "$sout" | grep -E 'FAIL|salvage:|sweep:' | sed 's/^/  /'
+  fi
+else
+  echo "ship-build: no sweep/salvage script change, salvage test skipped"
 fi
 if [ "$fail" = 1 ]; then
   echo "ship-build: REFUSED to push (fix the lines above, then rerun)"
