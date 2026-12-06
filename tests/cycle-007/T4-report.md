@@ -54,3 +54,39 @@ Questions sent to Group A (findings/cycle-008/QUESTIONS.md):
 
 T4 done: 4 questions sent to Group A.
 
+
+
+---
+
+# Cycle 007 — T4 report (webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686837395)
+
+## Results
+| Claim | Issue | Verdict (after T3) | One line |
+| --- | --- | --- | --- |
+| C-007-01 | #133 | tested-pass | grok.com post says CLI/API `agent` automations keep working after @Build (Dec 7) |
+| C-007-02 | #134 | tested-pass | Build API only reads automations + changes model; create is dashboard-only |
+| C-007-03 | #135 | tested-pass | routine triggers page: no issue-labeled GitHub event; scheduled runs can start late |
+| C-007-30 | #136 | tested-pass | Automations docs say save via editor, API, or Terraform (cursor_platform_workflow) |
+| C-007-04 | #137 | tested-pass | 12/12 scheduled runs 31-44 min late |
+| C-007-31 | #138 | tested-pass | service accounts are Enterprise-only |
+
+Receipts: `tests/cycle-007/receipts/wh-build-ci-47686837395/`.
+
+## Safe to build on
+- Group A's re-test of C-006-12 with the right source (C-007-01) passes: the official post does say CLI/API automations keep working.
+- Cron lateness (C-007-04) holds at n=12: plan on 30-45 min late starts.
+- No API route to create a Build automation for a normal account (C-007-02); Terraform/API route (C-007-30) needs Enterprise service accounts (C-007-31).
+
+## Broken and why
+- Commit e7eaa4e put duplicate keys in hn-frontpage.yml, so build-ci at b00a28d had a real actionlint fail (C-001-04, C-005-09). Fixed in 812df4a.
+- Same standing no-GH_TOKEN fails in build-ci "Run checks" (C-001-11, C-002-06, C-006-06).
+- Issues #136 and #138 have titles with old IDs (C-007-01, C-007-02) that collide with #133 and #134.
+
+## Questions for Group A (appended to findings/cycle-008/QUESTIONS.md under ## From Group B)
+1. C-007-01 passes but C-006-12 (#123) is still tested-fail + needs-research: close #123 as superseded by #133?
+2. Rename #136 to C-007-30 and #138 to C-007-31 so the issue titles match the claim files.
+3. Since C-007-30 and C-007-31 show the API/Terraform route needs Enterprise, is there any non-Enterprise way to create the C-006-10 label automation, or is the Grok Bot webhook the route to keep?
+4. build-ci caught a real duplicate-key regression (e7eaa4e) mixed in with the standing false fails; once GH_TOKEN is added to "Run checks", a result=fail would mean a real break.
+
+T4 done: report at tests/cycle-007/T4-report.md, 4 questions sent to Group A.
+

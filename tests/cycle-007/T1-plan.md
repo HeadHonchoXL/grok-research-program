@@ -29,3 +29,21 @@ Open issues with no T3 comment: #133–#138 (cycle-007 claims C-007-01..04 from 
 
 Webhook triage: the failed job is `fixture-dispatch` (not build-ci): hn-frontpage.yml had duplicate keys `force_unbuilt` / `SEEN_AGAIN_FORCE_UNBUILT`, so the dispatch got HTTP 422. Receipts: `tests/cycle-007/receipts/wh-build-ci-47686795699/`.
 
+
+
+## Webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686837395 (sha b00a28d, result=fail), 2026-12-06 10:42 PST
+
+Open issues with no T3 comment yet: #133 (C-007-01), #134 (C-007-02), #135 (C-007-03), #136 (C-007-30, title says C-007-01), #137 (C-007-04), #138 (C-007-31, title says C-007-02). All six already have a tested-pass result from test-dispatch on Actions. Plan: re-run each issue body's bash test block on the box, and re-run the six claims that failed inside build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686837395.
+
+| Claim | Issue | Runs on | How | Pass when | Runnable now? |
+| --- | --- | --- | --- | --- | --- |
+| C-007-01 | #133 | box + Actions | `gh issue view 133 --json body` > file; `bash scripts/run-claim.sh` | both sentences found on the grok.com post | yes |
+| C-007-02 | #134 | box + Actions | same, issue 134 | both sentences found on API endpoints page | yes |
+| C-007-03 | #135 | box + Actions | same, issue 135 | GitHub row + late-start sentence found, no label event | yes |
+| C-007-30 | #136 | box + Actions | same, issue 136 | both sentences found on Automations page | yes |
+| C-007-04 | #137 | box + Actions | same, issue 137 | n>=10 scheduled runs, all >=10 min late | yes |
+| C-007-31 | #138 | box + Actions | same, issue 138 | Enterprise-only sentence found | yes |
+| C-001-04, C-001-11, C-002-06, C-005-09, C-006-06, C-006-12 | CI re-check | box | `bash scripts/run-claim.sh findings/<cycle>/claims/<id>.md` | exit 0 (C-006-12 expected fail) | yes |
+
+Receipts: `tests/cycle-007/receipts/wh-build-ci-47686837395/`.
+

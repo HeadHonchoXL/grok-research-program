@@ -33,3 +33,22 @@ The webhook's result=fail is the fixture-dispatch job at e7eaa4e (duplicate work
 
 T3 done: 6 confirmed, 0 overturned.
 
+
+
+## Webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686837395 (sha b00a28d, result=fail)
+
+| Claim | Issue | Actions (test-dispatch) | Box re-run | Label now | T3 verdict | Why |
+| --- | --- | --- | --- | --- | --- | --- |
+| C-007-01 | #133 | PASS 47686884883 | PASS (0) | tested-pass | CONFIRMED pass | test greps the two exact sentences from the post, not nav text |
+| C-007-02 | #134 | PASS 47686890675 | PASS (0) | tested-pass | CONFIRMED pass | both exact sentences on the API endpoints page |
+| C-007-03 | #135 | PASS 47686896440 | PASS (0) | tested-pass | CONFIRMED pass | GitHub row + late-start sentence found; "issue is labeled"/"label is added" absent |
+| C-007-30 | #136 | PASS 47686899948 | PASS (0) | tested-pass | CONFIRMED pass | API/Terraform sentence + cursor_platform_workflow found. Issue title still says C-007-01 (old ID) |
+| C-007-04 | #137 | PASS 47686902594 | PASS (0) | tested-pass | CONFIRMED pass | 12 scheduled runs across 5 workflows, 31-44 min late, 0 under 10 |
+| C-007-31 | #138 | PASS 47686905437 | PASS (0) | tested-pass | CONFIRMED pass | Enterprise-only sentence found. Issue title still says C-007-02 (old ID) |
+
+CI fails in https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686837395 (box re-run receipts in `tests/cycle-007/receipts/wh-build-ci-47686837395/`): C-001-04 and C-005-09 failed on Actions for a **real** reason this time: actionlint flagged duplicate keys in .github/workflows/hn-frontpage.yml (`force_unbuilt` lines 22/30, `SEEN_AGAIN_FORCE_UNBUILT` lines 74/76) at b00a28d, and the workflow duplicate-key step reported duplicates: 2. Already fixed by 812df4a ("dedupe force_unbuilt input/env"); on current HEAD the box shows actionlint 0 problems and duplicates 0, so both claims stay pass. C-001-11, C-002-06, C-006-06 are the standing no-GH_TOKEN runner fails (box PASS). C-006-12 is still a real fail (already tested-fail + needs-research).
+
+No label changes: every issue's label already matches. No verdict changed.
+
+T3 done: 6 confirmed, 0 overturned.
+
