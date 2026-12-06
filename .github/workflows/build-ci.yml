@@ -56,12 +56,26 @@ jobs:
           echo "result=$result" >> "$GITHUB_OUTPUT"
           echo "checks result: $result"
 
+      - name: Built-but-open Look at issues (dry close)
+        id: dryclose
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          CLOSE_DRY=1 bash scripts/close-built-look-at.sh | tee /tmp/dry-close.txt
+          would="$(grep -o '^#[0-9]*: dry run, would close' /tmp/dry-close.txt | grep -o '^#[0-9]*' | tr -d '#' | jq -cs .)"
+          [ -n "$would" ] || would='[]'
+          echo "would_close=$would" >> "$GITHUB_OUTPUT"
+          echo "would_close: $would"
+
       - name: Wake HH builder (webhook)
         if: always()
         env:
           BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
           BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
           CHECK_RESULT: ${{ steps.checks.outputs.result }}
+          WOULD_CLOSE: ${{ steps.dryclose.outputs.would_close }}
         run: |
           if [ -z "${BUILD_HH_WEBHOOK_URL:-}" ]; then
             echo "BUILD_HH_WEBHOOK_URL is not set"
@@ -77,7 +91,9 @@ jobs:
             --arg result "$CHECK_RESULT" \
             --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
             --arg commit_message "$COMMIT_MESSAGE" \
-            '{event: $event, sha: $sha, result: $result, run_url: $run_url, commit_message: $commit_message}')"
+            --argjson would_close "${WOULD_CLOSE:-[]}" \
+            '{event: $event, sha: $sha, result: $result, run_url: $run_url, commit_message: $commit_message, would_close: $would_close}')"
+          echo "webhook body would_close: $(printf '%s' "$BODY" | jq -c .would_close)"
           code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
             -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" \
             -H "Content-Type: application/json" \
