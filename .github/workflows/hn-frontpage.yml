@@ -19,10 +19,18 @@ on:
         description: "Treat the first new story as a GitHub Actions/webhook/agent match (opens a Look at: issue labeled build)"
         type: boolean
         default: false
+      force_unbuilt:
+        description: "Treat a built Look at: issue (e.g. #109 in the hn-109 fixture) as unbuilt so the seen-again webhook path runs; never bumps the backlog"
+        type: boolean
+        default: false
       fixture:
         description: "Run the notify step on a fixture file (e.g. tests/fixtures/hn-109.json) instead of the live diff; skips the HN watch comment"
         type: string
         default: ""
+      force_unbuilt:
+        description: "Treat a built Look at: issue as unbuilt in the seen-again step (tests the wake / HTTP 200 branch with the built #109 fixture)"
+        type: boolean
+        default: false
   workflow_call:
 
 permissions:
@@ -63,5 +71,7 @@ jobs:
           BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
           BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
           FORCE_KEYWORD: ${{ inputs.force_keyword || 'false' }}
+          SEEN_AGAIN_FORCE_UNBUILT: ${{ inputs.force_unbuilt || 'false' }}
           NOTIFY_SKIP_COMMENT: ${{ inputs.fixture != '' && 'true' || 'false' }}
+          SEEN_AGAIN_FORCE_UNBUILT: ${{ inputs.force_unbuilt || 'false' }}
         run: bash scripts/hn-watch-notify.sh "${{ inputs.fixture || '/tmp/hn-new.json' }}"

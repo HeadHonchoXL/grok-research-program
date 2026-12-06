@@ -2,6 +2,7 @@
 # Dispatch hn-frontpage.yml on a fixture, wait for that run, and check its log has the seen-again webhook 200 line.
 # Usage: bash scripts/fixture-dispatch-check.sh [fixture] [expect]
 # Defaults: tests/fixtures/hn-109.json, "seen-again wake: skipped, #109 already built" (seen-again-skip-built-bump-wake: built #109 no longer wakes)
+# Extra dispatch inputs: FIXTURE_INPUTS="-f force_unbuilt=true" (fixture-dispatch-unbuilt-case: tests the wake branch).
 # Writes the child run URL and result to $GITHUB_STEP_SUMMARY when set, and to stdout.
 set -u
 cd "$(dirname "$0")/.."
@@ -10,7 +11,9 @@ EXPECT="${2:-seen-again wake: skipped, #109 already built}"
 REF="${FIXTURE_REF:-main}"
 start="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 echo "dispatching hn-frontpage.yml ref=$REF fixture=$FIXTURE at $start"
-gh workflow run hn-frontpage.yml --ref "$REF" -f fixture="$FIXTURE" || { echo "dispatch failed"; exit 1; }
+echo "extra inputs: ${FIXTURE_INPUTS:-none}"
+# shellcheck disable=SC2086
+gh workflow run hn-frontpage.yml --ref "$REF" -f fixture="$FIXTURE" ${FIXTURE_INPUTS:-} || { echo "dispatch failed"; exit 1; }
 id=""
 for i in $(seq 1 30); do
   sleep 5
@@ -35,7 +38,7 @@ if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
     echo ""
     echo "| fixture | child run | conclusion | expected line |"
     echo "|---|---|---|---|"
-    echo "| \`$FIXTURE\` | $url | $concl | ${hit:-missing} |"
+    echo "| \`$FIXTURE\` ${FIXTURE_INPUTS:-} | $url | $concl | ${hit:-missing} |"
   } >> "$GITHUB_STEP_SUMMARY"
 fi
 [ "$res" = PASS ]

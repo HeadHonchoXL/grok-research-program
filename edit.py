@@ -1,0 +1,2 @@
+ await shell({ command: "cd /workspace/hh-builds/fixture-dispatch-unbuilt-case && sed -n 85,104p scripts/hn-watch-notify.sh; sed -n 1,70p .github/workflows/hn-frontpage.yml; grep -n -B2 -A12 'workflow_dispatch' .github/workflows/build-ci.yml | head -30" });
+console.log(r8.stdout, r8.stderr)

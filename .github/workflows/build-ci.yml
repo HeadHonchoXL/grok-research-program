@@ -137,3 +137,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           FIXTURE_REF: ${{ github.ref_name }}
         run: bash scripts/fixture-dispatch-check.sh tests/fixtures/hn-109.json
+      - name: Dispatch hn-frontpage on hn-109 fixture with force_unbuilt (wake branch) and check log
+        if: steps.gate.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FIXTURE_REF: ${{ github.ref_name }}
+          FIXTURE_INPUTS: "-f force_unbuilt=true"
+        run: |
+          sleep 20
+          bash scripts/fixture-dispatch-check.sh tests/fixtures/hn-109.json "seen-again webhook HTTP status: 200"
