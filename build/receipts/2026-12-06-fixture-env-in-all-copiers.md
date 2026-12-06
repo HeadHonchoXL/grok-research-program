@@ -32,3 +32,15 @@ $ bash tests/run-fixtures-regex-test.sh      -> both planted lines reported, run
 
 ## Ship
 `bash scripts/ship-build.sh fixture-env-in-all-copiers` (log and build-ci run below).
+
+## Ship log
+```
+ship-build: tests/validate-test.sh PASS
+ship-build: tests/workflow-dup-keys-test.sh PASS
+   2a7adad..0a2a0d4  HEAD -> main
+ship-build: SHIPPED 0a2a0d4 to main
+```
+
+## build-ci on 0a2a0d4
+- Run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688412491 — conclusion success
+- `tests/run-all.sh: 13 passed, 0 failed`, rows `tests/fixture-copiers-test.sh | PASS`, `tests/run-fixtures-negative-test.sh | PASS`, `tests/run-fixtures-regex-test.sh | PASS`
