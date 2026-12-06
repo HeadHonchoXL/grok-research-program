@@ -30,6 +30,12 @@ jobs:
           echo "code=$code" >> "$GITHUB_OUTPUT"
           echo "run_url=$RUN_URL" >> "$GITHUB_OUTPUT"
 
+      - name: GitHub API budget snapshot (data/gh-rate.json)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_RATE_SOURCE: actions GITHUB_TOKEN
+        run: bash scripts/gh-rate.sh || echo "gh-rate snapshot failed"
+
       - name: Append heartbeat line and commit
         env:
           CODE: ${{ steps.poke.outputs.code }}
@@ -42,6 +48,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/heartbeat.log
-          git commit -m "data: heartbeat [skip ci]"
+          [ -f data/gh-rate.json ] && git add data/gh-rate.json
+          git commit -m "data: heartbeat + gh-rate [skip ci]"
           for _ in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
           if [ "$CODE" != "200" ]; then echo "webhook did not return 200"; exit 1; fi

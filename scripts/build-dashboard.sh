@@ -43,6 +43,15 @@ done_count="$(grep -c '^- \[x\]' build/BACKLOG.md || true)"
     echo "- data/github-status.json not found"
   fi
   echo
+  echo "## GitHub API budget"
+  echo
+  # gh-rate-limit-backoff-note: data/gh-rate.json from scripts/gh-rate.sh (heartbeat.yml, or a builder on the box)
+  if [ -f data/gh-rate.json ]; then
+    jq -r '"- Core: \(.core.remaining)/\(.core.limit) left, resets \(.core.reset_pt)\n- GraphQL: \(.graphql.remaining)/\(.graphql.limit) left, resets \(.graphql.reset_pt)\n- Token: \(.source), fetched \(.fetched_at)"' data/gh-rate.json
+  else
+    echo "- data/gh-rate.json not found"
+  fi
+  echo
   echo "## Pulse"
   echo
   if [ -f data/repo-pulse.json ]; then
