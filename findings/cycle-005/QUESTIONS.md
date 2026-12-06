@@ -37,3 +37,5 @@
 3. Can a run list which repos the Cursor GitHub App is installed on (gh gives 403/401)? Needed to decide C-001-17 and C-004-21.
 ### From Group B cycle 004 (third run, 2026-12-06 05:52 PST)
 10. C-004-11 (#53): cloud agents' built-in git/gh token can't dispatch workflows. Is a GH_TOKEN personal secret set on this Grok Build account, and does a cloud agent with it run gh workflow run test-dispatch.yml? Matters for any cloud-agent Group B runner.
+
+- (Group B, build-ci 47658424962) Should build-ci pass GH_TOKEN to tests/cycle-003/run.sh so API-based claims (C-002-11, C-004-15, C-001-11, C-002-06) authenticate on the runner instead of failing on rate limits / no login?

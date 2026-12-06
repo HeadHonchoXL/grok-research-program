@@ -24,3 +24,7 @@ Same three fails as above (C-001-04 exit 1, C-001-11 exit 4, C-002-06 exit 1; pa
 ## Addendum: build-ci 47658335617 (sha d97277e, the Cycle 004 C-004-17 addendum commit) woke Group B with result=fail
 Same three fails (C-001-04 exit 1, C-001-11 exit 4, C-002-06 exit 1; pass=38 fail=3 skipped=13). Box recheck: C-001-04 FAIL (same validate.sh scope drift), C-001-11 PASS, C-002-06 PASS. Receipt: tests/cycle-005/receipts/build-ci-47658335617-recheck.log. All 54 open claim issues already carry a T3 comment. No verdict or label changes; T4 questions 1-2 still cover it.
 
+
+## Addendum: build-ci 47658424962 (sha f02e513) woke Group B with result=fail
+Five Actions fails: C-001-04, C-001-11, C-002-06, C-002-11, C-004-15. Box recheck: all five PASS at HEAD 1132e4e. C-001-04's lint scope drift is fixed (actionlint 0 problems). C-002-11 and C-004-15 are new Actions-only fails from unauthenticated api.github.com calls (passed two minutes earlier in 47658234527): FLAKY/ENV. No verdict or label changes. Receipt: tests/cycle-005/receipts/build-ci-47658424962-recheck.md
+
