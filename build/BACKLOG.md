@@ -28,7 +28,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **label-to-backlog** — A workflow on `issues` labeled `build`: append the issue title and body as a new unchecked backlog item, commit, and POST to `BUILD_HH_WEBHOOK_URL` with `{event:'label-to-backlog', issue, title}`. Prove it by labeling one issue and showing the new backlog line. Shipped in `build/receipts/2026-12-06-label-to-backlog.md` (issue #69, run 47658380589).
 
-- [ ] **status-sticky-comment** — After each `github-status` snapshot, comment the current indicator and description on the "Daily summary" issue (create that issue if it is missing). Prove it with the comment URL.
+- [x] **status-sticky-comment** — After each `github-status` snapshot, comment the current indicator and description on the "Daily summary" issue (create that issue if it is missing). Prove it with the comment URL. Shipped in `build/receipts/2026-12-06-status-sticky-comment.md` (issue #67, run 47658619476).
 
 - [ ] **github-events-snapshot** — Script and workflow that fetch the public GitHub events API for this repo (`https://api.github.com/repos/HeadHonchoXL/grok-research-program/events`) and write the latest 15 events (type, actor, created_at) to `data/github-events.json`, then commit. Run the script once and keep the file.
 
@@ -102,3 +102,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **label-to-backlog-dedupe-title** — When label-to-backlog runs on an issue whose slug already exists in `build/BACKLOG.md`, comment on the issue with the existing line instead of appending a second copy. Prove it by re-labeling issue #69 and showing the comment and no new line.
 
 - [ ] **label-ack-smoke** — Smoke test for label-to-backlog-ack: labeling this issue build should append it to the backlog, comment the line and commit link here, and close it. Filed by the HH builder to prove label-to-backlog-ack end to end. Safe to keep checked off once the ack comment and closed state are shown. (from issue #71: https://github.com/HeadHonchoXL/grok-research-program/issues/71, label build)
+
+- [ ] **status-comment-on-change-only** — Have `scripts/status-comment.sh` compare the new indicator with the previous commit's `data/github-status.json` and only comment on "Daily summary" (#67) when the indicator or description changed (plus a `force` dispatch input), and POST `{event:'github-status-change', from, to, run_url}` to `BUILD_HH_WEBHOOK_URL` on a change. Prove it with one forced run's HTTP status and one unchanged run that skips the comment.
+
+- [ ] **workflow-dup-key-check** — Add a step to `build-ci.yml` that parses every `.github/workflows/*.yml` with a strict YAML loader that rejects duplicate keys (e.g. Python `yaml` with a custom loader) and fails with the file and key, since overlapping builder runs stacked `issues: write` three times in github-status.yml. Prove it with one run that lists 0 duplicates.
