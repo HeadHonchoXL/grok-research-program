@@ -1,18 +1,22 @@
 # Build dashboard
 
-Generated: 2026-12-06 11:07:44 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 11:11:18 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
-- Open items: 118
-- Done items: 92
+- Open items: 122
+- Done items: 98
 
 Open items:
 
-- salvage-test-in-ship-gate
-- gh-rate-limit-backoff-note
+- nested-env-scrub-in-run-all
+- ship-gate-one-line-summary
+- builder-waits-on-gh-rate
+- gh-rate-hourly-trend
 - salvage-plant-cleanup
-- drop-shipped-in-builder-header
+- dashboard-pipefail-lint
+- gh-stub-for-box-tests
+- drop-shipped-no-receipt-name
 - sweep-summary-to-data
 - snapshot-conflict-helper-shared
 - close-built-look-at-in-chain
@@ -105,7 +109,6 @@ Open items:
 - worktree-remove-only-own
 - would-close-in-builder-wake
 - negative-test-copies-whole-dir
-- run-all-own-log-names
 - fixture-env-in-dispatch-check
 - dedupe-lookup-empty-guard
 - regex-plant-every-fixture
@@ -125,42 +128,49 @@ Open items:
 - fixture-dispatch-parallel-children
 - sweep-log-in-heartbeat-workflow
 - unshipped-sweeps-in-dashboard
-- dashboard-survives-gh-403
 - group-b-non200-wakes-builder
+- push-race-test-offline
+- run-all-logs-in-receipt-helper
 
 ## Last 10 receipts
 
-- [2026-12-06-sweep-stale-deleted-file.md](receipts/2026-12-06-sweep-stale-deleted-file.md)
-- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
+- [2026-12-06-seen-again-wake-handler.md](receipts/2026-12-06-seen-again-wake-handler.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
-- [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
+- [2026-12-06-seen-again-wake-event.md](receipts/2026-12-06-seen-again-wake-event.md)
+- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| event-log | in_progress |  | schedule | 2026-12-06T19:07:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689487071 |
-| event-log | in_progress |  | workflow_run | 2026-12-06T19:07:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689484829 |
-| receipts-wake-group-a | in_progress |  | push | 2026-12-06T19:07:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689484611 |
-| build-ci | in_progress |  | push | 2026-12-06T19:07:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689484598 |
-| sticky-build-issue | in_progress |  | push | 2026-12-06T19:07:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689484587 |
-| build-dashboard | in_progress |  | push | 2026-12-06T19:07:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689484564 |
-| close-built-look-at | in_progress |  | push | 2026-12-06T19:07:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689484542 |
-| close-built-look-at | completed | success | push | 2026-12-06T19:07:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689476532 |
-| receipts-wake-group-a | in_progress |  | push | 2026-12-06T19:07:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689476498 |
-| build-dashboard | completed | failure | push | 2026-12-06T19:07:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689476429 |
+| event-log | in_progress |  | workflow_run | 2026-12-06T19:11:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689861595 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-06T19:10:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689823978 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-06T19:10:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689779738 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-06T19:10:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689776715 |
+| github-status | completed | success | workflow_dispatch | 2026-12-06T19:10:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689773596 |
+| event-log | completed | success | workflow_run | 2026-12-06T19:10:19Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689768398 |
+| build-chain | in_progress |  | schedule | 2026-12-06T19:10:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689761971 |
+| event-log | completed | success | workflow_run | 2026-12-06T19:10:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689753388 |
+| close-built-look-at | completed | success | push | 2026-12-06T19:10:02Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689735789 |
+| sticky-build-issue | completed | success | push | 2026-12-06T19:10:02Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689735511 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
 - Snapshot fetched: 2026-12-06 10:50:59 PST
+
+## GitHub API budget
+
+- Core: 0/5000 left, resets 2026-12-06 11:26:45 PST
+- GraphQL: 2994/5000 left, resets 2026-12-06 11:26:26 PST
+- Token: box HeadHonchoXL, fetched 2026-12-06 11:08:38 PST
 
 ## Pulse
 
@@ -172,15 +182,15 @@ Open items:
 
 ## Group A wakes
 
-- Wakes in the last 24h: 49
-- Non-200 in the last 24h: 0
-- Group B wakes (http_b=) in the last 24h: 6
-- Group B non-200 in the last 24h: 0
-- Latest: `2026-12-06 11:05:21 PST | sha=b8be797 | files=build/receipts/2026-12-06-dead-keyword-weekly-issue.md | http=200 | http_b=200 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689227338`
+- Wakes in the last 24h: 54
+- Non-200 in the last 24h: 3
+- Group B wakes (http_b=) in the last 24h: 11
+- Group B non-200 in the last 24h: 3
+- Latest: `2026-12-06 11:10:08 PST | sha=cff61f7 | files=build/receipts/2026-12-06-dashboard-gh-403-tolerant.md | http=400 | http_b=400 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689735308`
 
 ## Workflow map
 
-- [data/workflow-map.md](../data/workflow-map.md): 24 workflows, 6 dispatch edges, 1 workflow_call edges, 15 webhook POST edges
+- [data/workflow-map.md](../data/workflow-map.md): 24 workflows, 6 dispatch edges, 1 workflow_call edges, 16 webhook POST edges
 
 ## Snapshots
 
@@ -215,11 +225,18 @@ Open items:
 - `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687750691)
 - `fixture-dispatch`: FAIL (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687790957)
 
+### Last worktree sweep
+
+- 2026-12-06 11:07 PST — wake: build-ci-bdfd0f7
+- unshipped: 15 of 49 builder folders
+- sweep: shipped 0, refused 0, skipped 1
+
 ### Snapshot age (stale = older than 2 hours, by last commit time)
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/github-events.json` | 2026-12-06 10:26 PST | 41 min | fresh |
-| `data/github-status.json` | 2026-12-06 10:50 PST | 16 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-06 10:59 PST | 7 min | fresh |
-| `data/repo-pulse.json` | 2026-12-06 10:51 PST | 16 min | fresh |
+| `data/gh-rate.json` | 2026-12-06 11:09 PST | 2 min | fresh |
+| `data/github-events.json` | 2026-12-06 10:26 PST | 45 min | fresh |
+| `data/github-status.json` | 2026-12-06 10:50 PST | 20 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-06 10:59 PST | 11 min | fresh |
+| `data/repo-pulse.json` | 2026-12-06 10:51 PST | 20 min | fresh |
