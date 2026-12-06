@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # sweep-log: run the unshipped-worktree sweep and record its result on github.com.
 # Usage: scripts/sweep-log.sh [wake-event]     (e.g. heartbeat, build-ci; default "manual")
-# Runs scripts/unshipped-builds.sh --ship from the main checkout, then prepends a section to
+# Runs scripts/unshipped-builds.sh --drop-shipped (SWEEP_MODE=--ship for the old ship-only sweep) from the main checkout, then prepends a section to
 # data/unshipped-builds.md (in the current checkout) with a Pacific timestamp, the wake event,
 # the "unshipped: N of M" line and every "sweep:" line. Keeps the newest 48 sections (one day of heartbeats).
 # SWEEP_PUSH=1 also commits the file as "data: unshipped sweep (<event>) [skip ci]" and pushes to main
@@ -13,14 +13,15 @@ here="$(pwd)"
 main="${BUILDER_MAIN_CHECKOUT:-/workspace/grok-research-program}"
 sweep_script="$here/scripts/unshipped-builds.sh"
 [ -f "$sweep_script" ] || sweep_script="$main/scripts/unshipped-builds.sh"
-out="$(bash "$sweep_script" --ship 2>&1)"
+mode="${SWEEP_MODE:---drop-shipped}"
+out="$(bash "$sweep_script" "$mode" 2>&1)"
 printf '%s\n' "$out"
 ts="$(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M %Z')"
 file="$here/data/unshipped-builds.md"
 mkdir -p "$here/data"
 new="$(mktemp)"
 {
-  echo "## $ts — wake: $event"
+  echo "## $ts — wake: $event (mode $mode)"
   echo
   echo '```'
   printf '%s\n' "$out" | grep -E '^unshipped:|^sweep:'
@@ -35,7 +36,7 @@ fi
 {
   echo "# Unshipped builder worktree sweeps"
   echo
-  echo "Newest first. Written by \`scripts/sweep-log.sh\` (runs \`scripts/unshipped-builds.sh --ship\`) at the start of builder wakes."
+  echo "Newest first. Written by \`scripts/sweep-log.sh\` (runs \`scripts/unshipped-builds.sh --drop-shipped\`) at the start of builder wakes."
   echo
   cat "$new"
   awk -v max=47 '/^## /{n++} n<=max' "$old_sections"

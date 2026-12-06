@@ -129,6 +129,18 @@ done_count="$(grep -c '^- \[x\]' build/BACKLOG.md || true)"
     echo "- data/chain-last.md not found"
   fi
   echo
+  echo "### Last worktree sweep"
+  echo
+  # drop-shipped-in-builder-header: newest section of data/unshipped-builds.md (written by scripts/sweep-log.sh)
+  if [ -f data/unshipped-builds.md ] && grep -q '^## ' data/unshipped-builds.md; then
+    sec="$(awk '/^## /{n++} n==1' data/unshipped-builds.md)"
+    echo "- $(printf '%s\n' "$sec" | head -1 | sed 's/^## //')"
+    printf '%s\n' "$sec" | grep -E '^unshipped:|^sweep: (shipped|dropped) ' | sed 's/^/- /'
+    printf '%s\n' "$sec" | grep -E '^sweep: (DROP-CANDIDATE|DROPPED|DROP-FAILED|SALVAGED|REFUSED|SHIPPED) ' | sed 's/^/  - /'
+  else
+    echo "- data/unshipped-builds.md not found"
+  fi
+  echo
   echo "### Snapshot age (stale = older than 2 hours, by last commit time)"
   echo
   echo "| File | Last committed (PT) | Age | State |"

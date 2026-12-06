@@ -15,6 +15,10 @@
 #           (scripts/builder-worktree.sh --remove <slug>, "sweep: DROPPED <slug>"). Receipts the folder holds that are not on main
 #           are listed as "sweep: ORPHAN-RECEIPT <slug> <path>"; with --drop-shipped each is shipped first by
 #           scripts/salvage-receipt.sh (sweep: SALVAGED / SALVAGE-FAILED, a failed salvage keeps the folder).
+# drop-shipped-in-builder-header: with --ship/--drop-shipped, a fully shipped folder (0 unpushed commits, its receipt
+#           build/receipts/*-<slug>.md on origin/main, no non-data tracked changes, untouched for UNSHIPPED_DROP_MIN_AGE
+#           minutes) prints "sweep: DROP-CANDIDATE <slug> (fully shipped, receipt on main, Nm old)"; --drop-shipped removes it
+#           ("sweep: DROPPED <slug>"). The last line counts them: "sweep: dropped N, drop-candidates M".
 # Env: BUILDER_MAIN_CHECKOUT (default /workspace/grok-research-program), BUILDER_WORKTREE_BASE (default /workspace/hh-builds),
 #      UNSHIPPED_NO_FETCH=1 to skip git fetch.
 # "unpushed" counts commits on the branch whose patch is not on origin/main (git cherry, so rebased+pushed commits count as shipped).
@@ -45,6 +49,7 @@ on_main_files() {
 minage="${UNSHIPPED_SHIP_MIN_AGE:-20}"
 dataage="${UNSHIPPED_DATA_RESET_MIN_AGE:-60}"
 cands=()
+shippedc=()
 [ "${UNSHIPPED_NO_FETCH:-}" = 1 ] || git -C "$main" fetch -q origin main 2>/dev/null || true
 now=$(date +%s)
 total=0; listed=0
@@ -76,6 +81,9 @@ while IFS= read -r line; do
   if [ "$unpushed" -gt 0 ]; then
     tdirty=$(git -C "$dir" status --porcelain --untracked-files=no 2>/dev/null | wc -l | tr -d ' ')
     cands+=("$slug|$tdirty|$mins")
+  fi
+  if [ "$unpushed" = 0 ] && [ "$rc" = yes ]; then
+    shippedc+=("$slug|$mins")
   fi
 done < <(git -C "$main" worktree list --porcelain)
 echo
@@ -136,5 +144,17 @@ if [ "$ship" = 1 ]; then
     fi
   done
   echo "sweep: shipped $shipped, refused $refused, skipped $skipped"
+  dropped=0; dropc=0
+  for c in "${shippedc[@]}"; do
+    IFS='|' read -r slug mins <<<"$c"
+    [ "$mins" -ge "$dropage" ] || continue
+    nondata=$(git -C "$base/$slug" status --porcelain --untracked-files=no 2>/dev/null | cut -c4- | grep -cv '^data/' || true)
+    if [ "$nondata" != 0 ]; then echo "sweep: no-drop $slug (fully shipped but $nondata non-data tracked file(s) changed)"; continue; fi
+    echo "sweep: DROP-CANDIDATE $slug (fully shipped, receipt on main, ${mins}m old)"; dropc=$((dropc+1))
+    if [ "$dropshipped" = 1 ]; then
+      bash "$main/scripts/builder-worktree.sh" --remove "$slug" >/dev/null 2>&1 && { echo "sweep: DROPPED $slug"; dropped=$((dropped+1)); } || echo "sweep: DROP-FAILED $slug"
+    fi
+  done
+  echo "sweep: dropped $dropped, drop-candidates $dropc"
 fi
 exit 0
