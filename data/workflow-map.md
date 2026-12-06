@@ -5,7 +5,7 @@ Generated: 2026-12-06 10:34 PT by scripts/workflow-map.py (21 workflows)
 | Workflow | Triggers | Schedules | POSTs to (secret URL) | Dispatches / calls | Other secrets |
 |---|---|---|---|---|---|
 | `build-chain.yml` | schedule, workflow_dispatch | `15 */3 * * *` | BUILD_HH_WEBHOOK_URL | github-status.yml, hn-frontpage.yml, repo-pulse.yml, build-dashboard.yml (call) | BUILD_HH_WEBHOOK_KEY |
-| `build-ci.yml` | push, workflow_dispatch | - | BUILD_HH_WEBHOOK_URL, GROKBOT_B_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY, GROKBOT_B_WEBHOOK_KEY |
+| `build-ci.yml` | push, workflow_dispatch | - | BUILD_HH_WEBHOOK_URL, GROKBOT_B_WEBHOOK_URL | hn-frontpage.yml | BUILD_HH_WEBHOOK_KEY, GROKBOT_B_WEBHOOK_KEY |
 | `build-dashboard.yml` | schedule, push[3 paths], workflow_dispatch, workflow_call | `45 * * * *` | - | - | - |
 | `daily-green-check.yml` | schedule, workflow_dispatch, workflow_call | `15 16 * * *` | - | - | - |
 | `daily-summary.yml` | schedule, workflow_dispatch | `0 15 * * *` | GROKBOT_WEBHOOK_URL | - | GROKBOT_WEBHOOK_KEY |
@@ -35,6 +35,7 @@ Generated: 2026-12-06 10:34 PT by scripts/workflow-map.py (21 workflows)
 | `build-chain.yml` | dispatch | `repo-pulse.yml` |
 | `build-chain.yml` | workflow_call | `build-dashboard.yml` |
 | `build-chain.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
+| `build-ci.yml` | dispatch | `hn-frontpage.yml` |
 | `build-ci.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
 | `build-ci.yml` | POST | `GROKBOT_B_WEBHOOK_URL` |
 | `daily-summary.yml` | POST | `GROKBOT_WEBHOOK_URL` |
@@ -51,4 +52,4 @@ Generated: 2026-12-06 10:34 PT by scripts/workflow-map.py (21 workflows)
 | `test-dispatch.yml` | POST | `GROKBOT_B_WEBHOOK_URL` |
 | `wake-research-cycle.yml` | dispatch | `research-cycle.yml` |
 
-Totals: 21 workflows, 5 dispatch edges, 1 workflow_call edges, 13 webhook POST edges
+Totals: 21 workflows, 6 dispatch edges, 1 workflow_call edges, 13 webhook POST edges
