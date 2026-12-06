@@ -1,0 +1,6 @@
+# issue #98: [cycle-005] C-005-16: Claude Code's GitHub Actions doc and run-gemini-cli's README both start work from an issue or PR comment mention, an event Grok Bot's routine trigger list does not offer.
+# ran on box grok-bot-vm-562412892: 2026-12-06 06:14:31 PST
+# cmd: gh issue view 98 --json body -q .body | bash scripts/run-claim.sh -
+found: Claude mention sentence
+found: Gemini triage line
+RESULT: PASS

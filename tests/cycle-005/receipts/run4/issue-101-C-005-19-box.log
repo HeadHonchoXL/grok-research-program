@@ -1,0 +1,5 @@
+# issue #101: [cycle-005] C-005-19: Grok Build's GitHub integration page says each Cursor GitHub App installation belongs to one Grok Build account or team.
+# ran on box grok-bot-vm-562412892: 2026-12-06 06:14:36 PST
+# cmd: gh issue view 101 --json body -q .body | bash scripts/run-claim.sh -
+Each GitHub App installation belongs to one Grok Build account or team.
+RESULT: PASS

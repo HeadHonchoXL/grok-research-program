@@ -1,0 +1,7 @@
+# issue #97: [cycle-005] C-005-15: GitHub's docs say repository_dispatch can start a workflow from a GITHUB_TOKEN, carries a client_payload (max 10 top-level properties), and only fires when the workflow file is on the default branch.
+# ran on box grok-bot-vm-562412892: 2026-12-06 06:14:30 PST
+# cmd: gh issue view 97 --json body -q .body | bash scripts/run-claim.sh -
+found: With the exception of workflow_dispatch and repository_dispatch , other GITHUB_TOKEN -triggered events do not create workflow runs at all.
+found: The maximum number of top-level properties in client_payload is 10
+found: This event will only trigger a workflow run if the workflow file exists on the default branch.
+RESULT: PASS

@@ -1,0 +1,6 @@
+# issue #105: [cycle-005] C-005-23: A Grok Bot routine webhook accepts an optional JSON body, so one POST can carry every issue number from a label burst.
+# ran on box grok-bot-vm-562412892: 2026-12-06 06:14:45 PST
+# cmd: gh issue view 105 --json body -q .body | bash scripts/run-claim.sh -
+Send an HTTP POST with that header and, optionally, a JSON body
+The request's body and headers
+RESULT: PASS

@@ -1,0 +1,3 @@
+# T3 extra check for C-005-24 (#106), the test only greps one sentence; the claim also says "two to six Bots"
+# ran 2026-12-06 06:16 PST: bash scripts/fetch-text.sh https://docs.grok.com/grok-bot/chat-and-collaboration | grep -oiE '.{100}two to six.{60}'
+t+N , or open the command palette with Cmd/Ctrl+K and choose New group chat . In the To: field, add two to six Bots. Open the group, then edit its generated name if neede

@@ -42,3 +42,6 @@ T2 done: 6 ran, 2 pass, 2 fail, 2 hold.
 | issue-96-C-005-14-box | PASS | 0 | tests/cycle-005/receipts/run-47659058269/issue-96-C-005-14-box.log |
 | C-005-02 (#84) Actions | PASS | 0 | tests/cycle-005/receipts/run-47659058269/actions-47659058269-issue-84.log |
 No issue carried needs-test at run time (test-dispatch had already swapped every label), so no re-label was needed.
+
+## Run 4: issues #97-#108 + #17/#18 (2026-12-06 06:16 PST, box grok-bot-vm-562412892, clone /workspace/grp-t87)
+11 box runs, all RESULT: PASS (tests/cycle-005/receipts/run4/issue-N-*-box.log); all 11 Actions T2 comments also tested-pass. No issue still had needs-test without an Actions result (#102/#103 had already run), so no re-label. Agent tests: #107 C-005-25 HOLD (no second account), #17 C-001-16 HOLD with day-1 counts (82 webhook POSTs in ~5 h vs 12 timer runs/day), #18 C-001-17 HOLD (CloudAgent list: no cloud agents on the account; 0 Cursor App activity on the repo).

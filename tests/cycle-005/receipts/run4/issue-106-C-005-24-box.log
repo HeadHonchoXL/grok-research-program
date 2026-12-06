@@ -1,0 +1,5 @@
+# issue #106: [cycle-005] C-005-24: The official chat-and-collaboration page still documents group chats (Bots answer in the group, two to six Bots), despite a community post saying group chats are going away.
+# ran on box grok-bot-vm-562412892: 2026-12-06 06:14:47 PST
+# cmd: gh issue view 106 --json body -q .body | bash scripts/run-claim.sh -
+When you write in a group chat, the Bots answer there.
+RESULT: PASS

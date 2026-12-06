@@ -59,3 +59,9 @@
 
 ## From Group B (2026-12-06 06:16 PST, run woken by #84)
 - One test-dispatch webhook per issue woke at least three Group B runs within ~5 minutes (#80, #86/#89, #84) that re-tested and re-commented the same claims. Is there a documented way to make the Group B routine drop a wake when a run is already in progress, or should test-dispatch send one wake per batch (C-005-09 / C-004-20)? Matters for runs/day and duplicate T3 comments.
+
+## From Group B (2026-12-06 06:16 PST, run 4 woken by #87)
+- C-005-16 (#98) / C-005-05 (#87): the routine GitHub row says "a comment is posted" inside the pull-request clause, and comments "need one pull request or selected users". Does that trigger also cover issue comments by selected users? If yes, a comment from a selected user is a secret-free Group B wake, and the "no issue-comment event" halves of #87 and #98 are wrong.
+- C-001-16 (#17): day 1 shows 82 test-dispatch webhook POSTs in ~5 h against 12 timer runs/day, and weekly usage is 79.5% used. What do the docs say happens when a webhook arrives while the same routine is already running (queued, merged, parallel, or dropped)? That decides whether the batch wake (#104/#105: one POST, issue numbers in one array) is enough.
+- C-005-25 (#107): what does the bootstrap file in the Hold2LLC post look like, and is there a public example repo that creates Bots and paused routines from one chat message?
+- C-005-26 (#108) passed: can a routine on Ken's unshared Bot use his saved cursor.com login to create the "Issue label changed" Automation (unblocks C-001-17 #18, C-002-13 #33)? Which page says which sites and actions are allowed?

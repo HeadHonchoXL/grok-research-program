@@ -1,0 +1,6 @@
+# issue #102: [cycle-005] C-005-20: GitHub's REST docs say 'List repositories accessible to the app installation' works only with GitHub App installation access tokens, so a user gh login can't list the Cursor App's repos.
+# ran on box grok-bot-vm-562412892: 2026-12-06 06:14:41 PST
+# cmd: gh issue view 102 --json body -q .body | bash scripts/run-claim.sh -
+List repositories accessible to the app installation
+installation token only: yes
+RESULT: PASS

@@ -1,0 +1,6 @@
+# issue #103: [cycle-005] C-005-21: GitHub's docs authenticate gh in a workflow with GH_TOKEN from secrets.GITHUB_TOKEN, and build-ci.yml does not set GH_TOKEN yet, which is why gh-based claims fail only on Actions.
+# ran on box grok-bot-vm-562412892: 2026-12-06 06:14:43 PST
+# cmd: gh issue view 103 --json body -q .body | bash scripts/run-claim.sh -
+which requires the GITHUB_TOKEN as the value for the GH_TOKEN input parameter
+build-ci.yml: no GH_TOKEN
+RESULT: PASS

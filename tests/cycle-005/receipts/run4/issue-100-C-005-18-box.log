@@ -1,0 +1,5 @@
+# issue #100: [cycle-005] C-005-18: The changelog says a Bot that another Bot creates shows in the sidebar right away (re-check of C-004-08, #50).
+# ran on box grok-bot-vm-562412892: 2026-12-06 06:14:35 PST
+# cmd: gh issue view 100 --json body -q .body | bash scripts/run-claim.sh -
+A Bot that another Bot creates shows in the sidebar right away.
+RESULT: PASS

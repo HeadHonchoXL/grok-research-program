@@ -1,0 +1,5 @@
+# issue #104: [cycle-005] C-005-22: A repository_dispatch batch wake must fit in a client_payload of at most 10 top-level properties, so the issue numbers go in one array property.
+# ran on box grok-bot-vm-562412892: 2026-12-06 06:14:44 PST
+# cmd: gh issue view 104 --json body -q .body | bash scripts/run-claim.sh -
+The maximum number of top-level properties in client_payload is 10.
+RESULT: PASS

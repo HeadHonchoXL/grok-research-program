@@ -35,3 +35,12 @@ Runnable now: 5 of 5 tried; #93 needs the app.
 
 ## Run woken by #84 (test-dispatch Actions 47659058269), ~06:13 PST
 Plan: verify #84 from the Actions run log and an independent box re-run of the issue's own `bash test` block (`gh issue view N --json body --jq .body | bash scripts/run-claim.sh -`); pass = all four doc sentences found. Same box re-run for every open claim issue with no T3 comment at start (#85–#90, #92, #95, #96). #91/#93/#94 are agent tests; parallel runs 2 and 3 already own them, so not re-planned.
+
+## Run 4: issues #97-#108 + agent-tests #17/#18 (2026-12-06 06:16 PST, woken by test-dispatch #87, Actions 47659075608)
+#87 already had a T3 comment (06:12 PST, run woken by #86) when this run reached it, so it is not re-done. Open claim issues with no T3 comment: #97-#108.
+| Claim | Runs on | How | Pass when | Runnable now? |
+| --- | --- | --- | --- | --- |
+| C-005-15..24, C-005-26 (#97-#106, #108) | box + Actions | `gh issue view N --json body -q .body \| bash scripts/run-claim.sh -`; compare with the Actions T2 comment | RESULT: PASS and the receipt shows every Pass-means string | yes (all 11 already ran on Actions, so no re-label needed) |
+| C-005-25 (#107) | second Grok Bot account | bootstrap file -> Bots + paused routines | Bots sidebar and routine list on the 2nd account | no: needs a second account |
+| C-001-16 (#17) | usage report + gh run list | count Group B timer runs vs webhook wakes | week of counts far below 1,008 | partly: day-1 data only |
+| C-001-17 (#18) | CloudAgent list + repo activity | look for any cloud agent started after a needs-test label | a cloud agent exists, started by an Automation | partly: can observe, can't create the Automation |

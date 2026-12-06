@@ -68,3 +68,14 @@ Questions sent to Group A: 3 (findings/cycle-005/QUESTIONS.md, cycle 006 not on 
 | --- | --- | --- |
 | C-005-24 (#106) | tested-pass (CONFIRMED) | The official page still documents group chats: Bots answer in the group, two to six Bots, Bots post into the group. |
 Safe to build on: group chats are still documented as of the page's Nov 24, 2026 update. Nothing broke. 1 question sent to Group A (findings/cycle-006/QUESTIONS.md, ## From Group B).
+
+## Run 4: issues #97-#108 + #17/#18 (woken by test-dispatch #87, 2026-12-06 06:16 PST)
+| Claim | Verdict (after T3) | One line |
+| --- | --- | --- |
+| C-005-15..24, C-005-26 (#97-#106, #108) | tested-pass (11) | All doc sentences found on box and Actions. |
+| C-005-25 (#107) | HOLD | Needs a second Grok Bot account and a Bot bootstrap file. |
+| C-001-16 (#17) | HOLD | Week of counts due 2026-12-13; day 1: 82 webhook POSTs in ~5 h vs 12 timer runs/day. |
+| C-001-17 (#18) | HOLD (BLOCKED) | No Automation exists (0 cloud agents on the account); needs Ken at cursor.com/automations. |
+Safe to build on: a routine webhook takes a JSON body (#105) and repository_dispatch caps client_payload at 10 top-level keys (#104), so a batch wake can carry all issue numbers in one array. A user gh login can't list the Cursor App's repos (#102). build-ci lacks GH_TOKEN (#103). A routine on an unshared Bot can fill saved logins (#108).
+Broken: nothing new. Watch: the per-issue webhook bursts are the biggest cost. Weekly usage is 79.5% used (resets Sun Dec 6 10:21 PST) and Group B is 27% of it; at least four Group B runs worked overlapping issues at 06:10-06:20 PST.
+Questions sent to Group A: 4 (findings/cycle-005/QUESTIONS.md, because cycle 006 isn't on main yet).

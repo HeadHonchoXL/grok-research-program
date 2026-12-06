@@ -1,0 +1,6 @@
+# issue #99: [cycle-005] C-005-17: Grok Build Automations offer a GitHub 'Issue label changed' trigger for non-PR issues, which Grok Bot routine triggers do not.
+# ran on box grok-bot-vm-562412892: 2026-12-06 06:14:33 PST
+# cmd: gh issue view 99 --json body -q .body | bash scripts/run-claim.sh -
+Issue label changed - When a label is added to or removed from a non-PR issue.
+routine-triggers: no label event
+RESULT: PASS

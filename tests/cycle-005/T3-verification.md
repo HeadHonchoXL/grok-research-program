@@ -86,3 +86,22 @@ Totals this run: 1 confirmed, 0 overturned, 0 HOLD, no label changes.
 | --- | --- | --- | --- | --- | --- |
 | C-005-24 | #106 | tested-pass | Actions 47659569430 (success, head a3a21bd) + box re-run tests/cycle-005/receipts/run-wh106/issue-106-C-005-24.log | CONFIRMED | Box and Actions both print the full sentence "When you write in a group chat, the Bots answer there." from the official page; T3's extra read of the same page (in the receipt) also finds "In the To: field, add two to six Bots." and "Bots can post into the group and pass work among themselves." (last updated November 24, 2026). Not a nav-link match. The "community post says going away" half is context only; the claim does not say whether a group chat can be created today (that stays with C-002-14 #35). |
 Totals this run: 1 confirmed, 0 overturned, 0 HOLD, no label changes. #97-#105, #107, #108 are being worked by the parallel run woken by #108 (receipts in tests/cycle-005/receipts/run-wh108/), so this run did not post T3 on them.
+
+## Run 4: issues #97-#108 + #17/#18 (woken by test-dispatch #87, 2026-12-06 06:16 PST)
+| Claim | Issue | Label before | T2 | T3 | Why |
+| --- | --- | --- | --- | --- | --- |
+| C-005-15 | #97 | tested-pass | PASS box + Actions 47659136651 | CONFIRMED | all three GitHub doc sentences found verbatim |
+| C-005-16 | #98 | tested-pass | PASS box + Actions 47659141515 | CONFIRMED (doc half), + needs-research | Claude and Gemini lines found. The "routine list does not offer it" half isn't tested; #87's receipt shows the routine row has "a comment is posted" (PR clause, needs one PR or selected users), so only an issue-comment mention is clearly missing |
+| C-005-17 | #99 | tested-pass | PASS box + Actions 47659529112 | CONFIRMED | Automations sentence found; routine-triggers page has no label wording |
+| C-005-18 | #100 | tested-pass | PASS box + Actions 47659534581 | CONFIRMED | exact changelog sentence |
+| C-005-19 | #101 | tested-pass | PASS box + Actions 47659541711 | CONFIRMED | exact sentence |
+| C-005-20 | #102 | tested-pass | PASS box + Actions 47659546837 | CONFIRMED | heading and installation-token-only line found; the second grep fails the test if missing, so it is checked; matches #95's 403 |
+| C-005-21 | #103 | tested-pass | PASS box + Actions 47659551583 | CONFIRMED | doc sentence found; build-ci.yml has no GH_TOKEN at HEAD |
+| C-005-22 | #104 | tested-pass | PASS box + Actions 47659558380 | CONFIRMED | 10-property sentence found ("one array" is a design consequence, not a doc claim) |
+| C-005-23 | #105 | tested-pass | PASS box + Actions 47659564067 | CONFIRMED | optional JSON body sentence and body/headers field found |
+| C-005-24 | #106 | tested-pass | PASS box + Actions 47659569430 | CONFIRMED | test checks one sentence; T3 grep shows "add two to six Bots" too (issue-106-two-to-six-check.log). Creating a group chat today stays untested |
+| C-005-26 | #108 | tested-pass | PASS box + Actions 47659580983 | CONFIRMED | exact 1.7.0 sentence |
+| C-005-25 | #107 | agent-test | HOLD | HOLD, + needs-research | needs a second account; repo has no Bot bootstrap file (bootstrap.sh only sets up GitHub) |
+| C-001-16 | #17 | agent-test | HOLD | HOLD | week of counts not in yet; day-1 counts show per-issue webhooks outnumber timer runs |
+| C-001-17 | #18 | agent-test | HOLD | HOLD (BLOCKED) | no cloud agents on the account, no Cursor App activity; Automation can't be created from a run |
+Totals: 11 confirmed, 0 overturned, 3 HOLD. Label changes: needs-research added to #98 and #107. No pass/fail label changed.
