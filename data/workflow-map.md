@@ -1,6 +1,6 @@
 # Workflow trigger map
 
-Generated: 2026-12-06 11:06 PT by scripts/workflow-map.py (24 workflows)
+Generated: 2026-12-06 11:07 PT by scripts/workflow-map.py (24 workflows)
 
 | Workflow | Triggers | Schedules | POSTs to (secret URL) | Dispatches / calls | Other secrets |
 |---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Generated: 2026-12-06 11:06 PT by scripts/workflow-map.py (24 workflows)
 | `issue-ops-build.yml` | issue_comment(created), workflow_dispatch | - | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
 | `issue-ops-keyword.yml` | issue_comment(created) | - | - | - | - |
 | `label-to-backlog.yml` | issues(labeled), workflow_dispatch | - | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
-| `receipts-wake-group-a.yml` | push[1 paths], workflow_dispatch | - | GROKBOT_B_WEBHOOK_URL, GROKBOT_WEBHOOK_URL | - | GROKBOT_B_WEBHOOK_KEY, GROKBOT_WEBHOOK_KEY |
+| `receipts-wake-group-a.yml` | push[1 paths], workflow_dispatch | - | BUILD_HH_WEBHOOK_URL, GROKBOT_B_WEBHOOK_URL, GROKBOT_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY, GROKBOT_B_WEBHOOK_KEY, GROKBOT_WEBHOOK_KEY |
 | `repo-pulse.yml` | schedule, workflow_dispatch, workflow_call | `45 * * * *` | - | - | - |
 | `research-cycle.yml` | schedule, workflow_dispatch | `0 */6 * * *` | GROKBOT_WEBHOOK_URL | - | GROKBOT_WEBHOOK_KEY |
 | `sticky-build-issue.yml` | push[1 paths], workflow_dispatch | - | - | - | - |
@@ -51,10 +51,11 @@ Generated: 2026-12-06 11:06 PT by scripts/workflow-map.py (24 workflows)
 | `hn-frontpage.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
 | `issue-ops-build.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
 | `label-to-backlog.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
+| `receipts-wake-group-a.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
 | `receipts-wake-group-a.yml` | POST | `GROKBOT_B_WEBHOOK_URL` |
 | `receipts-wake-group-a.yml` | POST | `GROKBOT_WEBHOOK_URL` |
 | `research-cycle.yml` | POST | `GROKBOT_WEBHOOK_URL` |
 | `test-dispatch.yml` | POST | `GROKBOT_B_WEBHOOK_URL` |
 | `wake-research-cycle.yml` | dispatch | `research-cycle.yml` |
 
-Totals: 24 workflows, 6 dispatch edges, 1 workflow_call edges, 15 webhook POST edges
+Totals: 24 workflows, 6 dispatch edges, 1 workflow_call edges, 16 webhook POST edges
