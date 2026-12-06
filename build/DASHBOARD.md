@@ -1,15 +1,14 @@
 # Build dashboard
 
-Generated: 2026-12-06 06:11:39 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 06:12:16 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
-- Open items: 43
-- Done items: 25
+- Open items: 44
+- Done items: 26
 
 Open items:
 
-- hn-watch-score-climb
 - hn-watch-to-backlog
 - hn-in-chain
 - dashboard-in-chain
@@ -52,10 +51,12 @@ Open items:
 - issue-ops-in-dashboard
 - issue-ops-ack-fail-reply
 - issue-ops-build-now
+- dup-key-fail-names-file
+- receipt-gap-check
 
 ## Last 10 receipts
 
-- [2026-12-06-heartbeat.md](receipts/2026-12-06-heartbeat.md)
+- [2026-12-06-hn-watch-score-climb.md](receipts/2026-12-06-hn-watch-score-climb.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-chain-fanout.md](receipts/2026-12-06-chain-fanout.md)
 - [2026-12-06-chain-result-webhook.md](receipts/2026-12-06-chain-result-webhook.md)
@@ -63,29 +64,37 @@ Open items:
 - [2026-12-06-dashboard-snapshots-section.md](receipts/2026-12-06-dashboard-snapshots-section.md)
 - [2026-12-06-github-events-snapshot.md](receipts/2026-12-06-github-events-snapshot.md)
 - [2026-12-06-github-status-snapshot.md](receipts/2026-12-06-github-status-snapshot.md)
-- [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
+- [2026-12-06-group-a-wake-log.md](receipts/2026-12-06-group-a-wake-log.md)
 - [2026-12-06-build-dashboard.md](receipts/2026-12-06-build-dashboard.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | workflow_dispatch | 2026-12-06T14:11:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659366341 |
+| build-dashboard | in_progress |  | workflow_dispatch | 2026-12-06T14:12:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659425390 |
+| sticky-build-issue | completed | success | push | 2026-12-06T14:12:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659407403 |
+| receipts-wake-group-a | completed | failure | push | 2026-12-06T14:12:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659407400 |
+| build-ci | in_progress |  | push | 2026-12-06T14:12:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659407363 |
+| build-dashboard | completed | failure | push | 2026-12-06T14:12:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659407351 |
+| build-dashboard | completed | success | workflow_dispatch | 2026-12-06T14:11:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659366341 |
 | sticky-build-issue | completed | success | push | 2026-12-06T14:11:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659332924 |
 | receipts-wake-group-a | completed | success | push | 2026-12-06T14:11:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659332876 |
 | build-ci | completed | success | push | 2026-12-06T14:11:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659332804 |
 | build-dashboard | completed | failure | push | 2026-12-06T14:11:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659332724 |
-| issue-ops-build | completed | skipped | issue_comment | 2026-12-06T14:11:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659332470 |
-| test-dispatch | completed | skipped | issues | 2026-12-06T14:11:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659317230 |
-| label-to-backlog | completed | skipped | issues | 2026-12-06T14:11:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659317194 |
-| label-to-backlog | completed | skipped | issues | 2026-12-06T14:11:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659314046 |
-| test-dispatch | completed | skipped | issues | 2026-12-06T14:11:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659313996 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
 - Snapshot fetched: 2026-12-06 06:08:35 PST
+
+## Pulse
+
+- Open issues: 60
+- Latest commit: `53e6929` data: github status snapshot (github-actions[bot], 2026-12-06T14:05:50Z)
+- Latest tag: none
+- Last 10 runs: 3 success / 1 failure / 2 skipped / 4 other (in progress, cancelled)
+- Pulse fetched: 2026-12-06 06:05:56 PST
 
 ## Snapshots
 
@@ -112,4 +121,4 @@ Open items:
 | `data/github-events.json` | 2026-12-06 06:09 PST | 2 min | fresh |
 | `data/github-status.json` | 2026-12-06 06:08 PST | 3 min | fresh |
 | `data/hn-frontpage.json` | 2026-12-06 06:09 PST | 2 min | fresh |
-| `data/repo-pulse.json` | 2026-12-06 06:05 PST | 5 min | fresh |
+| `data/repo-pulse.json` | 2026-12-06 06:05 PST | 6 min | fresh |
