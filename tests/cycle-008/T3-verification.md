@@ -50,6 +50,6 @@ T3 done: 13 confirmed, 0 overturned, 2 HOLD.
 
 Receipts: `tests/cycle-008/receipts/wh-test-dispatch-47688693566/` (issue-NNN.log, issue-170-full-script.log, issue-170-offline.log, agent-C-008-73-issue-174.md, agent-C-008-74-issue-175.md). Note: the box results.tsv in the receipts folder has two broken rows (#161, #165 bodies carry two IDs); `tests/cycle-008/results.tsv` has them right, and wh-run.sh now takes the first ID only.
 
-Label changes: removed leftover needs-test from #170. Added needs-research to #170 (live-mode fixture flake). No verdict changed.
+Label changes NOT made: GitHub API rate limit (GraphQL and REST, HTTP 403 at 11:06 PST) blocked them. Still to do: remove leftover needs-test from #170 and add needs-research to it (live-mode fixture flake); post T3 comments on #161–#175. No verdict changed.
 
 T3 done: 13 confirmed, 0 overturned, 2 HOLD.
