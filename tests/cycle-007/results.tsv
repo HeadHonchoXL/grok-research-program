@@ -1,0 +1,4 @@
+claim_id	verdict	exit_code	receipt_path	ran_at
+C-007-01	PASS	0	tests/cycle-007/receipts/C-007-01.log	2026-12-06 10:41 PST
+C-007-02	PASS	0	tests/cycle-007/receipts/C-007-02.log	2026-12-06 10:41 PST
+C-007-03	PASS	0	tests/cycle-007/receipts/C-007-03.log	2026-12-06 10:41 PST
