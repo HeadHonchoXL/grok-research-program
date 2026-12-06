@@ -48,7 +48,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **seen-again-count-label** — Have the seen-again step count its own "seen again" comments on the Look at: issue and, at 3+, add a `hot` label and reopen the issue if it was closed, so a story that keeps coming back gets pulled to the front. Prove it with three fixture runs on #109 and the label event. Shipped in `build/receipts/2026-12-06-seen-again-count-label.md` (#109 labeled hot and reopened, 5 seen-again comments).
 
-- [ ] **seen-again-wake-event** — When a seen-again comment is posted, POST a separate `{event:'look-at-seen-again', issue, rank, score, comment_url, run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder can bump that issue's backlog line. Prove it with the HTTP status from one fixture run with the webhook set.
+- [x] **seen-again-wake-event** — When a seen-again comment is posted, POST a separate `{event:'look-at-seen-again', issue, rank, score, comment_url, run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder can bump that issue's backlog line. Prove it with the HTTP status from one fixture run with the webhook set. Shipped in `build/receipts/2026-12-06-seen-again-wake-event.md` (run 47660341147, HTTP 200).
+
+- [ ] **seen-again-wake-handler** — When the HH builder is woken by `{event:'look-at-seen-again', issue}`, have a script `scripts/bump-look-at.sh <issue>` move the matching `(from issue #N` backlog line to the top of the unchecked list and commit it as `backlog: bump #N (seen again)`, so a returning story gets built next. Prove it with one run on #109 and the moved line.
+
+- [ ] **fixture-dispatch-in-ci** — Have build-ci (on push to scripts/hn-*.sh) dispatch `hn-frontpage.yml -f fixture=tests/fixtures/hn-109.json` and check its log has `seen-again webhook HTTP status: 200`, so the whole seen-again path is tested end to end on Actions after each change. Prove it with one build-ci run linking the child run.
 
 - [ ] **hn-notify-fixture-test-in-ci** — Add `tests/fixtures/hn-109.json` and a build-ci step that runs `NOTIFY_SKIP_COMMENT=true HN_WATCH_DRY=1 bash scripts/hn-watch-notify.sh tests/fixtures/hn-109.json` and fails unless the output has `look-at-dedupe: HN item 50779419 already has issue #109`, so the dedupe path is checked on every push. Prove it with one build-ci run log.
 
