@@ -54,7 +54,14 @@ if [ -n "${GITHUB_RUN_ID:-}" ]; then
 fi
 finished_pt="$(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M:%S %Z')"
 all_ok=1
+races=0
 rows=""
+# A child's failure counts as push-race when its log has a rejected push line.
+# CHAIN_FORCE_PUSH_RACE=1 treats every failed child as a push race (test switch).
+is_push_race() {
+  [ "${CHAIN_FORCE_PUSH_RACE:-0}" = "1" ] && return 0
+  gh run view "$1" --repo "$REPO" --log-failed 2>/dev/null | grep -qE '\[(remote )?rejected\]'
+}
 for c in "${CHILDREN[@]}"; do
   id="${RUN_ID[$c]}"
   if [ -z "$id" ]; then
@@ -66,8 +73,14 @@ for c in "${CHILDREN[@]}"; do
   conclusion="$(echo "$info" | jq -r '.conclusion // ""')"
   c_at="$(echo "$info" | jq -r .createdAt)"; u_at="$(echo "$info" | jq -r .updatedAt)"
   dur=$(( $(date -d "$u_at" +%s) - $(date -d "$c_at" +%s) ))
+  # chain-child-push-race-flag: a failed child whose log shows a rejected push lost a race to main,
+  # it did not break. Mark it push-race so the builder can tell the two apart.
+  if [ "$conclusion" = "failure" ] && is_push_race "$id"; then
+    conclusion="push-race"; races=$((races+1))
+    echo "$c run $id: failure is a lost push ([rejected] in log) -> push-race"
+  fi
   rows+="| \`$c\` | $url | $status | $conclusion | ${dur}s |"$'\n'
-  [ "$conclusion" = "success" ] || all_ok=0
+  [ "$conclusion" = "success" ] || [ "$conclusion" = "push-race" ] || all_ok=0
 done
 
 # 5. Seen-again end-to-end check: dispatch hn-frontpage on the #109 fixture AFTER the fan-out is done
@@ -84,7 +97,9 @@ if [ "${CHAIN_FIXTURE_DISPATCH:-1}" != "0" ]; then
   [ "${fd_res:-FAIL}" = "PASS" ] || all_ok=0
 fi
 
-overall=success; [ "$all_ok" = 1 ] || overall=failure
+overall=success
+[ "$races" -gt 0 ] && overall=push-race
+[ "$all_ok" = 1 ] || overall=failure
 cat > "$OUT" <<EOF
 # Last workflow chain (fan-out)
 
@@ -99,4 +114,4 @@ cat > "$OUT" <<EOF
 $rows
 EOF
 cat "$OUT"
-[ "$overall" = "success" ]
+[ "$overall" != "failure" ]
