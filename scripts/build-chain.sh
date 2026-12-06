@@ -27,16 +27,21 @@ for c in "${CHILDREN[@]}"; do
 done
 
 # 2. Find each child's run id (first workflow_dispatch run created at/after started_utc).
-declare -A RUN_ID
-for c in "${CHILDREN[@]}"; do
-  RUN_ID[$c]=""
-  for i in $(seq 1 30); do
-    id="$(gh run list --repo "$REPO" --workflow "$c" --event workflow_dispatch --limit 10 \
+# find_run <workflow> <since-utc>: prints the first workflow_dispatch run id created at/after since.
+find_run() {
+  local wf="$1" since="$2" id=""
+  for _ in $(seq 1 30); do
+    id="$(gh run list --repo "$REPO" --workflow "$wf" --event workflow_dispatch --limit 10 \
       --json databaseId,createdAt \
-      --jq "[.[] | select(.createdAt >= \"$started_utc\")] | sort_by(.createdAt) | .[0].databaseId // empty")"
-    if [ -n "$id" ]; then RUN_ID[$c]="$id"; break; fi
+      --jq "[.[] | select(.createdAt >= \"$since\")] | sort_by(.createdAt) | .[0].databaseId // empty")"
+    [ -n "$id" ] && break
     sleep 5
   done
+  echo "$id"
+}
+declare -A RUN_ID
+for c in "${CHILDREN[@]}"; do
+  RUN_ID[$c]="$(find_run "$c" "$started_utc")"
   echo "$c -> run ${RUN_ID[$c]:-NOT FOUND}"
 done
 
@@ -65,7 +70,7 @@ is_push_race() {
 for c in "${CHILDREN[@]}"; do
   id="${RUN_ID[$c]}"
   if [ -z "$id" ]; then
-    rows+="| \`$c\` | not found | - | - | - |"$'\n'; all_ok=0; continue
+    rows+="| \`$c\` | not found | - | - | - | - |"$'\n'; all_ok=0; continue
   fi
   info="$(gh run view "$id" --repo "$REPO" --json url,conclusion,status,createdAt,updatedAt)"
   url="$(echo "$info" | jq -r .url)"
@@ -79,7 +84,31 @@ for c in "${CHILDREN[@]}"; do
     conclusion="push-race"; races=$((races+1))
     echo "$c run $id: failure is a lost push ([rejected] in log) -> push-race"
   fi
-  rows+="| \`$c\` | $url | $status | $conclusion | ${dur}s |"$'\n'
+  # CHAIN_FORCE_REDISPATCH=<workflow.yml> treats that child as push-race even if it passed (test switch).
+  if [ -n "${CHAIN_FORCE_REDISPATCH:-}" ] && [ "$c" = "$CHAIN_FORCE_REDISPATCH" ] && [ "$conclusion" != "push-race" ]; then
+    conclusion="push-race"; races=$((races+1))
+    echo "$c run $id: CHAIN_FORCE_REDISPATCH set -> treating as push-race"
+  fi
+  # chain-push-race-redispatch: a push-race child gets dispatched once more and the second run
+  # (URL + conclusion) goes in the same row, so a lost push heals inside this chain run.
+  redispatch="-"
+  if [ "$conclusion" = "push-race" ]; then
+    re_since="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+    echo "$c: redispatching after push-race on $REF"
+    gh workflow run "$c" --repo "$REPO" --ref "$REF" || echo "redispatch failed for $c"
+    re_id="$(find_run "$c" "$re_since")"
+    if [ -n "$re_id" ]; then
+      gh run watch "$re_id" --repo "$REPO" --interval 10 >/dev/null 2>&1 || true
+      re_info="$(gh run view "$re_id" --repo "$REPO" --json url,conclusion)"
+      re_url="$(echo "$re_info" | jq -r .url)"; re_con="$(echo "$re_info" | jq -r '.conclusion // ""')"
+      redispatch="$re_url ($re_con)"
+      echo "$c redispatch run $re_id: $re_con"
+      [ "$re_con" = "success" ] || all_ok=0
+    else
+      redispatch="redispatch run not found"; all_ok=0
+    fi
+  fi
+  rows+="| \`$c\` | $url | $status | $conclusion | ${dur}s | $redispatch |"$'\n'
   [ "$conclusion" = "success" ] || [ "$conclusion" = "push-race" ] || all_ok=0
 done
 
@@ -93,7 +122,7 @@ if [ "${CHAIN_FIXTURE_DISPATCH:-1}" != "0" ]; then
   fd_url="$(printf '%s\n' "$fd_out" | sed -n 's/^child run: //p' | head -1)"
   fd_res="$(printf '%s\n' "$fd_out" | sed -n 's/^fixture-dispatch: //p' | head -1)"
   fd_dur=$(( $(date +%s) - fd_start ))
-  rows+="| \`fixture-dispatch\` | ${fd_url:-not found} | completed | ${fd_res:-FAIL} | ${fd_dur}s |"$'\n'
+  rows+="| \`fixture-dispatch\` | ${fd_url:-not found} | completed | ${fd_res:-FAIL} | ${fd_dur}s | - |"$'\n'
   [ "${fd_res:-FAIL}" = "PASS" ] || all_ok=0
 fi
 
@@ -109,8 +138,8 @@ cat > "$OUT" <<EOF
 - Children: ${#CHILDREN[@]}
 - Overall: $overall
 
-| Workflow | Run | Status | Conclusion | Duration |
-|---|---|---|---|---|
+| Workflow | Run | Status | Conclusion | Duration | Redispatch |
+|---|---|---|---|---|---|
 $rows
 EOF
 cat "$OUT"
