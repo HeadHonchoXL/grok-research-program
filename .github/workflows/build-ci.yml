@@ -27,22 +27,13 @@ jobs:
           python3 scripts/workflow-dup-keys.py .
           echo "exit=$?" >> "$GITHUB_OUTPUT"
 
-      - name: HN fixture suite (tests/fixtures/*.json + .expect)
-        id: hnfixture
+      - name: Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)
+        id: tests
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set +e
-          bash tests/run-fixtures.sh
-          echo "exit=$?" >> "$GITHUB_OUTPUT"
-
-      - name: bump-look-at test (backlog mover, live issue = newest hot Look at:)
-        id: bumptest
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set +e
-          bash tests/bump-look-at-test.sh
+          bash tests/run-all.sh
           echo "exit=$?" >> "$GITHUB_OUTPUT"
 
       - name: Run checks
@@ -55,8 +46,7 @@ jobs:
             if ! bash tests/cycle-003/run.sh; then result=fail; fi
           fi
           if [ "${{ steps.dupkeys.outputs.exit }}" != "0" ]; then result=fail; echo "workflow duplicate-key check failed"; fi
-          if [ "${{ steps.hnfixture.outputs.exit }}" != "0" ]; then result=fail; echo "hn notify fixture test failed"; fi
-          if [ "${{ steps.bumptest.outputs.exit }}" != "0" ]; then result=fail; echo "bump-look-at test failed"; fi
+          if [ "${{ steps.tests.outputs.exit }}" != "0" ]; then result=fail; echo "tests/run-all.sh had a failing script (see summary)"; fi
           if [ "${{ inputs.force_fail }}" = "true" ]; then result=fail; echo "force_fail input set"; fi
           echo "result=$result" >> "$GITHUB_OUTPUT"
           echo "checks result: $result"
