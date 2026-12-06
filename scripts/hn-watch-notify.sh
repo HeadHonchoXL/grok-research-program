@@ -98,19 +98,19 @@ while IFS= read -r story; do
       # top 10 stops spending builder wakes (#109 woke the builder 10+ times after it was built).
       built_line="$(grep -m1 "^- \[x\].*(from issue #$existing[^0-9]" "$(dirname "$0")/../build/BACKLOG.md" 2>/dev/null || true)"
       built_receipt="$(grep -o 'build/receipts/[^`) ]*\.md' <<<"$built_line" | head -1 || true)"
-      # fixture-dispatch-unbuilt-case: SEEN_AGAIN_FORCE_UNBUILT=true ignores the checked line, so the wake (HTTP 200) branch
-      # can be tested end to end on Actions with the built #109 fixture. The hot guard below still reads the real line.
-      if [ "${SEEN_AGAIN_FORCE_UNBUILT:-false}" = "true" ] && [ -n "$built_line" ]; then
-        echo "seen-again: SEEN_AGAIN_FORCE_UNBUILT=true, treating built #$existing as unbuilt"
+      # fixture-dispatch-unbuilt-case: SEEN_AGAIN_FORCE_UNBUILT=1 ignores the checked line so the unbuilt branch
+      # (seen-again webhook + bump) can be proven end to end on a built fixture like hn-109.
+      if [ -n "$built_line" ] && [ "${SEEN_AGAIN_FORCE_UNBUILT:-}" = "1" ]; then
+        echo "seen-again: SEEN_AGAIN_FORCE_UNBUILT=1, treating #$existing as unbuilt (checked line ignored)"
         built_line=""; built_receipt=""
       fi
-      # fixture-dispatch-unbuilt-case: SEEN_AGAIN_FORCE_UNBUILT=true ignores the checked backlog line so the
-      # unbuilt branch (builder wake, webhook 200) can be tested end to end on a built fixture like hn-109.
-      # It never bumps the backlog (the line is checked) and the hot guard below still reads the real line.
+      # fixture-dispatch-unbuilt-case: SEEN_AGAIN_FORCE_UNBUILT=true ignores the checked line, so the wake (HTTP 200) branch
+      # can be tested end to end on Actions with the built #109 fixture. The hot guard below still reads the real line.
+      # Never bumps the backlog on a forced run (the real line is checked).
       force_unbuilt=false
       if [ "${SEEN_AGAIN_FORCE_UNBUILT:-false}" = "true" ] && [ -n "$built_line" ]; then
-        echo "seen-again: SEEN_AGAIN_FORCE_UNBUILT=true, treating #$existing as unbuilt (real line: ${built_receipt:-checked})"
-        built_line=""; force_unbuilt=true
+        echo "seen-again: SEEN_AGAIN_FORCE_UNBUILT=true, treating built #$existing as unbuilt"
+        built_line=""; built_receipt=""; force_unbuilt=true
       fi
       # look-at-seen-again-comment: a re-entering story adds signal to the existing issue.
       seen_body="seen again in the HN top 10: #$(jq -r .rank <<<"$story") · $(jq -r .score <<<"$story") points · [discuss](https://news.ycombinator.com/item?id=$item_id) ($(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M %Z'))
