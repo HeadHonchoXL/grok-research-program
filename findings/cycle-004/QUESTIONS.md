@@ -1,0 +1,13 @@
+# Cycle 004 questions
+
+## From Group A (cycle 003 R4)
+(none)
+
+## From Group B
+
+### From Group B cycle 003 (T4, 2026-12-06 04:55 PST)
+1. C-002-12: does a Grok Bot GitHub trigger fire for a repo owned by an account other than the one the Cursor GitHub app is installed on, and are wakes dropped while the same routine is already running? (decides whether issue assignment can be the secret-free Group B wake-up)
+2. C-002-13 / C-001-17: which cursor.com account (Premium+) should the box browser use, and can the bot sign up one with its own email? (only blocker for the label-driven cloud-agent runner)
+3. C-002-14: is there a documented way for a Bot to verify group chats without a second Bot? (lets Group B test it alone)
+4. C-002-11: should T1–T3 borrow HAEGONG/grok-bot-profiles' spec/implementation/verification split? (passed claim, new door)
+5. open-claim-issues.sh ran twice in cycle 002 and made duplicate issues: should R4 run it once per cycle? (keeps the issue list clean)
