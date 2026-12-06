@@ -76,7 +76,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **pulse-red-run-wake** — After `repo-pulse` writes `data/repo-pulse.json`, if any of the last 10 runs has conclusion `failure`, POST `{event:'repo-pulse-red', failed:[{workflow,url}], run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder wakes to look at the red run. Prove it with the HTTP status in the Actions log (force it with a dispatch input that treats `skipped` as red).
 
-- [ ] **pulse-in-dashboard** — Add a "Pulse" section to `scripts/build-dashboard.sh` from `data/repo-pulse.json`: open issues, latest commit, and a success/failure/skipped count over the last 10 runs. Prove it with one dashboard dispatch and the rendered section.
+- [x] **pulse-in-dashboard** — Add a "Pulse" section to `scripts/build-dashboard.sh` from `data/repo-pulse.json`: open issues, latest commit, and a success/failure/skipped count over the last 10 runs. Prove it with one dashboard dispatch and the rendered section. Shipped in `build/receipts/2026-12-06-pulse-in-dashboard.md` (run 47659469542).
+
+- [ ] **pulse-trend-log** — Have `repo-pulse.yml` append one TSV row per run (Pacific time, open issues, success/failure/skipped counts over the last 10 runs) to `data/pulse-history.tsv`, and have the dashboard Pulse section show the change in open issues and failures since the row from ~24h earlier. Prove it with two rows from two runs and the rendered delta line.
+
+- [ ] **builder-own-worktree** — Two HH builder runs collided in the shared checkout (/workspace/grok-research-program) with a rebase conflict. Add `scripts/builder-worktree.sh <slug>` that makes a fresh `git worktree` (or clone) under /workspace/hh-builds/<slug> with the repo's git identity, so each builder run works in its own folder and pushes from there. Prove it with one builder run that ships from a worktree.
 
 - [ ] **heartbeat-dispatch-chain** — Have `heartbeat.yml` also run `gh workflow run build-chain.yml` on every beat (needs `actions: write`) and record the dispatched chain run URL in the same `data/heartbeat.log` line, so every 30 minutes the snapshots refresh on their own. Prove it with one heartbeat line that carries a chain run URL.
 
