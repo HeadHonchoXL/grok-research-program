@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 10:44:19 PST",
+  "fetched_at": "2026-12-06 10:45:05 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50784883,
       "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 483
+      "score": 485
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 50785772,
       "title": "How fast can *you* break an elliptic curve?",
       "url": "https://ecdlp.live/",
-      "score": 53
+      "score": 54
     },
     {
       "rank": 4,
@@ -35,7 +35,7 @@
       "id": 50784058,
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "score": 107
+      "score": 108
     },
     {
       "rank": 6,
@@ -70,7 +70,7 @@
       "id": 50716565,
       "title": "How Hot Are Mitochondria?",
       "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 215
+      "score": 216
     }
   ]
 }
