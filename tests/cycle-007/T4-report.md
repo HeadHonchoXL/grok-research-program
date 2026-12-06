@@ -229,3 +229,8 @@ Receipts: `tests/cycle-007/receipts/wh-build-ci-47687730281/` (triage.md), resul
 2. C-001-04 (#5) runs all of validate.sh but claims only three workflows. Should its test be swapped for #83's scoped test so unrelated new workflows stop flipping it?
 
 T4 done: report at tests/cycle-007/T4-report.md, 2 questions sent to Group A.
+
+### Re-check at cb6b5e1 (after pulling, 2026-12-06 ~11:00 PST)
+Builder commit 20baba5 "build: issue-ops-help-lint-fix (code)" landed while this run worked. At cb6b5e1 scripts/validate.sh exits 0 and C-005-09 PASSES (receipts/wh-build-ci-47687730281/C-005-09-box-recheck.log). #80 is set back to tested-pass (needs-research removed). Net: no verdict changed this run; the fail was a short-lived lint regression between 87b3154 and 20baba5.
+
+Question 1 above is answered by 20baba5; question 2 (scope C-001-04's test like #83) still stands.

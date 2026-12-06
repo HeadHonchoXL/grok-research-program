@@ -173,3 +173,8 @@ T3 done: 8 confirmed, 0 overturned, 3 HOLD.
 Other Actions fails: C-001-11, C-002-06 are the known Actions-only fails. run-fixtures-negative-test.sh passes again.
 
 T3 done: 2 confirmed, 1 overturned (#80 pass to fail).
+
+### Re-check at cb6b5e1 (after pulling, 2026-12-06 ~11:00 PST)
+Builder commit 20baba5 "build: issue-ops-help-lint-fix (code)" landed while this run worked. At cb6b5e1 scripts/validate.sh exits 0 and C-005-09 PASSES (receipts/wh-build-ci-47687730281/C-005-09-box-recheck.log). #80 is set back to tested-pass (needs-research removed). Net: no verdict changed this run; the fail was a short-lived lint regression between 87b3154 and 20baba5.
+
+T3 done (final): 3 confirmed, 0 net overturned (#80 went fail then back to pass on the re-check).

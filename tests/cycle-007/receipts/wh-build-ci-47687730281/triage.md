@@ -21,3 +21,6 @@ Cause: commit 87b3154 "build: issue-ops-help (code)" added the "Reply with open 
 
 ## Issue sweep
 Every open needs-test / agent-test / tested-pass / tested-fail issue already had a T3 comment. needs-test queue: empty.
+
+### Re-check at cb6b5e1 (after pulling, 2026-12-06 ~11:00 PST)
+Builder commit 20baba5 "build: issue-ops-help-lint-fix (code)" landed while this run worked. At cb6b5e1 scripts/validate.sh exits 0 and C-005-09 PASSES (receipts/wh-build-ci-47687730281/C-005-09-box-recheck.log). #80 is set back to tested-pass (needs-research removed). Net: no verdict changed this run; the fail was a short-lived lint regression between 87b3154 and 20baba5.
