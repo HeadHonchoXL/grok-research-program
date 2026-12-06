@@ -1,9 +1,15 @@
 name: github-events
 # Fetch the latest 15 public GitHub events for this repo into data/github-events.json and commit it.
+# If the newest event is older than quiet_minutes (default 60), POST a repo-quiet wake to the HH builder.
 on:
   schedule:
     - cron: "45 * * * *"
   workflow_dispatch:
+    inputs:
+      quiet_minutes:
+        description: "Minutes of no events before a repo-quiet wake (0 forces it)"
+        required: false
+        default: "60"
   workflow_call:
 
 permissions:
@@ -17,6 +23,13 @@ jobs:
 
       - name: Fetch repo events
         run: bash scripts/github-events-snapshot.sh | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Repo-quiet wake
+        env:
+          QUIET_MINUTES: ${{ inputs.quiet_minutes || '60' }}
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+        run: bash scripts/events-quiet-wake.sh | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Commit snapshot
         run: |
