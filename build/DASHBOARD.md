@@ -1,18 +1,17 @@
 # Build dashboard
 
-Generated: 2026-12-06 10:58:03 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 11:00:45 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
-- Open items: 109
-- Done items: 81
+- Open items: 113
+- Done items: 85
 
 Open items:
 
-- sweep-skip-reason-detail
-- sweep-in-heartbeat-wake
+- sweep-stale-deleted-file
+- sweep-summary-to-data
 - snapshot-conflict-helper-shared
-- force-conflict-in-fixture-dispatch
 - close-built-look-at-in-chain
 - would-close-forced-input
 - look-at-missing-line-backfill
@@ -22,7 +21,8 @@ Open items:
 - fixture-absent-negative-ci
 - fixture-from-live-diff
 - keywords-from-issue-ops
-- keyword-hit-stats
+- keyword-hits-skip-fixtures
+- dead-keyword-weekly-issue
 - logs-on-data-branch
 - group-a-wake-count-in-dashboard
 - receipt-wake-group-b-too
@@ -118,11 +118,15 @@ Open items:
 - fixture-dir-type-manifest
 - checks-in-dashboard
 - checks-route-wake
+- conflict-decoy-cleanup-check
+- fixture-dispatch-parallel-children
+- sweep-log-in-heartbeat-workflow
+- unshipped-sweeps-in-dashboard
 
 ## Last 10 receipts
 
-- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
-- [2026-12-06-look-at-the-bitter-lesson.md](receipts/2026-12-06-look-at-the-bitter-lesson.md)
+- [2026-12-06-sweep-in-heartbeat-wake.md](receipts/2026-12-06-sweep-in-heartbeat-wake.md)
+- [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
@@ -136,16 +140,16 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| event-log | in_progress |  | workflow_run | 2026-12-06T18:58:02Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688459425 |
-| receipts-wake-group-a | in_progress |  | push | 2026-12-06T18:57:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688444745 |
-| build-ci | in_progress |  | push | 2026-12-06T18:57:53Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688444683 |
-| sticky-build-issue | completed | success | push | 2026-12-06T18:57:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688444667 |
-| workflow-map | completed | success | push | 2026-12-06T18:57:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688444664 |
-| close-built-look-at | completed | success | push | 2026-12-06T18:57:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688444661 |
-| build-dashboard | in_progress |  | push | 2026-12-06T18:57:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688444654 |
-| event-log | completed | success | workflow_run | 2026-12-06T18:57:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688424720 |
-| close-built-look-at | completed | success | push | 2026-12-06T18:57:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688412532 |
-| receipts-wake-group-a | completed | success | push | 2026-12-06T18:57:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688412495 |
+| label-to-backlog | completed | skipped | issues | 2026-12-06T19:00:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688738410 |
+| test-dispatch | queued |  | issues | 2026-12-06T19:00:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688738359 |
+| test-dispatch | completed | skipped | issues | 2026-12-06T19:00:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688737208 |
+| label-to-backlog | completed | skipped | issues | 2026-12-06T19:00:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688737106 |
+| label-to-backlog | in_progress |  | issues | 2026-12-06T19:00:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688730848 |
+| test-dispatch | in_progress |  | issues | 2026-12-06T19:00:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688730565 |
+| label-to-backlog | in_progress |  | issues | 2026-12-06T19:00:41Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688729825 |
+| test-dispatch | in_progress |  | issues | 2026-12-06T19:00:41Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688729347 |
+| label-to-backlog | completed | skipped | issues | 2026-12-06T19:00:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688723520 |
+| test-dispatch | in_progress |  | issues | 2026-12-06T19:00:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688723500 |
 
 ## GitHub status
 
@@ -169,10 +173,22 @@ Open items:
 
 ### HN top 3
 
-- #1 [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en) — 509 points
-- #2 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 177 points
-- #3 [How fast can *you* break an elliptic curve?](https://ecdlp.live/) — 60 points
-- Snapshot fetched: 2026-12-06 10:57:22 PST
+- #1 [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en) — 513 points
+- #2 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 178 points
+- #3 [How fast can *you* break an elliptic curve?](https://ecdlp.live/) — 64 points
+- Snapshot fetched: 2026-12-06 10:59:49 PST
+
+### HN keyword hits (last 7 days)
+
+| Keyword | Hits (7d) | Last hit (PT) |
+|---|---|---|
+| `github actions` | 0 (dead) | never |
+| `webhook` | 0 (dead) | never |
+| `agent` | 4 | 2026-12-06T10:59:50-0800 |
+| `\bMCP\b` | 0 (dead) | never |
+| `\bLLMs?\b` | 0 (dead) | never |
+| `\bcron\b` | 0 (dead) | never |
+| `\bCI\b` | 0 (dead) | never |
 
 ### Last chain
 
@@ -188,7 +204,7 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/github-events.json` | 2026-12-06 10:26 PST | 32 min | fresh |
-| `data/github-status.json` | 2026-12-06 10:50 PST | 7 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-06 10:57 PST | 0 min | fresh |
-| `data/repo-pulse.json` | 2026-12-06 10:51 PST | 7 min | fresh |
+| `data/github-events.json` | 2026-12-06 10:26 PST | 34 min | fresh |
+| `data/github-status.json` | 2026-12-06 10:50 PST | 9 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-06 10:59 PST | 0 min | fresh |
+| `data/repo-pulse.json` | 2026-12-06 10:51 PST | 9 min | fresh |
