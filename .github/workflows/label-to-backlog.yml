@@ -34,10 +34,14 @@ jobs:
       - name: Append issue to backlog
         id: append
         run: |
-          export ISSUE_NUMBER="$(jq -r .number /tmp/issue.json)"
-          export ISSUE_TITLE="$(jq -r .title /tmp/issue.json)"
-          export ISSUE_BODY="$(jq -r '.body // ""' /tmp/issue.json)"
-          export ISSUE_URL="$(jq -r .url /tmp/issue.json)"
+          ISSUE_NUMBER="$(jq -r .number /tmp/issue.json)"
+          export ISSUE_NUMBER
+          ISSUE_TITLE="$(jq -r .title /tmp/issue.json)"
+          export ISSUE_TITLE
+          ISSUE_BODY="$(jq -r '.body // ""' /tmp/issue.json)"
+          export ISSUE_BODY
+          ISSUE_URL="$(jq -r .url /tmp/issue.json)"
+          export ISSUE_URL
           bash scripts/label-to-backlog.sh
           echo "--- tail of build/BACKLOG.md ---"
           tail -n 2 build/BACKLOG.md
