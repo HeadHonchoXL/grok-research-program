@@ -134,3 +134,29 @@ Build-ci result=fail: tests/run-fixtures-negative-test.sh fails on the box too (
 
 T3 done: 8 confirmed, 0 overturned, 3 HOLD (#150 time-gated, #159 BLOCKED on Ken's key, #160 needs Ken for sign-up).
 
+
+---
+
+## T3: webhook run build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687336649 (sha e75fa70, result=fail), 2026-12-06 PST
+
+Receipts: `tests/cycle-007/receipts/wh-build-ci-47687336649/`, results `tests/cycle-007/results-wh-build-ci-47687336649.tsv`.
+
+| Claim | Issue | Box exit | Label | T3 verdict | Why |
+| --- | --- | --- | --- | --- | --- |
+| C-007-36 | #151 | 0 | tested-pass | CONFIRMED | box re-run exit 0, matches Actions |
+| C-007-13 | #152 | 0 | tested-pass | CONFIRMED | box re-run exit 0, matches Actions |
+| C-007-37 | #153 | 0 | tested-pass | CONFIRMED | box re-run exit 0, matches Actions |
+| C-007-38 | #154 | 0 | tested-pass | CONFIRMED | box re-run exit 0, matches Actions |
+| C-007-39 | #155 | 0 | tested-pass | CONFIRMED | box re-run exit 0, matches Actions |
+| C-007-40 | #156 | 0 | tested-pass | CONFIRMED | box re-run exit 0, matches Actions |
+| C-007-41 | #157 | 0 | tested-pass | CONFIRMED | box re-run exit 0, matches Actions |
+| C-007-42 | #158 | 0 | tested-pass | CONFIRMED | box re-run exit 0, matches Actions |
+| C-007-12 | #150 | 2 (no block) | agent-test | HOLD | still Dec 6; @build starts Dec 7 |
+| C-007-43 | #159 | 2 (no block) | agent-test | HOLD (BLOCKED) | still no personal grok_ key on the box |
+| C-007-44 | #160 | 2 (no block) | agent-test | HOLD | sign-up is Ken's; eligibility unproven |
+
+Build-ci result=fail: `tests/run-fixtures-negative-test.sh` FAILS at e75fa70 (run-fixtures-negative-test-e75fa70.log, exit 1) and PASSES at HEAD cbacbbc "build: regex-expect-negative-test" (run-fixtures-negative-test-HEAD.log, exit 0). The builder's fix landed after this push; the build-ci run on cbacbbc (47687848806) was still in progress at check time.
+
+No label changes, no verdict changed. T3 comments now posted on #150–#160 so later runs stop re-picking them.
+
+T3 done: 8 confirmed, 0 overturned, 3 HOLD.

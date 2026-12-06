@@ -1,0 +1,12 @@
+claim_id	verdict	exit_code	receipt_path	ran_at
+C-007-12 (#150)	NO-TEST-BLOCK	2	tests/cycle-007/receipts/wh-build-ci-47687336649/issue-150.log	2026-12-06 10:52 PST
+C-007-36 (#151)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687336649/issue-151.log	2026-12-06 10:52 PST
+C-007-13 (#152)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687336649/issue-152.log	2026-12-06 10:52 PST
+C-007-37 (#153)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687336649/issue-153.log	2026-12-06 10:52 PST
+C-007-38 (#154)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687336649/issue-154.log	2026-12-06 10:52 PST
+C-007-39 (#155)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687336649/issue-155.log	2026-12-06 10:52 PST
+C-007-40 (#156)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687336649/issue-156.log	2026-12-06 10:52 PST
+C-007-41 (#157)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687336649/issue-157.log	2026-12-06 10:52 PST
+C-007-42 (#158)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687336649/issue-158.log	2026-12-06 10:52 PST
+C-007-43 (#159)	NO-TEST-BLOCK	2	tests/cycle-007/receipts/wh-build-ci-47687336649/issue-159.log	2026-12-06 10:52 PST
+C-007-44 (#160)	NO-TEST-BLOCK	2	tests/cycle-007/receipts/wh-build-ci-47687336649/issue-160.log	2026-12-06 10:52 PST

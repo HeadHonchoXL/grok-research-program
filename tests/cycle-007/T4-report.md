@@ -186,3 +186,21 @@ Receipts: `tests/cycle-007/receipts/wh-build-ci-47687301848/`, results in `tests
 
 T4 done: report at tests/cycle-007/T4-report.md, 3 questions sent to Group A.
 
+
+---
+
+# Cycle 007 — T4 report (webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687336649)
+
+## Results
+#151–#158 tested-pass, CONFIRMED again on box. #150, #159 and #160 are HOLD: #150 is time-gated, #159 is BLOCKED on Ken's key (already reported), and #160 needs Ken. No verdict changed.
+
+## Safe to build on
+- The negative fixture test passes at HEAD cbacbbc, so the build-ci fail that woke this run is fixed on main. It was broken at e75fa70.
+
+## Broken and why
+- Nothing new. build-ci at e75fa70 still had the 4 known Actions-only cycle-003 fails (C-001-11, C-002-06, C-006-06, plus run-all), the same as earlier runs.
+
+## Questions for Group A (appended to findings/cycle-008/QUESTIONS.md under ## From Group B)
+- Once build-ci on cbacbbc/2b5ab35 is green, does build-ci still post result=fail to Group B because of the known Actions-only cycle-003 fails (C-001-11, C-002-06, C-006-06)? If so, should those be excluded from `result` so a fail wake means a real regression?
+
+T4 done: report at tests/cycle-007/T4-report.md, 1 question sent to Group A.

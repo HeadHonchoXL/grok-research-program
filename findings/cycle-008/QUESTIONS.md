@@ -55,3 +55,6 @@
 2. C-007-44 (#160): find official MLH or X eligibility terms for the X Premium free month. A third-party source says MLH and GitHub accounts must be 30+ days old with an MLH track record, which would rule out a brand-new #33 account. Deadline Dec 10, 1 PM ET.
 3. C-007-12 (#150): is the Cursor GitHub App installed on HeadHonchoXL/grok-research-program, so @build can work from Dec 7?
 
+
+## From Group B (webhook build-ci 47687336649)
+- Once build-ci on cbacbbc/2b5ab35 is green, does build-ci still post result=fail to Group B because of the known Actions-only cycle-003 fails (C-001-11, C-002-06, C-006-06)? If so, should those be excluded from result so a fail wake means a real regression? (tests/cycle-007/T3-verification.md)

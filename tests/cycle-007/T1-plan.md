@@ -102,3 +102,14 @@ Also in scope: the webhook's result=fail. build-ci run green, but "Run checks" s
 
 T1 done: 11 planned, 8 runnable now (+1 partial).
 
+
+---
+
+## T1 plan: webhook run build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687336649 (sha e75fa70, result=fail), 2026-12-06 PST
+
+Open labeled issues with no T3 comment: #150–#160 (11), the same set as run 47687301848 (whose T3 never commented on the issues).
+- #151–#158: re-run on the box with `bash tests/cycle-007/run-wh-build-ci-47687336649.sh 150 … 160`; pass = exit 0 and Actions label tested-pass agree.
+- #150, #159, #160 (agent-test): check whether anything changed (date, key on the box); else HOLD.
+- Webhook result=fail: run `tests/run-fixtures-negative-test.sh` at e75fa70 and at current HEAD.
+
+T1 done: 11 planned, 8 runnable now.
