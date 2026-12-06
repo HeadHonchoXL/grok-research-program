@@ -10,3 +10,5 @@ Steps and raw results:
 
 Reading: inconclusive, not a fail. Two confounds: (a) this Group B run was still running, so an overlapping wake may be queued or dropped; (b) per C-002-02, GitHub routine triggers use the GitHub app connected to the Cursor account, which may not be connected to HeadHonchoXL.
 Next step (next cycle): with no Group B run active, remove and re-add the assignee on #31, then check ListRoutines for a run at that minute. The listener is left on the Group B routine for that re-test; issue #31 was un-assigned and re-assigned again at the end of this run so the next run can check the history.
+
+Update 04:58 PST: ListRoutines now shows a new Group B run started 12/6/2026 4:54:38 AM PST (about 1m45s after the 04:52:53 assignment). The list doesn't show its cause (the assignment or another test-dispatch webhook POST); that run's own wake payload settles it. Re-assigned #31 again at 04:56:44 PST.
