@@ -1,6 +1,8 @@
 name: label-to-backlog
 # Labeling an issue "build" appends its title and body to build/BACKLOG.md as a new unchecked item,
-# commits it, and wakes the HH builder webhook with {event:'label-to-backlog', issue, title}.
+# commits it, comments the new backlog line + commit link on the issue and closes it as moved to the
+# backlog, then wakes the HH builder webhook with
+# {event:'label-to-backlog', issue, title, line, commit_url, comment_url, run_url}.
 on:
   issues:
     types: [labeled]
@@ -12,7 +14,7 @@ on:
 
 permissions:
   contents: write
-  issues: read
+  issues: write
 
 jobs:
   label-to-backlog:
@@ -32,21 +34,18 @@ jobs:
           echo "number=$(jq -r .number /tmp/issue.json)" >> "$GITHUB_OUTPUT"
 
       - name: Append issue to backlog
-        id: append
         run: |
-          ISSUE_NUMBER="$(jq -r .number /tmp/issue.json)"
-          export ISSUE_NUMBER
-          ISSUE_TITLE="$(jq -r .title /tmp/issue.json)"
-          export ISSUE_TITLE
-          ISSUE_BODY="$(jq -r '.body // ""' /tmp/issue.json)"
-          export ISSUE_BODY
-          ISSUE_URL="$(jq -r .url /tmp/issue.json)"
-          export ISSUE_URL
-          bash scripts/label-to-backlog.sh
+          export ISSUE_NUMBER="$(jq -r .number /tmp/issue.json)"
+          export ISSUE_TITLE="$(jq -r .title /tmp/issue.json)"
+          export ISSUE_BODY="$(jq -r '.body // ""' /tmp/issue.json)"
+          export ISSUE_URL="$(jq -r .url /tmp/issue.json)"
+          bash scripts/label-to-backlog.sh | tee /tmp/append.out
+          grep '^- \[ \] ' /tmp/append.out | tail -n1 > /tmp/backlog-line.txt
           echo "--- tail of build/BACKLOG.md ---"
           tail -n 2 build/BACKLOG.md
 
       - name: Commit backlog
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -54,18 +53,53 @@ jobs:
           git commit -m "backlog: label build on issue #${{ steps.issue.outputs.number }}"
           git pull --rebase
           git push
-          echo "commit: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$(git rev-parse HEAD)"
+          sha="$(git rev-parse HEAD)"
+          echo "commit: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$sha"
+          echo "commit_url=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$sha" >> "$GITHUB_OUTPUT"
+
+      - name: Ack on issue and close it
+        id: ack
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUM: ${{ steps.issue.outputs.number }}
+          COMMIT_URL: ${{ steps.commit.outputs.commit_url }}
+        run: |
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          {
+            echo "Moved to the build backlog by label-to-backlog."
+            echo
+            echo "New line in build/BACKLOG.md ($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/main/build/BACKLOG.md):"
+            echo
+            echo '~~~'
+            cat /tmp/backlog-line.txt
+            echo '~~~'
+            echo
+            echo "Commit: $COMMIT_URL"
+            echo "Run: $RUN_URL"
+            echo
+            echo "Closing this issue; the HH builder picks it up from the backlog."
+          } > /tmp/ack.md
+          comment_url="$(gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body-file /tmp/ack.md)"
+          echo "comment: $comment_url"
+          echo "comment_url=$comment_url" >> "$GITHUB_OUTPUT"
+          gh issue close "$NUM" --repo "$GITHUB_REPOSITORY" --reason completed
+          echo "state: $(gh issue view "$NUM" --repo "$GITHUB_REPOSITORY" --json state -q .state)"
 
       - name: Wake HH builder (webhook)
         env:
           BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
           BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+          COMMIT_URL: ${{ steps.commit.outputs.commit_url }}
+          COMMENT_URL: ${{ steps.ack.outputs.comment_url }}
         run: |
           BODY="$(jq -n --arg event "label-to-backlog" \
             --argjson issue "$(jq .number /tmp/issue.json)" \
             --arg title "$(jq -r .title /tmp/issue.json)" \
+            --arg line "$(cat /tmp/backlog-line.txt)" \
+            --arg commit_url "$COMMIT_URL" \
+            --arg comment_url "$COMMENT_URL" \
             --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
-            '{event: $event, issue: $issue, title: $title, run_url: $run_url}')"
+            '{event: $event, issue: $issue, title: $title, line: $line, commit_url: $commit_url, comment_url: $comment_url, run_url: $run_url}')"
           code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
             -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" \
             -H "Content-Type: application/json" \
