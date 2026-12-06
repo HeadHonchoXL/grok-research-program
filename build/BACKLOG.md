@@ -12,7 +12,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **issue-ops-build-comment** — A workflow on `issue_comment` (and `workflow_dispatch` for a dry run). When a comment body starts with `/build `, append a new unchecked item to `build/BACKLOG.md`, commit, and POST to `BUILD_HH_WEBHOOK_URL` with `{event:'issue-ops', idea, issue, comment_url}`. Prove it by leaving one `/build` comment and showing the new backlog line.
 
-- [ ] **receipts-wake-group-a** — A workflow that triggers on pushes that touch `build/receipts/**`. It POSTs to `GROKBOT_WEBHOOK_URL` with `{event:'build-receipts', sha, files, run_url}` so the Group A research routine wakes when a new receipt lands. Prove it with the HTTP status from a real push.
+- [x] **receipts-wake-group-a** — A workflow that triggers on pushes that touch `build/receipts/**`. It POSTs to `GROKBOT_WEBHOOK_URL` with `{event:'build-receipts', sha, files, run_url}` so the Group A research routine wakes when a new receipt lands. Prove it with the HTTP status from a real push. Shipped in `build/receipts/2026-12-06-receipts-wake-group-a.md`.
 
 - [ ] **daily-green-check** — A scheduled workflow that lists every workflow in the repo, checks each had a successful run in the last 24 hours, and opens (or comments on) a "Build self-check" issue when one did not. Also write `data/green-check.md` with the table and commit it. Run it once on `workflow_dispatch` and keep the table.
 
@@ -45,3 +45,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **dashboard-in-chain** — Add `build-dashboard.yml` as a final `workflow_call` job in `build-chain.yml` (`needs:` the snapshot jobs), so one chain run refreshes the snapshots and then the dashboard. Prove it with one chain run where every job succeeds.
 
 - [ ] **issue-ops-ack** — After issue-ops-build appends a /build idea, reply on the same issue with the new backlog line and the commit link, and react with a rocket on the triggering comment. (from issue #40: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458376968)
+
+- [ ] **group-a-wake-log** — Have `receipts-wake-group-a.yml` append one line per wake (Pacific time, sha, receipt files, HTTP status, run URL) to `data/group-a-wakes.log` and commit it with `[skip ci]`, so there is a durable record of every time Group A was poked. Prove it with two lines from two real runs.
+
+- [ ] **receipt-wake-group-b-too** — Fan the receipt wake out: the same push on `build/receipts/**` also POSTs `{event:'build-receipts', sha, files, run_url}` to `GROKBOT_B_WEBHOOK_URL` (bearer `GROKBOT_B_WEBHOOK_KEY`) so the Group B test routine can test each new build. Prove both HTTP statuses in one run log.

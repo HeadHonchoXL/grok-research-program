@@ -26,7 +26,7 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ] && [ -n "${BEFORE:-}" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
             files="$(git diff --name-only "$BEFORE" "$GITHUB_SHA" -- build/receipts)"
           else
-            files="$(ls -t build/receipts/*.md | head -n 1)"
+            files="$(git log -1 --name-only --format= -- build/receipts)"
           fi
           echo "receipt files:"
           echo "$files"
