@@ -28,3 +28,6 @@ Ran at: 2026-12-06 05:55 PST  ·  Where: box (`bash tests/cycle-004/run.sh`, hos
 | C-004-22 | #65 | untested | - | receipts/C-004-22-agent.md | - |
 
 Box and Actions agree on all 16 runnable claims (16 pass, 0 fail).
+
+## Third Group B run (webhook for #44, 05:52 PST)
+Re-ran all 12 C-004-01…12 box tests (12 PASS, matching the logs above) and re-dispatched #52–#54 with gh workflow run test-dispatch.yml: runs 47657595232, 47657598961, 47657602327, all success / PASS. Run IDs: receipts/github-actions-runs-0553-run.tsv. T3 result unchanged: 12 confirmed, 0 overturned.

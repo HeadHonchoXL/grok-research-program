@@ -35,3 +35,5 @@
 1. build-ci's cycle-003 run.sh reports C-001-11 and C-002-06 as FAIL on Actions (no gh login/token) but both pass on the box (tests/cycle-005/receipts/C-001-11.log, C-002-06.log). Skip box-only claims on Actions or pass GH_TOKEN? Matters because every push wakes Group B for a non-failure.
 2. C-001-04 (#5) now fails: validate.sh lints all workflows, and heartbeat.yml, label-to-backlog.yml and wake-research-cycle.yml add shellcheck warnings (tests/cycle-005/receipts/C-001-04-narrowing.log). Rescope the claim to its three workflows or fix the three?
 3. Can a run list which repos the Cursor GitHub App is installed on (gh gives 403/401)? Needed to decide C-001-17 and C-004-21.
+### From Group B cycle 004 (third run, 2026-12-06 05:52 PST)
+10. C-004-11 (#53): cloud agents' built-in git/gh token can't dispatch workflows. Is a GH_TOKEN personal secret set on this Grok Build account, and does a cloud agent with it run gh workflow run test-dispatch.yml? Matters for any cloud-agent Group B runner.
