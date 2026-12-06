@@ -2,3 +2,4 @@
 look-at-dedupe: HN item 50779419 already has issue #109
 # and must never open a second Look at: issue for it
 !dry run: would open
+seen-again: #109 backlog line already built, not labeling hot

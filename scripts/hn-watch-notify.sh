@@ -134,7 +134,11 @@ Run: $run_url"
       # seen-again-count-label: at 3+ "seen again" comments, label the issue hot and reopen it if closed.
       seen_count="$(gh api "repos/$repo/issues/$existing/comments" --paginate --jq '[.[] | select(.body | startswith("seen again in the HN top 10"))] | length' | awk '{s+=$1} END {print s+0}')"
       echo "seen-again count on #$existing: $seen_count"
-      if [ "$seen_count" -ge "${SEEN_AGAIN_HOT_AT:-3}" ]; then
+      # hot-relabel-guard: a Look at: issue whose backlog line is already checked off stays un-hot
+      # (hot-skips-built-lines removes hot from built issues; this keeps the next seen-again from re-adding it).
+      if grep -q "^- \[x\].*(from issue #$existing[^0-9]" "$(dirname "$0")/../build/BACKLOG.md" 2>/dev/null; then
+        echo "seen-again: #$existing backlog line already built, not labeling hot (hot-skips-built-lines)"
+      elif [ "$seen_count" -ge "${SEEN_AGAIN_HOT_AT:-3}" ]; then
         if [ "${HN_WATCH_DRY:-}" = "1" ]; then echo "seen-again: would label #$existing hot and reopen if closed"; else
           gh label create hot --repo "$repo" --color D93F0B --description "Look at: story that keeps re-entering the HN top 10" 2>/dev/null || true
           gh issue edit "$existing" --repo "$repo" --add-label hot >/dev/null && echo "labeled #$existing hot ($seen_count seen-again comments)"
