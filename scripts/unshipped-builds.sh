@@ -13,7 +13,8 @@
 #           "build: <slug>" commits on main, or files its unpushed commits added) prints
 #           "sweep: DROP-CANDIDATE <slug> (already on main: <files>)". With --drop-shipped it is removed
 #           (scripts/builder-worktree.sh --remove <slug>, "sweep: DROPPED <slug>"). Receipts the folder holds that are not on main
-#           are listed as "sweep: ORPHAN-RECEIPT <slug> <path>" so they can be salvaged first.
+#           are listed as "sweep: ORPHAN-RECEIPT <slug> <path>"; with --drop-shipped each is shipped first by
+#           scripts/salvage-receipt.sh (sweep: SALVAGED / SALVAGE-FAILED, a failed salvage keeps the folder).
 # Env: BUILDER_MAIN_CHECKOUT (default /workspace/grok-research-program), BUILDER_WORKTREE_BASE (default /workspace/hh-builds),
 #      UNSHIPPED_NO_FETCH=1 to skip git fetch.
 # "unpushed" counts commits on the branch whose patch is not on origin/main (git cherry, so rebased+pushed commits count as shipped).
@@ -98,12 +99,22 @@ if [ "$ship" = 1 ]; then
             onmain=$(on_main_files "$slug" "$base/$slug" | tr '\n' ' ' | sed 's/ $//')
             if [ -n "$onmain" ]; then
               echo "sweep: DROP-CANDIDATE $slug (already on main: $onmain)"
-              git -C "$base/$slug" cherry origin/main HEAD | grep '^+' | cut -c3- | while read -r h; do
+              orphans=$(git -C "$base/$slug" cherry origin/main HEAD | grep '^+' | cut -c3- | while read -r h; do
                 git -C "$base/$slug" diff-tree --no-commit-id --name-only -r "$h"
               done | grep '^build/receipts/' | sort -u | while read -r f; do
-                git -C "$main" cat-file -e "origin/main:$f" 2>/dev/null || echo "sweep: ORPHAN-RECEIPT $slug $f"
+                git -C "$main" cat-file -e "origin/main:$f" 2>/dev/null || echo "$f"
+              done)
+              salvage_ok=1
+              for f in $orphans; do
+                echo "sweep: ORPHAN-RECEIPT $slug $f"
+                if [ "$dropshipped" = 1 ]; then
+                  # orphan-receipt-auto-salvage: land the receipt on main before the folder goes.
+                  sv="$(bash "$main/scripts/salvage-receipt.sh" "$slug" "$f" 2>&1)"; svrc=$?
+                  printf '%s\n' "$sv" | sed 's/^/  /'
+                  if [ "$svrc" = 0 ]; then echo "sweep: SALVAGED $slug $f"; else echo "sweep: SALVAGE-FAILED $slug $f (keeping folder)"; salvage_ok=0; fi
+                fi
               done
-              if [ "$dropshipped" = 1 ]; then
+              if [ "$dropshipped" = 1 ] && [ "$salvage_ok" = 1 ]; then
                 bash "$main/scripts/builder-worktree.sh" --remove "$slug" >/dev/null 2>&1 && echo "sweep: DROPPED $slug" || echo "sweep: DROP-FAILED $slug"
               fi
               skipped=$((skipped+1)); continue
