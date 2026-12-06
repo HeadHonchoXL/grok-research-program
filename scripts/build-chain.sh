@@ -117,11 +117,21 @@ done
 #    Turn off with CHAIN_FIXTURE_DISPATCH=0.
 if [ "${CHAIN_FIXTURE_DISPATCH:-1}" != "0" ]; then
   fd_start=$(date +%s)
-  fd_out="$(bash scripts/fixture-dispatch-check.sh 2>&1)"
+  # chain-fixture-dispatch-wake-on-fail: CHAIN_FIXTURE_EXPECT overrides the expected log line (plant a bad one to test the FAIL path)
+  if [ -n "${CHAIN_FIXTURE_EXPECT:-}" ]; then
+    fd_out="$(bash scripts/fixture-dispatch-check.sh tests/fixtures/hn-109.json "$CHAIN_FIXTURE_EXPECT" 2>&1)"
+  else
+    fd_out="$(bash scripts/fixture-dispatch-check.sh 2>&1)"
+  fi
   echo "$fd_out"
   fd_url="$(printf '%s\n' "$fd_out" | sed -n 's/^child run: //p' | head -1)"
   fd_res="$(printf '%s\n' "$fd_out" | sed -n 's/^fixture-dispatch: //p' | head -1)"
   fd_dur=$(( $(date +%s) - fd_start ))
+  fd_missing="$(printf '%s\n' "$fd_out" | sed -n 's/^log line: <missing: \(.*\)>$/\1/p' | head -1)"
+  # chain-fixture-dispatch-wake-on-fail: hand the result to the webhook step as data/chain-fixture-dispatch.json
+  jq -n --arg result "${fd_res:-FAIL}" --arg child_run_url "${fd_url:-not found}" --arg missing "$fd_missing" \
+    '{result:$result, child_run_url:$child_run_url, missing:(if $missing=="" then null else $missing end)}' > data/chain-fixture-dispatch.json
+  echo "fixture-dispatch json: $(cat data/chain-fixture-dispatch.json)"
   rows+="| \`fixture-dispatch\` | ${fd_url:-not found} | completed | ${fd_res:-FAIL} | ${fd_dur}s | - |"$'\n'
   [ "${fd_res:-FAIL}" = "PASS" ] || all_ok=0
 fi

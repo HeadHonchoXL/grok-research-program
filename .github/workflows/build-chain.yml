@@ -10,6 +10,10 @@ on:
         description: "Test switch: treat this child (e.g. repo-pulse.yml) as push-race so it gets redispatched"
         required: false
         default: ""
+      fixture_expect:
+        description: "Test switch: expected log line for the chain fixture-dispatch row (plant a bad one to prove the FAIL wake)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -25,6 +29,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           CHAIN_FORCE_REDISPATCH: ${{ inputs.force_redispatch }}
+          CHAIN_FIXTURE_EXPECT: ${{ inputs.fixture_expect }}
         run: bash scripts/build-chain.sh github-status.yml hn-frontpage.yml repo-pulse.yml
 
       - name: Commit chain result
@@ -46,8 +51,9 @@ jobs:
           CONCLUSION="$(grep -m1 '^- Overall:' data/chain-last.md | sed 's/^- Overall: //')"
           CHILDREN="$(grep -E '^\| `' data/chain-last.md | awk -F'|' '{gsub(/[ `]/,"",$2); gsub(/ /,"",$3); gsub(/ /,"",$5); r=$7; gsub(/^ +| +$/,"",r); print $2"\t"$3"\t"$5"\t"r}' | jq -R -s 'split("\n") | map(select(length>0) | split("\t") | {workflow: .[0], run_url: .[1], conclusion: .[2], redispatch: (.[3] // "-")})')"
           CHILD_URL="$(echo "$CHILDREN" | jq -r '[.[].run_url] | join(" ")')"
-          BODY="$(jq -n --arg event build-chain --arg parent_run_url "$PARENT_URL" --arg child_run_url "$CHILD_URL" --arg conclusion "${CONCLUSION:-unknown}" --argjson children "$CHILDREN" \
-            '{event: $event, parent_run_url: $parent_run_url, child_run_url: $child_run_url, conclusion: $conclusion, children: $children}')"
+          FD="$(cat data/chain-fixture-dispatch.json 2>/dev/null || echo null)"
+          BODY="$(jq -n --argjson fixture_dispatch "$FD" --arg event build-chain --arg parent_run_url "$PARENT_URL" --arg child_run_url "$CHILD_URL" --arg conclusion "${CONCLUSION:-unknown}" --argjson children "$CHILDREN" \
+            '{event: $event, parent_run_url: $parent_run_url, child_run_url: $child_run_url, conclusion: $conclusion, children: $children, fixture_dispatch: $fixture_dispatch}')"
           echo "$BODY"
           code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
             -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" \
