@@ -112,3 +112,25 @@ Receipts: `tests/cycle-007/receipts/wh-test-dispatch-47686984572/` (results.tsv,
 No label changes, no verdict changed. #133–#138 were covered by a parallel run (wh134).
 
 T3 done: 18 confirmed, 0 overturned, 4 hold.
+---
+
+## Webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687301848 (sha 379caaa, result=fail), 2026-12-06 PST
+
+| Claim | Issue | Actions | Box re-run (receipts/wh-build-ci-47687301848/) | Label now | T3 verdict | Why |
+| --- | --- | --- | --- | --- | --- | --- |
+| C-007-36 | #151 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686953077) | PASS (0) issue-151.log | tested-pass | CONFIRMED | Actions and the box agree, exit 0 both places |
+| C-007-13 | #152 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686958269) | PASS (0) issue-152.log | tested-pass | CONFIRMED | Actions and the box agree, exit 0 both places |
+| C-007-37 | #153 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686958771) | PASS (0) issue-153.log | tested-pass | CONFIRMED | Actions and the box agree, exit 0 both places |
+| C-007-38 | #154 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686965965) | PASS (0) issue-154.log | tested-pass | CONFIRMED | Actions and the box agree, exit 0 both places |
+| C-007-39 | #155 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686972314) | PASS (0) issue-155.log | tested-pass | CONFIRMED | Actions and the box agree, exit 0 both places |
+| C-007-40 | #156 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686978440) | PASS (0) issue-156.log | tested-pass | CONFIRMED | Actions and the box agree, exit 0 both places |
+| C-007-41 | #157 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686984572) | PASS (0) issue-157.log | tested-pass | CONFIRMED | Actions and the box agree, exit 0 both places |
+| C-007-42 | #158 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686990192) | PASS (0) issue-158.log | tested-pass | CONFIRMED | Actions and the box agree, exit 0 both places |
+| C-007-12 | #150 | n/a | NO-TEST-BLOCK (2) | agent-test | HOLD | time-gated: claim is "from December 7", today is Dec 6 (agent-C-007-12-issue-150.md) |
+| C-007-43 | #159 | n/a | NO-TEST-BLOCK (2) | agent-test | HOLD (BLOCKED) | no personal API key on the box, so terraform was never run (agent-C-007-43-issue-159.md) |
+| C-007-44 | #160 | n/a | NO-TEST-BLOCK (2) | agent-test | HOLD | offer is real on MLH's official page, but "a new account qualifies at $0" is unproven: third-party terms require MLH+GitHub accounts 30+ days old and an MLH track record; no sign-up done (agent-C-007-44-issue-160.md) |
+
+Build-ci result=fail: tests/run-fixtures-negative-test.sh fails on the box too (receipts/wh-build-ci-47687301848/run-fixtures-negative-test.log). Its control run (unplanted fixtures) fails hn-109-forced/hn-109/hn-111, so the fixtures don't pass at HEAD. That's a build regression, not a claim. The other 4 fails (C-001-11, C-002-06, C-006-06, C-006-12) are the known Actions-only/by-design fails from earlier runs.
+
+T3 done: 8 confirmed, 0 overturned, 3 HOLD (#150 time-gated, #159 BLOCKED on Ken's key, #160 needs Ken for sign-up).
+

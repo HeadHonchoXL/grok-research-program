@@ -1,0 +1,29 @@
+== control: untouched fixture copy in /tmp/tmp.WihbY3KyT3 ==
+  missing: treating built #109 as unbuilt
+  present (must be absent): no wake, no bump
+FAIL hn-109-forced
+PASS hn-109
+  missing: How Hot Are Mitochondria?
+  present (must be absent): look-at-dedupe:
+  missing regex: ^- #[0-9]+ \[How Hot
+FAIL hn-111
+PASS hn-climb
+fixtures: 2 passed, 2 failed, 0 skipped
+BAD: control run failed (exit 1)
+== planted: hn-109.expect + '!look-at-dedupe: HN item 50779419' ==
+  missing: treating built #109 as unbuilt
+  present (must be absent): no wake, no bump
+FAIL hn-109-forced
+  present (must be absent): look-at-dedupe: HN item 50779419
+FAIL hn-109
+  missing: How Hot Are Mitochondria?
+  present (must be absent): look-at-dedupe:
+  missing regex: ^- #[0-9]+ \[How Hot
+FAIL hn-111
+  missing: 100 → 250 points (+150)
+FAIL hn-climb
+fixtures: 0 passed, 4 failed, 0 skipped
+ok: planted run failed (exit 1)
+ok: planted line reported as present
+ok: hn-109 marked FAIL
+FAIL run-fixtures-negative-test

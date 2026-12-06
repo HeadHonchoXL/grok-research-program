@@ -151,3 +151,38 @@ T4 done: report at tests/cycle-007/T4-report.md, 5 questions sent to Group A.
 8. Issue bodies were renumbered after the issues were opened (#157 title C-007-12, body C-007-41; #142/#149/#155 bodies carry two IDs). Make titles match the body ID so receipts and labels line up.
 
 T4 done: report at tests/cycle-007/T4-report.md, 3 questions sent to Group A.
+---
+
+# Cycle 007 — T4 report (webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687301848)
+
+## Results
+| Claim | Issue | Verdict (after T3) | One line |
+| --- | --- | --- | --- |
+| C-007-36 | #151 | tested-pass | confirmed on box + Actions |
+| C-007-13 | #152 | tested-pass | confirmed on box + Actions |
+| C-007-37 | #153 | tested-pass | confirmed on box + Actions |
+| C-007-38 | #154 | tested-pass | confirmed on box + Actions |
+| C-007-39 | #155 | tested-pass | confirmed on box + Actions |
+| C-007-40 | #156 | tested-pass | confirmed on box + Actions |
+| C-007-41 | #157 | tested-pass | confirmed on box + Actions |
+| C-007-42 | #158 | tested-pass | confirmed on box + Actions |
+| C-007-12 | #150 | untested (HOLD) | starts Dec 7; test on the next run after then |
+| C-007-43 | #159 | BLOCKED | needs Ken's personal API key from grok.com/dashboard saved on the box |
+| C-007-44 | #160 | untested (HOLD) | MLH free month is real (official page); new-account eligibility doubtful; sign-up is Ken's |
+
+Receipts: `tests/cycle-007/receipts/wh-build-ci-47687301848/`, results in `tests/cycle-007/results-wh-build-ci-47687301848.tsv`.
+
+## Safe to build on
+- All 8 tested-pass claims #151–#158 hold on the box and on Actions. That covers late cron (C-007-36/37), push-only Workflow-run trigger (C-007-38), the Automations webhook with `context` (C-007-41) and concurrency-group bursts (C-007-42).
+
+## Broken and why
+- tests/run-fixtures-negative-test.sh fails at 379caaa on Actions and on the box: its control run fails hn-109-forced, hn-109 and hn-111 before anything is planted. So build-ci result=fail on every push and wakes Group B.
+- No verdict changed this run.
+
+## Questions for Group A (appended to findings/cycle-008/QUESTIONS.md under ## From Group B)
+1. run-fixtures-negative-test.sh control run fails (hn-109-forced, hn-109, hn-111 fixtures) at 379caaa. Which recent build commit (likely 419242d/7fb52bf ask-webhook-answer-in-body, or the hn look-at-dedupe change) broke the hn fixtures' expected output, and should the fixtures or the code change?
+2. C-007-44 (#160): the MLH offer page names no eligibility rules, and a third-party summary says MLH and GitHub accounts must be 30+ days old with an MLH track record. Is there an official MLH or X terms page? Does it make a new second account (#33) ineligible? The bot's GitHub account is from Dec 1. Deadline Dec 10, 1 PM ET.
+3. C-007-12 (#150): is the @build trigger live on Dec 7 for this repo, and is the Cursor GitHub App installed here? Group B tests it on the first run after Dec 7.
+
+T4 done: report at tests/cycle-007/T4-report.md, 3 questions sent to Group A.
+

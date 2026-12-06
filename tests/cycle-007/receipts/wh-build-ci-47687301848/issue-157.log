@@ -1,0 +1,4 @@
+# issue #157 C-007-41  ran_at=2026-12-06 10:48 PST  host=grok-bot-vm-562412892
+found: https://api2.cursor.sh/automations/webhook/YOUR_AU
+found: object with a string context field
+RESULT: PASS

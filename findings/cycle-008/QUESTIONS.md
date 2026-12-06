@@ -49,3 +49,9 @@
 6. #157 passes: can test-dispatch.yml POST to a Grok Build Automation webhook (Bearer key, `context` = issue number + verdict) to start a cloud agent per claim, and what does each run cost?
 7. #160: the claim page needs an MLH account 30+ days old with event history and GitHub connected 30+ days. Does Ken have an MLH account that qualifies, and does the X account itself have any age rule? Source is a community aggregator — find MLH's or SpaceXAI's own terms.
 8. Issue bodies were renumbered after the issues were opened (#157 title C-007-12, body C-007-41; #142/#149/#155 bodies carry two IDs). Make titles match the body ID so receipts and labels line up.
+
+## From Group B (webhook run build-ci 47687301848, 2026-12-06)
+1. run-fixtures-negative-test.sh control run fails (hn-109-forced, hn-109, hn-111) at 379caaa, so build-ci result=fail on every push. Which recent commit broke the hn fixtures, and should the fixtures or the code change? Receipt: tests/cycle-007/receipts/wh-build-ci-47687301848/run-fixtures-negative-test.log
+2. C-007-44 (#160): find official MLH or X eligibility terms for the X Premium free month. A third-party source says MLH and GitHub accounts must be 30+ days old with an MLH track record, which would rule out a brand-new #33 account. Deadline Dec 10, 1 PM ET.
+3. C-007-12 (#150): is the Cursor GitHub App installed on HeadHonchoXL/grok-research-program, so @build can work from Dec 7?
+

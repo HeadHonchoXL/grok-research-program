@@ -78,3 +78,27 @@ T1 done: 17 planned, 16 runnable now.
 
 ## Webhook run test-dispatch 47686984572 (issue #157, 2026-12-06 10:45 PST)
 Plan: every open labeled claim issue with no T3 comment. tested-pass/tested-fail issues with a `bash test` block: re-run on the box with `bash tests/cycle-007/wh-run.sh` (scripts/run-claim.sh on the issue body); pass = box exit matches the Actions label and the receipt shows the claim's text, not a nav match. Agent-test issues #148, #150, #159, #160: do what this run's tools can; #150 needs Dec 7+, #159 needs Ken's personal API key, #160 sign-up needs Ken.
+---
+
+## T1 plan: webhook run build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687301848 (sha 379caaa, result=fail), 2026-12-06 10:50 PST
+
+Open needs-test/agent-test/tested-pass/tested-fail issues with no T3 comment: #150–#160 (11).
+
+| Claim | Issue | Runs on | How | Pass when | Runnable now? |
+| --- | --- | --- | --- | --- | --- |
+| C-007-36 | #151 | box + Actions | `bash tests/cycle-007/run-wh-build-ci-47687301848.sh 151` (run-claim.sh on the issue body); Actions test-dispatch already ran | exit 0 on box and Actions run green | yes |
+| C-007-13 | #152 | box + Actions | `bash tests/cycle-007/run-wh-build-ci-47687301848.sh 152` (run-claim.sh on the issue body); Actions test-dispatch already ran | exit 0 on box and Actions run green | yes |
+| C-007-37 | #153 | box + Actions | `bash tests/cycle-007/run-wh-build-ci-47687301848.sh 153` (run-claim.sh on the issue body); Actions test-dispatch already ran | exit 0 on box and Actions run green | yes |
+| C-007-38 | #154 | box + Actions | `bash tests/cycle-007/run-wh-build-ci-47687301848.sh 154` (run-claim.sh on the issue body); Actions test-dispatch already ran | exit 0 on box and Actions run green | yes |
+| C-007-39 | #155 | box + Actions | `bash tests/cycle-007/run-wh-build-ci-47687301848.sh 155` (run-claim.sh on the issue body); Actions test-dispatch already ran | exit 0 on box and Actions run green | yes |
+| C-007-40 | #156 | box + Actions | `bash tests/cycle-007/run-wh-build-ci-47687301848.sh 156` (run-claim.sh on the issue body); Actions test-dispatch already ran | exit 0 on box and Actions run green | yes |
+| C-007-41 | #157 | box + Actions | `bash tests/cycle-007/run-wh-build-ci-47687301848.sh 157` (run-claim.sh on the issue body); Actions test-dispatch already ran | exit 0 on box and Actions run green | yes |
+| C-007-42 | #158 | box + Actions | `bash tests/cycle-007/run-wh-build-ci-47687301848.sh 158` (run-claim.sh on the issue body); Actions test-dispatch already ran | exit 0 on box and Actions run green | yes |
+| C-007-12 | #150 | GitHub (@build comment) | post `@build` on a test issue, wait 15 min | agent reply/PR linked | no: claim starts Dec 7 |
+| C-007-43 | #159 | box + Terraform | terraform apply cursor_platform_workflow with Ken's personal key | apply succeeds, label starts agent | no: needs Ken's API key |
+| C-007-44 | #160 | web + X | open the post and MLH pages, read terms; the sign-up part is Ken's | offer + terms confirmed, $0 second account | partial: read part yes, sign-up needs Ken |
+
+Also in scope: the webhook's result=fail. build-ci run green, but "Run checks" set result=fail because tests/run-fixtures-negative-test.sh failed plus the known 4 cycle-003 Actions-only fails. Re-run on the box.
+
+T1 done: 11 planned, 8 runnable now (+1 partial).
+
