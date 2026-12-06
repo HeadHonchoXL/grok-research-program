@@ -6,6 +6,8 @@
 #   --ship: after the table, run scripts/ship-build.sh <slug> on every listed folder that has unpushed commits,
 #           no uncommitted tracked changes, and is at least UNSHIPPED_SHIP_MIN_AGE minutes old (default 20),
 #           printing "sweep: SHIPPED <slug>" or "sweep: REFUSED <slug> (exit N)" per folder (SKIP lines say why others were left).
+#           SKIP lines name the dirty tracked files. A folder whose only dirty tracked files are data/* and is at least
+#           UNSHIPPED_DATA_RESET_MIN_AGE minutes old (default 60) gets "git checkout -- data/" (sweep: RESET) and is shipped.
 # Env: BUILDER_MAIN_CHECKOUT (default /workspace/grok-research-program), BUILDER_WORKTREE_BASE (default /workspace/hh-builds),
 #      UNSHIPPED_NO_FETCH=1 to skip git fetch.
 # "unpushed" counts commits on the branch whose patch is not on origin/main (git cherry, so rebased+pushed commits count as shipped).
@@ -18,6 +20,7 @@ base="${BUILDER_WORKTREE_BASE:-/workspace/hh-builds}"
 all=0; ship=0
 for a in "$@"; do case "$a" in --all) all=1;; --ship) ship=1;; esac; done
 minage="${UNSHIPPED_SHIP_MIN_AGE:-20}"
+dataage="${UNSHIPPED_DATA_RESET_MIN_AGE:-60}"
 cands=()
 [ "${UNSHIPPED_NO_FETCH:-}" = 1 ] || git -C "$main" fetch -q origin main 2>/dev/null || true
 now=$(date +%s)
@@ -60,7 +63,18 @@ if [ "$ship" = 1 ]; then
   shipped=0; refused=0; skipped=0
   for c in "${cands[@]}"; do
     IFS='|' read -r slug tdirty mins <<<"$c"
-    if [ "$tdirty" -gt 0 ]; then echo "sweep: SKIP $slug ($tdirty uncommitted tracked files)"; skipped=$((skipped+1)); continue; fi
+    if [ "$tdirty" -gt 0 ]; then
+      dfiles=$(git -C "$base/$slug" status --porcelain --untracked-files=no | cut -c4- | tr '\n' ' ' | sed 's/ $//')
+      nondata=$(git -C "$base/$slug" status --porcelain --untracked-files=no | cut -c4- | grep -cv '^data/' || true)
+      if [ "$nondata" = 0 ] && [ "$mins" -ge "$dataage" ]; then
+        echo "sweep: RESET $slug (only data/ snapshots dirty, ${mins}m old >= ${dataage}m): git checkout -- data/ [$dfiles]"
+        git -C "$base/$slug" checkout -- data/
+        tdirty=0
+      else
+        if [ "$nondata" = 0 ]; then why="only data/ dirty but ${mins}m old, under ${dataage}m"; else why="$nondata non-data file(s)"; fi
+        echo "sweep: SKIP $slug ($tdirty uncommitted tracked files: $dfiles; $why)"; skipped=$((skipped+1)); continue
+      fi
+    fi
     if [ "$mins" -lt "$minage" ]; then echo "sweep: SKIP $slug (${mins}m old, under ${minage}m, may still be in use)"; skipped=$((skipped+1)); continue; fi
     out="$(bash "$main/scripts/ship-build.sh" "$slug" 2>&1)"; rc=$?
     printf '%s\n' "$out" | sed 's/^/  /'
