@@ -16,3 +16,4 @@
 2026-12-06 10:32:52 PST | sha=5476a3c | files=build/receipts/2026-12-06-bump-test-live-issue-from-hot.md | http=200 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47685928902
 2026-12-06 10:35:29 PST | sha=f2c0ce0 | files=build/receipts/2026-12-06-unpushed-worktree-sweep.md | http=200 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686199838
 2026-12-06 10:35:47 PST | sha=e2f77f9 | files=build/receipts/2026-12-06-hot-relabel-guard.md | http=200 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686232145
+2026-12-06 10:36:20 PST | sha=7497304 | files=build/receipts/2026-12-06-fixture-expect-absent.md | http=200 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686287890
