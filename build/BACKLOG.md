@@ -16,7 +16,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **daily-green-check** — A scheduled workflow that lists every workflow in the repo, checks each had a successful run in the last 24 hours, and opens (or comments on) a "Build self-check" issue when one did not. Also write `data/green-check.md` with the table and commit it. Run it once on `workflow_dispatch` and keep the table. Shipped in `build/receipts/2026-12-06-daily-green-check.md`.
 
-- [ ] **build-ci-fail-wakes-group-b** — Extend `build-ci.yml` so that when the checks `result` is `fail`, it also POSTs to `GROKBOT_B_WEBHOOK_URL` with `{event:'build-ci', sha, result, run_url}` to wake the Group B test routine. Leave the existing HH builder POST as-is. Prove the new step is in the file and that a dispatch still returns HTTP 200 for the HH webhook.
+- [x] **build-ci-fail-wakes-group-b** — Extend `build-ci.yml` so that when the checks `result` is `fail`, it also POSTs to `GROKBOT_B_WEBHOOK_URL` with `{event:'build-ci', sha, result, run_url}` to wake the Group B test routine. Leave the existing HH builder POST as-is. Prove the new step is in the file and that a dispatch still returns HTTP 200 for the HH webhook. Shipped in `build/receipts/2026-12-06-build-ci-fail-wakes-group-b.md`.
 
 - [ ] **repo-pulse** — Script and workflow that write `data/repo-pulse.json` from the public GitHub API and `gh`: open issue count, latest commit SHA and message, latest tag, and the last 10 workflow run conclusions. Commit it on a schedule plus `workflow_dispatch`. Run the script once and keep the file.
 
@@ -57,3 +57,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **green-check-wakes-builder** — When `daily-green-check` finds a workflow NOT GREEN, also POST `{event:'green-check', red, workflows, issue_url, run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder wakes up to fix the broken workflow. Prove it with a forced red run (`GREEN_CHECK_HOURS` set tiny via a dispatch input) and the HTTP status in the log.
 
 - [ ] **green-check-auto-close** — When `daily-green-check` finds everything green and the "Build self-check" issue is open, comment the all-green table and close the issue, so the issue is only open while something is actually broken. Prove it with the close event on issue #42.
+
+- [ ] **group-b-fail-log** — Have the Group B fail-wake step in `build-ci.yml` also write one line per wake (Pacific time, sha, run URL, HTTP status) into the job summary (`$GITHUB_STEP_SUMMARY`), and have `daily-green-check` count how many build-ci runs failed in the last 24h and list them in `data/green-check.md`. Prove it with a forced-fail run summary and the updated table.
+
+- [ ] **ci-fail-auto-issue** — When build-ci's checks `result` is `fail` on a push (not a forced dispatch), open or comment on a "build-ci red" issue with the sha, commit message, and run URL; close it on the next passing push. Prove it with one forced red (via a temporary dispatch input that opens the issue) and the issue URL.
