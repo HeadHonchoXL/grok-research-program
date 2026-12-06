@@ -81,3 +81,5 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **research-kick-wakes-group-a** — After `wake-research-cycle` dispatches research-cycle, wait for that child run to finish, write its conclusion into the same `data/research-cycle-kick.md` row, and POST `{event:'research-kick', child_run_url, conclusion, findings}` to `GROKBOT_WEBHOOK_URL` so Group A learns its push was picked up. Prove it with the HTTP status in the Actions log.
 
 - [ ] **claim-tests-red-list** — build-ci keeps going red on the same research claim tests (C-001-04, C-001-11, C-002-06). Add a step that writes the failing claim IDs and their last 10 output lines to `data/claim-tests-red.md` and labels each matching claim issue `tested-fail`, so the red is triaged instead of silent. Prove it with one run and the file.
+
+- [ ] **issue-ops-react** — label-to-backlog test. When issue-ops-build appends a /build idea, react with a rocket on the comment. Filed to prove label-to-backlog. (from issue #66: https://github.com/HeadHonchoXL/grok-research-program/issues/66, label build)
