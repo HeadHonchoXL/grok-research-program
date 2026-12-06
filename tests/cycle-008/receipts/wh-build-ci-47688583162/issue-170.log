@@ -1,0 +1,10 @@
+# issue #170 C-008-69  ran_at=2026-12-06 11:03 PST  sha=a916fdb  host=grok-bot-vm-562412892
+FAIL hn-109
+PASS hn-111
+PASS hn-climb
+fixtures: 2 passed, 2 failed, 0 skipped
+ok: planted run failed (exit 1)
+BAD: planted line not reported
+ok: hn-109 marked FAIL
+FAIL run-fixtures-negative-test
+RESULT: FAIL (exit 1)

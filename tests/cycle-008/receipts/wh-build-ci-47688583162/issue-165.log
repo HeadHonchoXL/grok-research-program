@@ -1,0 +1,6 @@
+# issue #165 C-008-64  ran_at=2026-12-06 11:03 PST  sha=a916fdb  host=grok-bot-vm-562412892
+found: Trigger when a label is added to or removed from a GitHub pu
+found: `issues` (Boolean) Watch issue labels.
+found: `label_name` (String) Case-insensitive label name filter.
+found: `on_added` (Boolean) Fire when a label is added.
+RESULT: PASS

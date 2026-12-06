@@ -1,0 +1,10 @@
+# re-run #170 C-008-69 ran_at=2026-12-06 11:03 PST sha=a916fdb
+  missing: ### Climbing
+  missing: 100 → 250 points (+150)
+FAIL hn-climb
+fixtures: 0 passed, 4 failed, 0 skipped
+ok: planted run failed (exit 1)
+BAD: planted line not reported
+ok: hn-109 marked FAIL
+FAIL run-fixtures-negative-test
+RESULT: FAIL (exit 1)

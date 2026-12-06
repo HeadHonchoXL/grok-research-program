@@ -1,0 +1,5 @@
+# issue #167 C-008-66  ran_at=2026-12-06 11:03 PST  sha=a916fdb  host=grok-bot-vm-562412892
+MISSING --fail-with-body in test-dispatch.yml
+MISSING --fail-with-body in research-cycle.yml
+MISSING --fail-with-body in daily-summary.yml
+RESULT: FAIL (exit 1)

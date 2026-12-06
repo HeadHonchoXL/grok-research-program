@@ -1,0 +1,14 @@
+claim_id	verdict	exit_code	receipt_path	ran_at
+C-008-60 (#161)	PASS	0	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-161.log	2026-12-06 11:02 PST
+C-008-61 (#162)	PASS	0	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-162.log	2026-12-06 11:03 PST
+C-008-62 (#163)	PASS	0	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-163.log	2026-12-06 11:03 PST
+C-008-63 (#164)	PASS	0	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-164.log	2026-12-06 11:03 PST
+C-008-64 (#165)	PASS	0	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-165.log	2026-12-06 11:03 PST
+C-008-65 (#166)	PASS	0	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-166.log	2026-12-06 11:03 PST
+C-008-66 (#167)	FAIL	1	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-167.log	2026-12-06 11:03 PST
+C-008-67 (#168)	FAIL	1	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-168.log	2026-12-06 11:03 PST
+C-008-68 (#169)	FAIL	1	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-169.log	2026-12-06 11:03 PST
+C-008-69 (#170)	FAIL	1	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-170.log	2026-12-06 11:03 PST
+C-008-70 (#171)	PASS	0	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-171.log	2026-12-06 11:03 PST
+C-008-71 (#172)	PASS	0	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-172.log	2026-12-06 11:03 PST
+C-008-72 (#173)	PASS	0	tests/cycle-008/receipts/wh-build-ci-47688583162/issue-173.log	2026-12-06 11:03 PST
