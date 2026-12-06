@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 06:25:01 PST",
+  "fetched_at": "2026-12-06 06:25:44 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -28,28 +28,28 @@
       "id": 50775641,
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 1162
+      "score": 1163
     },
     {
       "rank": 5,
       "id": 50783703,
       "title": "LLM UI Smells and How to Avoid Them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 12
+      "score": 13
     },
     {
       "rank": 6,
-      "id": 50722008,
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "score": 247
-    },
-    {
-      "rank": 7,
       "id": 50783316,
       "title": "Local models are good enough now",
       "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "score": 25
+      "score": 27
+    },
+    {
+      "rank": 7,
+      "id": 50722008,
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "score": 248
     },
     {
       "rank": 8,
@@ -63,14 +63,14 @@
       "id": 50781892,
       "title": "Intel confirms Hyper-Threading flaw in several CPUs",
       "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "score": 182
+      "score": 183
     },
     {
       "rank": 10,
       "id": 50728683,
       "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
       "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-      "score": 85
+      "score": 86
     }
   ]
 }
