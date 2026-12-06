@@ -240,7 +240,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **push-race-in-green-check** — Have `daily-green-check` read the newest `data/chain-last.md` and not count a workflow as red when its only failures in 24h are rows marked `push-race`, listing them in a separate "lost pushes" column. Prove it with one dispatch whose table shows the column.
 
-- [ ] **chain-push-race-redispatch** — When a chain child row is `push-race`, have build-chain dispatch that one child again and record the second run URL in the same row, so a lost push heals inside the same chain run. Prove it with a chain run whose row shows both run URLs.
+- [x] **chain-push-race-redispatch** — When a chain child row is `push-race`, have build-chain dispatch that one child again and record the second run URL in the same row, so a lost push heals inside the same chain run. Prove it with a chain run whose row shows both run URLs. Shipped in `build/receipts/2026-12-06-chain-push-race-redispatch.md` (local real race: 47686950079 -> 47687000709 success; Actions run 47687065388 -> 47687120114 success, HTTP 200).
+
+- [ ] **dashboard-commit-conflict** — build-chain run 47687065388's `dashboard` job failed at `git pull --rebase` with `CONFLICT (content): Merge conflict in build/DASHBOARD.md` because another dashboard commit landed first. On conflict, abort the rebase, reset to origin/main, re-run `scripts/build-dashboard.sh` on top, and commit, so the chain's last job never goes red over a generated file. Prove it with one run whose log shows the conflict path.
+
+- [ ] **redispatch-count-in-chain-history** — Count how many chain rows needed a redispatch (Redispatch column not `-`) per workflow across `data/chain-last.md` commits (git log -p), write `data/push-race-stats.md` (workflow, races, healed, still red), and add it to the dashboard, so the noisiest committer is visible. Prove it with one run listing repo-pulse with 1+ healed race.
 
 
 - [ ] **look-at-seen-again-in-dashboard** — Add a "Look at" section to `scripts/build-dashboard.sh`: every open/closed "Look at:" issue with its seen-again comment count, latest rank/score, and whether its backlog line is checked off. Prove it with one dashboard dispatch and the rendered section.
