@@ -1,0 +1,65 @@
+name: issue-ops-keyword
+# A comment starting with "/keyword <regex>" on any issue appends the regex to data/hn-keywords.txt,
+# commits it, replies with the keyword count and current list, and reacts with a rocket.
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  keyword:
+    if: startsWith(github.event.comment.body, '/keyword ')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Append keyword
+        id: append
+        env:
+          COMMENT_BODY: ${{ github.event.comment.body }}
+        run: |
+          set +e
+          out="$(bash scripts/issue-ops-keyword.sh)"; rc=$?
+          set -e
+          echo "$out"
+          printf '%s\n' "$out" > /tmp/kw-out.txt
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          echo "status=$(printf '%s\n' "$out" | sed -n 's/^status=//p')" >> "$GITHUB_OUTPUT"
+
+      - name: Commit keywords file
+        id: commit
+        if: steps.append.outputs.status == 'added'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/hn-keywords.txt
+          git commit -m "data: /keyword from issue #${{ github.event.issue.number }}"
+          git pull --rebase
+          git push
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Reply on the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ steps.commit.outputs.sha }}
+          RC: ${{ steps.append.outputs.rc }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_ID: ${{ github.event.comment.id }}
+        run: |
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          if [ "$RC" = "0" ]; then react=rocket; else react=confused; fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT_ID/reactions" -f content="$react" >/dev/null || true
+          {
+            echo "**/keyword** result (run: $run_url)"
+            if [ -n "$SHA" ]; then echo; echo "Commit: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$SHA"; fi
+            echo
+            echo '```'
+            cat /tmp/kw-out.txt
+            echo '```'
+          } > /tmp/reply.md
+          url="$(gh issue comment "$ISSUE_NUMBER" -R "$GITHUB_REPOSITORY" --body-file /tmp/reply.md)"
+          echo "reply: $url"
+          [ "$RC" = "0" ]
