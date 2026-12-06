@@ -48,7 +48,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **dashboard-in-chain** — Add `build-dashboard.yml` as a final `workflow_call` job in `build-chain.yml` (`needs:` the snapshot jobs), so one chain run refreshes the snapshots and then the dashboard. Prove it with one chain run where every job succeeds.
 
-- [ ] **issue-ops-ack** — After issue-ops-build appends a /build idea, reply on the same issue with the new backlog line and the commit link, and react with a rocket on the triggering comment. (from issue #40: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458376968)
+- [x] **issue-ops-ack** — After issue-ops-build appends a /build idea, reply on the same issue with the new backlog line and the commit link, and react with a rocket on the triggering comment. (from issue #40: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458376968)
 
 - [ ] **group-a-wake-log** — Have `receipts-wake-group-a.yml` append one line per wake (Pacific time, sha, receipt files, HTTP status, run URL) to `data/group-a-wakes.log` and commit it with `[skip ci]`, so there is a durable record of every time Group A was poked. Prove it with two lines from two real runs.
 
@@ -86,7 +86,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **claim-tests-red-list** — build-ci keeps going red on the same research claim tests (C-001-04, C-001-11, C-002-06). Add a step that writes the failing claim IDs and their last 10 output lines to `data/claim-tests-red.md` and labels each matching claim issue `tested-fail`, so the red is triaged instead of silent. Prove it with one run and the file.
 
-- [ ] **issue-ops-react** — label-to-backlog test. When issue-ops-build appends a /build idea, react with a rocket on the comment. Filed to prove label-to-backlog. (from issue #66: https://github.com/HeadHonchoXL/grok-research-program/issues/66, label build)
+- [x] **issue-ops-react** — label-to-backlog test. When issue-ops-build appends a /build idea, react with a rocket on the comment. Filed to prove label-to-backlog. (from issue #66: https://github.com/HeadHonchoXL/grok-research-program/issues/66, label build)
 
 - [x] **label-to-backlog-ack** — After label-to-backlog appends an issue, comment the new backlog line and commit link on that issue and close it as moved to the backlog. Prove it by labeling one issue build and showing the reply comment and the closed state. (from issue #69: https://github.com/HeadHonchoXL/grok-research-program/issues/69, label build) Shipped in `build/receipts/2026-12-06-label-to-backlog-ack.md` (issue #71 closed, run 47658591472).
 
@@ -119,8 +119,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **chain-webhook-fans-group-a** — Have the build-chain POST step also send the same body to `GROKBOT_WEBHOOK_URL` (bearer `GROKBOT_WEBHOOK_KEY`) when `conclusion` is `success`, so Group A research picks up fresh snapshots (status, HN, pulse) every 3 hours. Prove both HTTP statuses in one run log.
 
-- [ ] **issue-ops-ack-smoke** — Smoke test for issue-ops-ack: this comment should get a rocket reaction and a reply with the new backlog line and commit link. Filed by the HH builder; safe to check off once the reply is shown. (from issue #40: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458736076)
+- [x] **issue-ops-ack-smoke** — Smoke test for issue-ops-ack: this comment should get a rocket reaction and a reply with the new backlog line and commit link. Filed by the HH builder; safe to check off once the reply is shown. (from issue #40: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458736076)
 
 - [ ] **stale-snapshot-wake** — When the dashboard's Snapshot age table has any **STALE** row, have `build-dashboard.yml` POST `{event:'snapshot-stale', files:[{file,age_min}], run_url}` to `BUILD_HH_WEBHOOK_URL` and dispatch `build-chain.yml` to refresh them. Prove it with a dispatch input that sets the stale threshold to 0 minutes and the HTTP status plus the dispatched chain run URL in the log.
 
 - [ ] **dashboard-ages-for-logs** — Extend the Snapshot age table to cover `data/*.md` and `data/*.log` too (chain-last, green-check, heartbeat, research-cycle-kick), with a per-file stale threshold (heartbeat 75 min, green-check 26 h, others 2 h). Prove it with one dashboard dispatch showing every data file.
+
+- [ ] **issue-ops-fail-ack** — If issue-ops-build's append or commit step fails, react with `confused` on the triggering comment and reply with the failing run URL (`if: failure()` step), so a broken /build never goes silent. Prove it with a forced failure (e.g. a `/build` comment with an empty idea that the append step rejects) and the reply URL.
+- [ ] **issue-ops-in-dashboard** — Add an "Issue ops" section to `scripts/build-dashboard.sh` listing the last 5 `backlog: /build from issue #N` commits with their slug, issue link, and whether that line is checked off yet. Prove it with one dashboard dispatch and the rendered section.
