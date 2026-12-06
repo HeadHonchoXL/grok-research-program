@@ -27,13 +27,13 @@ jobs:
           python3 scripts/workflow-dup-keys.py .
           echo "exit=$?" >> "$GITHUB_OUTPUT"
 
-      - name: HN notify fixture test (look-at-dedupe on #109)
+      - name: HN fixture suite (tests/fixtures/*.json + .expect)
         id: hnfixture
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set +e
-          bash tests/hn-notify-fixture.sh
+          bash tests/run-fixtures.sh
           echo "exit=$?" >> "$GITHUB_OUTPUT"
 
       - name: bump-look-at test (backlog mover, live issue = newest hot Look at:)
