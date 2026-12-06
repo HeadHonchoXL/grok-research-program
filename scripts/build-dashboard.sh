@@ -42,5 +42,39 @@ done_count="$(grep -c '^- \[x\]' build/BACKLOG.md || true)"
   else
     echo "- data/github-status.json not found"
   fi
+  echo
+  echo "## Snapshots"
+  echo
+  echo "### HN top 3"
+  echo
+  if [ -f data/hn-frontpage.json ]; then
+    jq -r '.stories[:3][] | "- #\(.rank) [\(.title)](\(.url)) — \(.score) points"' data/hn-frontpage.json
+    echo "- Snapshot fetched: $(jq -r '.fetched_at' data/hn-frontpage.json)"
+  else
+    echo "- data/hn-frontpage.json not found"
+  fi
+  echo
+  echo "### Last chain"
+  echo
+  if [ -f data/chain-last.md ]; then
+    grep -E '^- (Finished|Parent run|Overall):' data/chain-last.md || true
+    grep -E '^\| `' data/chain-last.md | awk -F'|' '{gsub(/^ +| +$/,"",$2); gsub(/^ +| +$/,"",$5); gsub(/^ +| +$/,"",$3); print "- " $2 ": " $5 " (" $3 ")"}'
+  else
+    echo "- data/chain-last.md not found"
+  fi
+  echo
+  echo "### Snapshot age (stale = older than 2 hours, by last commit time)"
+  echo
+  echo "| File | Last committed (PT) | Age | State |"
+  echo "|---|---|---|---|"
+  now_s="$(date +%s)"
+  for f in data/*.json; do
+    [ -f "$f" ] || continue
+    ts="$(git log -1 --format=%ct -- "$f" 2>/dev/null || true)"
+    [ -n "$ts" ] || ts="$(stat -c %Y "$f")"
+    age_min=$(( (now_s - ts) / 60 ))
+    state=fresh; [ "$age_min" -gt 120 ] && state="**STALE**"
+    echo "| \`$f\` | $(TZ=America/Los_Angeles date -d "@$ts" '+%Y-%m-%d %H:%M %Z') | ${age_min} min | $state |"
+  done
 } > "$out"
 echo "wrote $out (open: $open_count, done: $done_count)"
