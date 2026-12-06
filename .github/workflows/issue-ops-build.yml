@@ -87,3 +87,79 @@ jobs:
             -d "$BODY")"
           echo "webhook HTTP status: $code"
           [ "$code" = "200" ]
+
+  keyword:
+    # "/keyword <regex>" on any issue appends the regex to data/hn-keywords.txt, commits, and replies
+    # with the keyword count and the current list, so the HN watch can be steered from any issue.
+    if: github.event_name == 'issue_comment' && startsWith(github.event.comment.body, '/keyword ')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Append keyword
+        id: kw
+        env:
+          COMMENT_BODY: ${{ github.event.comment.body }}
+        run: |
+          set +e
+          out="$(bash scripts/issue-ops-keyword.sh 2>&1)"; rc=$?
+          echo "$out"
+          { echo "out<<EOF_OUT"; echo "$out"; echo "EOF_OUT"; } >> "$GITHUB_OUTPUT"
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          echo "status=$(printf '%s\n' "$out" | sed -n 's/^status=//p')" >> "$GITHUB_OUTPUT"
+          echo "keyword=$(printf '%s\n' "$out" | sed -n 's/^keyword=//p')" >> "$GITHUB_OUTPUT"
+          echo "count=$(printf '%s\n' "$out" | sed -n 's/^count=//p')" >> "$GITHUB_OUTPUT"
+
+      - name: Commit keywords file
+        id: commit
+        if: steps.kw.outputs.status == 'added'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/hn-keywords.txt
+          git commit -m "keywords: /keyword from issue #${{ github.event.issue.number }}"
+          git pull --rebase
+          git push
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Reply on the issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OUT: ${{ steps.kw.outputs.out }}
+          RC: ${{ steps.kw.outputs.rc }}
+          STATUS: ${{ steps.kw.outputs.status }}
+          COUNT: ${{ steps.kw.outputs.count }}
+          SHA: ${{ steps.commit.outputs.sha }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_ID: ${{ github.event.comment.id }}
+        run: |
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          list="$(printf '%s\n' "$OUT" | sed -n '/^--- keywords ---$/,$p' | tail -n +2)"
+          if [ "$RC" = "0" ]; then
+            react=rocket
+            head="Keyword **$STATUS** — data/hn-keywords.txt now has **$COUNT** keyword lines."
+            [ -n "$SHA" ] && head="$head Commit: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$SHA"
+          else
+            react=confused
+            head="Keyword not added: $(printf '%s\n' "$OUT" | sed -n 's/^error=//p')"
+          fi
+          body="$(printf '%s\n\nCurrent keywords:\n\`\`\`\n%s\n\`\`\`\n\nRun: %s\n' "$head" "$list" "$run_url")"
+          gh api -X POST "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT_ID/reactions" -f content="$react" >/dev/null || true
+          url="$(gh issue comment "$ISSUE_NUMBER" --body "$body")"
+          echo "reply: $url"
+
+      - name: Wake HH builder (webhook)
+        if: steps.kw.outputs.status == 'added'
+        env:
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+          KEYWORD: ${{ steps.kw.outputs.keyword }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          BODY="$(jq -n --arg event "issue-ops-keyword" --arg keyword "$KEYWORD" --argjson issue "$ISSUE_NUMBER" \
+            --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            '{event: $event, keyword: $keyword, issue: $issue, run_url: $run_url}')"
+          code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+            -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" -H "Content-Type: application/json" -d "$BODY")"
+          echo "webhook HTTP status: $code"
