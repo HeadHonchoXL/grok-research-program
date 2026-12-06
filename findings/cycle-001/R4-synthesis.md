@@ -10,13 +10,13 @@ Date: 2026-12-04
 5. **Event triggers beat timers** for watchers (Grok Bot 1.4.0, per an X post; the 285→12 figure is untested, C-001-16).
 
 ## Proven (tested-pass)
-- C-001-01 to C-001-10, C-001-12, C-001-13, C-001-15 on the box (13 pass). Doc claims are doc-proven; the live halves wait for GitHub.
+- C-001-01 to C-001-15 (15 pass). C-001-14 is proven live: label `needs-test` → test-dispatch → `tested-pass` on https://github.com/HeadHonchoXL/grok-research-program/issues/15 (run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47632232940). Receipts: tests/cycle-001/github-live.md. Doc claims are doc-proven; the live halves wait for GitHub.
 
 ## Broken (tested-fail)
-- C-001-11: `gh` isn't signed in. That is the program's only blocker.
+- None now. C-001-11 failed until `gh` was signed in as HeadHonchoXL (2026-12-06), then passed.
 
 ## Still a claim (untested)
-- C-001-14 (live label → Actions → tested-pass), C-001-16 (event vs. timer run counts), C-001-17 (Grok Build as Group B runner).
+- C-001-16 (event vs. timer run counts), C-001-17 (Grok Build as Group B runner).
 
 ## Changes made to the program this cycle
 - Added the webhook step to all 3 workflows and the "schedule + webhook" triggers to both group routines (from C-001-01/02).

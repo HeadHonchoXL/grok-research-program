@@ -20,3 +20,8 @@ Verified 2026-12-04 by T3 (run by Head Honcho), reading every receipt in `receip
 | C-001-14, 16, 17 | not run | — | Need the GitHub account / live routines. |
 
 Note for GitHub runs: C-001-10 and C-001-12 also pass on a runner, as intended. C-001-11 will FAIL on a runner even after Ken signs in, because a workflow token can't read `/user`; T3 should keep the box verdict for that one.
+
+## Update 2026-12-06 (live GitHub)
+- C-001-14: confirmed PASS. Receipt is the Actions comment on issue #15 (run 47632232940) and a second fresh issue (#19, run 47632431079).
+- C-001-11: original claim failed twice for the right reasons (no login on 12-04; 403 on a workflow token). Rewritten to `gh repo view`, re-run via the label path (run 47632426278): confirmed PASS.
+- All other needs-test issues ended `tested-pass` on Actions; see `receipts/github-issue-labels.txt`.

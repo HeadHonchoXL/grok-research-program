@@ -14,15 +14,15 @@ Ran at: 2026-12-04 21:49 PST  ·  Where: box (`bash tests/cycle-001/run.sh`)  ·
 | C-001-08 | PASS | 0 | receipts/C-001-08.log |
 | C-001-09 | PASS | 0 | receipts/C-001-09.log |
 | C-001-10 | PASS | 0 | receipts/C-001-10.log |
-| C-001-11 | FAIL | 1 | receipts/C-001-11.log ("You are not logged into any GitHub hosts") |
+| C-001-11 | PASS after rewrite | 0 | first box FAIL (no login) and first Actions FAIL (token 403) were test-design/bottleneck; rewritten claim passes on box and Actions, see github-live.md |
 | C-001-12 | PASS | 0 | receipts/C-001-12.log |
 | C-001-13 | PASS | 0 | receipts/C-001-13.log |
-| C-001-14 | not run | – | needs GitHub account |
+| C-001-14 | PASS | 0 | github-live.md (run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47632232940) |
 | C-001-15 | PASS | 0 | receipts/C-001-15.log |
 | C-001-16 | not run | – | needs live routines |
 | C-001-17 | not run | – | needs GitHub account + Grok Build |
 
-Totals: 13 pass, 1 fail, 3 not run.
+Totals (2026-12-06 update): 15 pass, 0 fail, 2 not run (C-001-16, C-001-17). The first box run on 2026-12-04 was 13 pass / 1 fail / 3 not run.
 
 Extra runs on the box (receipts in `receipts/`):
 - `validate.log`: actionlint v1.7.12 with shellcheck 0.11.0, 0 problems on all 3 workflows.

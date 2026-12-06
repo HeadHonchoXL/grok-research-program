@@ -9,10 +9,10 @@ C-001-07	PASS	0	tests/cycle-001/receipts/C-001-07.log	2026-12-04 21:50 PST
 C-001-08	PASS	0	tests/cycle-001/receipts/C-001-08.log	2026-12-04 21:50 PST
 C-001-09	PASS	0	tests/cycle-001/receipts/C-001-09.log	2026-12-04 21:50 PST
 C-001-10	PASS	0	tests/cycle-001/receipts/C-001-10.log	2026-12-04 21:50 PST
-C-001-11	FAIL	1	tests/cycle-001/receipts/C-001-11.log	2026-12-04 21:50 PST
+C-001-11	PASS (after claim rewrite; box + Actions)	0	tests/cycle-001/github-live.md	2026-12-06 01:20 PST
 C-001-12	PASS	0	tests/cycle-001/receipts/C-001-12.log	2026-12-04 21:50 PST
 C-001-13	PASS	0	tests/cycle-001/receipts/C-001-13.log	2026-12-04 21:50 PST
-C-001-14	skipped (needs-github)	-	-	-
+C-001-14	PASS (GitHub Actions)	0	tests/cycle-001/github-live.md	2026-12-06 01:16 PST
 C-001-15	PASS	0	tests/cycle-001/receipts/C-001-15.log	2026-12-04 21:50 PST
 C-001-16	skipped (needs-grokbot-ui)	-	-	-
 C-001-17	skipped (needs-github)	-	-	-

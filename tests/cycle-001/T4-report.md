@@ -13,17 +13,18 @@
 | C-001-08 | pass | CI trigger needs one PR or one branch. |
 | C-001-09 | pass | One-job roles in place (Stitch pod pattern). |
 | C-001-10 | pass | gh installed. |
-| C-001-11 | **fail** | gh isn't signed in: the GitHub account doesn't exist yet. |
+| C-001-11 | pass (rewritten) | Was a fail until `gh` was signed in as HeadHonchoXL; now reaches the repo from the box and from Actions. |
 | C-001-12 | pass | bootstrap.sh is complete; only needs auth. |
 | C-001-13 | pass | The recursive hand-off (questions carry into the next cycle) works. |
-| C-001-14/16/17 | not run | Wait on the account and live routines. |
+| C-001-14 | **pass (live)** | Label → Actions → `tested-pass` works on the new account. |
+| C-001-16/17 | not run | Need live routines / Grok Build. |
 
 ## Safe to build on
 - The workflows, scripts, label scheme and cycle hand-off all ran here.
 - Design choice proven by docs: wake Grok Bot with the webhook (or issue assignment), not labels.
 
 ## Broken and why
-- C-001-11: no GitHub login on the box. Clears when Ken finishes sign-up and runs `gh auth login`.
+- Nothing open. C-001-11 cleared when HeadHonchoXL signed in.
 
 ## Questions for Group A (appended to cycle-002/QUESTIONS.md)
 1. After bootstrap, does C-001-14 pass live, and how long from label to `tested-pass`?
