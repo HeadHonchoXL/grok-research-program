@@ -29,4 +29,6 @@ $ bash tests/run-all.sh   -> exit 0
 ```
 
 ## Actions
-Pushed as "build: hn-109-forced-fixture-red"; build-ci run on that push: RUN_URL_PLACEHOLDER
+Pushed as "build: hn-109-forced-fixture-red"; commit 36decd4. Its own build-ci run was folded into the next push; the first build-ci run containing it, https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688105201 (sha 0d5b27b), finished green: `tests/run-fixtures-negative-test.sh | PASS | 0 | 7s`, `### tests/run-all.sh: 12 passed, 0 failed`, `checks result: pass`.
+
+Note: another builder run had shipped the same one-line .env copy in d531a41 a minute earlier; the rebase kept theirs, so this commit's code change is the per-run scratch dir in hn-watch-notify.sh.
