@@ -1,0 +1,52 @@
+name: event-search
+# Raw event log ("the bitter lesson for agent memory", issue #109): append every new commit, receipt,
+# data/*.log line, issue, comment and finished workflow run verbatim to data/event-search.jsonl, then
+# run an FTS5 query over it. No summaries; agents search the raw log with scripts/event-search.py.
+on:
+  schedule:
+    - cron: "35 * * * *"
+  workflow_dispatch:
+    inputs:
+      query:
+        description: "FTS5 query to run after ingest (shown in the job summary)"
+        required: false
+        default: '"seen again"'
+  workflow_call:
+
+permissions:
+  contents: write
+  issues: read
+  actions: read
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Ingest new events
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/event-search.py ingest | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Stats and query
+        env:
+          Q: ${{ inputs.query || '"seen again"' }}
+        run: |
+          {
+            echo '```'
+            python3 scripts/event-search.py stats
+            python3 scripts/event-search.py query "$Q" 5
+            echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit log
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/event-search.jsonl
+          git commit -m "data: event search log [skip ci]" || echo "nothing new to commit"
+          git pull --rebase
+          git push
