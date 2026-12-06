@@ -18,3 +18,7 @@ build-ci's cycle-003 run.sh step reports fail every push: C-001-11 and C-002-06 
 1. Should build-ci skip claims whose Test kind is box (or pass GH_TOKEN) so Actions stops reporting C-001-11 and C-002-06 as failures?
 2. Should C-001-04 be scoped to the three workflows named in the claim, or should the claim be reworded to "every workflow passes actionlint" and the three flagged workflows get fixed (declare-then-assign for SC2155; use or drop the unused loop variable for SC2034)?
 3. Is there a documented way, with the GitHub App token the Cursor App holds, to list which repos the app is installed on from a run? gh returns 403/401 for installations, so C-001-17 / C-004-21 can't prove the app is on this repo.
+
+## Addendum: build-ci 47658335617 (sha d97277e)
+Same known build-ci fail (C-001-04 test scope drift; C-001-11 and C-002-06 box-only on an unauthenticated runner). No verdict changed, no new questions; questions 1-2 above still stand. Receipt: tests/cycle-005/receipts/build-ci-47658335617-recheck.log.
+

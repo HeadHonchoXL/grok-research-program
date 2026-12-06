@@ -1,0 +1,28 @@
+# Box recheck for build-ci run 47658335617 (sha d97277e), woke Group B result=fail
+# ran_at 2026-12-06T06:03:01-08:00
+# Actions run: pass=38 fail=3 skipped=13; FAIL C-001-04 (exit 1), C-001-11 (exit 4), C-002-06 (exit 1)
+=== C-001-04 (findings/cycle-001/claims/C-001-04.md)
+scripts/issue-ops-build.sh OK
+scripts/label-to-backlog.sh OK
+scripts/new-cycle.sh OK
+scripts/open-claim-issues.sh OK
+scripts/repo-pulse.sh OK
+scripts/run-claim.sh OK
+scripts/sticky-build-issue.sh OK
+scripts/validate.sh OK
+scripts/wake-research-cycle.sh OK
+tests/cycle-001/run.sh OK
+tests/cycle-002/run.sh OK
+tests/cycle-003/run.sh OK
+tests/cycle-004/run.sh OK
+tests/cycle-005/run.sh OK
+RESULT: FAIL (exit 1)
+exit=0
+=== C-001-11 (findings/cycle-001/claims/C-001-11.md)
+https://github.com/HeadHonchoXL/grok-research-program owner=HeadHonchoXL
+RESULT: PASS
+exit=0
+=== C-002-06 (findings/cycle-002/claims/C-002-06.md)
+latest research-cycle run: success 47658280655 2026-12-06T14:00:46Z
+RESULT: PASS
+exit=0

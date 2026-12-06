@@ -20,3 +20,7 @@ T3 did not edit any test or workflow; fixes go back as questions (see T4).
 
 ## Addendum: build-ci 47658234527 (sha 93456ee, the Cycle 005 commit) woke Group B with result=fail
 Same three fails as above (C-001-04 exit 1, C-001-11 exit 4, C-002-06 exit 1; pass=38 fail=3 skipped=13). Box recheck: C-001-04 FAIL (same validate.sh scope drift), C-001-11 PASS, C-002-06 PASS (run 47658280655). Receipt: tests/cycle-005/receipts/build-ci-47658234527-recheck.log. No verdict or label changes; T4 questions 1-2 still cover it.
+
+## Addendum: build-ci 47658335617 (sha d97277e, the Cycle 004 C-004-17 addendum commit) woke Group B with result=fail
+Same three fails (C-001-04 exit 1, C-001-11 exit 4, C-002-06 exit 1; pass=38 fail=3 skipped=13). Box recheck: C-001-04 FAIL (same validate.sh scope drift), C-001-11 PASS, C-002-06 PASS. Receipt: tests/cycle-005/receipts/build-ci-47658335617-recheck.log. All 54 open claim issues already carry a T3 comment. No verdict or label changes; T4 questions 1-2 still cover it.
+
