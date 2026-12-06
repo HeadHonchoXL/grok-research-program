@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      force_fail:
+        description: "Force result=fail to exercise the Group B wake"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -23,6 +28,7 @@ jobs:
           if [ -f tests/cycle-003/run.sh ]; then
             if ! bash tests/cycle-003/run.sh; then result=fail; fi
           fi
+          if [ "${{ inputs.force_fail }}" = "true" ]; then result=fail; echo "force_fail input set"; fi
           echo "result=$result" >> "$GITHUB_OUTPUT"
           echo "checks result: $result"
 
@@ -55,5 +61,32 @@ jobs:
           echo "webhook HTTP status: $code"
           if [ "$code" != "200" ]; then
             echo "webhook did not accept the run"
+            exit 1
+          fi
+
+      - name: Wake Group B test routine on fail (webhook)
+        if: always() && steps.checks.outputs.result != 'pass'
+        env:
+          GROKBOT_B_WEBHOOK_URL: ${{ secrets.GROKBOT_B_WEBHOOK_URL }}
+          GROKBOT_B_WEBHOOK_KEY: ${{ secrets.GROKBOT_B_WEBHOOK_KEY }}
+          CHECK_RESULT: ${{ steps.checks.outputs.result }}
+        run: |
+          if [ -z "${GROKBOT_B_WEBHOOK_URL:-}" ]; then
+            echo "GROKBOT_B_WEBHOOK_URL is not set"
+            exit 1
+          fi
+          BODY="$(jq -n \
+            --arg event "build-ci" \
+            --arg sha "$GITHUB_SHA" \
+            --arg result "${CHECK_RESULT:-fail}" \
+            --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            '{event: $event, sha: $sha, result: $result, run_url: $run_url}')"
+          code="$(curl -sS -o /tmp/webhook-b-out -w "%{http_code}" -X POST "$GROKBOT_B_WEBHOOK_URL" \
+            -H "Authorization: Bearer $GROKBOT_B_WEBHOOK_KEY" \
+            -H "Content-Type: application/json" \
+            -d "$BODY")"
+          echo "group B webhook HTTP status: $code"
+          if [ "$code" != "200" ]; then
+            echo "group B webhook did not accept the run"
             exit 1
           fi
