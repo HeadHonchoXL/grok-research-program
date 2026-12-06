@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 10:42:23 PST",
+  "fetched_at": "2026-12-06 10:42:30 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,14 +14,14 @@
       "id": 50785014,
       "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 165
+      "score": 166
     },
     {
       "rank": 3,
       "id": 50785772,
       "title": "How fast can *you* break an elliptic curve?",
       "url": "https://ecdlp.live/",
-      "score": 51
+      "score": 52
     },
     {
       "rank": 4,
@@ -42,7 +42,7 @@
       "id": 50783703,
       "title": "LLM UI Smells and How to Avoid Them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 365
+      "score": 366
     },
     {
       "rank": 7,
