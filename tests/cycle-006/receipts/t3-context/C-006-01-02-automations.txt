@@ -1,0 +1,6 @@
+# T3 context check: https://docs.grok.com/build/agents-window/cloud-agent/automations  fetched 2026-12-06 06:24 PST  host=grok-bot-vm-562412892  cmd=scripts/fetch-text.sh | python3 ctx.py
+chars=21411
+## 'Issue label changed': 1 hit(s)
+  ...ub is the reference provider and supports every source control trigger. Alongside the core triggers, it adds: Pull request label changed - When a specific label, or any label, is added to or removed from a pull request. Issue label changed - When a label is added to or removed from a non-PR issue. CI completed - When a GitHub check finishes on a pull request or branch. Issue comment - When a comment is made on a non-PR issue. PR review ...
+## 'billed based on cloud agent usage': 1 hit(s)
+  ...routes pull requests to reviewers and can approve low-risk changes. Open these from their cards under From Cursor . They don't appear in the Mine or Team automation lists. Billing Automations create cloud agents and are billed based on cloud agent usage. See cloud agent pricing for details. Automations use each model's maximum supported context window because they run as cloud agents. There is no context-window toggle. How usage is bill...

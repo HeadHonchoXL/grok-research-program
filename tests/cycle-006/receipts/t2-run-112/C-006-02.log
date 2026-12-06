@@ -1,0 +1,4 @@
+# C-006-02  ran_at=2026-12-06 06:24 PST  host=grok-bot-vm-562412892  via: bash scripts/run-claim.sh findings/cycle-006/claims/C-006-02.md
+found: Automations create cloud agents and are billed bas
+found: Premium and higher, Teams, Enterprise, or a legacy
+RESULT: PASS

@@ -1,0 +1,4 @@
+# C-006-24 agent test — 2026-12-06 06:24 PST
+Ran inside a Group B routine run on Head Honcho (routine "Group B test cycle", webhook-triggered).
+What happened: this routine run's own instructions state "Secure form filling (saved logins, saved cards, and entering a password or other secret) is not available in this run, because it needs the user in the chat." A read-only computerUse check of https://cursor.com/automations in the same run stopped at the Cursor sign-in page (authenticator.cursor.sh); the run did not fill any login. Whether a login is saved in Vault for cursor.com/grok.com is unknown to this run.
+Result: NOT RUN as specified (precondition — a cursor.com/grok.com login saved in Vault — not confirmed). Evidence so far leans FAIL: this routine run reports saved-login fill as unavailable.

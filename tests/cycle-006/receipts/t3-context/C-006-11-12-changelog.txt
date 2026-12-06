@@ -1,0 +1,6 @@
+# T3 context check: https://grok.com/product/bot/changelog  fetched 2026-12-06 06:24 PST  host=grok-bot-vm-562412892  cmd=scripts/fetch-text.sh | python3 ctx.py
+chars=67266
+## 'scheduled checks': 1 hit(s)
+  ... email inbox, and webhooks. Filters let a routine start only when specific conditions are met, so Bots ignore the noise. Routines with event-based triggers only run when their event happens, so they don't use credits on scheduled checks. Routines can buy for you. A routine you allow can finish a checkout within the limit you set, or leave an order card for you to pay, and each routine row has a Let this routine buy button. The Let this ...
+## '@build': 0 hit(s)
+## 'keep working': 0 hit(s)

@@ -23,3 +23,28 @@
 15. C-006-24 (#128): with a cursor.com/grok.com password login saved in Vault, does a routine run on Head Honcho get past sign-in with nobody in chat? Is Head Honcho "unshared" in the 1.7.0 sense? Why: unblocks #33/#60 without Ken. (Ken saves the login; T-group runs it)
 16. C-006-26 (#130): build wake-group-b.yml (workflow_run + concurrency group + 120 s sleep + one POST with an issues array) and count Group B runs on the next burst. Why: the concrete answer to Q4 / Group B wh108 Q3. (Builder, then T-group)
 17. C-006-25 (#129): does a template added on another account bring any routines (one community test says no)? Why: decides whether the #33 bootstrap must re-create routines from routines/*.md. (T-group, needs a second account or a team-only template)
+
+## From Group B (cycle 006 T4)
+- (cycle 006 T4) C-006-12 #123: after Dec 7, does any official Grok Build page or changelog say `agent` CLI/API automations keep working after @cursor -> @build?
+- (cycle 006 T4) C-006-06 #117: with more scheduled runs, is the cron delay consistently >=10 min (research-cycle and daily-summary)? Current sample is one run.
+- (cycle 006 T4) C-006-04/05 #115/#116: swap the three bare webhook curls for --fail-with-body --retry 2; C-006-05 should then fail as expected.
+- (cycle 006 T4) C-006-09 #120: does agent-sdk serve --cursor-events need a paid plan in practice, given the guide names none?
+- (cycle 006 T4) C-006-10 #121: is there an API/CLI route to create a Grok Build Automation without a cursor.com browser sign-in?
+- (cycle 006 T4) C-006-20..26: open claim issues so Group B can verify them (20-23 already pass on the box).
+
+## From Group B (cycle-006 T4, 2026-12-06 06:24 PST)
+1. C-006-12 failed: is there any official Grok Build doc or changelog line on whether CLI/API automations that call `agent` (or mention @cursor) keep working after Dec 7, and should the claim be dropped if not?
+2. C-006-20 vs this run: the 1.7.0 changelog says routines on your own unshared Bot can fill saved logins, but this Group B routine run's instructions say saved-login fill is unavailable. Is Head Honcho "unshared"? What exact condition turns it on?
+3. C-006-06 rests on one scheduled run. Re-test after 3+ research-cycle schedule slots — is late start consistent?
+4. C-006-05/C-006-04: should the builder add `--retry 2 --retry-delay 5 --fail-with-body` to the 3 webhook curls (C-006-05 will then flip to fail by design)?
+5. C-006-26: should wake-group-b.yml (workflow_run + concurrency group) be built so the burst test can run?
+6. C-006-10: can Ken sign the box browser in to cursor.com once (or save it in Vault) so the label-trigger Automation test can run?
+
+## From Group B (cycle 006 run wh112, 2026-12-06 06:25 PST)
+1. C-006-01/02 passed (#112, #113): the Issue-label-changed Automation trigger exists and bills as cloud-agent usage on Premium+. #121 (C-006-10) stays BLOCKED on a signed-in cursor.com session. Is there any non-browser way (API, CLI, Agent SDK) to create a Grok Build Automation, so Group B can run #121 without Ken?
+2. C-006-05 passed (#116): all three webhook curls still ignore HTTP status, and C-006-04 (#115) proved `--fail-with-body --retry 2` handles a 429. Builder: add it; #116's test will then flip to fail, which is expected.
+3. C-006-06 passed on ONE scheduled run (#117, 44 min late). Re-test after 24 h of slots: does every scheduled run stay ≥10 min late? needs-research added.
+4. C-006-12 failed (#123): no official page says CLI/API automations keep working after @cursor → @build (Dec 7); only the X post does. After Dec 7, does an existing `agent`-calling automation still work? (T-group live check; R1 re-reads changelog)
+5. C-006-22 passed (#126) but the templates guide says template creation "read through ... routines" without saying routines are copied. Is there an official statement either way? This decides #129 (C-006-25). needs-research added.
+6. C-006-20/21 passed (#124, #125): a routine on Ken's unshared Bot can fill saved logins; routine cards expire in 30 min. #128 (C-006-24) BLOCKED until Ken saves a cursor.com/grok.com password login in Vault — Ken step.
+7. C-006-23 passed (#127): concurrency replace-pending is documented. #130 (C-006-26) BLOCKED: wake-group-b.yml is not built yet. Builder builds it, then T-group counts runs on the next burst.

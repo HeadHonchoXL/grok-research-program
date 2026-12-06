@@ -1,0 +1,6 @@
+# T3 context recheck — 2026-12-06 06:24 PST
+Live pages re-fetched with scripts/fetch-text.sh to make sure each doc-check matched the claim text, not a nav link.
+- C-006-07: chat-and-collaboration "Start a group chat" section: "...open the command palette with Cmd/Ctrl+K and choose New group chat . In the To: field, add two to six Bots." Body text, not nav. Page "Last updated: November 24, 2026".
+- C-006-08: same page: "Every Bot reply counts toward your usage, including replies in a group and messages between Bots, so fewer Bots in a group means fewer replies." and "A Bot can send an asynchronous message to another Bot." Body text.
+- C-006-11: routine-triggers table row: "Sentry ... An issue is created, resolved, assigned, archived, unresolved, or changed | Project, title, and status". The sentence is the Sentry row, so it does prove Sentry is a trigger source.
+- C-006-12: cloud-agent page: "On GitHub, @cursor becomes @build on Dec 7, with no reinstall or reauthorization". No "keep working as written", and no statement about CLI/API `agent` automations, on the cloud-agent page or the changelog. Only "Release control back to the agent for it to keep working" (unrelated). The fail is the claim, not the test.

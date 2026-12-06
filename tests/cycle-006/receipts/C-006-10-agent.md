@@ -1,0 +1,11 @@
+# C-006-10 agent test receipt (issue #121)
+- Ran: 2026-12-06 06:25 PST, Group B routine run (webhook-triggered by test-dispatch for #120), box browser via computerUse.
+- Step: opened https://cursor.com/automations. Nothing signed in, nothing created.
+- What happened (verbatim from the browser agent):
+  - Final URL: https://authenticator.cursor.sh/?client_id=client_01GS6W3C96KW4WRS6Z93JCE2RJ&redirect_uri=https%3A%2F%2Fcursor.com%2Fapi%2Fauth%2Fcallback&state=…  Page title "Sign in". cursor.com/automations redirected here.
+  - Signed in: No. No account name or email visible.
+  - Automations page / "Issue label changed" trigger: not reached.
+  - Plan or upgrade message: none shown.
+  - Screenshot: "Welcome to Cursor – The new way to build software", sign-in buttons (Google, GitHub, Apple, X), Email field, "Continue with email".
+  - Background request to authenticator.cursor.sh/sign-up returned HTTP 429 with a Cloudflare challenge (not interacted with).
+- Result: HOLD. Same wall as C-001-17: the box browser has no cursor.com session; the claim needs a Premium-or-higher account signed in there.

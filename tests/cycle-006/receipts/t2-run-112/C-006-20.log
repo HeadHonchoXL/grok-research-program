@@ -1,0 +1,5 @@
+# C-006-20  ran_at=2026-12-06 06:24 PST  host=grok-bot-vm-562412892  via: bash scripts/run-claim.sh findings/cycle-006/claims/C-006-20.md
+found: routine fills saved logins
+found: Vault then password manager then Secure Form
+absent as expected: unshared on vault page
+RESULT: PASS
