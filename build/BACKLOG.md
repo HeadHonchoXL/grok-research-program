@@ -4,7 +4,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **github-status-snapshot** — Script and workflow that fetch the public GitHub Status API (`https://www.githubstatus.com/api/v2/summary.json`) and write `data/github-status.json`. The workflow runs hourly, on `workflow_dispatch`, and as `workflow_call`, then commits the file. Shipped in `build/receipts/2026-12-06-github-status-snapshot.md`.
 
-- [ ] **workflow-chain** — Add `.github/workflows/build-chain.yml` (`workflow_dispatch` and a schedule). It calls `github-status` via `workflow_call` (or `gh workflow run`), waits until that run finishes, writes `data/chain-last.md` with the child run URL and conclusion, and commits the file. Prove the chain finished by running it once and attaching the child run URL in a receipt.
+- [x] **workflow-chain** — Add `.github/workflows/build-chain.yml` (`workflow_dispatch` and a schedule). It calls `github-status` via `workflow_call` (or `gh workflow run`), waits until that run finishes, writes `data/chain-last.md` with the child run URL and conclusion, and commits the file. Prove the chain finished by running it once and attaching the child run URL in a receipt. Shipped in `build/receipts/2026-12-06-workflow-chain.md`.
 
 - [ ] **hn-frontpage-snapshot** — Script and workflow that fetch the public Hacker News API (`https://hacker-news.firebaseio.com/v0/topstories.json` plus the top 10 item URLs), write `data/hn-frontpage.json` with id, title, url, and score, and commit it on a schedule plus `workflow_dispatch`. Run the script once and keep the output file.
 
@@ -31,3 +31,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **status-sticky-comment** — After each `github-status` snapshot, comment the current indicator and description on the "Daily summary" issue (create that issue if it is missing). Prove it with the comment URL.
 
 - [ ] **github-events-snapshot** — Script and workflow that fetch the public GitHub events API for this repo (`https://api.github.com/repos/HeadHonchoXL/grok-research-program/events`) and write the latest 15 events (type, actor, created_at) to `data/github-events.json`, then commit. Run the script once and keep the file.
+
+- [ ] **chain-fanout** — Extend `scripts/build-chain.sh` to take several child workflows (e.g. `github-status.yml`, `hn-frontpage.yml`, `repo-pulse.yml` as they land), dispatch them all at once, wait for every child, and write one table row per child (workflow, run URL, conclusion, duration) to `data/chain-last.md`. Prove it with one dispatch that fans out to at least two children.
+
+- [ ] **chain-result-webhook** — After `build-chain.yml` writes `data/chain-last.md`, POST to `BUILD_HH_WEBHOOK_URL` with `{event:'build-chain', parent_run_url, child_run_url, conclusion}` so a scheduled chain wakes the builder even when no human push happens. Prove it with the HTTP status in the Actions log.
