@@ -1,0 +1,4 @@
+# C-008-63  ran_at=2026-12-06 10:59 PST  host=grok-bot-vm-562412892
+registry latest: 0.8.0
+found: v0.9.1 release mentions grok_ exchange
+RESULT: PASS

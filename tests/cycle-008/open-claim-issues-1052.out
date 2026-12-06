@@ -1,0 +1,45 @@
++ issue: [cycle-008] C-008-60: Re-test of C-007-33/#142 with its regex bug fixed: the grok.com post "Cursor is now Grok Build" says command-line and API automations calling agent will keep working as written, and none of the three Build docs pages (cloud-agent, automations, GitHub integration) has "keep working" within 120 characters of automation/CLI/API. -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/161
+  https://github.com/HeadHonchoXL/grok-research-program/issues/161
++ issue: [cycle-008] C-008-61: The Grok Build docs contradict each other on who can manage automations through Terraform: the Automations page says to authenticate with a team service account's API key, while the API-keys page says a service-account key has every team permission area except automations. -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/162
+  https://github.com/HeadHonchoXL/grok-research-program/issues/162
++ issue: [cycle-008] C-008-62: The API-keys page lets a team key carry an automations permission and lists no automations permission for a personal key, so a non-Enterprise Terraform apply needs a team-admin key or a personal key with scope "user". -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/163
+  https://github.com/HeadHonchoXL/grok-research-program/issues/163
++ issue: [cycle-008] C-008-63: The Terraform Registry's latest cursor/cursor provider is older than v0.9.1, the GitHub release that added grok_ key exchange, so a registry install may not accept a raw grok_ key. -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/164
+  https://github.com/HeadHonchoXL/grok-research-program/issues/164
++ issue: [cycle-008] C-008-64: The cursor/terraform-provider-cursor docs define a git_label trigger that watches GitHub issue labels (label_name, on_added), so the C-006-10 'label needs-test added' Automation can be written in Terraform. -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/165
+  https://github.com/HeadHonchoXL/grok-research-program/issues/165
++ issue: [cycle-008] C-008-65: This repo has no @cursor or @Cursor string in .github/, routines/, agents/, scripts/ or AGENTS.md, so the Dec 7 @cursor to @build rename cannot break any of its workflows. -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/166
+  https://github.com/HeadHonchoXL/grok-research-program/issues/166
++ issue: [cycle-008] C-008-66: test-dispatch.yml, research-cycle.yml and daily-summary.yml now all use curl --fail-with-body on the Group B/A webhook POST, so a non-2xx response fails the step (#81, #92). -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/167
+  https://github.com/HeadHonchoXL/grok-research-program/issues/167
++ issue: [cycle-008] C-008-67: build-ci.yml's 'Run checks' step sets GH_TOKEN, so gh-based claims no longer fail on every Actions push (#103). -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/168
+  https://github.com/HeadHonchoXL/grok-research-program/issues/168
++ issue: [cycle-008] C-008-68: A wake-group-b.yml workflow exists, triggers on workflow_run, and does not set queue: max (the default concurrency group coalesces a burst into at most two runs) (#130, #63, #91). -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/169
+  https://github.com/HeadHonchoXL/grok-research-program/issues/169
++ issue: [cycle-008] C-008-69: tests/run-fixtures-negative-test.sh passes at HEAD (control run 4/4, planted run fails as it should), so the hn fixture failure Group B saw at 379caaa is fixed; the hn-snapshot-commit-conflict receipt is a different layer. -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/170
+  https://github.com/HeadHonchoXL/grok-research-program/issues/170
++ issue: [cycle-008] C-008-70: scripts/hn-commit-snapshot.sh recovers from a rebase conflict on data/hn-frontpage.json: hn-frontpage.yml calls it, and the forced-conflict dispatch run 47687737662 concluded success. -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/171
+  https://github.com/HeadHonchoXL/grok-research-program/issues/171
++ issue: [cycle-008] C-008-71: MLH's own Global Hack Week: Open Source Week event page shows Dec 4 to Dec 10 1:00 PM EST but states no X Premium offer and no 30-day account rule, so the promo's eligibility terms are not on that page. -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/172
+  https://github.com/HeadHonchoXL/grok-research-program/issues/172
++ issue: [cycle-008] C-008-72: The grok.com pricing page lists Grok Bot and 'Cloud agents & automations' under the $30 Premium tier, so one free promo month of X Premium is enough to get Grok Bot and Automations on a second account. -> claim,needs-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/173
+  https://github.com/HeadHonchoXL/grok-research-program/issues/173
++ issue: [cycle-008] C-008-73: With a personal grok_ API key (scope "user") and provider v0.9.1 or newer, terraform apply creates the 'Issue label changed (needs-test)' Automation for HeadHonchoXL/grok-research-program with no browser, and adding needs-test to a test issue then starts a cloud agent. -> claim,agent-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/174
+  https://github.com/HeadHonchoXL/grok-research-program/issues/174
++ issue: [cycle-008] C-008-74: After Dec 7, an '@build' comment on an issue in HeadHonchoXL/grok-research-program starts a Grok Build cloud agent with no reinstall, if the Cursor GitHub App is installed on the repo. -> claim,agent-test
+https://github.com/HeadHonchoXL/grok-research-program/issues/175
+  https://github.com/HeadHonchoXL/grok-research-program/issues/175
