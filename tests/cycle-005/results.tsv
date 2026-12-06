@@ -68,3 +68,4 @@ C-005-08(#90)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-90-C-005-08-
 C-005-10(#92)	FAIL	1	tests/cycle-005/receipts/run-47659058269/issue-92-C-005-10-box.log	2026-12-06 06:14 PST
 C-005-13(#95)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-95-C-005-13-box.log	2026-12-06 06:14 PST
 C-005-14(#96)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-96-C-005-14-box.log	2026-12-06 06:14 PST
+C-005-24(#106)	PASS	0	tests/cycle-005/receipts/run-wh106/issue-106-C-005-24.log	2026-12-06 06:15 PST

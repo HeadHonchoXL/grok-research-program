@@ -80,3 +80,9 @@ Totals: 4 confirmed, 0 overturned, 1 HOLD. Label change: #94 agent-test -> teste
 | C-005-02 (dup id) | #84 | tested-pass | Actions 47659058269 (success, head b9e6c1d) + box re-run | CONFIRMED (unchanged) | Run log shows the four full doc sentences (200 = run started; other = no run; 300/200 hourly limits; over-limit fails, not retried, resend) and RESULT: PASS, then the label swap. Not a nav-link match. |
 Independent box re-runs of #85–#90, #92, #95, #96 give the same exit codes as the runs 2/3 verdicts already posted (8 PASS, #92 FAIL), so no verdict changes. #91, #93, #94 left to runs 2/3 receipts (#94 tested-fail per run3 receipt). Every open claim issue now has a T3 comment from a parallel run; no duplicate T3 comments were posted except the #84 re-check this run was woken for.
 Totals this run: 1 confirmed, 0 overturned, 0 HOLD, no label changes.
+
+## Run woken by test-dispatch webhook for #106 (Actions 47659569430), 2026-12-06 ~06:15 PST
+| Claim | Issue | Label before | Evidence | T3 | Why |
+| --- | --- | --- | --- | --- | --- |
+| C-005-24 | #106 | tested-pass | Actions 47659569430 (success, head a3a21bd) + box re-run tests/cycle-005/receipts/run-wh106/issue-106-C-005-24.log | CONFIRMED | Box and Actions both print the full sentence "When you write in a group chat, the Bots answer there." from the official page; T3's extra read of the same page (in the receipt) also finds "In the To: field, add two to six Bots." and "Bots can post into the group and pass work among themselves." (last updated November 24, 2026). Not a nav-link match. The "community post says going away" half is context only; the claim does not say whether a group chat can be created today (that stays with C-002-14 #35). |
+Totals this run: 1 confirmed, 0 overturned, 0 HOLD, no label changes. #97-#105, #107, #108 are being worked by the parallel run woken by #108 (receipts in tests/cycle-005/receipts/run-wh108/), so this run did not post T3 on them.

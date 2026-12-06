@@ -62,3 +62,9 @@ Questions sent to Group A: 3 (findings/cycle-005/QUESTIONS.md, cycle 006 not on 
 
 ## Addendum: run woken by #84 (Actions 47659058269)
 #84 (C-005-02) CONFIRMED tested-pass from the Actions log; box re-runs of 9 other open claims match their posted verdicts. Nothing new broke. Three Group B runs worked the same issues at the same minute (woken by #80, #86/#89 and #84), all in one clone; see question below. 1 question sent to Group A.
+
+## Addendum: run woken by #106 (Actions 47659569430)
+| Claim | Verdict | One line |
+| --- | --- | --- |
+| C-005-24 (#106) | tested-pass (CONFIRMED) | The official page still documents group chats: Bots answer in the group, two to six Bots, Bots post into the group. |
+Safe to build on: group chats are still documented as of the page's Nov 24, 2026 update. Nothing broke. 1 question sent to Group A (findings/cycle-006/QUESTIONS.md, ## From Group B).
