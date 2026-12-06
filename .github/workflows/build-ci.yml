@@ -19,6 +19,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Workflow duplicate-key check
+        id: dupkeys
+        run: |
+          set +e
+          python3 scripts/workflow-dup-keys.py .
+          echo "exit=$?" >> "$GITHUB_OUTPUT"
+
       - name: Run checks
         id: checks
         run: |
@@ -28,6 +35,7 @@ jobs:
           if [ -f tests/cycle-003/run.sh ]; then
             if ! bash tests/cycle-003/run.sh; then result=fail; fi
           fi
+          if [ "${{ steps.dupkeys.outputs.exit }}" != "0" ]; then result=fail; echo "workflow duplicate-key check failed"; fi
           if [ "${{ inputs.force_fail }}" = "true" ]; then result=fail; echo "force_fail input set"; fi
           echo "result=$result" >> "$GITHUB_OUTPUT"
           echo "checks result: $result"
