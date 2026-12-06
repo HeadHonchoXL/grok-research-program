@@ -43,3 +43,5 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **dashboard-snapshots-section** — Extend `scripts/build-dashboard.sh` with a "Snapshots" section: the HN top 3 (title, score, link) from `data/hn-frontpage.json`, the `data/chain-last.md` child conclusion, and the age of each `data/*.json` file, flagging any older than 2 hours as stale. Prove it with one dispatch and the resulting dashboard section.
 
 - [ ] **dashboard-in-chain** — Add `build-dashboard.yml` as a final `workflow_call` job in `build-chain.yml` (`needs:` the snapshot jobs), so one chain run refreshes the snapshots and then the dashboard. Prove it with one chain run where every job succeeds.
+
+- [ ] **issue-ops-ack** — After issue-ops-build appends a /build idea, reply on the same issue with the new backlog line and the commit link, and react with a rocket on the triggering comment. (from issue #40: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458376968)
