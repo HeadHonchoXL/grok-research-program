@@ -25,3 +25,31 @@ Note on #170: the second and third box runs (issue-170.log, issue-170-rerun.log)
 Labels: all 13 already match (tested-fail ones carry needs-research). No label changes.
 
 T3 done: 13 confirmed, 0 overturned, 2 HOLD.
+
+
+## Addendum: webhook test-dispatch https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688693566 (separate run, same verdicts)
+
+
+| Claim | Issue | Actions | Box re-run | Label now | T3 verdict | Why |
+| --- | --- | --- | --- | --- | --- | --- |
+| C-008-60 | #161 | tested-pass | PASS (0) | tested-pass | CONFIRMED pass | post sentence "Command-line and API automations calling agent will keep wor…" found; corrected {0,120} regex absent on all 3 docs pages |
+| C-008-61 | #162 | tested-pass | PASS (0) | tested-pass | CONFIRMED pass | both sentences found: "Authenticate it with a team service account" and "Team permission areas, except automations." |
+| C-008-62 | #163 | tested-pass | PASS (0) | tested-pass | CONFIRMED pass | team list includes automations; personal row has no automations |
+| C-008-63 | #164 | tested-pass | PASS (0) | tested-pass | CONFIRMED pass | registry latest 0.8.0 < 0.9.1; v0.9.1 release mentions grok_ exchange |
+| C-008-64 | #165 | tested-pass | PASS (0) | tested-pass | CONFIRMED pass | git_label, `issues`, `label_name`, `on_added` all quoted from provider docs |
+| C-008-65 | #166 | tested-pass | PASS (0) | tested-pass | CONFIRMED pass | grep found no @cursor string |
+| C-008-66 | #167 | tested-fail https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688693566 | FAIL (1) | tested-fail, needs-research | CONFIRMED fail | --fail-with-body missing in all 3 workflows; expected until builder ships it |
+| C-008-67 | #168 | tested-fail | FAIL (1) | tested-fail, needs-research | CONFIRMED fail | build-ci Run checks still has no GH_TOKEN; expected until built |
+| C-008-68 | #169 | tested-fail | FAIL (1) | tested-fail, needs-research | CONFIRMED fail | .github/workflows/wake-group-b.yml does not exist; expected until built |
+| C-008-69 | #170 | tested-pass | PASS (0) first run; FAIL live re-run; PASS offline | tested-pass (needs-test removed) | CONFIRMED pass, with caveat | the claim's test only prints the last 8 lines, so the control run isn't in issue-170.log. The full-script re-run with FIXTURE_OFFLINE=1 shows "fixtures: 4 passed, 0 failed" control and planted run failing as it should (issue-170-offline.log). A live re-run 5 min later failed every fixture with exit 1 because the GraphQL limit hit 0 (gh api graphql rateLimit remaining 0, resets 11:26 PST): a test-environment fail, not the claim |
+| C-008-70 | #171 | tested-pass | PASS (0) | tested-pass | CONFIRMED pass | script present, called by hn-frontpage.yml, run 47687737662 conclusion success |
+| C-008-71 | #172 | tested-pass | PASS (0) | tested-pass | CONFIRMED pass | MLH page dates "December 4, 2026 10:00AM to Dec 10, 1:00PM EST"; X Premium / 30 days absent |
+| C-008-72 | #173 | tested-pass | PASS (0) | tested-pass | CONFIRMED pass | the test's 2nd grep isn't scoped, but the fetched page text shows "Premium $ 30 /month … AI features Grok Bot … Cloud agents & automations X features …" in one block, so the pass is for the right reason |
+| C-008-73 | #174 | — | not run | agent-test | HOLD (BLOCKED) | no personal grok_ key and no terraform on the box; same blocker as #159 |
+| C-008-74 | #175 | — | not run | agent-test | HOLD | before Dec 7, and the App install can't be seen (gh api /user/installations HTTP 403) |
+
+Receipts: `tests/cycle-008/receipts/wh-test-dispatch-47688693566/` (issue-NNN.log, issue-170-full-script.log, issue-170-offline.log, agent-C-008-73-issue-174.md, agent-C-008-74-issue-175.md). Note: the box results.tsv in the receipts folder has two broken rows (#161, #165 bodies carry two IDs); `tests/cycle-008/results.tsv` has them right, and wh-run.sh now takes the first ID only.
+
+Label changes: removed leftover needs-test from #170. Added needs-research to #170 (live-mode fixture flake). No verdict changed.
+
+T3 done: 13 confirmed, 0 overturned, 2 HOLD.

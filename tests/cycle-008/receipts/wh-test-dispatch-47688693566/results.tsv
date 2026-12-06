@@ -1,0 +1,18 @@
+issue	claim_id	label	box_exit	receipt_path	ran_at
+175	C-008-74	agent-test,claim	no-test-block	-	2026-12-06 11:01 PST
+174	C-008-73	agent-test,claim	no-test-block	-	2026-12-06 11:01 PST
+173	C-008-72	tested-pass,claim	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-173.log	2026-12-06 11:01 PST
+172	C-008-71	tested-pass,claim	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-172.log	2026-12-06 11:01 PST
+171	C-008-70	tested-pass,claim	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-171.log	2026-12-06 11:01 PST
+170	C-008-69	tested-pass,claim	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-170.log	2026-12-06 11:01 PST
+169	C-008-68	needs-research,tested-fail,claim	1	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-169.log	2026-12-06 11:01 PST
+168	C-008-67	needs-research,tested-fail,claim	1	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-168.log	2026-12-06 11:01 PST
+167	C-008-66	needs-research,tested-fail,claim	1	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-167.log	2026-12-06 11:01 PST
+166	C-008-65	tested-pass,claim	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-166.log	2026-12-06 11:01 PST
+165	C-008-64
+C-006-10	tested-pass,claim	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-165.log	2026-12-06 11:02 PST
+164	C-008-63	tested-pass,claim	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-164.log	2026-12-06 11:02 PST
+163	C-008-62	tested-pass,claim	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-163.log	2026-12-06 11:02 PST
+162	C-008-61	tested-pass,claim	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-162.log	2026-12-06 11:02 PST
+161	C-008-60
+C-007-33	tested-pass,claim	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-161.log	2026-12-06 11:02 PST

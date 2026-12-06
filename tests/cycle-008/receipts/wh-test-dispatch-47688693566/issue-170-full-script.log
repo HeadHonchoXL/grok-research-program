@@ -1,0 +1,45 @@
+== control: untouched fixture copy in /tmp/tmp.X1aHLcSU2M ==
+  missing: exit 0 (got 1)
+  missing: look-at-dedupe: HN item 50779419 already has issue #109
+  missing: treating built #109 as unbuilt
+  missing: seen-again: #109 backlog line already built, not labeling hot
+FAIL hn-109-forced
+PASS hn-109
+  missing: exit 0 (got 1)
+  missing: ### New
+  missing: How Hot Are Mitochondria?
+  missing regex: ^- #[0-9]+ \[How Hot
+FAIL hn-111
+  missing: exit 0 (got 1)
+  missing: ### Climbing
+  missing: 100 → 250 points (+150)
+FAIL hn-climb
+fixtures: 1 passed, 3 failed, 0 skipped
+BAD: control run failed (exit 1)
+== planted: hn-109.expect + '!look-at-dedupe: HN item 50779419' ==
+  missing: exit 0 (got 1)
+  missing: look-at-dedupe: HN item 50779419 already has issue #109
+  missing: treating built #109 as unbuilt
+  missing: seen-again: #109 backlog line already built, not labeling hot
+FAIL hn-109-forced
+  missing: exit 0 (got 1)
+  missing: look-at-dedupe: HN item 50779419 already has issue #109
+  missing: seen-again: #109 backlog line already built, not labeling hot
+  missing regex: seen-again count on #109: [0-9]+
+  missing regex: ^- #[0-9]+ \[The bitter lesson for agent memory\]\(.*\) — [0-9]+ points
+  missing: seen-again: #109 already built (build/receipts/2026-12-06-look-at-the-bitter-lesson.md), no wake, no bump
+FAIL hn-109
+  missing: exit 0 (got 1)
+  missing: ### New
+  missing: How Hot Are Mitochondria?
+  missing regex: ^- #[0-9]+ \[How Hot
+FAIL hn-111
+  missing: exit 0 (got 1)
+  missing: ### Climbing
+  missing: 100 → 250 points (+150)
+FAIL hn-climb
+fixtures: 0 passed, 4 failed, 0 skipped
+ok: planted run failed (exit 1)
+BAD: planted line not reported
+ok: hn-109 marked FAIL
+FAIL run-fixtures-negative-test

@@ -1,0 +1,18 @@
+claim_id	verdict	exit_code	receipt_path	ran_at
+C-008-74	NOT-RUN (agent test, blocked)	-	tests/cycle-008/receipts/wh-test-dispatch-47688693566/agent-C-008-74-issue-175.md	2026-12-06 11:01 PST
+C-008-73	NOT-RUN (agent test, blocked)	-	tests/cycle-008/receipts/wh-test-dispatch-47688693566/agent-C-008-73-issue-174.md	2026-12-06 11:01 PST
+C-008-72	PASS	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-173.log	2026-12-06 11:01 PST
+C-008-71	PASS	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-172.log	2026-12-06 11:01 PST
+C-008-70	PASS	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-171.log	2026-12-06 11:01 PST
+C-008-69	PASS	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-170.log	2026-12-06 11:01 PST
+C-008-68	FAIL	1	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-169.log	2026-12-06 11:01 PST
+C-008-67	FAIL	1	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-168.log	2026-12-06 11:01 PST
+C-008-66	FAIL	1	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-167.log	2026-12-06 11:01 PST
+C-008-65	PASS	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-166.log	2026-12-06 11:01 PST
+C-008-64	PASS	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-165.log	2026-12-06 11:02 PST
+C-008-63	PASS	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-164.log	2026-12-06 11:02 PST
+C-008-62	PASS	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-163.log	2026-12-06 11:02 PST
+C-008-61	PASS	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-162.log	2026-12-06 11:02 PST
+C-008-60	PASS	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-161.log	2026-12-06 11:02 PST
+C-008-69	FAIL (live re-run, GraphQL rate limit 0)	1	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-170-full-script.log	2026-12-06 11:06 PST
+C-008-69	PASS (FIXTURE_OFFLINE=1 re-run)	0	tests/cycle-008/receipts/wh-test-dispatch-47688693566/issue-170-offline.log	2026-12-06 11:07 PST

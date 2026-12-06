@@ -1,0 +1,5 @@
+# issue #163 C-008-62  ran_at=2026-12-06 11:02 PST  host=grok-bot-vm-562412892
+found: security findings, automations, Cloud Agents, and Grok Bot.
+found: Run agents. Sign in to the Cursor CLI and SDK.
+found: personal row has no automations
+RESULT: PASS
