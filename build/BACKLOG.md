@@ -36,7 +36,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **chain-result-webhook** — After `build-chain.yml` writes `data/chain-last.md`, POST to `BUILD_HH_WEBHOOK_URL` with `{event:'build-chain', parent_run_url, child_run_url, conclusion}` so a scheduled chain wakes the builder even when no human push happens. Prove it with the HTTP status in the Actions log.
 
-- [ ] **hn-diff-issue** — After each `hn-frontpage` run, compare the new `data/hn-frontpage.json` with the previous commit's copy; when a story enters the top 10, comment its title, score, and link on an "HN watch" issue (create it if missing), and POST `{event:'hn-new-story', titles, run_url}` to `BUILD_HH_WEBHOOK_URL`. Prove it with the issue comment URL.
+- [x] **hn-diff-issue** — After each `hn-frontpage` run, compare the new `data/hn-frontpage.json` with the previous commit's copy; when a story enters the top 10, comment its title, score, and link on an "HN watch" issue (create it if missing), and POST `{event:'hn-new-story', titles, run_url}` to `BUILD_HH_WEBHOOK_URL`. Prove it with the issue comment URL. Shipped in `build/receipts/2026-12-06-hn-diff-issue.md` (issue #70).
+
+- [ ] **hn-watch-score-climb** — Extend `scripts/hn-diff.sh` to also flag stories already in the top 10 whose score rose by 100+ since the previous snapshot, and list them under a "Climbing" heading in the same HN watch comment (#70). Prove it with a run whose comment has a Climbing line (add a dispatch input that lowers the threshold).
+
+- [ ] **hn-watch-to-backlog** — When an HN story title contains "GitHub Actions", "webhook", or "agent", have `hn-watch-notify.sh` also open an issue labeled `build` titled "Look at: <title>" so label-to-backlog turns it into a backlog item. Prove it with one forced keyword match and the new backlog line.
 
 - [ ] **hn-in-chain** — Add `hn-frontpage.yml` as a second child in `build-chain.yml` next to `github-status` (both via `workflow_call`), so one chain run refreshes both snapshots. Prove it with one chain run where both child jobs succeed.
 
