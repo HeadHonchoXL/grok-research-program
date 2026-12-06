@@ -1,14 +1,24 @@
-# C-002-12 agent test — issue-assigned wakes the Group B routine
+# C-002-12 agent-test receipt (2026-12-06 04:58 PST)
 
-Ran 2026-12-06 04:55 PST by T2 (Group B routine run that started 2026-12-06 04:51:07 PST).
+Routine "Group B test cycle" trigger, read with UpdateRoutine get this run:
+`{"type":"github","repo":"HeadHonchoXL/grok-research-program","events":["issue-assigned"]}` (alongside the 2-hour cron and the webhook).
 
-Steps and raw results:
-1. Tried to create a separate bounded smoke routine with a GitHub `issue-assigned` trigger. Platform refused: "Not saved: a routine run cannot create another routine."
-2. Updated the Group B routine itself instead. UpdateRoutine result: `Updated routine "Group B test cycle" (id group-b-test-cycle): Every 2 hours (...) or when a webhook fires or when an issue is assigned in HeadHonchoXL/grok-research-program, next run 12/6/2026, 5:46:00 AM PST.` So the trigger is accepted and saved (that part of the claim holds).
-3. `gh issue edit 31 --add-assignee HeadHonchoXL` at 2026-12-06 04:52:53 PST; assignees now [HeadHonchoXL].
-4. ListRoutines ~2.5 min later: Group B lastRun still `running, 12/6/2026, 4:51:07 AM PST` (this run). No new run appeared.
+Steps (gh as HeadHonchoXL):
+- 04:55:42 PST: #31 was already assigned to HeadHonchoXL (assigned 12:52:28Z, before this run).
+- 04:55:43–04:55:57 PST: unassign → assign → unassign → assign.
 
-Reading: inconclusive, not a fail. Two confounds: (a) this Group B run was still running, so an overlapping wake may be queued or dropped; (b) per C-002-02, GitHub routine triggers use the GitHub app connected to the Cursor account, which may not be connected to HeadHonchoXL.
-Next step (next cycle): with no Group B run active, remove and re-add the assignee on #31, then check ListRoutines for a run at that minute. The listener is left on the Group B routine for that re-test; issue #31 was un-assigned and re-assigned again at the end of this run so the next run can check the history.
+Issue #31 events (gh api .../issues/31/events):
+```
+2026-12-06T12:52:28Z assigned HeadHonchoXL
+2026-12-06T12:55:43Z unassigned HeadHonchoXL
+2026-12-06T12:55:44Z assigned HeadHonchoXL
+2026-12-06T12:55:51Z unassigned HeadHonchoXL
+2026-12-06T12:55:57Z assigned HeadHonchoXL
+```
 
-Update 04:58 PST: ListRoutines now shows a new Group B run started 12/6/2026 4:54:38 AM PST (about 1m45s after the 04:52:53 assignment). The list doesn't show its cause (the assignment or another test-dispatch webhook POST); that run's own wake payload settles it. Re-assigned #31 again at 04:56:44 PST.
+Group B last run, read with ListRoutines:
+- 2026-12-06T12:57:18Z: {"status":"running","at":"12/6/2026, 4:54:38 AM PST"} (this webhook-started run)
+- 2026-12-06T12:58:05Z: same, no newer run.
+
+Result: no new Group B run showed up within ~2 minutes of either assigned event. Caveat: this run was active the whole time, and the routine list only shows the latest run, so an overlapping run may have been suppressed, queued, or hidden. The 12:52:28Z assignment (before this run started) also shows no run of its own between 4:52 and 4:54 PST, but it's unknown whether the trigger was saved before that event.
+T2 exit-code verdict: none (agent test). Raw outcome: no run observed.

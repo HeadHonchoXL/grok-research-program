@@ -1,4 +1,6 @@
-# C-002-14 agent test — group chats still available
+# C-002-14 agent-test receipt (2026-12-06 04:58 PST)
 
-Ran 2026-12-06 04:55 PST. Not run end to end. Evidence available to this run: the bot's admin toolset still has `createChannel` ("Create a channel, a named group chat of one or more of your user's agents ... up to 6") and `updateChannel`, so group chats exist as a feature in the tools today. Head Honcho is the only Bot seen in this run, and the pass condition needs a group of 2 Bots accepting a message in the app UI, so no channel was created.
-Verdict: not decided (needs a second Bot, or the app's New chat → New group chat menu checked by Ken).
+- This run's admin tools include createChannel ("The agent ids to seat in the channel, up to 6"), so the API for multi-Bot channels is present today.
+- listSections returned no custom sections; no second Bot id is known to this run. Ken's standing preference is few or no extra agents, so no Bot was created just for this test.
+
+Not run: no group was created and no message sent. Partial evidence only (tool present). Needs a second Bot id, or Ken opening "New group chat" in the app.

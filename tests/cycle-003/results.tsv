@@ -35,3 +35,7 @@ C-002-12	NO WAKE SEEN (inconclusive)	-	tests/cycle-003/receipts/C-002-12-agent.m
 C-002-13	BLOCKED (needs cursor.com sign-in)	-	tests/cycle-003/receipts/C-002-13-agent.md	2026-12-06 04:55 PST
 C-002-14	NOT RUN (needs second Bot)	-	tests/cycle-003/receipts/C-002-14-agent.md	2026-12-06 04:55 PST
 C-002-15	PENDING (needs 7 days)	-	tests/cycle-003/receipts/C-002-15-agent.md	2026-12-06 04:55 PST
+C-002-12\tno run observed (agent)\t-\ttests/cycle-003/receipts/C-002-12-agent.md\t2026-12-06 04:58 PST
+C-002-13\tBLOCKED (needs Premium+ cursor.com)\t-\ttests/cycle-003/receipts/C-002-13-agent.md\t2026-12-06 04:58 PST
+C-002-14\tnot run (needs 2nd Bot)\t-\ttests/cycle-003/receipts/C-002-14-agent.md\t2026-12-06 04:58 PST
+C-002-15\tpending (timers still on)\t-\ttests/cycle-003/receipts/C-002-15-agent.md\t2026-12-06 04:58 PST
