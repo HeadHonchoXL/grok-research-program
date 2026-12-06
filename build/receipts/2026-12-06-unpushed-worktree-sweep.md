@@ -36,3 +36,6 @@ unshipped: 5 of 14 builder folders
 Acted on it: forced-look-at-autoclose and seen-again-bump-in-workflow already had receipts on main (shipped by later runs), so both were dropped with `scripts/builder-worktree.sh --remove`. After: `unshipped: 3 of 12 builder folders` (fixture-expect-absent = a parallel builder run in progress, keywords-from-issue-ops = 1 uncommitted file from 4h ago, this folder).
 
 CI: the push of this commit runs build-ci, whose test-suite step now includes `tests/unshipped-builds-test.sh` (see the build-ci run for this commit).
+
+## Actions proof
+build-ci run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686437542 (first build-ci run containing f2c0ce0; the f2c0ce0 push run itself was superseded by parallel pushes): success. Log: `PASS tests/unshipped-builds-test.sh (exit 0, 1s)`, `tests/run-all.sh: 4 passed, 0 failed`, HH webhook HTTP status 200.
