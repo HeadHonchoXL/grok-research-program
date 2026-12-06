@@ -8,7 +8,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **hn-frontpage-snapshot** — Script and workflow that fetch the public Hacker News API (`https://hacker-news.firebaseio.com/v0/topstories.json` plus the top 10 item URLs), write `data/hn-frontpage.json` with id, title, url, and score, and commit it on a schedule plus `workflow_dispatch`. Run the script once and keep the output file. Shipped in `build/receipts/2026-12-06-hn-frontpage-snapshot.md`.
 
-- [ ] **build-dashboard** — A workflow that writes `build/DASHBOARD.md` with: open backlog count, the last 10 receipts, the last 10 Actions runs (`gh run list`), and the current GitHub status indicator from `data/github-status.json`. Commit the dashboard on a schedule and whenever `build/` or `data/` changes.
+- [x] **build-dashboard** — A workflow that writes `build/DASHBOARD.md` with: open backlog count, the last 10 receipts, the last 10 Actions runs (`gh run list`), and the current GitHub status indicator from `data/github-status.json`. Commit the dashboard on a schedule and whenever `build/` or `data/` changes. Shipped in `build/receipts/2026-12-06-build-dashboard.md`.
 
 - [ ] **issue-ops-build-comment** — A workflow on `issue_comment` (and `workflow_dispatch` for a dry run). When a comment body starts with `/build `, append a new unchecked item to `build/BACKLOG.md`, commit, and POST to `BUILD_HH_WEBHOOK_URL` with `{event:'issue-ops', idea, issue, comment_url}`. Prove it by leaving one `/build` comment and showing the new backlog line.
 
@@ -39,3 +39,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **hn-diff-issue** — After each `hn-frontpage` run, compare the new `data/hn-frontpage.json` with the previous commit's copy; when a story enters the top 10, comment its title, score, and link on an "HN watch" issue (create it if missing), and POST `{event:'hn-new-story', titles, run_url}` to `BUILD_HH_WEBHOOK_URL`. Prove it with the issue comment URL.
 
 - [ ] **hn-in-chain** — Add `hn-frontpage.yml` as a second child in `build-chain.yml` next to `github-status` (both via `workflow_call`), so one chain run refreshes both snapshots. Prove it with one chain run where both child jobs succeed.
+
+- [ ] **dashboard-snapshots-section** — Extend `scripts/build-dashboard.sh` with a "Snapshots" section: the HN top 3 (title, score, link) from `data/hn-frontpage.json`, the `data/chain-last.md` child conclusion, and the age of each `data/*.json` file, flagging any older than 2 hours as stale. Prove it with one dispatch and the resulting dashboard section.
+
+- [ ] **dashboard-in-chain** — Add `build-dashboard.yml` as a final `workflow_call` job in `build-chain.yml` (`needs:` the snapshot jobs), so one chain run refreshes the snapshots and then the dashboard. Prove it with one chain run where every job succeeds.
