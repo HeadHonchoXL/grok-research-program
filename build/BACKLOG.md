@@ -92,7 +92,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **pulse-trend-log** — Have `repo-pulse.yml` append one TSV row per run (Pacific time, open issues, success/failure/skipped counts over the last 10 runs) to `data/pulse-history.tsv`, and have the dashboard Pulse section show the change in open issues and failures since the row from ~24h earlier. Prove it with two rows from two runs and the rendered delta line.
 
-- [ ] **builder-own-worktree** — Two HH builder runs collided in the shared checkout (/workspace/grok-research-program) with a rebase conflict. Add `scripts/builder-worktree.sh <slug>` that makes a fresh `git worktree` (or clone) under /workspace/hh-builds/<slug> with the repo's git identity, so each builder run works in its own folder and pushes from there. Prove it with one builder run that ships from a worktree.
+- [x] **builder-own-worktree** — Two HH builder runs collided in the shared checkout (/workspace/grok-research-program) with a rebase conflict. Add `scripts/builder-worktree.sh <slug>` that makes a fresh `git worktree` (or clone) under /workspace/hh-builds/<slug> with the repo's git identity, so each builder run works in its own folder and pushes from there. Prove it with one builder run that ships from a worktree. Shipped in `build/receipts/2026-12-06-builder-own-worktree.md` (pushed from /workspace/hh-builds/builder-own-worktree).
 
 - [ ] **heartbeat-dispatch-chain** — Have `heartbeat.yml` also run `gh workflow run build-chain.yml` on every beat (needs `actions: write`) and record the dispatched chain run URL in the same `data/heartbeat.log` line, so every 30 minutes the snapshots refresh on their own. Prove it with one heartbeat line that carries a chain run URL.
 
@@ -170,3 +170,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 
 - [ ] **look-at-seen-again-in-dashboard** — Add a "Look at" section to `scripts/build-dashboard.sh`: every open/closed "Look at:" issue with its seen-again comment count, latest rank/score, and whether its backlog line is checked off. Prove it with one dashboard dispatch and the rendered section.
+
+- [ ] **builder-worktree-in-ci** — Add a build-ci step that runs `BUILDER_MAIN_CHECKOUT=$GITHUB_WORKSPACE BUILDER_WORKTREE_BASE=$RUNNER_TEMP/hh bash scripts/builder-worktree.sh ci-probe`, checks the folder exists on a `build/ci-probe` branch at the same sha as HEAD, then runs `--remove ci-probe`, so the worktree script is tested on every push. Prove it with one build-ci run log.
+
+- [ ] **builder-worktree-sweep** — Add `scripts/builder-worktree.sh --sweep` that removes every /workspace/hh-builds/<slug> worktree whose branch has no commits beyond origin/main (already shipped), and lists the ones that still hold unpushed work with their last commit, so finished builder folders don't pile up. Prove it with one sweep that removes a shipped folder and keeps an unpushed one.
