@@ -1,0 +1,32 @@
+name: repo-pulse
+# Write data/repo-pulse.json (open issues, latest commit, latest tag, last 10 run conclusions) and commit it.
+on:
+  schedule:
+    - cron: "45 * * * *"
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+  actions: read
+  issues: read
+
+jobs:
+  pulse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build repo pulse
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/repo-pulse.sh
+
+      - name: Commit pulse
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/repo-pulse.json
+          git commit -m "data: repo pulse [skip ci]" || echo "nothing new to commit"
+          git pull --rebase
+          git push
