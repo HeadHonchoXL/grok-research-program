@@ -160,7 +160,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **keyword-hits-skip-fixtures** — Every row in data/hn-keyword-hits.tsv so far is an hn-109 fixture replay (`agent`). Have hn-watch-notify.sh add a 6th `source` column (`live` or `fixture:<name>` when NOTIFY_SKIP_COMMENT=true / a fixture path is passed) and have the dashboard count only `live` rows, so dead keywords show as dead. Prove it with one fixture dispatch row tagged fixture and a dashboard that ignores it.
 
-- [ ] **dead-keyword-weekly-issue** — A weekly scheduled workflow that reads the dashboard's keyword table logic (live rows, 7 days) and comments the dead keywords on the "HN watch" issue with a `/keyword` suggestion, and POSTs `{event:'dead-keywords', keywords, run_url}` to BUILD_HH_WEBHOOK_URL so the builder can swap them. Prove it with one workflow_dispatch run, the comment URL and HTTP 200.
+- [x] **dead-keyword-weekly-issue** — A weekly scheduled workflow that reads the dashboard's keyword table logic (live rows, 7 days) and comments the dead keywords on the "HN watch" issue with a `/keyword` suggestion, and POSTs `{event:'dead-keywords', keywords, run_url}` to BUILD_HH_WEBHOOK_URL so the builder can swap them. Prove it with one workflow_dispatch run, the comment URL and HTTP 200. Shipped in `build/receipts/2026-12-06-dead-keyword-weekly-issue.md`.
+
+- [ ] **dead-keyword-swap-handler** — When the HH builder is woken by `{event:'dead-keywords', keywords, suggestions}`, have `scripts/dead-keyword-swap.sh <wake.json>` comment out (`# dead since <date>: <kw>`) every keyword dead for 14+ days in data/hn-keywords.txt and add the first suggestion not already present, commit as `data: swap dead keywords`, so the watch list rotates without a human. Prove it on the body from the first dead-keywords run.
+
+- [ ] **dead-keyword-suggest-from-history** — dead-keywords suggestions only use the current top 10 (one snapshot, e.g. "tencent", "problems"). Have it count title words across the last 7 days of `git log -p data/hn-frontpage.json` (titles seen in 3+ snapshots) so suggestions reflect recurring topics, not one story. Prove it with a dry run listing suggestions and their snapshot counts.
 
 - [x] **hn-in-chain** — Add `hn-frontpage.yml` as a second child in `build-chain.yml` next to `github-status` (both via `workflow_call`), so one chain run refreshes both snapshots. Prove it with one chain run where both child jobs succeed. Shipped in `build/receipts/2026-12-06-hn-in-chain.md` (run 47659557966, all 3 children green).
 

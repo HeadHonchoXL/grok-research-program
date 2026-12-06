@@ -25,7 +25,7 @@ done < "$kwfile"
 echo "dead-keywords: ${#dead[@]} dead, ${#live[@]} live (last ${days}d)"
 for k in "${dead[@]}"; do echo "  dead: $k"; done
 for k in "${live[@]}"; do echo "  live: $k"; done
-# suggestions: words (4+ letters, not stopwords) from current top-10 titles that no keyword line matches, most frequent first
+# suggestions: words (4+ letters, not stopwords) from current top-10 titles that no keyword line matches, tech words first, then by HN rank
 sugg=()
 if [ -f "$hn" ]; then
   while IFS= read -r w; do
@@ -37,11 +37,12 @@ if [ -f "$hn" ]; then
     done < "$kwfile"
     [ "$hit" = 0 ] && sugg+=("$w")
     [ "${#sugg[@]}" -ge 5 ] && break
-  done < <(jq -r '.stories[]?.title // empty, .[]?.title? // empty' "$hn" 2>/dev/null | tr 'A-Z' 'a-z' | grep -oE '[a-z][a-z0-9+.-]{3,}' \
-    | grep -vxE 'with|from|that|this|your|what|when|have|into|about|than|more|over|their|they|show|after|just|ever|does|will|were|been|only|some|like|most|very|years?|first|using|make|made|other|here|these|those|which|while|where|there' \
-    | sort | uniq -c | sort -k1,1nr -k2 | awk '{print $2}')
+  done < <(jq -r '.stories | sort_by(.rank) | .[].title' "$hn" 2>/dev/null | tr '[:upper:]' '[:lower:]' | grep -oE '[a-z][a-z0-9+-]{3,}' \
+    | grep -vxE 'with|from|that|this|your|what|when|have|into|about|than|more|over|their|they|show|after|just|ever|does|will|were|been|only|some|like|most|very|years?|first|using|make|made|other|here|these|those|which|while|where|there|solves|unsolved' \
+    | awk '!seen[$0]++' | awk '{ t = ($0 ~ /^(models?|open-weight|open-source|gpus?|rust|linux|kernel|apis?|llms?|cloud|server|database|compiler|browser|robots?|chips?|python|javascript|typescript|wasm|terminal|git|github|docker|ai|inference|training|benchmark|agents?|tools?|code|coding|software|hardware|security|exploit|math|open)$/) ? 0 : 1; print t "\t" NR "\t" $0 }' \
+    | sort -t "$(printf '\t')" -k1,1n -k2,2n | cut -f3)
 fi
-for s in "${sugg[@]}"; do echo "  suggest: /keyword \\b$s\\b"; done
+for s in "${sugg[@]}"; do printf '  suggest: /keyword \\b%s\\b\n' "$s"; done
 dead_json="$(printf '%s\n' "${dead[@]}" | jq -R . | jq -sc 'map(select(length>0))')"
 sugg_json="$(printf '%s\n' "${sugg[@]}" | jq -R . | jq -sc 'map(select(length>0))')"
 body_md="$( {
@@ -54,7 +55,7 @@ body_md="$( {
   if [ "${#sugg[@]}" -gt 0 ]; then
     echo "Suggested replacements from the current HN top 10 (comment one to add it):"
     echo
-    for s in "${sugg[@]}"; do echo "    /keyword \\b$s\\b"; done
+    for s in "${sugg[@]}"; do printf '    /keyword \\b%s\\b\n' "$s"; done
     echo
   fi
   echo "Run: $run_url"
