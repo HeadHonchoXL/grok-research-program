@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-06 05:49:12 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 05:50:24 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -45,16 +45,16 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| daily-green-check | queued |  | workflow_dispatch | 2026-12-06T13:49:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657188111 |
-| receipts-wake-group-a | in_progress |  | push | 2026-12-06T13:49:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657182785 |
-| build-dashboard | in_progress |  | push | 2026-12-06T13:49:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657182685 |
-| build-ci | in_progress |  | push | 2026-12-06T13:49:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657182607 |
+| build-dashboard | in_progress |  | push | 2026-12-06T13:50:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657300809 |
+| receipts-wake-group-a | in_progress |  | push | 2026-12-06T13:50:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657300800 |
+| build-ci | in_progress |  | push | 2026-12-06T13:50:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657300734 |
+| build-ci | completed | success | workflow_dispatch | 2026-12-06T13:49:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657261989 |
+| daily-green-check | completed | success | workflow_dispatch | 2026-12-06T13:49:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657188111 |
+| receipts-wake-group-a | completed | success | push | 2026-12-06T13:49:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657182785 |
+| build-dashboard | completed | success | push | 2026-12-06T13:49:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657182685 |
+| build-ci | completed | success | push | 2026-12-06T13:49:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657182607 |
 | daily-green-check | completed | success | workflow_dispatch | 2026-12-06T13:48:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657081568 |
 | daily-green-check | completed | success | workflow_dispatch | 2026-12-06T13:47:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47656991923 |
-| daily-green-check | completed | success | workflow_dispatch | 2026-12-06T13:45:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47656882245 |
-| daily-green-check | completed | success | workflow_dispatch | 2026-12-06T13:45:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47656833161 |
-| issue-ops-build | completed | skipped | issue_comment | 2026-12-06T13:45:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47656819305 |
-| daily-green-check | completed | failure | workflow_dispatch | 2026-12-06T13:45:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47656804599 |
 
 ## GitHub status
 
