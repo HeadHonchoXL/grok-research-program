@@ -12,3 +12,6 @@ Cycle 005 has no claims yet (`findings/cycle-005/claims/` empty, R3 not started)
 
 Classification rule for a build-ci failure: REAL (claim false on the box), ENV (passes on the box, fails only on the Actions runner), TEST-BUG (the check no longer matches the claim's words).
 Receipt must contain: command, ran_at, host, raw output, RESULT line.
+
+## Group B pass on cycle-005 claims (2026-12-06 06:10 PST, woken by test-dispatch issue #80)
+Plan: issues #72-#80, #83, #84 have bash test blocks: rerun each on the box with `gh issue view N --json body -q .body | bash scripts/run-claim.sh -` and compare with the Actions T2 comment; pass = RESULT: PASS and the receipt shows the claim's Pass-means lines. #81 (C-005-10): inspect test-dispatch.yml and the live run log for an HTTP-status check and retry. #82 (C-005-11): check for agent-sdk on the box and proof the Cursor GitHub App is on the repo.

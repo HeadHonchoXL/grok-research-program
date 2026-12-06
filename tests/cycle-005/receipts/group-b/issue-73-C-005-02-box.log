@@ -1,0 +1,6 @@
+# issue #73 C-005-02 box run 2026-12-06 06:09:18 PST HEAD 1058c60
+found: A 200 response means the routine accepted the request: a run
+found: Any other response means no run started
+found: forwarder 502 line
+RESULT: PASS
+exit=0

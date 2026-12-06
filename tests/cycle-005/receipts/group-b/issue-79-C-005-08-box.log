@@ -1,0 +1,4 @@
+# issue #79 C-005-08 box run 2026-12-06 06:09:31 PST HEAD fd8adc2
+found: GITHUB_TOKEN exception
+RESULT: PASS
+exit=0

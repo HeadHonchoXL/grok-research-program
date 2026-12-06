@@ -1,0 +1,5 @@
+# issue #77 C-005-06 box run 2026-12-06 06:09:26 PST HEAD fd8adc2
+found: A Bot can send an asynchronous message to another Bot. The r
+found: add two to six Bots
+RESULT: PASS
+exit=0

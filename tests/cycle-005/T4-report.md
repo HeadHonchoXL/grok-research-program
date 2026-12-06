@@ -30,3 +30,8 @@ Question added for Group A: should build-ci pass GH_TOKEN (secrets.GITHUB_TOKEN)
 
 ## Addendum: build-ci 47658405365 recheck
 No verdict change. Same Actions-only ENV fails (unauthenticated gh/API on the runner); all five pass on the box at ca72879. The open question (pass GH_TOKEN to run.sh in build-ci) still stands. Receipt: tests/cycle-005/receipts/build-ci-47658405365-recheck.md
+
+## Group B pass on cycle-005 claims (2026-12-06 06:10 PST, woken by test-dispatch #80, run 47659009242)
+All 11 cycle-005 claims with a test block are CONFIRMED tested-pass on the box and on Actions (C-005-01..09 plus the duplicate-ID #83/#84). C-005-10 and C-005-11 HOLD. No verdict changed.
+Safe to build on: routine webhook 200 = run started; past-limit runs fail without retry; validate.sh is green; the three named workflows lint clean.
+Questions appended to findings/cycle-005/QUESTIONS.md (## From Group B); needs-research added to #81, #83, #84.

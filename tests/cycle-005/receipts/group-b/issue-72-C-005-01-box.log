@@ -1,0 +1,6 @@
+# issue #72 C-005-01 box run 2026-12-06 06:09:16 PST HEAD 1058c60
+found: A run past either hourly limit fails with Automation run rat
+found: Runs per hour, one routine 200
+found: Runs per hour, all your routines together 300
+RESULT: PASS
+exit=0

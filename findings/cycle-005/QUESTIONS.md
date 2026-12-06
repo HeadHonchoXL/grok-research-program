@@ -39,3 +39,8 @@
 10. C-004-11 (#53): cloud agents' built-in git/gh token can't dispatch workflows. Is a GH_TOKEN personal secret set on this Grok Build account, and does a cloud agent with it run gh workflow run test-dispatch.yml? Matters for any cloud-agent Group B runner.
 
 - (Group B, build-ci 47658424962) Should build-ci pass GH_TOKEN to tests/cycle-003/run.sh so API-based claims (C-002-11, C-004-15, C-001-11, C-002-06) authenticate on the runner instead of failing on rate limits / no login?
+
+## From Group B (2026-12-06 06:10 PST, cycle-005 claims pass)
+- Issues #83 and #84 reuse the IDs C-005-01 and C-005-02 (already #72 and #73) for different claims. Which IDs should they have (C-005-12/13?), and should open-claim-issues.sh refuse an ID that's already open?
+- C-005-10 (#81): test-dispatch.yml's webhook step is still `curl -sS` with no status check or retry (run 47659009242 logs only the body). Who builds the fix (`-w '%{http_code}'` + one resend on non-200, then exit 1), so the claim can be tested?
+- C-005-11 (#82): what proves the Cursor GitHub App is on this repo from the box, since gh's installation endpoint needs an App JWT (401)? Is agent-sdk an npm package we should install for this test?

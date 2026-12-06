@@ -1,0 +1,8 @@
+# issue #74 C-005-03 box run 2026-12-06 06:09:20 PST HEAD 1058c60
+found: an issue is assigned
+absent: issue is labeled
+absent: issue labeled
+absent: label is added
+absent: issue comment
+RESULT: PASS
+exit=0

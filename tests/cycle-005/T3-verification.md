@@ -31,3 +31,22 @@ Five Actions fails: C-001-04, C-001-11, C-002-06, C-002-11, C-004-15. Box rechec
 
 ## Addendum: build-ci 47658405365 (sha f3ed73f) woke Group B with result=fail
 Same five Actions fails as 47658424962 (C-001-04, C-001-11, C-002-06, C-002-11, C-004-15). Box recheck: all five PASS at HEAD ca72879 (C-001-04 failed once on a transient duplicate "issues" key in github-status.yml, gone at ca72879). All open claim issues already carry a T3 comment. No verdict or label changes. Receipt: tests/cycle-005/receipts/build-ci-47658405365-recheck.md
+
+## Group B pass on cycle-005 claims (2026-12-06 06:10 PST)
+| Claim | Issue | Label before | T2 | T3 | Why |
+| --- | --- | --- | --- | --- | --- |
+| C-005-01 | #72 | tested-pass | PASS (box) + tested-pass (Actions 47658963638) | CONFIRMED | Receipt shows every required phrase/check found; tests/cycle-005/receipts/group-b/issue-72-C-005-01-box.log |
+| C-005-02 | #73 | tested-pass | PASS (box) + tested-pass (Actions 47658969525) | CONFIRMED | Receipt shows every required phrase/check found; tests/cycle-005/receipts/group-b/issue-73-C-005-02-box.log |
+| C-005-03 | #74 | tested-pass | PASS (box) + tested-pass (Actions 47658975424) | CONFIRMED | Receipt shows every required phrase/check found; tests/cycle-005/receipts/group-b/issue-74-C-005-03-box.log |
+| C-005-04 | #75 | tested-pass | PASS (box) + tested-pass (Actions 47658981100) | CONFIRMED | Receipt shows every required phrase/check found; tests/cycle-005/receipts/group-b/issue-75-C-005-04-box.log |
+| C-005-05 | #76 | tested-pass | PASS (box) + tested-pass (Actions 47658985969) | CONFIRMED | Receipt shows every required phrase/check found; tests/cycle-005/receipts/group-b/issue-76-C-005-05-box.log |
+| C-005-06 | #77 | tested-pass | PASS (box) + tested-pass (Actions 47658991514) | CONFIRMED | Receipt shows every required phrase/check found; tests/cycle-005/receipts/group-b/issue-77-C-005-06-box.log |
+| C-005-07 | #78 | tested-pass | PASS (box) + tested-pass (Actions 47658997461) | CONFIRMED | Receipt shows every required phrase/check found; tests/cycle-005/receipts/group-b/issue-78-C-005-07-box.log |
+| C-005-08 | #79 | tested-pass | PASS (box) + tested-pass (Actions 47659002564) | CONFIRMED | Receipt shows every required phrase/check found; tests/cycle-005/receipts/group-b/issue-79-C-005-08-box.log |
+| C-005-09 | #80 | tested-pass | PASS (box) + tested-pass (Actions 47659009242) | CONFIRMED | Receipt shows every required phrase/check found; tests/cycle-005/receipts/group-b/issue-80-C-005-09-box.log |
+| C-005-01 (dup id) | #83 | tested-pass | PASS (box) + tested-pass (Actions 47659052343) | CONFIRMED | Receipt shows every required phrase/check found; tests/cycle-005/receipts/group-b/issue-83-C-005-01-box.log |
+| C-005-02 (dup id) | #84 | tested-pass | PASS (box) + tested-pass (Actions 47659058269) | CONFIRMED | Receipt shows every required phrase/check found; tests/cycle-005/receipts/group-b/issue-84-C-005-02-box.log |
+| C-005-10 | #81 | agent-test | HOLD | HOLD | test-dispatch.yml curl has no status check/retry; the fix isn't built (issue-81 receipt). |
+| C-005-11 | #82 | agent-test | HOLD | HOLD | no agent-sdk on box; app install on repo unproven (issue-82 receipt). |
+
+Totals: 11 confirmed, 0 overturned, 2 HOLD. No label changes. Note: #83 and #84 reuse the IDs C-005-01 and C-005-02 (already #72 and #73) with different claims.

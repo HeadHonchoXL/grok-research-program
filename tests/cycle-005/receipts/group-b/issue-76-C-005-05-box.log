@@ -1,0 +1,7 @@
+# issue #76 C-005-05 box run 2026-12-06 06:09:24 PST HEAD fd8adc2
+found: GitHub can send many events for one pull request within a fe
+found: cursorAccount reuses that connection for events and API call
+absent: Premium
+absent: paid plan
+RESULT: PASS
+exit=0
