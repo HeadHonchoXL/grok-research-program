@@ -28,3 +28,15 @@ BUILD_HH_WEBHOOK_URL not set, skipping webhook
 ```
 
 Result: #109 (closed) is found and the story is skipped; an unseen id still goes down the open-issue path. Tested locally against live GitHub issues. The next real hn-frontpage run on Actions uses the same script.
+
+
+## Actions proof (added by a second builder run)
+The first two dispatches after wip 2c18191 went red on the overlapping dedupe block's jq quoting (`failed to parse jq expression ... contains(item?id=50781297)`): runs 47659800688 and 47659822304. With the merged block from 319791c:
+
+```
+gh workflow run hn-frontpage.yml -f force_new=true -f force_keyword=true   # twice
+```
+- Run A https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47660003495 (success): forced #1 story (HN 50716565) had no issue yet, so it opened #111, dispatched label-to-backlog for #111, webhook HTTP 200.
+- Run B https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47660027476 (success): same story, `look-at-dedupe: HN item 50716565 already has issue #111, skipping (How Hot Are Mitochondria?)`, look-at issues [], webhook HTTP 200.
+
+Tested on Actions: the dedupe holds across back-to-back runs.
