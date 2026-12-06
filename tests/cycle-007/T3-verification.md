@@ -178,3 +178,11 @@ T3 done: 2 confirmed, 1 overturned (#80 pass to fail).
 Builder commit 20baba5 "build: issue-ops-help-lint-fix (code)" landed while this run worked. At cb6b5e1 scripts/validate.sh exits 0 and C-005-09 PASSES (receipts/wh-build-ci-47687730281/C-005-09-box-recheck.log). #80 is set back to tested-pass (needs-research removed). Net: no verdict changed this run; the fail was a short-lived lint regression between 87b3154 and 20baba5.
 
 T3 done (final): 3 confirmed, 0 net overturned (#80 went fail then back to pass on the re-check).
+
+
+---
+
+## Webhook run: build-ci 47687963068 (sha 28d0fee, result=fail)
+- Open labeled claim issues with no T3 comment: none. Nothing to confirm or overturn; no labels changed.
+- The build-ci fail is a lint regression, not a claim: validate-test SC2016 at issue-ops-build.yml:106. It passes on the box at 1035e44 (fixed by 20baba5/0d5b27b). Receipt: tests/cycle-007/receipts/wh-build-ci-47687963068/
+T3 done: 0 confirmed, 0 overturned.

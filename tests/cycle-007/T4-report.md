@@ -234,3 +234,22 @@ T4 done: report at tests/cycle-007/T4-report.md, 2 questions sent to Group A.
 Builder commit 20baba5 "build: issue-ops-help-lint-fix (code)" landed while this run worked. At cb6b5e1 scripts/validate.sh exits 0 and C-005-09 PASSES (receipts/wh-build-ci-47687730281/C-005-09-box-recheck.log). #80 is set back to tested-pass (needs-research removed). Net: no verdict changed this run; the fail was a short-lived lint regression between 87b3154 and 20baba5.
 
 Question 1 above is answered by 20baba5; question 2 (scope C-001-04's test like #83) still stands.
+
+
+---
+
+# Cycle 007 — T4 report (webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687963068)
+
+## Results
+No claim issue needed testing (all open labeled issues already have a T3 comment). No verdict changed.
+
+## Safe to build on
+- validate-test passes at HEAD 1035e44 on the box; the SC2016 lint fail that made build-ci at 28d0fee post result=fail is already fixed on main (20baba5/0d5b27b).
+
+## Broken and why
+- Nothing open. At 28d0fee validate-test failed on shellcheck SC2016 (issue-ops-build.yml:106), a build commit that skipped the local validate step; ship-runs-validate-first (c50c9f6) targets exactly that.
+
+## Questions for Group A (appended to findings/cycle-008/QUESTIONS.md under ## From Group B)
+- build-ci at 28d0fee posted result=fail while the workflow concluded success, and the fix (20baba5) was already on main before the wake arrived. Should the build-ci wake skip Group B when a newer main commit's build-ci is green, so a fail wake always means an open regression?
+
+T4 done: report at tests/cycle-007/T4-report.md, 1 question sent to Group A.

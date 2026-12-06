@@ -1,0 +1,87 @@
+2026-12-06T18:53:25.3857712Z ########## tests/validate-test.sh ##########
+2026-12-06T18:53:26.4544601Z   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+2026-12-06T18:53:26.4545397Z                                  Dload  Upload  Total   Spent   Left   Speed
+2026-12-06T18:53:26.4545723Z 
+2026-12-06T18:53:26.4545957Z   0      0   0      0   0      0      0      0                              0
+2026-12-06T18:53:26.4546377Z   0      0   0      0   0      0      0      0                              0
+2026-12-06T18:53:26.4546740Z   0      0   0      0   0      0      0      0                              0
+2026-12-06T18:53:26.4546928Z 
+2026-12-06T18:53:26.4547057Z   0      0   0      0   0      0      0      0                              0
+2026-12-06T18:53:26.4547462Z 100  2.24M 100  2.24M   0      0 44.90M      0                              0
+2026-12-06T18:53:26.4547889Z 100  2.24M 100  2.24M   0      0 44.88M      0                              0
+2026-12-06T18:53:26.4548343Z 100  2.24M 100  2.24M   0      0 44.85M      0                              0
+2026-12-06T18:53:26.4548813Z == actionlint 1.7.12 (shellcheck: version: 0.11.0)
+2026-12-06T18:53:26.4549608Z .github/workflows/issue-ops-build.yml:106:9: shellcheck reported issue in this script: SC2016:info:5:8: Expressions don't expand in single quotes, use double quotes for that [shellcheck]
+2026-12-06T18:53:26.4550545Z     |
+2026-12-06T18:53:26.4550792Z 106 |         run: |
+2026-12-06T18:53:26.4551136Z     |         ^~~~
+2026-12-06T18:53:26.4551408Z == YAML parse
+2026-12-06T18:53:26.4551911Z .github/workflows/build-chain.yml OK jobs=chain,dashboard triggers=schedule,workflow_dispatch
+2026-12-06T18:53:26.4552876Z .github/workflows/build-ci.yml OK jobs=build-ci,fixture-dispatch triggers=push,workflow_dispatch
+2026-12-06T18:53:26.4553736Z .github/workflows/build-dashboard.yml OK jobs=dashboard triggers=schedule,push,workflow_dispatch,workflow_call
+2026-12-06T18:53:26.4554616Z .github/workflows/close-built-look-at.yml OK jobs=close triggers=push,schedule,workflow_dispatch
+2026-12-06T18:53:26.4555384Z .github/workflows/daily-green-check.yml OK jobs=green-check triggers=schedule,workflow_dispatch,workflow_call
+2026-12-06T18:53:26.4556280Z .github/workflows/daily-summary.yml OK jobs=summary triggers=schedule,workflow_dispatch
+2026-12-06T18:53:26.4556956Z .github/workflows/event-ask.yml OK jobs=ask triggers=issue_comment,workflow_dispatch
+2026-12-06T18:53:26.4557723Z .github/workflows/event-log.yml OK jobs=event-log triggers=schedule,workflow_dispatch,workflow_run
+2026-12-06T18:53:26.4558478Z .github/workflows/event-search.yml OK jobs=search triggers=schedule,workflow_dispatch,workflow_call
+2026-12-06T18:53:26.4559326Z .github/workflows/github-events.yml OK jobs=snapshot triggers=schedule,workflow_dispatch,workflow_call
+2026-12-06T18:53:26.4560139Z .github/workflows/github-status.yml OK jobs=snapshot triggers=schedule,workflow_dispatch,workflow_call
+2026-12-06T18:53:26.4560757Z .github/workflows/heartbeat.yml OK jobs=beat triggers=schedule,workflow_dispatch
+2026-12-06T18:53:26.4561314Z .github/workflows/hn-frontpage.yml OK jobs=snapshot triggers=schedule,workflow_dispatch,workflow_call
+2026-12-06T18:53:26.4562113Z .github/workflows/issue-ops-build.yml OK jobs=issue-ops,help,keyword triggers=issue_comment,workflow_dispatch
+2026-12-06T18:53:26.4563085Z .github/workflows/issue-ops-keyword.yml OK jobs=keyword triggers=issue_comment
+2026-12-06T18:53:26.4563598Z .github/workflows/label-to-backlog.yml OK jobs=label-to-backlog triggers=issues,workflow_dispatch
+2026-12-06T18:53:26.4564178Z .github/workflows/receipts-wake-group-a.yml OK jobs=wake-group-a triggers=push,workflow_dispatch
+2026-12-06T18:53:26.4564789Z .github/workflows/repo-pulse.yml OK jobs=pulse triggers=schedule,workflow_dispatch,workflow_call
+2026-12-06T18:53:26.4565477Z .github/workflows/research-cycle.yml OK jobs=cycle triggers=schedule,workflow_dispatch
+2026-12-06T18:53:26.4566144Z .github/workflows/sticky-build-issue.yml OK jobs=comment triggers=push,workflow_dispatch
+2026-12-06T18:53:26.4566693Z .github/workflows/test-dispatch.yml OK jobs=run-claim triggers=issues,workflow_dispatch
+2026-12-06T18:53:26.4567223Z .github/workflows/wake-research-cycle.yml OK jobs=kick triggers=push,workflow_dispatch
+2026-12-06T18:53:26.4567848Z .github/workflows/workflow-map.yml OK jobs=map triggers=push,schedule,workflow_dispatch,workflow_call
+2026-12-06T18:53:26.4568322Z == bash -n
+2026-12-06T18:53:26.4568577Z scripts/bootstrap.sh OK
+2026-12-06T18:53:26.4568832Z scripts/build-chain.sh OK
+2026-12-06T18:53:26.4569114Z scripts/build-dashboard.sh OK
+2026-12-06T18:53:26.4569436Z scripts/builder-worktree.sh OK
+2026-12-06T18:53:26.4569731Z scripts/bump-look-at.sh OK
+2026-12-06T18:53:26.4570022Z scripts/close-built-look-at.sh OK
+2026-12-06T18:53:26.4570311Z scripts/create-labels.sh OK
+2026-12-06T18:53:26.4570572Z scripts/event-ask.sh OK
+2026-12-06T18:53:26.4570885Z scripts/events-quiet-wake.sh OK
+2026-12-06T18:53:26.4571151Z scripts/fetch-text.sh OK
+2026-12-06T18:53:26.4571427Z scripts/fixture-dispatch-check.sh OK
+2026-12-06T18:53:26.4571742Z scripts/fixture-gh-capture.sh OK
+2026-12-06T18:53:26.4572123Z scripts/github-events-snapshot.sh OK
+2026-12-06T18:53:26.4572424Z scripts/github-status-snapshot.sh OK
+2026-12-06T18:53:26.4572857Z scripts/green-check.sh OK
+2026-12-06T18:53:26.4573162Z scripts/hn-commit-snapshot.sh OK
+2026-12-06T18:53:26.4573446Z scripts/hn-diff.sh OK
+2026-12-06T18:53:26.4573753Z scripts/hn-frontpage-snapshot.sh OK
+2026-12-06T18:53:26.4574061Z scripts/hn-watch-notify.sh OK
+2026-12-06T18:53:26.4574337Z scripts/issue-ops-ack.sh OK
+2026-12-06T18:53:26.4574629Z scripts/issue-ops-build.sh OK
+2026-12-06T18:53:26.4574933Z scripts/issue-ops-help.sh OK
+2026-12-06T18:53:26.4575320Z scripts/issue-ops-keyword.sh OK
+2026-12-06T18:53:26.4575653Z scripts/label-to-backlog.sh OK
+2026-12-06T18:53:26.4575962Z scripts/new-cycle.sh OK
+2026-12-06T18:53:26.4576337Z scripts/open-claim-issues.sh OK
+2026-12-06T18:53:26.4576733Z scripts/repo-pulse.sh OK
+2026-12-06T18:53:26.4577161Z scripts/run-claim.sh OK
+2026-12-06T18:53:26.4577407Z scripts/status-comment.sh OK
+2026-12-06T18:53:26.4577705Z scripts/sticky-build-issue.sh OK
+2026-12-06T18:53:26.4577984Z scripts/unshipped-builds.sh OK
+2026-12-06T18:53:26.4578274Z scripts/validate.sh OK
+2026-12-06T18:53:26.4578558Z scripts/wake-research-cycle.sh OK
+2026-12-06T18:53:26.4578866Z scripts/would-close-handler.sh OK
+2026-12-06T18:53:26.4579136Z tests/cycle-001/run.sh OK
+2026-12-06T18:53:26.4579388Z tests/cycle-002/run.sh OK
+2026-12-06T18:53:26.4579649Z tests/cycle-003/run.sh OK
+2026-12-06T18:53:26.4579892Z tests/cycle-004/run.sh OK
+2026-12-06T18:53:26.4580139Z tests/cycle-005/run.sh OK
+2026-12-06T18:53:26.4580392Z tests/cycle-006/run.sh OK
+2026-12-06T18:53:26.4580642Z tests/cycle-007/run.sh OK
+2026-12-06T18:53:26.4580941Z tests/cycle-008/run.sh OK
+2026-12-06T18:53:26.4581216Z validate-test: FAIL (1 problem lines)
+2026-12-06T18:53:26.4584255Z   .github/workflows/issue-ops-build.yml:106:9: shellcheck reported issue in this script: SC2016:info:5:8: Expressions don't expand in single quotes, use double quotes for that [shellcheck]
+2026-12-06T18:53:26.4614867Z FAIL tests/validate-test.sh (exit 1, 1s)

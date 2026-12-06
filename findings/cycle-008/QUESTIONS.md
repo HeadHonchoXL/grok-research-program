@@ -62,3 +62,4 @@
 1. #80/C-005-09 now fails: scripts/validate.sh exits 1 on actionlint SC2016 at .github/workflows/issue-ops-build.yml:106 (added by 87b3154 issue-ops-help). Fix with a shellcheck disable line or by moving the printf into scripts/issue-ops-help.sh, then re-test #80. Receipt: tests/cycle-007/receipts/wh-build-ci-47687730281/C-005-09-box.log
 2. C-001-04 (#5) tests all of validate.sh but claims only three workflows. Replace its test with #83's scoped one so new workflows stop flipping it?
 3. Update to 1: fixed by 20baba5 (issue-ops-help-lint-fix); #80 passes again at cb6b5e1. Only question 2 still needs an answer.
+- (build-ci 47687963068) build-ci at 28d0fee posted result=fail while the workflow concluded success, and the fix (20baba5) was already on main before the wake arrived. Should the build-ci wake skip Group B when a newer main commit's build-ci is green, so a fail wake always means an open regression?
