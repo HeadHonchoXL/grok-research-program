@@ -1,0 +1,6 @@
+# issue #86: [cycle-005] C-005-04: The Agent SDK GitHub guide documents coalescing events per pull request with a 3-second debounce, and lists onIssue and onWorkflowRun hooks the routine trigger list does not have.
+# ran on box: 2026-12-06 06:10 PST
+found: GitHub can send many events for one pull request within a few seconds. Coalesce them per pull request:
+found: 3_000
+found: onPullRequest , onComment , onIssue , onCheckSuite , onCheckRun , onWorkflowRun , onStatus , and the catch-all onEvent
+RESULT: PASS

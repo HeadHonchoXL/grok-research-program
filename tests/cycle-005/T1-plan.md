@@ -22,3 +22,13 @@ These issues have no claim files in findings/cycle-005/claims (the files hold th
 | --- | --- | --- | --- | --- |
 | #85–#90 | C-005-03..08 (dup ids) | box + Actions | `gh issue view N --json body --jq .body \| bash scripts/run-claim.sh -` | exit 0 and every Pass-means phrase in the receipt |
 | #91 | C-005-09 (dup id) | agent | one webhook POST listing several issues, then count runs | one run, a result per issue — not runnable now (no batch POST exists) |
+
+## Run 3: issues #92-#96 (woken by test-dispatch webhook for #89, 2026-12-06 06:15 PST)
+| Claim | Issue | Where | How | Pass means |
+| --- | --- | --- | --- | --- |
+| C-005-10 | #92 | box + Actions | bash tests/cycle-005/run3.sh 92 (issue body test block) | test-dispatch.yml has http_code check and exits non-zero (expected FAIL until built) |
+| C-005-11 | #93 | Grok Bot app | look up samwise Bot; run on repo | names a new check not in scripts/ or tests/ |
+| C-005-12 | #94 | this routine run | try to post into a group chat with the run's own tools | message shows in group (pass) or run has no such tool (fail, exact words) |
+| C-005-13 | #95 | box + Actions | run3.sh 95 | docs sentence + HTTP 403/401 |
+| C-005-14 | #96 | box + Actions | run3.sh 96 | three Origin mirror phrases |
+Runnable now: 5 of 5 tried; #93 needs the app.

@@ -1,0 +1,6 @@
+# issue #95: [cycle-005] C-005-13: The box's gh login cannot list GitHub App installations: GET user/installations is refused with HTTP 403 (on the box: 'You must authenticate with an access token authorized to a GitHub App') or 401, and GitHub's docs say the call needs a GitHub App user token.
+# ran on box: 2026-12-06 06:10 PST
+found: docs sentence
+{"message":"You must authenticate with an access token authorized to a GitHub App in order to list installations","documentation_url":"https://docs.github.com/rest/apps/installations#list-app-installations-accessible-to-the-user-access-token","status":"403"}gh: You must authenticate with an access token authorized to a GitHub App in order to list installations (HTTP 403)
+found: refused with 403/401
+RESULT: PASS

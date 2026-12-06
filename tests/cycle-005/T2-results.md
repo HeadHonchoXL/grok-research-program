@@ -16,3 +16,13 @@ Actions: no issue had needs-test, so no re-label was done and no test-dispatch r
 
 ## Second claim set #85–#91 (2026-12-06 06:10 PST)
 #85–#90 ran on the box with scripts/run-claim.sh from each issue body: 6 ran, 6 PASS (exit 0). Actions runs (test-dispatch): 47659063413, 47659069440, 47659075608, 47659081425, 47659087669, 47659092250, all tested-pass. #91 agent test: HOLD (receipts/group-b/issue-91-C-005-09-agent.md).
+
+## Run 3: issues #92-#96 (woken by test-dispatch webhook for #89, 2026-12-06 06:15 PST)
+Box: bash tests/cycle-005/run3.sh 83 84 85 86 87 88 89 90 92 95 96 (all logs in receipts/run3/; 83-90 duplicate the second pass and are kept as extra receipts).
+- #92 C-005-10: FAIL exit 1 (status check: NO, fails the step: NO). Actions: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659107130 tested-fail.
+- #95 C-005-13: PASS (docs sentence; box gh api user/installations -> HTTP 403 "You must authenticate with an access token authorized to a GitHub App"). Actions 47659125274 PASS (403 "Resource not accessible by integration").
+- #96 C-005-14: PASS box; Actions 47659130793 PASS.
+- #94 C-005-12 (agent): FAIL. The routine run's tools can create/edit a group chat but not post into one. receipts/run3/issue-94-C-005-12-agent.md
+- #93 C-005-11 (agent): HOLD. No 'samwise' template (62 searched). receipts/run3/issue-93-C-005-11-agent.md
+- #91 C-005-09 (agent): HOLD (also covered by the second pass). receipts/run3/issue-91-C-005-09-agent.md
+T2 done: 6 ran, 2 pass, 2 fail, 2 hold.

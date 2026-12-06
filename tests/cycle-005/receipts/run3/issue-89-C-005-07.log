@@ -1,0 +1,6 @@
+# issue #89: [cycle-005] C-005-07: The chat-and-collaboration page says Bots hand off by asynchronous message and that messages between Bots count toward usage.
+# ran on box: 2026-12-06 06:10 PST
+found: A Bot can send an asynchronous message to another Bot. The receiving Bot wakes, handles the request, and can reply later.
+found: Every Bot reply counts toward your usage, including replies in a group and messages between Bots
+found: In the To: field, add two to six Bots.
+RESULT: PASS

@@ -1,0 +1,6 @@
+# issue #90: [cycle-005] C-005-08: The public doitian/github-grok-bot-webhook-forwarder README says the worker returns 200 when the Grok webhook accepted the call and 502 on forward failure so GitHub's Recent Deliveries shows it.
+# ran on box: 2026-12-06 06:10 PST
+found: when the Grok webhook accepted the call
+found: on forward failure
+found: Recent Deliveries
+RESULT: PASS

@@ -63,3 +63,13 @@ Totals: 11 confirmed, 0 overturned, 2 HOLD. No label changes. Note: #83 and #84 
 | C-005-09 (dup id) | #91 | agent-test | HOLD | HOLD | no batch webhook POST has been sent; no run count available |
 
 Totals: 6 confirmed, 0 overturned, 1 HOLD. No label changes. #85–#91 reuse IDs C-005-03..09 (already #74–#80).
+
+## Run 3: issues #92-#96 (woken by test-dispatch webhook for #89, 2026-12-06 06:15 PST)
+| Claim | Issue | Label before | T2 | T3 | Why |
+| --- | --- | --- | --- | --- | --- |
+| C-005-10 | #92 | tested-fail | FAIL box + Actions 47659107130 | CONFIRMED (fail) | test-dispatch.yml still has a bare curl -sS (line 65), no http_code, no exit on non-200; test checks the right file |
+| C-005-12 | #94 | agent-test | FAIL (agent) | CONFIRMED (fail), label -> tested-fail + needs-research | Receipt lists the run's full message-capable toolset; no post-to-group-chat tool; the run's delivery rule refuses sends to any channel |
+| C-005-13 | #95 | tested-pass | PASS box + Actions 47659125274 | CONFIRMED | docs sentence found; both box (user token) and Actions (integration token) got HTTP 403 |
+| C-005-14 | #96 | tested-pass | PASS box + Actions 47659130793 | CONFIRMED | full Included/Not included table text in order, 'stay on GitHub' sentence and app requirement found |
+| C-005-11 | #93 | agent-test | HOLD | HOLD | Bot not available to a routine run; no receipt of it running |
+Totals: 4 confirmed, 0 overturned, 1 HOLD. Label change: #94 agent-test -> tested-fail (+needs-research).

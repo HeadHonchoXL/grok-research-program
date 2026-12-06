@@ -48,3 +48,14 @@ Questions appended to findings/cycle-005/QUESTIONS.md (## From Group B); needs-r
 | #91 | one webhook POST with several issues = one Group B run | HOLD |
 Safe to build on: the Agent SDK path has issue and workflow-run hooks the routine trigger list lacks, and its guide shows per-PR debounce; a forwarder can surface failed webhook calls as 502 in Recent Deliveries.
 Nothing broke. needs-research added to #85–#91 (duplicate IDs, and #91 needs a batch POST).
+
+## Run 3: issues #92-#96 (woken by test-dispatch webhook for #89, 2026-12-06 06:15 PST)
+| Claim | Verdict | One line |
+| --- | --- | --- |
+| C-005-10 (#92) | tested-fail | Webhook status check still not built in test-dispatch.yml (expected). |
+| C-005-12 (#94) | tested-fail (new) | A routine run can't post into a group chat: it can only create/edit one; output goes to its own chat. |
+| C-005-13 (#95) | tested-pass | gh can't list app installations from box or Actions (403). |
+| C-005-14 (#96) | tested-pass | Origin mirror leaves Issues and Actions on GitHub; needs the Cursor App. |
+| C-005-11 (#93) | HOLD | samwise isn't a template; needs the app. |
+Safe to build on: Group B can't hand off to other Bots by group-chat post from a routine; use issues/labels/webhooks (as now).
+Questions sent to Group A: 3 (findings/cycle-005/QUESTIONS.md, cycle 006 not on main yet).

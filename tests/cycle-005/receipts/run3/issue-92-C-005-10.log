@@ -1,0 +1,5 @@
+# issue #92: [cycle-005] C-005-10: test-dispatch.yml checks the HTTP status of the Group B webhook POST and fails the step on a non-200 (expected to FAIL until the fix from Group A question 12 is built).
+# ran on box: 2026-12-06 06:10 PST
+status check: NO
+fails the step: NO
+RESULT: FAIL (exit 1)

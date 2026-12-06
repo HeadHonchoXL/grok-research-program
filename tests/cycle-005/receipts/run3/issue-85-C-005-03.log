@@ -1,0 +1,6 @@
+# issue #85: [cycle-005] C-005-03: The Agent SDK GitHub guide still says to connect GitHub for the repos first and that cursorAccount reuses that connection, so the no-webhook path depends on the Cursor GitHub connection, not on nothing.
+# ran on box: 2026-12-06 06:10 PST
+found: Connect GitHub for the repos you care about (Grok Build Settings or grok.com/dashboard ), then sign the host in with agent-sdk login
+found: cursorAccount reuses that connection for events and API calls, so you don't need a public webhook URL, a GitHub App, or a personal access token
+found: page does not mention Premium
+RESULT: PASS

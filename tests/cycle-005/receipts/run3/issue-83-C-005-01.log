@@ -1,0 +1,36 @@
+# issue #83: [cycle-005] C-005-01: The three workflows named in C-001-04 (test-dispatch, research-cycle, daily-summary) pass actionlint, parse as YAML, and every script and run.sh passes bash -n; this rescopes C-001-04 after validate.sh started linting newer workflows.
+# ran on box: 2026-12-06 06:10 PST
+actionlint: 0 problems on the 3 named workflows
+.github/workflows/test-dispatch.yml OK jobs=run-claim
+.github/workflows/research-cycle.yml OK jobs=cycle
+.github/workflows/daily-summary.yml OK jobs=summary
+scripts/bootstrap.sh OK
+scripts/build-chain.sh OK
+scripts/build-dashboard.sh OK
+scripts/create-labels.sh OK
+scripts/events-quiet-wake.sh OK
+scripts/fetch-text.sh OK
+scripts/github-events-snapshot.sh OK
+scripts/github-status-snapshot.sh OK
+scripts/green-check.sh OK
+scripts/hn-diff.sh OK
+scripts/hn-frontpage-snapshot.sh OK
+scripts/hn-watch-notify.sh OK
+scripts/issue-ops-ack.sh OK
+scripts/issue-ops-build.sh OK
+scripts/label-to-backlog.sh OK
+scripts/new-cycle.sh OK
+scripts/open-claim-issues.sh OK
+scripts/repo-pulse.sh OK
+scripts/run-claim.sh OK
+scripts/status-comment.sh OK
+scripts/sticky-build-issue.sh OK
+scripts/validate.sh OK
+scripts/wake-research-cycle.sh OK
+tests/cycle-001/run.sh OK
+tests/cycle-002/run.sh OK
+tests/cycle-003/run.sh OK
+tests/cycle-004/run.sh OK
+tests/cycle-005/run.sh OK
+tests/cycle-006/run.sh OK
+RESULT: PASS

@@ -1,0 +1,7 @@
+# issue #88: [cycle-005] C-005-06: The 1.4.0 changelog entry says event triggers shipped with no rollout limit: the line is present and none of the Grok Bot docs pages fetched contain '10% of users'.
+# ran on box: 2026-12-06 06:10 PST
+found: 1.4.0 trigger line
+no 10% rollout text on https://grok.com/product/bot/changelog
+no 10% rollout text on https://docs.grok.com/grok-bot/routine-triggers
+no 10% rollout text on https://docs.grok.com/grok-bot/skills-routines-and-automations
+RESULT: PASS

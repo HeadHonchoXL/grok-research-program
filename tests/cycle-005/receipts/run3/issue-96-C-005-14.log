@@ -1,0 +1,6 @@
+# issue #96: [cycle-005] C-005-14: The Origin mirror page lists GitHub Issues and GitHub Actions workflows in its Not included column, says issues and CI stay on GitHub, and requires the Cursor GitHub App on the owning account.
+# ran on box: 2026-12-06 06:10 PST
+found: What syncs Included Not included Git history, branches, and tags GitHub Issues Code you can browse and search on Origin GitHub Actions workflows and secrets
+found: Issues and CI configuration stay on GitHub.
+found: The Cursor GitHub App connected to the org or account that owns the repo
+RESULT: PASS

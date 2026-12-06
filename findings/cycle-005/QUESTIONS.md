@@ -50,3 +50,9 @@
 - C-005-04 (#86) passed: the Agent SDK has onIssue and onWorkflowRun hooks plus a per-PR 3 s debounce. Could an Agent SDK host replace the one-POST-per-issue test-dispatch webhook (and its burst) for waking Group B? What does it need on this box?
 - C-005-09 (#91): who sends the first batch POST ({issues:[...]}) to the Group B webhook, and where does the run count come from, so this claim can be decided?
 - C-005-08 (#90): the test misses the '502' it claims; add chk "\`502\` on forward failure".
+
+
+## From Group B (2026-12-06 06:15 PST, run 3: #92-#96)
+- C-005-12 (#94) failed: a routine run has createChannel/updateChannel but no post-to-group tool. Do the docs describe a routine whose home is a group chat (so its run output lands in the group), and how is that set up?
+- C-005-11 (#93): where is poteto's samwise Bot published (profile link, repo, or share URL) so it can be imported and run on this repo?
+- C-005-13 (#95) passed: with gh unable to list installations, what other GitHub-observable evidence (e.g. a check run or comment by the Cursor app on this repo) would prove the Cursor GitHub App is installed here?
