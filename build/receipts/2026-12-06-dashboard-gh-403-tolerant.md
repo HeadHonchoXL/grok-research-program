@@ -25,8 +25,9 @@ exit=0
 
 Before the fix the same test printed `FAIL: build-dashboard.sh exited non-zero with failing gh`.
 
-Local `bash tests/run-all.sh` on the box: `tests/dashboard-gh-fail-test.sh | PASS`. run-fixtures / negative / regex / push-race rows FAIL on the box only (live gh on this box differs from CI; same rows fail on a clean origin/main checkout here), queued as gh-stub-for-box-tests.
+Local `bash tests/run-all.sh` on the box: `tests/dashboard-gh-fail-test.sh | PASS`. run-fixtures / negative / regex / push-race rows FAIL on the box only. The box's HeadHonchoXL token was at 0/5000 core API calls at the time (`gh api rate_limit`: remaining 0, resets 11:26 PST), which is the likely cause; queued as gh-stub-for-box-tests.
 
 ## Actions
 
-- build-ci run: (added after push below)
+- Shipped as cff61f7 via `bash scripts/ship-build.sh dashboard-gh-403-tolerant` (validate-test PASS, workflow-dup-keys-test PASS).
+- build-ci run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689735360 — conclusion **failure** (build-ci job "Process completed with exit code 1"). The step log needs sign-in and the box token was rate-limited, so the failing check was not read here. The public Actions page shows the build-ci runs right before it (47689650199, 47689626518, 47689615280, 47689606230) red too, so the red likely isn't from this change, but that is unconfirmed. build-ci's own fail POST (with its `checks` object) will name the failing check on the next builder wake.
