@@ -148,7 +148,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **keywords-from-issue-ops** — A `/keyword <regex>` comment (handled in issue-ops-build) appends the regex to `data/hn-keywords.txt`, commits, and replies with the line count and the current keyword list, so the HN watch can be steered from any issue. Prove it with one comment and the changed file.
 
-- [ ] **keyword-hit-stats** — Have `hn-watch-notify.sh` append one TSV row per keyword hit (Pacific time, keyword, HN id, title, run URL) to `data/hn-keyword-hits.tsv`, and have `build-dashboard.sh` show hits per keyword over the last 7 days so dead keywords are easy to spot. Prove it with two rows from two runs and the rendered section.
+- [x] **keyword-hit-stats** — Have `hn-watch-notify.sh` append one TSV row per keyword hit (Pacific time, keyword, HN id, title, run URL) to `data/hn-keyword-hits.tsv`, and have `build-dashboard.sh` show hits per keyword over the last 7 days so dead keywords are easy to spot. Prove it with two rows from two runs and the rendered section. Shipped in `build/receipts/2026-12-06-keyword-hit-stats.md` (runs 47688544216 and 47688592780, conflict-merge path proven).
+
+- [ ] **keyword-hits-skip-fixtures** — Every row in data/hn-keyword-hits.tsv so far is an hn-109 fixture replay (`agent`). Have hn-watch-notify.sh add a 6th `source` column (`live` or `fixture:<name>` when NOTIFY_SKIP_COMMENT=true / a fixture path is passed) and have the dashboard count only `live` rows, so dead keywords show as dead. Prove it with one fixture dispatch row tagged fixture and a dashboard that ignores it.
+
+- [ ] **dead-keyword-weekly-issue** — A weekly scheduled workflow that reads the dashboard's keyword table logic (live rows, 7 days) and comments the dead keywords on the "HN watch" issue with a `/keyword` suggestion, and POSTs `{event:'dead-keywords', keywords, run_url}` to BUILD_HH_WEBHOOK_URL so the builder can swap them. Prove it with one workflow_dispatch run, the comment URL and HTTP 200.
 
 - [x] **hn-in-chain** — Add `hn-frontpage.yml` as a second child in `build-chain.yml` next to `github-status` (both via `workflow_call`), so one chain run refreshes both snapshots. Prove it with one chain run where both child jobs succeed. Shipped in `build/receipts/2026-12-06-hn-in-chain.md` (run 47659557966, all 3 children green).
 
