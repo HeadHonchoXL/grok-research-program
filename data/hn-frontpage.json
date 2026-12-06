@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 06:08:33 PST",
+  "fetched_at": "2026-12-06 06:09:01 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -21,7 +21,7 @@
       "id": 50780836,
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 304
+      "score": 305
     },
     {
       "rank": 4,
@@ -42,14 +42,14 @@
       "id": 50722008,
       "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
       "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "score": 232
+      "score": 233
     },
     {
       "rank": 7,
       "id": 50781605,
       "title": "Minisign 2 Is Here",
       "url": "https://00f.net/2026/12/04/minisign2/",
-      "score": 126
+      "score": 127
     },
     {
       "rank": 8,
