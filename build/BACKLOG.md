@@ -80,7 +80,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **fixture-env-in-all-copiers** — grep every script that copies `tests/fixtures/*.json` (negative test, fixture-dispatch, run-fixtures) and make each also copy `*.env`, plus a tiny test that fails if any copier drops a fixture file type. Prove it with the test catching a planted copier that skips `.env`.
 
-- [ ] **hn-snapshot-commit-conflict** — hn-frontpage run 47686529935 failed at "Commit snapshot" with a rebase conflict in data/hn-frontpage.json because a concurrent snapshot pushed first. On conflict, take the freshly fetched file, re-run the snapshot write on top, and commit, so a fixture dispatch never goes red over the data file. Prove it with one run whose log shows the conflict path.
+- [x] **hn-snapshot-commit-conflict** — Shipped in `build/receipts/2026-12-06-hn-snapshot-commit-conflict.md` (run 47687737662: decoy 1eddf71, conflict on attempt 1, rewritten snapshot 54c6d81 pushed on attempt 2). Original: hn-frontpage run 47686529935 failed at "Commit snapshot" with a rebase conflict in data/hn-frontpage.json because a concurrent snapshot pushed first. On conflict, take the freshly fetched file, re-run the snapshot write on top, and commit, so a fixture dispatch never goes red over the data file. Prove it with one run whose log shows the conflict path.
+
+- [ ] **snapshot-conflict-helper-shared** — The rebase-conflict rewrite in `scripts/hn-commit-snapshot.sh` only covers hn-frontpage. Make it generic (`scripts/commit-data-file.sh <file> <snapshot-script>`) and use it in github-status, repo-pulse, github-events and build-dashboard commit steps, so no data snapshot job goes red over a concurrent push. Prove it with one forced-conflict run on a second workflow.
+
+- [ ] **force-conflict-in-fixture-dispatch** — Add the hn-frontpage `force_conflict=true` dispatch to build-ci's fixture-dispatch (or build-chain) on pushes that touch `scripts/hn-commit-snapshot.sh`, expecting the line "rebase conflict in data/hn-frontpage.json", so the conflict path is re-proven whenever the script changes. Prove it with one child run URL.
 
 - [x] **built-look-at-closes** — When a Look at: issue's backlog line is checked and its receipt is commented, close the issue as completed (dedupe still sees closed issues, and hot-relabel-guard keeps reopen off). Prove it on #109 with the close event. Shipped in `build/receipts/2026-12-06-built-look-at-closes.md` (run 47686618441 closed #109 as completed).
 
