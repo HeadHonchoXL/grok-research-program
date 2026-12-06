@@ -1,5 +1,5 @@
 name: receipts-wake-group-a
-# When a new or changed build receipt lands on main, wake the Group A research routine,
+# When a new or changed build receipt lands on main, wake the Group A research routine and the Group B test routine,
 # then append one line per wake to data/group-a-wakes.log (Pacific time, sha, files, HTTP status, run URL) and commit it [skip ci].
 on:
   push:
@@ -53,14 +53,34 @@ jobs:
           echo "code=$code" >> "$GITHUB_OUTPUT"
           echo "webhook HTTP status: $code" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Wake Group B (webhook)
+        id: wakeb
+        env:
+          GROKBOT_B_WEBHOOK_URL: ${{ secrets.GROKBOT_B_WEBHOOK_URL }}
+          GROKBOT_B_WEBHOOK_KEY: ${{ secrets.GROKBOT_B_WEBHOOK_KEY }}
+        run: |
+          BODY="$(jq -n --arg event "build-receipts" --arg sha "$GITHUB_SHA" \
+            --argjson files "$(cat /tmp/files.json)" \
+            --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            '{event: $event, sha: $sha, files: $files, run_url: $run_url}')"
+          echo "$BODY"
+          code="$(curl -sS -o /tmp/webhook-b-out -w "%{http_code}" -X POST "$GROKBOT_B_WEBHOOK_URL" \
+            -H "Authorization: Bearer $GROKBOT_B_WEBHOOK_KEY" \
+            -H "Content-Type: application/json" \
+            -d "$BODY")" || code=000
+          echo "group B webhook HTTP status: $code"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "group B webhook HTTP status: $code" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Log wake to data/group-a-wakes.log
         if: always()
         env:
           CODE: ${{ steps.wake.outputs.code }}
+          CODE_B: ${{ steps.wakeb.outputs.code }}
         run: |
           RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           FILES="$(jq -r 'join(",")' /tmp/files.json 2>/dev/null || echo none)"
-          LINE="$(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M:%S %Z') | sha=${GITHUB_SHA:0:7} | files=${FILES:-none} | http=${CODE:-000} | $RUN_URL"
+          LINE="$(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M:%S %Z') | sha=${GITHUB_SHA:0:7} | files=${FILES:-none} | http=${CODE:-000} | http_b=${CODE_B:-000} | $RUN_URL"
           printf '%b\n' "$LINE" >> data/group-a-wakes.log
           tail -3 data/group-a-wakes.log
           git config user.name "github-actions[bot]"
@@ -70,5 +90,5 @@ jobs:
           git pull --rebase origin main
           git push
 
-      - name: Fail if wake was not 200
-        run: '[ "${{ steps.wake.outputs.code }}" = "200" ]'
+      - name: Fail if either wake was not 200
+        run: '[ "${{ steps.wake.outputs.code }}" = "200" ] && [ "${{ steps.wakeb.outputs.code }}" = "200" ]'
