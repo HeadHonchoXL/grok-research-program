@@ -1,0 +1,8 @@
+# notify-force-unbuilt-single-block: SEEN_AGAIN_FORCE_UNBUILT=true treats built #109 as unbuilt (one merged block)
+look-at-dedupe: HN item 50779419 already has issue #109
+treating built #109 as unbuilt
+!no wake, no bump
+!SEEN_AGAIN_FORCE_UNBUILT=1, treating
+# the hot guard still reads the real checked line
+seen-again: #109 backlog line already built, not labeling hot
+!dry run: would open

@@ -98,18 +98,14 @@ while IFS= read -r story; do
       # top 10 stops spending builder wakes (#109 woke the builder 10+ times after it was built).
       built_line="$(grep -m1 "^- \[x\].*(from issue #$existing[^0-9]" "$(dirname "$0")/../build/BACKLOG.md" 2>/dev/null || true)"
       built_receipt="$(grep -o 'build/receipts/[^`) ]*\.md' <<<"$built_line" | head -1 || true)"
-      # fixture-dispatch-unbuilt-case: SEEN_AGAIN_FORCE_UNBUILT=1 ignores the checked line so the unbuilt branch
-      # (seen-again webhook + bump) can be proven end to end on a built fixture like hn-109.
-      if [ -n "$built_line" ] && [ "${SEEN_AGAIN_FORCE_UNBUILT:-}" = "1" ]; then
-        echo "seen-again: SEEN_AGAIN_FORCE_UNBUILT=1, treating #$existing as unbuilt (checked line ignored)"
-        built_line=""; built_receipt=""
-      fi
-      # fixture-dispatch-unbuilt-case: SEEN_AGAIN_FORCE_UNBUILT=true ignores the checked line, so the wake (HTTP 200) branch
-      # can be tested end to end on Actions with the built #109 fixture. The hot guard below still reads the real line.
-      # Never bumps the backlog on a forced run (the real line is checked).
+      # notify-force-unbuilt-single-block (was two blocks from fixture-dispatch-unbuilt-case): SEEN_AGAIN_FORCE_UNBUILT=1
+      # or =true ignores the checked line, so the wake (seen-again webhook, HTTP 200) branch can be proven end to end
+      # on a built fixture like hn-109. The hot guard below still reads the real line. A forced run never bumps the
+      # backlog (the real line is checked).
       force_unbuilt=false
-      if [ "${SEEN_AGAIN_FORCE_UNBUILT:-false}" = "true" ] && [ -n "$built_line" ]; then
-        echo "seen-again: SEEN_AGAIN_FORCE_UNBUILT=true, treating built #$existing as unbuilt"
+      case "${SEEN_AGAIN_FORCE_UNBUILT:-false}" in 1|true) want_force=true ;; *) want_force=false ;; esac
+      if [ "$want_force" = "true" ] && [ -n "$built_line" ]; then
+        echo "seen-again: SEEN_AGAIN_FORCE_UNBUILT=${SEEN_AGAIN_FORCE_UNBUILT}, treating built #$existing as unbuilt"
         built_line=""; built_receipt=""; force_unbuilt=true
       fi
       # look-at-seen-again-comment: a re-entering story adds signal to the existing issue.
@@ -132,7 +128,7 @@ Already built: ${built_receipt:-backlog line checked off} (no builder wake, no b
         elif [ -n "${BUILD_HH_WEBHOOK_URL:-}" ]; then
           seen_evt="$(jq -n --argjson issue "$existing" --argjson rank "$(jq .rank <<<"$story")" --argjson score "$(jq .score <<<"$story")" \
             --arg comment_url "$seen_url" --arg run_url "$run_url" --arg title "$title" \
-            --arg forced "${SEEN_AGAIN_FORCE_UNBUILT:-false}" \
+            --arg forced "$force_unbuilt" \
             '{event:"look-at-seen-again", issue:$issue, title:$title, rank:$rank, score:$score, comment_url:$comment_url, run_url:$run_url, forced_unbuilt:($forced=="true")}')"
           seen_code="$(curl -sS -o /tmp/seen-again-webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
             -H "Authorization: Bearer ${BUILD_HH_WEBHOOK_KEY:-}" -H "Content-Type: application/json" -d "$seen_evt")"

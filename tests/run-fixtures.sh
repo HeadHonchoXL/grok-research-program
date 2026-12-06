@@ -6,7 +6,7 @@
 # A line starting with "~" is an extended regex (grep -E) that must match (fixture-regex-expect), e.g.
 # "~seen-again count on #109: [0-9]+", and "!~" is a regex that must NOT match, so output whose numbers
 # change run to run can still be pinned. FIXTURE_DIR overrides the fixtures folder (default tests/fixtures).
-# New cases are a two-file drop: <name>.json + <name>.expect.
+# New cases are a two-file drop: <name>.json + <name>.expect (plus optional <name>.env, KEY=value per line).
 # Fixtures without an .expect are listed and skipped. Never posts: HN_WATCH_DRY=1, NOTIFY_SKIP_COMMENT=true,
 # no webhook URL. Needs GH_TOKEN (issues read) for the dedupe lookups.
 set -uo pipefail
@@ -16,7 +16,13 @@ FIXTURE_DIR="${FIXTURE_DIR:-tests/fixtures}"
 for json in "$FIXTURE_DIR"/*.json; do
   name="$(basename "$json" .json)"; expect="$FIXTURE_DIR/$name.expect"
   if [ ! -f "$expect" ]; then echo "SKIP $name (no $expect)"; skip=$((skip+1)); continue; fi
-  out="$(env -u BUILD_HH_WEBHOOK_URL NOTIFY_SKIP_COMMENT=true HN_WATCH_DRY=1 bash scripts/hn-watch-notify.sh "$json" 2>&1)"
+  # notify-force-unbuilt-single-block: optional <name>.env (KEY=VALUE lines) is exported for that fixture only.
+  envargs=()
+  if [ -f "$FIXTURE_DIR/$name.env" ]; then
+    while IFS= read -r kv || [ -n "$kv" ]; do kv="$(printf '%s' "$kv" | tr -d '\r')"; [ -z "$kv" ] || [ "${kv:0:1}" = "#" ] && continue; envargs+=("$kv"); done < "$FIXTURE_DIR/$name.env"
+    echo "env for $name: ${envargs[*]}"
+  fi
+  out="$(env -u BUILD_HH_WEBHOOK_URL "${envargs[@]}" NOTIFY_SKIP_COMMENT=true HN_WATCH_DRY=1 bash scripts/hn-watch-notify.sh "$json" 2>&1)"
   code=$?
   echo "===== $name (exit $code) ====="
   echo "$out"
