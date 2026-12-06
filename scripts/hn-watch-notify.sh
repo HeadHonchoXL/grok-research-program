@@ -72,6 +72,18 @@ Run: $run_url"
         echo "seen-again comment: $seen_url"
         look_at_urls+=("$seen_url")
       fi
+      # seen-again-count-label: at 3+ "seen again" comments, label the issue hot and reopen it if closed.
+      seen_count="$(gh api "repos/$repo/issues/$existing/comments" --paginate --jq '[.[] | select(.body | startswith("seen again in the HN top 10"))] | length' | awk '{s+=$1} END {print s+0}')"
+      echo "seen-again count on #$existing: $seen_count"
+      if [ "$seen_count" -ge "${SEEN_AGAIN_HOT_AT:-3}" ]; then
+        if [ "${HN_WATCH_DRY:-}" = "1" ]; then echo "seen-again: would label #$existing hot and reopen if closed"; else
+          gh label create hot --repo "$repo" --color D93F0B --description "Look at: story that keeps re-entering the HN top 10" 2>/dev/null || true
+          gh issue edit "$existing" --repo "$repo" --add-label hot >/dev/null && echo "labeled #$existing hot ($seen_count seen-again comments)"
+          if [ "$(gh issue view "$existing" --repo "$repo" --json state --jq .state)" = "CLOSED" ]; then
+            gh issue reopen "$existing" --repo "$repo" --comment "Reopened: seen again $seen_count times in the HN top 10. Run: $run_url" >/dev/null && echo "reopened #$existing"
+          else echo "#$existing already open"; fi
+        fi
+      fi
       continue
     fi
     if [ "${HN_WATCH_DRY:-}" = "1" ]; then echo "dry run: would open \"Look at: $title\" (HN item $item_id)"; continue; fi
