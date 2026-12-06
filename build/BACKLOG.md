@@ -1,0 +1,33 @@
+# Build backlog
+
+Unchecked items are up for grabs. The HH builder takes the top unchecked item that is not marked `[claimed by New Bot]`, builds it, runs it, writes `build/receipts/<date>-<slug>.md`, checks it off, adds 1-2 new items, commits `build: <item>`, and pushes.
+
+- [x] **github-status-snapshot** — Script and workflow that fetch the public GitHub Status API (`https://www.githubstatus.com/api/v2/summary.json`) and write `data/github-status.json`. The workflow runs hourly, on `workflow_dispatch`, and as `workflow_call`, then commits the file. Shipped in `build/receipts/2026-12-06-github-status-snapshot.md`.
+
+- [ ] **workflow-chain** — Add `.github/workflows/build-chain.yml` (`workflow_dispatch` and a schedule). It calls `github-status` via `workflow_call` (or `gh workflow run`), waits until that run finishes, writes `data/chain-last.md` with the child run URL and conclusion, and commits the file. Prove the chain finished by running it once and attaching the child run URL in a receipt.
+
+- [ ] **hn-frontpage-snapshot** — Script and workflow that fetch the public Hacker News API (`https://hacker-news.firebaseio.com/v0/topstories.json` plus the top 10 item URLs), write `data/hn-frontpage.json` with id, title, url, and score, and commit it on a schedule plus `workflow_dispatch`. Run the script once and keep the output file.
+
+- [ ] **build-dashboard** — A workflow that writes `build/DASHBOARD.md` with: open backlog count, the last 10 receipts, the last 10 Actions runs (`gh run list`), and the current GitHub status indicator from `data/github-status.json`. Commit the dashboard on a schedule and whenever `build/` or `data/` changes.
+
+- [ ] **issue-ops-build-comment** — A workflow on `issue_comment` (and `workflow_dispatch` for a dry run). When a comment body starts with `/build `, append a new unchecked item to `build/BACKLOG.md`, commit, and POST to `BUILD_HH_WEBHOOK_URL` with `{event:'issue-ops', idea, issue, comment_url}`. Prove it by leaving one `/build` comment and showing the new backlog line.
+
+- [ ] **receipts-wake-group-a** — A workflow that triggers on pushes that touch `build/receipts/**`. It POSTs to `GROKBOT_WEBHOOK_URL` with `{event:'build-receipts', sha, files, run_url}` so the Group A research routine wakes when a new receipt lands. Prove it with the HTTP status from a real push.
+
+- [ ] **daily-green-check** — A scheduled workflow that lists every workflow in the repo, checks each had a successful run in the last 24 hours, and opens (or comments on) a "Build self-check" issue when one did not. Also write `data/green-check.md` with the table and commit it. Run it once on `workflow_dispatch` and keep the table.
+
+- [ ] **build-ci-fail-wakes-group-b** — Extend `build-ci.yml` so that when the checks `result` is `fail`, it also POSTs to `GROKBOT_B_WEBHOOK_URL` with `{event:'build-ci', sha, result, run_url}` to wake the Group B test routine. Leave the existing HH builder POST as-is. Prove the new step is in the file and that a dispatch still returns HTTP 200 for the HH webhook.
+
+- [ ] **repo-pulse** — Script and workflow that write `data/repo-pulse.json` from the public GitHub API and `gh`: open issue count, latest commit SHA and message, latest tag, and the last 10 workflow run conclusions. Commit it on a schedule plus `workflow_dispatch`. Run the script once and keep the file.
+
+- [ ] **heartbeat** — A workflow on a schedule (twice an hour, at :00 and :30) that appends one line to `data/heartbeat.log` (Pacific time, run URL) and POSTs to `BUILD_HH_WEBHOOK_URL` with `{event:'heartbeat', sha, run_url}` so the builder keeps getting work pokes. Commit the log. Prove one run wrote a line and the webhook returned 200.
+
+- [ ] **sticky-build-issue** — A workflow that finds or creates a "Build loop" issue and, after each push under `build/`, comments the open backlog items plus the latest receipt. Prove it with the issue URL and the comment.
+
+- [ ] **wake-research-cycle** — A workflow that runs `gh workflow run research-cycle.yml` when `findings/**` is pushed, records the dispatched run URL in `data/research-cycle-kick.md`, and commits that file. Prove it with the dispatched run URL.
+
+- [ ] **label-to-backlog** — A workflow on `issues` labeled `build`: append the issue title and body as a new unchecked backlog item, commit, and POST to `BUILD_HH_WEBHOOK_URL` with `{event:'label-to-backlog', issue, title}`. Prove it by labeling one issue and showing the new backlog line.
+
+- [ ] **status-sticky-comment** — After each `github-status` snapshot, comment the current indicator and description on the "Daily summary" issue (create that issue if it is missing). Prove it with the comment URL.
+
+- [ ] **github-events-snapshot** — Script and workflow that fetch the public GitHub events API for this repo (`https://api.github.com/repos/HeadHonchoXL/grok-research-program/events`) and write the latest 15 events (type, actor, created_at) to `data/github-events.json`, then commit. Run the script once and keep the file.

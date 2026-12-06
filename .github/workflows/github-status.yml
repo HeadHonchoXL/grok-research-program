@@ -1,0 +1,27 @@
+name: github-status
+# Fetch the public GitHub Status API, write data/github-status.json, and commit it.
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch GitHub status
+        run: bash scripts/github-status-snapshot.sh
+
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/github-status.json
+          git commit -m "data: github status snapshot" || echo "nothing new to commit"
+          git push

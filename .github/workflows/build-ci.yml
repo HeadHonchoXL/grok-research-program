@@ -1,0 +1,59 @@
+name: build-ci
+# On every push to main, run the repo checks and wake the HH builder, pass or fail.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run checks
+        id: checks
+        run: |
+          set +e
+          result=pass
+          if ! bash scripts/validate.sh; then result=fail; fi
+          if [ -f tests/cycle-003/run.sh ]; then
+            if ! bash tests/cycle-003/run.sh; then result=fail; fi
+          fi
+          echo "result=$result" >> "$GITHUB_OUTPUT"
+          echo "checks result: $result"
+
+      - name: Wake HH builder (webhook)
+        if: always()
+        env:
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+          CHECK_RESULT: ${{ steps.checks.outputs.result }}
+        run: |
+          if [ -z "${BUILD_HH_WEBHOOK_URL:-}" ]; then
+            echo "BUILD_HH_WEBHOOK_URL is not set"
+            exit 1
+          fi
+          if [ -z "${CHECK_RESULT:-}" ]; then
+            CHECK_RESULT=fail
+          fi
+          COMMIT_MESSAGE="$(git log -1 --format=%B)"
+          BODY="$(jq -n \
+            --arg event "build-ci" \
+            --arg sha "$GITHUB_SHA" \
+            --arg result "$CHECK_RESULT" \
+            --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            --arg commit_message "$COMMIT_MESSAGE" \
+            '{event: $event, sha: $sha, result: $result, run_url: $run_url, commit_message: $commit_message}')"
+          code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+            -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" \
+            -H "Content-Type: application/json" \
+            -d "$BODY")"
+          echo "webhook HTTP status: $code"
+          if [ "$code" != "200" ]; then
+            echo "webhook did not accept the run"
+            exit 1
+          fi
