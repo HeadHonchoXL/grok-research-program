@@ -31,4 +31,7 @@ EXIT=0
 Local note: hn-111 and hn-climb also failed in that local run because other notify runs on the box were sharing /tmp scratch files at the same time (another run is moving hn-watch-notify.sh to a per-run scratch dir). The test only asserts on hn-109.
 
 ## Actions
-build-ci on push: see below (appended after push).
+Pushed as cbacbbc. build-ci run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687848806:
+- `run-fixtures-regex-test: PASS` / `PASS tests/run-fixtures-regex-test.sh (exit 0, 4s)`
+- `PASS tests/run-fixtures-negative-test.sh (exit 0, 9s)`, `PASS tests/run-fixtures.sh (exit 0, 4s)`
+- One unrelated red row: `FAIL tests/validate-test.sh` (SC2016 in issue-ops-build.yml:106 from issue-ops-help 87b3154); already fixed on main by 20baba5 (issue-ops-help-lint-fix).
