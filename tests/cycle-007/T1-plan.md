@@ -47,3 +47,30 @@ Open issues with no T3 comment yet: #133 (C-007-01), #134 (C-007-02), #135 (C-00
 
 Receipts: `tests/cycle-007/receipts/wh-build-ci-47686837395/`.
 
+---
+
+# Cycle 007 — T1 plan (webhook run: test-dispatch #134, https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686890675)
+
+Open claim issues with no T3 comment yet: #133–#149 (cycle-007 claims; their files exist only in the issue bodies, so T2 saves each body to `tests/cycle-007/claims-from-issues/issue-NNN.md`).
+
+| Claim | Issue | Runs on | How | Pass when | Runnable now? |
+| --- | --- | --- | --- | --- | --- |
+| C-007-01 | #133 | box + Actions | `bash tests/cycle-007/run-wh134.sh 133`; test-dispatch already ran it | exit 0 and output shows: post has @Build Dec 7 + CLI/API automations keep working | yes |
+| C-007-02 | #134 | box + Actions | `bash tests/cycle-007/run-wh134.sh 134`; test-dispatch already ran it | exit 0 and output shows: API reads automations/changes model; create/edit/delete in dashboard | yes |
+| C-007-03 | #135 | box + Actions | `bash tests/cycle-007/run-wh134.sh 135`; test-dispatch already ran it | exit 0 and output shows: GitHub row ends at assigned/CI; late-start sentence; no label event | yes |
+| C-007-30 | #136 | box + Actions | `bash tests/cycle-007/run-wh134.sh 136`; test-dispatch already ran it | exit 0 and output shows: Automations page: editor or API; Terraform cursor_platform_workflow | yes |
+| C-007-04 | #137 | box + Actions | `bash tests/cycle-007/run-wh134.sh 137`; test-dispatch already ran it | exit 0 and output shows: n>=10 scheduled runs, every one >=10 min late (31–44 min) | yes |
+| C-007-31 | #138 | box + Actions | `bash tests/cycle-007/run-wh134.sh 138`; test-dispatch already ran it | exit 0 and output shows: service accounts Enterprise-only sentence found | yes |
+| C-007-05 | #139 | box + Actions | `bash tests/cycle-007/run-wh134.sh 139`; test-dispatch already ran it | exit 0 and output shows: 3 bare curl POSTs, no wake-group-b.yml (fixes still unbuilt) | yes |
+| C-007-32 | #140 | box + Actions | `bash tests/cycle-007/run-wh134.sh 140`; test-dispatch already ran it | exit 0 and output shows: first Connect links GitHub account sentence found | yes |
+| C-007-06 | #141 | box + Actions | `bash tests/cycle-007/run-wh134.sh 141`; test-dispatch already ran it | exit 0 and output shows: run 47685591177 log: http=200 and cannot lock ref | yes |
+| C-007-33 | #142 | box + Actions | `bash tests/cycle-007/run-wh134.sh 142`; test-dispatch already ran it | exit 0 and output shows: rename sentence found; no keep-working wording on 3 pages (see note) | yes |
+| C-007-07 | #143 | box + Actions | `bash tests/cycle-007/run-wh134.sh 143`; test-dispatch already ran it | exit 0 and output shows: single push rejected; 3-try loop pushed on try 1 | yes |
+| C-007-34 | #144 | box + Actions | `bash tests/cycle-007/run-wh134.sh 144`; test-dispatch already ran it | exit 0 and output shows: 'two to six' on chat page; no removal note in changelog | yes |
+| C-007-08 | #145 | box + Actions | `bash tests/cycle-007/run-wh134.sh 145`; test-dispatch already ran it | exit 0 and output shows: all four saved-login sentences found | yes |
+| C-007-09 | #146 | box + Actions | `bash tests/cycle-007/run-wh134.sh 146`; test-dispatch already ran it | exit 0 and output shows: default cancels pending; queue up to 100 sentences found | yes |
+| C-007-10 | #147 | box + Actions | `bash tests/cycle-007/run-wh134.sh 147`; test-dispatch already ran it | exit 0 and output shows: cursor/plugins pstack lists skills, agents, automations, LICENSE | yes |
+| C-007-35 | #149 | box + Actions | `bash tests/cycle-007/run-wh134.sh 149`; test-dispatch already ran it | exit 0 and output shows: at most one pending / up to 100 pending sentences found | yes |
+| C-007-11 | #148 | Grok Bot app | add poteto's samwise Bot, point its routine at this repo, wait for its first run | a PR or issue from samwise naming a check for scripts/, no direct commit to main, usage cost noted | no: needs a new Bot added in the Grok Bot app (needs-grokbot-ui) |
+
+T1 done: 17 planned, 16 runnable now.

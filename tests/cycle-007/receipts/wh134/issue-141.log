@@ -1,0 +1,4 @@
+# issue #141 C-007-06  ran_at=2026-12-06 10:45 PST  host=grok-bot-vm-562412892
+found: http=200 for f47134c
+found: cannot lock ref
+RESULT: PASS

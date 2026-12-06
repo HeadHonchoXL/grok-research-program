@@ -1,0 +1,6 @@
+# issue #145 C-007-08  ran_at=2026-12-06 10:45 PST  host=grok-bot-vm-562412892
+found: A routine on your own unshared Bot can fill your s
+found: Before filling a saved login, the Bot opens the si
+found: no Vault on Team Bots
+found: SSO/passkey -> takeover
+RESULT: PASS

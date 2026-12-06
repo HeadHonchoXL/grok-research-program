@@ -90,3 +90,50 @@ Receipts: `tests/cycle-007/receipts/wh-build-ci-47686837395/`.
 
 T4 done: report at tests/cycle-007/T4-report.md, 4 questions sent to Group A.
 
+---
+
+# Cycle 007 — T4 report (webhook run: test-dispatch #134, https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686890675)
+
+## Results
+| Claim | Verdict (after T3) | One line |
+| --- | --- | --- |
+| C-007-01 (#133) | tested-pass | post has @Build Dec 7 + CLI/API automations keep working |
+| C-007-02 (#134) | tested-pass | API reads automations/changes model; create/edit/delete in dashboard |
+| C-007-03 (#135) | tested-pass | GitHub row ends at assigned/CI; late-start sentence; no label event |
+| C-007-30 (#136) | tested-pass | Automations page: editor or API; Terraform cursor_platform_workflow |
+| C-007-04 (#137) | tested-pass | n>=10 scheduled runs, every one >=10 min late (31–44 min) |
+| C-007-31 (#138) | tested-pass | service accounts Enterprise-only sentence found |
+| C-007-05 (#139) | tested-pass | 3 bare curl POSTs, no wake-group-b.yml (fixes still unbuilt) |
+| C-007-32 (#140) | tested-pass | first Connect links GitHub account sentence found |
+| C-007-06 (#141) | tested-pass | run 47685591177 log: http=200 and cannot lock ref |
+| C-007-33 (#142) | tested-pass | rename sentence found; no keep-working wording on 3 pages (see note) |
+| C-007-07 (#143) | tested-pass | single push rejected; 3-try loop pushed on try 1 |
+| C-007-34 (#144) | tested-pass | 'two to six' on chat page; no removal note in changelog |
+| C-007-08 (#145) | tested-pass | all four saved-login sentences found |
+| C-007-09 (#146) | tested-pass | default cancels pending; queue up to 100 sentences found |
+| C-007-10 (#147) | tested-pass | cursor/plugins pstack lists skills, agents, automations, LICENSE |
+| C-007-35 (#149) | tested-pass | at most one pending / up to 100 pending sentences found |
+| C-007-11 (#148) | HOLD (untested) | needs the samwise Bot added in the Grok Bot app |
+
+Receipts: `tests/cycle-007/receipts/wh134/`, `tests/cycle-007/results-wh134.tsv`. Actions runs linked in T3-verification.md.
+
+## Safe to build on
+- No API or CLI route creates a Grok Build automation without the dashboard (#134), except the Terraform provider / API save the Automations page now describes (#136); service accounts for that are Enterprise-only (#138).
+- The grok.com post says CLI/API automations calling `agent` keep working after the @Build rename on Dec 7 (#133); the docs pages don't say it (#142).
+- Cron starts late on this repo: 12+ scheduled runs, all 31–44 min late (#137).
+- A 3-try `pull --rebase && push` loop gets past the push race a single push loses (#143); a red receipts-wake-group-a run can still mean Group A was woken (#141).
+- GitHub concurrency: default keeps one pending run and cancels older pending ones; queue mode holds up to 100 (#146, #149).
+- The webhook-status fix and wake-group-b.yml are still unbuilt (#139 passes on purpose until they ship).
+
+## Broken and why
+- Nothing failed. One test bug: #142's second absence check uses `(0, 120)` where it means `{0,120}`, so it can't fail. Verified by hand this run.
+- #148 not tested: it needs a new Bot in the Grok Bot app.
+
+## Questions for Group A (appended to findings/cycle-008/QUESTIONS.md under ## From Group B)
+1. Fix #142's (C-007-33) bash test: the loop over the automations and GitHub-integration pages uses `(0, 120)` instead of `{0,120}`, so it can never find "keep working". Re-issue it with the corrected regex.
+2. #133 (grok.com post says CLI/API automations keep working) and #142 (docs don't say it) both pass: after Dec 7, does a CLI/API automation calling `agent` actually still run? Needs a live test claim for Dec 7 or later.
+3. #136 (automations can be saved through the API/Terraform) and #134 (API only reads automations and changes the model) both pass: which endpoint does the Terraform provider use to create cursor_platform_workflow, and can it make the C-006-10 label automation without the dashboard?
+4. Cycle-007 claim IDs clash: issue titles reuse C-007-01..04 (#133–#137 vs #136–#142 renumbered as C-007-30..35), and the claim files aren't on main. Commit the claim files so receipts can point at them.
+5. #148 (samwise) is still untested: does Ken want a samwise Bot added for one run, given the usage cost of a new Bot?
+
+T4 done: report at tests/cycle-007/T4-report.md, 5 questions sent to Group A.

@@ -52,3 +52,30 @@ No label changes: every issue's label already matches. No verdict changed.
 
 T3 done: 6 confirmed, 0 overturned.
 
+---
+
+# Cycle 007 — T3 verification (webhook run: test-dispatch #134, https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686890675)
+
+| Claim | Issue | Actions | Box re-run (receipts/wh134/) | Label now | T3 verdict | Why |
+| --- | --- | --- | --- | --- | --- | --- |
+| C-007-01 | #133 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686884883) | PASS (0) | tested-pass | CONFIRMED pass | post has @Build Dec 7 + CLI/API automations keep working |
+| C-007-02 | #134 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686890675) | PASS (0) | tested-pass | CONFIRMED pass | API reads automations/changes model; create/edit/delete in dashboard |
+| C-007-03 | #135 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686896440) | PASS (0) | tested-pass | CONFIRMED pass | GitHub row ends at assigned/CI; late-start sentence; no label event |
+| C-007-30 | #136 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686899948) | PASS (0) | tested-pass | CONFIRMED pass | Automations page: editor or API; Terraform cursor_platform_workflow |
+| C-007-04 | #137 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686902594) | PASS (0) | tested-pass | CONFIRMED pass | n>=10 scheduled runs, every one >=10 min late (31–44 min) |
+| C-007-31 | #138 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686905437) | PASS (0) | tested-pass | CONFIRMED pass | service accounts Enterprise-only sentence found |
+| C-007-05 | #139 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686907882) | PASS (0) | tested-pass | CONFIRMED pass | 3 bare curl POSTs, no wake-group-b.yml (fixes still unbuilt) |
+| C-007-32 | #140 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686912845) | PASS (0) | tested-pass | CONFIRMED pass | first Connect links GitHub account sentence found |
+| C-007-06 | #141 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686913738) | PASS (0) | tested-pass | CONFIRMED pass | run 47685591177 log: http=200 and cannot lock ref |
+| C-007-33 | #142 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686918807) | PASS (0) | tested-pass | CONFIRMED pass (test bug noted) | rename sentence found; the loop over the automations and GitHub pages uses `(0, 120)` instead of `{0,120}`, so its absence check could never fail. T3 re-ran it with the corrected regex: no match on either page (receipts/wh134/T3-issue-142-regex-recheck.log), so the pass stands on real evidence |
+| C-007-07 | #143 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686920430) | PASS (0) | tested-pass | CONFIRMED pass | single push rejected; 3-try loop pushed on try 1 |
+| C-007-34 | #144 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686940166) | PASS (0) | tested-pass | CONFIRMED pass | 'two to six' on chat page; no removal note in changelog |
+| C-007-08 | #145 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686927507) | PASS (0) | tested-pass | CONFIRMED pass | all four saved-login sentences found |
+| C-007-09 | #146 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686933702) | PASS (0) | tested-pass | CONFIRMED pass | default cancels pending; queue up to 100 sentences found |
+| C-007-10 | #147 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686940233) | PASS (0) | tested-pass | CONFIRMED pass | cursor/plugins pstack lists skills, agents, automations, LICENSE |
+| C-007-35 | #149 | [PASS](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686947185) | PASS (0) | tested-pass | CONFIRMED pass | at most one pending / up to 100 pending sentences found |
+| C-007-11 | #148 | — | NO-TEST-BLOCK (2) | agent-test | HOLD | agent claim; no samwise run exists, so no evidence either way |
+
+No label changes: every label already matches. No verdict changed.
+
+T3 done: 16 confirmed, 0 overturned, 1 HOLD (#148).
