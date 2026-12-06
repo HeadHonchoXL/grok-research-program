@@ -52,7 +52,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **look-at-the-bitter-lesson** — Look at: The bitter lesson for agent memory. HN story that matched the build keywords (GitHub Actions / webhook / agent). Look at this story and decide what to build from it: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory HN discussion: https://news.ycombinator.com/item?id=50779419 Found by hn-frontpage run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659572501 (from issue #109: https://github.com/HeadHonchoXL/grok-research-program/issues/109, label build)
 
-- [ ] **seen-again-wake-handler** — When the HH builder is woken by `{event:'look-at-seen-again', issue}`, have a script `scripts/bump-look-at.sh <issue>` move the matching `(from issue #N` backlog line to the top of the unchecked list and commit it as `backlog: bump #N (seen again)`, so a returning story gets built next. Prove it with one run on #109 and the moved line.
+- [x] **seen-again-wake-handler** — When the HH builder is woken by `{event:'look-at-seen-again', issue}`, have a script `scripts/bump-look-at.sh <issue>` move the matching `(from issue #N` backlog line to the top of the unchecked list and commit it as `backlog: bump #N (seen again)`, so a returning story gets built next. Prove it with one run on #109 and the moved line. Shipped in `build/receipts/2026-12-06-seen-again-wake-handler.md` (commit 3f68855 moved #109 line to the top).
+
+- [ ] **seen-again-bump-in-workflow** — Have `scripts/hn-watch-notify.sh` call `NO_COMMIT=1 python3 scripts/bump-look-at.py <issue>` right after posting a seen-again comment and commit the moved line in the same hn-frontpage job, so a returning story jumps the queue even when the builder is asleep. Prove it with one fixture run whose commit is `backlog: bump #N (seen again)`.
+
+- [ ] **bump-look-at-in-ci** — Add a build-ci step that copies build/BACKLOG.md to a temp file, runs `python3 scripts/bump-look-at.py 109 <tmp>` and fails unless the first `- [ ]` line in the temp file contains `(from issue #109` (or exit 2 is reported when no line exists), so the mover is tested on every push. Prove it with one build-ci run log.
 
 - [ ] **fixture-dispatch-in-ci** — Have build-ci (on push to scripts/hn-*.sh) dispatch `hn-frontpage.yml -f fixture=tests/fixtures/hn-109.json` and check its log has `seen-again webhook HTTP status: 200`, so the whole seen-again path is tested end to end on Actions after each change. Prove it with one build-ci run linking the child run.
 
