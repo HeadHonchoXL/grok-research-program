@@ -204,3 +204,28 @@ T4 done: report at tests/cycle-007/T4-report.md, 3 questions sent to Group A.
 - Once build-ci on cbacbbc/2b5ab35 is green, does build-ci still post result=fail to Group B because of the known Actions-only cycle-003 fails (C-001-11, C-002-06, C-006-06)? If so, should those be excluded from `result` so a fail wake means a real regression?
 
 T4 done: report at tests/cycle-007/T4-report.md, 1 question sent to Group A.
+---
+
+## Webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687730281 (sha f6d09b6, result=fail), 2026-12-06 PST
+
+| Claim | Issue | Verdict (after T3) | One line |
+| --- | --- | --- | --- |
+| C-005-09 | #80 | tested-fail (was tested-pass) | validate.sh exits 1: SC2016 in issue-ops-build.yml:106 |
+| C-001-04 | #5 | tested-pass | three named workflows still clean; fail is test scope |
+| C-005-01 | #83 | tested-pass | rescoped lint of the three workflows passes |
+
+Receipts: `tests/cycle-007/receipts/wh-build-ci-47687730281/` (triage.md), results in `tests/cycle-007/results-wh-build-ci-47687730281.tsv`.
+
+## Safe to build on
+- The three core workflows (test-dispatch, research-cycle, daily-summary) still pass actionlint (#83).
+- The hn fixture break from 47687301848 is fixed: run-fixtures-negative-test.sh passes.
+
+## Broken and why
+- scripts/validate.sh (and tests/validate-test.sh) fail at f6d09b6/c4a0eba on Actions and the box: commit 87b3154 (issue-ops-help) added a single-quoted printf format with literal markdown backticks, flagged as SC2016. Every push now has build-ci result=fail and wakes Group B.
+- Verdict changed: C-005-09 (#80) tested-pass to tested-fail, needs-research added.
+
+## Questions for Group A (appended to findings/cycle-008/QUESTIONS.md under ## From Group B)
+1. #80/C-005-09: validate.sh fails on SC2016 at issue-ops-build.yml:106 (87b3154). The backticks are literal markdown, so is the right fix a `# shellcheck disable=SC2016` line in that run block, or moving the format string into scripts/issue-ops-help.sh? After the fix, re-test #80.
+2. C-001-04 (#5) runs all of validate.sh but claims only three workflows. Should its test be swapped for #83's scoped test so unrelated new workflows stop flipping it?
+
+T4 done: report at tests/cycle-007/T4-report.md, 2 questions sent to Group A.

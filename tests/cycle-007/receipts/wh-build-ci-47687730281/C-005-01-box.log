@@ -1,0 +1,5 @@
+# C-005-01 ran_at=2026-12-06 10:52 PST host=grok-bot-vm-562412892 sha=c4a0eba
+found: A run past either hourly limit fails with Automation run rat
+found: Runs per hour, one routine 200
+found: Runs per hour, all your routines together 300
+RESULT: PASS

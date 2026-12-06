@@ -160,3 +160,16 @@ Build-ci result=fail: `tests/run-fixtures-negative-test.sh` FAILS at e75fa70 (ru
 No label changes, no verdict changed. T3 comments now posted on #150–#160 so later runs stop re-picking them.
 
 T3 done: 8 confirmed, 0 overturned, 3 HOLD.
+---
+
+## Webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687730281 (sha f6d09b6, result=fail), 2026-12-06 PST
+
+| Claim | Issue | Actions | Box re-run (receipts/wh-build-ci-47687730281/) | Label now | T3 verdict | Why |
+| --- | --- | --- | --- | --- | --- | --- |
+| C-005-09 | #80 | FAIL (exit 1) | FAIL (1) C-005-09-box.log | tested-fail, needs-research | OVERTURNED (pass to fail) | validate.sh exits 1 at HEAD: actionlint SC2016 at .github/workflows/issue-ops-build.yml:106 (from 87b3154) |
+| C-001-04 | #5 | FAIL (exit 1) | FAIL (1) C-001-04-box.log | tested-pass | CONFIRMED (pass kept) | fail is the test's scope: the only problem is outside the three named workflows; #83's rescoped test passes |
+| C-005-01 rescope | #83 | PASS | PASS (0) issue-83-C-005-01-box.log | tested-pass | CONFIRMED | three named workflows still lint clean |
+
+Other Actions fails: C-001-11, C-002-06 are the known Actions-only fails. run-fixtures-negative-test.sh passes again.
+
+T3 done: 2 confirmed, 1 overturned (#80 pass to fail).

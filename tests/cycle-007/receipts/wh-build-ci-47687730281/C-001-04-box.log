@@ -1,0 +1,73 @@
+# C-001-04 ran_at=2026-12-06 10:52 PST host=grok-bot-vm-562412892 sha=c4a0eba
+== actionlint v1.7.12 (shellcheck: version: 0.11.0)
+.github/workflows/issue-ops-build.yml:106:9: shellcheck reported issue in this script: SC2016:info:5:8: Expressions don't expand in single quotes, use double quotes for that [shellcheck]
+    |
+106 |         run: |
+    |         ^~~~
+== YAML parse
+.github/workflows/build-chain.yml OK jobs=chain,dashboard triggers=schedule,workflow_dispatch
+.github/workflows/build-ci.yml OK jobs=build-ci,fixture-dispatch triggers=push,workflow_dispatch
+.github/workflows/build-dashboard.yml OK jobs=dashboard triggers=schedule,push,workflow_dispatch,workflow_call
+.github/workflows/close-built-look-at.yml OK jobs=close triggers=push,schedule,workflow_dispatch
+.github/workflows/daily-green-check.yml OK jobs=green-check triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/daily-summary.yml OK jobs=summary triggers=schedule,workflow_dispatch
+.github/workflows/event-ask.yml OK jobs=ask triggers=issue_comment,workflow_dispatch
+.github/workflows/event-log.yml OK jobs=event-log triggers=schedule,workflow_dispatch,workflow_run
+.github/workflows/event-search.yml OK jobs=search triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/github-events.yml OK jobs=snapshot triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/github-status.yml OK jobs=snapshot triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/heartbeat.yml OK jobs=beat triggers=schedule,workflow_dispatch
+.github/workflows/hn-frontpage.yml OK jobs=snapshot triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/issue-ops-build.yml OK jobs=issue-ops,help,keyword triggers=issue_comment,workflow_dispatch
+.github/workflows/issue-ops-keyword.yml OK jobs=keyword triggers=issue_comment
+.github/workflows/label-to-backlog.yml OK jobs=label-to-backlog triggers=issues,workflow_dispatch
+.github/workflows/receipts-wake-group-a.yml OK jobs=wake-group-a triggers=push,workflow_dispatch
+.github/workflows/repo-pulse.yml OK jobs=pulse triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/research-cycle.yml OK jobs=cycle triggers=schedule,workflow_dispatch
+.github/workflows/sticky-build-issue.yml OK jobs=comment triggers=push,workflow_dispatch
+.github/workflows/test-dispatch.yml OK jobs=run-claim triggers=issues,workflow_dispatch
+.github/workflows/wake-research-cycle.yml OK jobs=kick triggers=push,workflow_dispatch
+.github/workflows/workflow-map.yml OK jobs=map triggers=push,schedule,workflow_dispatch,workflow_call
+== bash -n
+scripts/bootstrap.sh OK
+scripts/build-chain.sh OK
+scripts/build-dashboard.sh OK
+scripts/builder-worktree.sh OK
+scripts/bump-look-at.sh OK
+scripts/close-built-look-at.sh OK
+scripts/create-labels.sh OK
+scripts/event-ask.sh OK
+scripts/events-quiet-wake.sh OK
+scripts/fetch-text.sh OK
+scripts/fixture-dispatch-check.sh OK
+scripts/github-events-snapshot.sh OK
+scripts/github-status-snapshot.sh OK
+scripts/green-check.sh OK
+scripts/hn-commit-snapshot.sh OK
+scripts/hn-diff.sh OK
+scripts/hn-frontpage-snapshot.sh OK
+scripts/hn-watch-notify.sh OK
+scripts/issue-ops-ack.sh OK
+scripts/issue-ops-build.sh OK
+scripts/issue-ops-help.sh OK
+scripts/issue-ops-keyword.sh OK
+scripts/label-to-backlog.sh OK
+scripts/new-cycle.sh OK
+scripts/open-claim-issues.sh OK
+scripts/repo-pulse.sh OK
+scripts/run-claim.sh OK
+scripts/status-comment.sh OK
+scripts/sticky-build-issue.sh OK
+scripts/unshipped-builds.sh OK
+scripts/validate.sh OK
+scripts/wake-research-cycle.sh OK
+scripts/would-close-handler.sh OK
+tests/cycle-001/run.sh OK
+tests/cycle-002/run.sh OK
+tests/cycle-003/run.sh OK
+tests/cycle-004/run.sh OK
+tests/cycle-005/run.sh OK
+tests/cycle-006/run.sh OK
+tests/cycle-007/run.sh OK
+tests/cycle-008/run.sh OK
+RESULT: FAIL (exit 1)

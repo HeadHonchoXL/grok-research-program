@@ -1,0 +1,4 @@
+claim_id	verdict	exit_code	receipt_path	ran_at
+C-001-04 (#5)	FAIL	1	tests/cycle-007/receipts/wh-build-ci-47687730281/C-001-04-box.log	2026-12-06 10:52 PST
+C-005-09 (#80)	FAIL	1	tests/cycle-007/receipts/wh-build-ci-47687730281/C-005-09-box.log	2026-12-06 10:52 PST
+C-005-01 (#83)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687730281/issue-83-C-005-01-box.log	2026-12-06 10:53 PST

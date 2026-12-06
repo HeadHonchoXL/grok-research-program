@@ -113,3 +113,16 @@ Open labeled issues with no T3 comment: #150–#160 (11), the same set as run 47
 - Webhook result=fail: run `tests/run-fixtures-negative-test.sh` at e75fa70 and at current HEAD.
 
 T1 done: 11 planned, 8 runnable now.
+---
+
+## Webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687730281 (sha f6d09b6, result=fail), 2026-12-06 PST
+
+No open claim issue lacks a T3 comment, so the plan is the webhook's fail only. The checks step failed on scripts/validate.sh (actionlint SC2016 in issue-ops-build.yml:106).
+
+| Claim | Issue | Runs on | How | Pass when | Runnable now? |
+| --- | --- | --- | --- | --- | --- |
+| C-005-09 | #80 | box | `bash scripts/run-claim.sh findings/cycle-005/claims/C-005-09.md` | prints "actionlint: 0 problems", exit 0 | yes |
+| C-001-04 | #5 | box | `bash scripts/run-claim.sh findings/cycle-001/claims/C-001-04.md` | validate.sh exit 0 | yes |
+| C-005-01 rescope | #83 | box | run-claim.sh on the #83 issue body | exit 0 | yes |
+
+T1 done: 3 planned, 3 runnable now.
