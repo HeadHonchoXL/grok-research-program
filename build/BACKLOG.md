@@ -22,7 +22,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **heartbeat** — A workflow on a schedule (twice an hour, at :00 and :30) that appends one line to `data/heartbeat.log` (Pacific time, run URL) and POSTs to `BUILD_HH_WEBHOOK_URL` with `{event:'heartbeat', sha, run_url}` so the builder keeps getting work pokes. Commit the log. Prove one run wrote a line and the webhook returned 200. Shipped in `build/receipts/2026-12-06-heartbeat.md`.
 
-- [ ] **sticky-build-issue** — A workflow that finds or creates a "Build loop" issue and, after each push under `build/`, comments the open backlog items plus the latest receipt. Prove it with the issue URL and the comment.
+- [x] **sticky-build-issue** — A workflow that finds or creates a "Build loop" issue and, after each push under `build/`, comments the open backlog items plus the latest receipt. Prove it with the issue URL and the comment. Shipped in `build/receipts/2026-12-06-sticky-build-issue.md` (issue #59).
 
 - [ ] **wake-research-cycle** — A workflow that runs `gh workflow run research-cycle.yml` when `findings/**` is pushed, records the dispatched run URL in `data/research-cycle-kick.md`, and commits that file. Prove it with the dispatched run URL.
 
@@ -73,3 +73,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **heartbeat-dispatch-chain** — Have `heartbeat.yml` also run `gh workflow run build-chain.yml` on every beat (needs `actions: write`) and record the dispatched chain run URL in the same `data/heartbeat.log` line, so every 30 minutes the snapshots refresh on their own. Prove it with one heartbeat line that carries a chain run URL.
 
 - [ ] **heartbeat-gap-alarm** — Have `daily-green-check` (or a small step in `heartbeat.yml`) read the last line of `data/heartbeat.log`; when the previous beat is more than 75 minutes old (GitHub skipped scheduled runs), open or comment on a "Heartbeat gap" issue with the gap length and POST `{event:'heartbeat-gap', minutes, run_url}` to `BUILD_HH_WEBHOOK_URL`. Prove it with a forced gap via a dispatch input.
+
+- [ ] **sticky-issue-webhook** — After `sticky-build-issue` comments on the "Build loop" issue (#59), POST `{event:'sticky-build-issue', issue_url, comment_url, open_count, run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder gets the comment link as its work poke. Prove it with the HTTP status in the Actions log.
+
+- [ ] **sticky-issue-edit-body** — Instead of only piling up comments, also rewrite the "Build loop" issue body (`gh issue edit --body-file`) with the current open backlog and the last 5 receipts, so the issue's top always shows the live state. Prove it with the edited body after one push under `build/`.

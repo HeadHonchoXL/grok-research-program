@@ -1,0 +1,25 @@
+name: sticky-build-issue
+# After each push under build/, comment the open backlog and latest receipt on the "Build loop" issue.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "build/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  comment:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Comment on Build loop issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: bash scripts/sticky-build-issue.sh | tee -a "$GITHUB_STEP_SUMMARY"
