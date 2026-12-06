@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-06 05:40:07 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 05:40:29 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -36,6 +36,7 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
+| build-dashboard | in_progress |  | workflow_dispatch | 2026-12-06T13:40:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47656339085 |
 | build-ci | completed | success | push | 2026-12-06T13:39:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47656248581 |
 | hn-frontpage | completed | success | workflow_dispatch | 2026-12-06T13:38:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47656192215 |
 | build-ci | completed | success | push | 2026-12-06T13:38:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47656114475 |
@@ -45,7 +46,6 @@ Open items:
 | build-chain | completed | failure | workflow_dispatch | 2026-12-06T13:36:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47655940866 |
 | github-status | completed | success | workflow_dispatch | 2026-12-06T13:35:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47655866629 |
 | build-chain | completed | failure | workflow_dispatch | 2026-12-06T13:35:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47655855355 |
-| github-status | completed | success | workflow_dispatch | 2026-12-06T13:34:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47655797418 |
 
 ## GitHub status
 
