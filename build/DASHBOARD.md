@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-06 13:29:03 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 14:01:38 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -135,11 +135,11 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
+- [2026-12-06-status-sticky-comment.md](receipts/2026-12-06-status-sticky-comment.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
-- [2026-12-06-salvage-test-in-ship-gate.md](receipts/2026-12-06-salvage-test-in-ship-gate.md)
+- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
+- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
@@ -150,36 +150,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-06T21:28:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47704157564 |
-| event-search | completed | success | schedule | 2026-12-06T21:25:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47703801755 |
-| event-log | completed | success | schedule | 2026-12-06T21:00:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47701122811 |
-| label-to-backlog | completed | success | workflow_dispatch | 2026-12-06T20:59:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47701035218 |
-| hn-frontpage | completed | success | schedule | 2026-12-06T20:59:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47701015605 |
-| heartbeat | completed | success | schedule | 2026-12-06T20:40:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47699059246 |
-| github-status | completed | success | schedule | 2026-12-06T20:37:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47698754633 |
-| repo-pulse | completed | success | schedule | 2026-12-06T20:32:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47698225445 |
-| github-events | completed | success | schedule | 2026-12-06T20:30:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47698022551 |
-| build-dashboard | completed | success | schedule | 2026-12-06T20:28:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47697852862 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-06T22:01:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47707431068 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-06T22:00:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47707381406 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-06T22:00:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47707378327 |
+| github-status | completed | success | workflow_dispatch | 2026-12-06T22:00:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47707375196 |
+| build-chain | in_progress |  | schedule | 2026-12-06T22:00:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47707357370 |
+| event-log | completed | success | schedule | 2026-12-06T21:59:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47707253878 |
+| hn-frontpage | completed | success | schedule | 2026-12-06T21:57:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47707109258 |
+| close-built-look-at | completed | success | schedule | 2026-12-06T21:57:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47707030952 |
+| heartbeat | completed | success | schedule | 2026-12-06T21:37:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47705092430 |
+| github-status | completed | success | schedule | 2026-12-06T21:35:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47704805881 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-06 12:37:13 PST
+- Snapshot fetched: 2026-12-06 13:35:15 PST
 
 ## GitHub API budget
 
-- Core: 4995/5000 left, resets 2026-12-06 13:32:10 PST
-- GraphQL: 4997/5000 left, resets 2026-12-06 13:04:08 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-06 12:40:15 PST
+- Core: 5000/5000 left, resets 2026-12-06 14:38:10 PST
+- GraphQL: 4997/5000 left, resets 2026-12-06 14:35:17 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-06 13:38:10 PST
 
 ## Pulse
 
 - Open issues: 159
-- Latest commit: `d2c7719` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-06T20:30:21Z)
+- Latest commit: `790d34e` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-06T21:30:03Z)
 - Latest tag: none
 - Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-06 12:32:11 PST
+- Pulse fetched: 2026-12-06 13:31:05 PST
 
 ## Group A wakes
 
@@ -197,10 +197,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 620 points
-- #2 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 279 points
-- #3 [How fast can you break an elliptic curve?](https://ecdlp.live/) — 137 points
-- Snapshot fetched: 2026-12-06 12:59:32 PST
+- #1 [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 660 points
+- #2 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 328 points
+- #3 [How fast can you break an elliptic curve?](https://ecdlp.live/) — 168 points
+- Snapshot fetched: 2026-12-06 13:58:03 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -236,8 +236,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-06 12:40 PST | 48 min | fresh |
-| `data/github-events.json` | 2026-12-06 12:30 PST | 58 min | fresh |
-| `data/github-status.json` | 2026-12-06 12:37 PST | 51 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-06 12:59 PST | 29 min | fresh |
-| `data/repo-pulse.json` | 2026-12-06 12:32 PST | 56 min | fresh |
+| `data/gh-rate.json` | 2026-12-06 13:38 PST | 23 min | fresh |
+| `data/github-events.json` | 2026-12-06 13:30 PST | 31 min | fresh |
+| `data/github-status.json` | 2026-12-06 13:35 PST | 26 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-06 13:58 PST | 3 min | fresh |
+| `data/repo-pulse.json` | 2026-12-06 13:31 PST | 30 min | fresh |
