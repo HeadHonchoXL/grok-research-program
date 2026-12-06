@@ -1,0 +1,19 @@
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:52:40.2504440Z ########## tests/validate-test.sh ##########
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:52:41.4959358Z .github/workflows/issue-ops-build.yml:106:9: shellcheck reported issue in this script: SC2016:info:5:8: Expressions don't expand in single quotes, use double quotes for that [shellcheck]
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:52:41.4999632Z validate-test: FAIL (1 problem lines)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:52:41.5014861Z   .github/workflows/issue-ops-build.yml:106:9: shellcheck reported issue in this script: SC2016:info:5:8: Expressions don't expand in single quotes, use double quotes for that [shellcheck]
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:52:41.5057061Z FAIL tests/validate-test.sh (exit 1, 1s)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:52:45.9711045Z ### tests/run-all.sh: 11 passed, 1 failed
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:52:45.9715154Z | `tests/validate-test.sh` | FAIL | 1 | 1s |
+build-ci	Run checks	2026-12-06T18:52:45.9796947Z ^[[36;1mecho "checks result: $result"^[[0m
+build-ci	Run checks	2026-12-06T18:52:46.7329088Z .github/workflows/issue-ops-build.yml:106:9: shellcheck reported issue in this script: SC2016:info:5:8: Expressions don't expand in single quotes, use double quotes for that [shellcheck]
+build-ci	Run checks	2026-12-06T18:52:48.5357935Z C-001-04 FAIL (exit 1)
+build-ci	Run checks	2026-12-06T18:52:50.0133330Z C-001-11 FAIL (exit 4)
+build-ci	Run checks	2026-12-06T18:52:51.6745327Z C-002-06 FAIL (exit 1)
+build-ci	Run checks	2026-12-06T18:52:57.8081591Z C-005-09 FAIL (exit 1)
+build-ci	Run checks	2026-12-06T18:53:02.1865327Z C-006-06 FAIL (exit 3)
+build-ci	Run checks	2026-12-06T18:53:03.9082672Z C-006-12 FAIL (exit 1)
+build-ci	Run checks	2026-12-06T18:53:06.2857674Z C-007-36 FAIL (exit 3)
+build-ci	Run checks	2026-12-06T18:53:06.3827667Z C-007-37 FAIL (exit 3)
+build-ci	Run checks	2026-12-06T18:53:07.3903437Z pass=70 fail=8 skipped=21
+build-ci	Run checks	2026-12-06T18:53:07.3907052Z checks result: fail

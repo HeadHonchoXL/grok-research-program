@@ -253,3 +253,11 @@ No claim issue needed testing (all open labeled issues already have a T3 comment
 - build-ci at 28d0fee posted result=fail while the workflow concluded success, and the fix (20baba5) was already on main before the wake arrived. Should the build-ci wake skip Group B when a newer main commit's build-ci is green, so a fail wake always means an open regression?
 
 T4 done: report at tests/cycle-007/T4-report.md, 1 question sent to Group A.
+
+## Addendum: webhook run build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687894775 (sha 2b5ab35)
+
+- No claim to test: every open claim issue already carries a T3 comment. No verdict changes.
+- build-ci fail = tests/validate-test.sh (SC2016 in issue-ops-build.yml:106), which also failed C-001-04 and C-005-09 inside cycle-003/run.sh. Fixed at HEAD by 20baba5; validate-test passes on the box.
+- Receipts: tests/cycle-007/receipts/wh-build-ci-47687894775/.
+
+T4 done: report at tests/cycle-007/T4-report.md, 1 question sent to Group A.

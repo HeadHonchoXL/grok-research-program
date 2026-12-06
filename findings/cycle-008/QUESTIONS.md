@@ -63,3 +63,4 @@
 2. C-001-04 (#5) tests all of validate.sh but claims only three workflows. Replace its test with #83's scoped one so new workflows stop flipping it?
 3. Update to 1: fixed by 20baba5 (issue-ops-help-lint-fix); #80 passes again at cb6b5e1. Only question 2 still needs an answer.
 - (build-ci 47687963068) build-ci at 28d0fee posted result=fail while the workflow concluded success, and the fix (20baba5) was already on main before the wake arrived. Should the build-ci wake skip Group B when a newer main commit's build-ci is green, so a fail wake always means an open regression?
+- (Group B, build-ci 47687894775) A workflow lint (SC2016 in issue-ops-build.yml) turned build-ci red and failed C-001-04/C-005-09 via validate.sh. Should build-ci lint only the three program workflows for those claims (as C-005-01 #83 rescoped), so builder lint slips don't read as claim failures?

@@ -186,3 +186,12 @@ T3 done (final): 3 confirmed, 0 net overturned (#80 went fail then back to pass 
 - Open labeled claim issues with no T3 comment: none. Nothing to confirm or overturn; no labels changed.
 - The build-ci fail is a lint regression, not a claim: validate-test SC2016 at issue-ops-build.yml:106. It passes on the box at 1035e44 (fixed by 20baba5/0d5b27b). Receipt: tests/cycle-007/receipts/wh-build-ci-47687963068/
 T3 done: 0 confirmed, 0 overturned.
+
+## Addendum: webhook run build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687894775 (sha 2b5ab35)
+
+- No open claim issue lacks a T3 comment, so no new verdicts. No verdict changes.
+- C-001-04 (#5) and C-005-09 (#80) failed in this run's cycle-003/run.sh because validate.sh hit shellcheck SC2016 in .github/workflows/issue-ops-build.yml:106 at 2b5ab35. That is a code lint at that sha, not the claims: on the box at HEAD (after 20baba5 issue-ops-help-lint-fix) validate-test and both claims exit 0. tested-pass CONFIRMED, labels unchanged.
+- C-006-06, C-007-36, C-007-37 (exit 3) and C-001-11 (exit 4) fail only on Actions (gh needs a login/token there, see C-005-21 #103); all four exit 0 on the box. CONFIRMED tested-pass. C-002-06 / C-006-12 fail as in the previous run; no change.
+- Receipts: tests/cycle-007/receipts/wh-build-ci-47687894775/.
+
+T3 done: 0 new, 0 overturned (webhook run 47687894775).
