@@ -1,6 +1,6 @@
 # Workflow trigger map
 
-Generated: 2026-12-06 10:36 PT by scripts/workflow-map.py (21 workflows)
+Generated: 2026-12-06 10:37 PT by scripts/workflow-map.py (22 workflows)
 
 | Workflow | Triggers | Schedules | POSTs to (secret URL) | Dispatches / calls | Other secrets |
 |---|---|---|---|---|---|
@@ -17,6 +17,7 @@ Generated: 2026-12-06 10:36 PT by scripts/workflow-map.py (21 workflows)
 | `heartbeat.yml` | schedule, workflow_dispatch | `0,30 * * * *` | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
 | `hn-frontpage.yml` | schedule, workflow_dispatch, workflow_call | `15 * * * *` | BUILD_HH_WEBHOOK_URL | label-to-backlog.yml | BUILD_HH_WEBHOOK_KEY |
 | `issue-ops-build.yml` | issue_comment(created), workflow_dispatch | - | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
+| `issue-ops-keyword.yml` | issue_comment(created) | - | - | - | - |
 | `label-to-backlog.yml` | issues(labeled), workflow_dispatch | - | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
 | `receipts-wake-group-a.yml` | push[1 paths], workflow_dispatch | - | GROKBOT_WEBHOOK_URL | - | GROKBOT_WEBHOOK_KEY |
 | `repo-pulse.yml` | schedule, workflow_dispatch, workflow_call | `45 * * * *` | - | - | - |
@@ -52,4 +53,4 @@ Generated: 2026-12-06 10:36 PT by scripts/workflow-map.py (21 workflows)
 | `test-dispatch.yml` | POST | `GROKBOT_B_WEBHOOK_URL` |
 | `wake-research-cycle.yml` | dispatch | `research-cycle.yml` |
 
-Totals: 21 workflows, 6 dispatch edges, 1 workflow_call edges, 13 webhook POST edges
+Totals: 22 workflows, 6 dispatch edges, 1 workflow_call edges, 13 webhook POST edges
