@@ -32,8 +32,16 @@ done_count="$(grep -c '^- \[x\]' build/BACKLOG.md || true)"
   echo
   echo "| Workflow | Status | Conclusion | Event | Created (UTC) | Run |"
   echo "|---|---|---|---|---|---|"
-  gh run list -R "$REPO" -L 10 --json workflowName,status,conclusion,event,createdAt,url \
-    --jq '.[] | "| \(.workflowName) | \(.status) | \(.conclusion) | \(.event) | \(.createdAt) | \(.url) |"'
+  # dashboard-gh-403-tolerant: a rate-limited/failed gh must not kill the rest of the dashboard
+  runs_err="$(mktemp)"
+  if runs_out="$(gh run list -R "$REPO" -L 10 --json workflowName,status,conclusion,event,createdAt,url \
+    --jq '.[] | "| \(.workflowName) | \(.status) | \(.conclusion) | \(.event) | \(.createdAt) | \(.url) |"' 2>"$runs_err")"; then
+    [ -n "$runs_out" ] && printf '%s\n' "$runs_out"
+  else
+    echo
+    echo "- gh run list failed: $(head -n 1 "$runs_err")"
+  fi
+  rm -f "$runs_err"
   echo
   echo "## GitHub status"
   echo
@@ -144,8 +152,8 @@ done_count="$(grep -c '^- \[x\]' build/BACKLOG.md || true)"
   if [ -f data/unshipped-builds.md ] && grep -q '^## ' data/unshipped-builds.md; then
     sec="$(awk '/^## /{n++} n==1' data/unshipped-builds.md)"
     echo "- $(printf '%s\n' "$sec" | head -1 | sed 's/^## //')"
-    printf '%s\n' "$sec" | grep -E '^unshipped:|^sweep: (shipped|dropped) ' | sed 's/^/- /'
-    printf '%s\n' "$sec" | grep -E '^sweep: (DROP-CANDIDATE|DROPPED|DROP-FAILED|SALVAGED|REFUSED|SHIPPED) ' | sed 's/^/  - /'
+    printf '%s\n' "$sec" | grep -E '^unshipped:|^sweep: (shipped|dropped) ' | sed 's/^/- /' || true
+    printf '%s\n' "$sec" | grep -E '^sweep: (DROP-CANDIDATE|DROPPED|DROP-FAILED|SALVAGED|REFUSED|SHIPPED) ' | sed 's/^/  - /' || true
   else
     echo "- data/unshipped-builds.md not found"
   fi
