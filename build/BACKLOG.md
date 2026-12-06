@@ -46,11 +46,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **hn-keywords-file** — Move the build keywords out of the script into `data/hn-keywords.txt` (one regex per line: GitHub Actions, webhook, agent, plus MCP, LLM, cron) so they can be changed with a /build or a commit, and have the HN watch comment mark matched stories with the keyword that hit. Prove it with one forced run showing the keyword in the comment.
 
-- [ ] **hn-in-chain** — Add `hn-frontpage.yml` as a second child in `build-chain.yml` next to `github-status` (both via `workflow_call`), so one chain run refreshes both snapshots. Prove it with one chain run where both child jobs succeed.
+- [x] **hn-in-chain** — Add `hn-frontpage.yml` as a second child in `build-chain.yml` next to `github-status` (both via `workflow_call`), so one chain run refreshes both snapshots. Prove it with one chain run where both child jobs succeed. Shipped in `build/receipts/2026-12-06-hn-in-chain.md` (run 47659557966, all 3 children green).
 
 - [x] **dashboard-snapshots-section** — Extend `scripts/build-dashboard.sh` with a "Snapshots" section: the HN top 3 (title, score, link) from `data/hn-frontpage.json`, the `data/chain-last.md` child conclusion, and the age of each `data/*.json` file, flagging any older than 2 hours as stale. Prove it with one dispatch and the resulting dashboard section. Shipped in `build/receipts/2026-12-06-dashboard-snapshots-section.md` (run 47658982549).
 
-- [ ] **dashboard-in-chain** — Add `build-dashboard.yml` as a final `workflow_call` job in `build-chain.yml` (`needs:` the snapshot jobs), so one chain run refreshes the snapshots and then the dashboard. Prove it with one chain run where every job succeeds.
+- [x] **dashboard-in-chain** — Add `build-dashboard.yml` as a final `workflow_call` job in `build-chain.yml` (`needs:` the snapshot jobs), so one chain run refreshes the snapshots and then the dashboard. Prove it with one chain run where every job succeeds. Shipped in `build/receipts/2026-12-06-dashboard-in-chain.md` (run 47659557966, chain + dashboard jobs green).
 
 - [x] **issue-ops-ack** — After issue-ops-build appends a /build idea, reply on the same issue with the new backlog line and the commit link, and react with a rocket on the triggering comment. (from issue #40: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458376968)
 
@@ -153,3 +153,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **receipt-gap-check** — A script plus build-ci step that lists every `build:` commit on main whose slug has no `build/receipts/*-<slug>.md` and no checked-off backlog line (two items today shipped code but no receipt until a later wake), writes them to `data/receipt-gaps.md`, and POSTs `{event:'receipt-gap', slugs}` to `BUILD_HH_WEBHOOK_URL` when any exist. Prove it with one run listing 0 gaps.
 
 - [ ] **look-at-the-bitter-lesson** — Look at: The bitter lesson for agent memory. HN story that matched the build keywords (GitHub Actions / webhook / agent). Look at this story and decide what to build from it: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory HN discussion: https://news.ycombinator.com/item?id=50779419 Found by hn-frontpage run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659572501 (from issue #109: https://github.com/HeadHonchoXL/grok-research-program/issues/109, label build)
+
+- [ ] **chain-child-push-race-flag** — Chain run 47659036954 went red only because repo-pulse lost a push to main (`! [rejected] main -> main (fetch first)`), not because its fetch failed. Have `build-chain.sh` grep each failed child's log for `[rejected]` and mark that row `push-race` instead of `failure` in `data/chain-last.md` and the webhook `children`, so the builder can tell a real break from a lost push. Prove it with one row from a real or forced rejected push.
+
+- [ ] **chain-push-race-redispatch** — When a chain child row is `push-race`, have build-chain dispatch that one child again and record the second run URL in the same row, so a lost push heals inside the same chain run. Prove it with a chain run whose row shows both run URLs.
