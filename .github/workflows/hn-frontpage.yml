@@ -19,6 +19,10 @@ on:
         description: "Treat the first new story as a GitHub Actions/webhook/agent match (opens a Look at: issue labeled build)"
         type: boolean
         default: false
+      fixture:
+        description: "Run the notify step on a fixture file (e.g. tests/fixtures/hn-109.json) instead of the live diff; skips the HN watch comment"
+        type: string
+        default: ""
   workflow_call:
 
 permissions:
@@ -59,4 +63,5 @@ jobs:
           BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
           BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
           FORCE_KEYWORD: ${{ inputs.force_keyword || 'false' }}
-        run: bash scripts/hn-watch-notify.sh /tmp/hn-new.json
+          NOTIFY_SKIP_COMMENT: ${{ inputs.fixture != '' && 'true' || 'false' }}
+        run: bash scripts/hn-watch-notify.sh "${{ inputs.fixture || '/tmp/hn-new.json' }}"

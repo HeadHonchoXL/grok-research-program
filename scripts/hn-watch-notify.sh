@@ -71,6 +71,15 @@ Run: $run_url"
         seen_url="$(gh issue comment "$existing" --repo "$repo" --body "$seen_body")"
         echo "seen-again comment: $seen_url"
         look_at_urls+=("$seen_url")
+        # seen-again-wake-event: tell the HH builder a Look at: story came back, so it can bump that backlog line.
+        if [ -n "${BUILD_HH_WEBHOOK_URL:-}" ]; then
+          seen_evt="$(jq -n --argjson issue "$existing" --argjson rank "$(jq .rank <<<"$story")" --argjson score "$(jq .score <<<"$story")" \
+            --arg comment_url "$seen_url" --arg run_url "$run_url" --arg title "$title" \
+            '{event:"look-at-seen-again", issue:$issue, title:$title, rank:$rank, score:$score, comment_url:$comment_url, run_url:$run_url}')"
+          seen_code="$(curl -sS -o /tmp/seen-again-webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+            -H "Authorization: Bearer ${BUILD_HH_WEBHOOK_KEY:-}" -H "Content-Type: application/json" -d "$seen_evt")"
+          echo "seen-again webhook HTTP status: $seen_code"
+        else echo "seen-again webhook: BUILD_HH_WEBHOOK_URL not set, skipping"; fi
       fi
       # seen-again-count-label: at 3+ "seen again" comments, label the issue hot and reopen it if closed.
       seen_count="$(gh api "repos/$repo/issues/$existing/comments" --paginate --jq '[.[] | select(.body | startswith("seen again in the HN top 10"))] | length' | awk '{s+=$1} END {print s+0}')"
