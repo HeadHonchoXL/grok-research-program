@@ -32,7 +32,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **github-events-snapshot** — Script and workflow that fetch the public GitHub events API for this repo (`https://api.github.com/repos/HeadHonchoXL/grok-research-program/events`) and write the latest 15 events (type, actor, created_at) to `data/github-events.json`, then commit. Run the script once and keep the file.
 
-- [ ] **chain-fanout** — Extend `scripts/build-chain.sh` to take several child workflows (e.g. `github-status.yml`, `hn-frontpage.yml`, `repo-pulse.yml` as they land), dispatch them all at once, wait for every child, and write one table row per child (workflow, run URL, conclusion, duration) to `data/chain-last.md`. Prove it with one dispatch that fans out to at least two children.
+- [x] **chain-fanout** — Extend `scripts/build-chain.sh` to take several child workflows (e.g. `github-status.yml`, `hn-frontpage.yml`, `repo-pulse.yml` as they land), dispatch them all at once, wait for every child, and write one table row per child (workflow, run URL, conclusion, duration) to `data/chain-last.md`. Prove it with one dispatch that fans out to at least two children. Shipped in `build/receipts/2026-12-06-chain-fanout.md`.
 
 - [ ] **chain-result-webhook** — After `build-chain.yml` writes `data/chain-last.md`, POST to `BUILD_HH_WEBHOOK_URL` with `{event:'build-chain', parent_run_url, child_run_url, conclusion}` so a scheduled chain wakes the builder even when no human push happens. Prove it with the HTTP status in the Actions log.
 
@@ -85,3 +85,6 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **issue-ops-react** — label-to-backlog test. When issue-ops-build appends a /build idea, react with a rocket on the comment. Filed to prove label-to-backlog. (from issue #66: https://github.com/HeadHonchoXL/grok-research-program/issues/66, label build)
 
 - [ ] **label-to-backlog-ack** — After label-to-backlog appends an issue, comment the new backlog line and commit link on that issue and close it as moved to the backlog. Prove it by labeling one issue build and showing the reply comment and the closed state. (from issue #69: https://github.com/HeadHonchoXL/grok-research-program/issues/69, label build)
+- [ ] **chain-child-red-wake** — When any fan-out child in `build-chain.yml` ends non-success, POST `{event:'build-chain-red', failed:[{workflow,run_url,conclusion}], parent_run_url}` to `BUILD_HH_WEBHOOK_URL` and comment the failing rows on the "Build loop" issue (#59), so a red child wakes the builder. Prove it with a dispatch input that adds a deliberately failing child (e.g. `test-dispatch.yml` with a fail input) and the HTTP status in the log.
+
+- [ ] **chain-history-log** — Have `build-chain.sh` also append each fan-out row (Pacific time, workflow, conclusion, duration, run URL) to `data/chain-history.tsv`, and have `build-dashboard.sh` show average child duration and success rate per workflow over the last 20 rows. Prove it with two chain runs and the rendered dashboard section.
