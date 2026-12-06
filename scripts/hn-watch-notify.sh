@@ -38,6 +38,19 @@ for sect in new climbing; do
     k="$(match_kw "$t")"
     jq --arg k "$k" --arg s "$sect" --argjson i "$i" '.[$s][$i].keyword = (if $k == "" then null else $k end)' "$tagged" > "$tagged.tmp" && mv "$tagged.tmp" "$tagged"
     [ -n "$k" ] && echo "keyword hit: $k <- $t"
+    # keyword-hit-stats: one TSV row per hit (Pacific time, keyword, HN id, title, run URL) in data/hn-keyword-hits.tsv.
+    # Live runs append to the repo file (committed by scripts/hn-commit-keyword-hits.sh); dry runs only when
+    # HN_KEYWORD_HITS_FILE is set, so fixture suites never touch the data file.
+    if [ -n "$k" ]; then
+      hits_file="${HN_KEYWORD_HITS_FILE:-}"
+      if [ -z "$hits_file" ] && [ "${HN_WATCH_DRY:-0}" != "1" ]; then hits_file="$(dirname "$0")/../data/hn-keyword-hits.tsv"; fi
+      if [ -n "$hits_file" ]; then
+        [ -s "$hits_file" ] || printf 'time_pt\tkeyword\thn_id\ttitle\trun_url\n' > "$hits_file"
+        hid="$(jq -r ".$sect[$i].id" "$tagged")"
+        printf '%s\t%s\t%s\t%s\t%s\n' "$(TZ=America/Los_Angeles date '+%Y-%m-%dT%H:%M:%S%z')" "$k" "$hid" "$(tr '\t' ' ' <<<"$t")" "$run_url" >> "$hits_file"
+        echo "keyword-hits: appended $k / HN $hid to $hits_file"
+      fi
+    fi
   done
 done
 difffile="$tagged"

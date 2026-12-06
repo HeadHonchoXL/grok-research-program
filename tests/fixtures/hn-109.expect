@@ -11,3 +11,5 @@ seen-again: #109 backlog line already built, not labeling hot
 seen-again: #109 already built (build/receipts/2026-12-06-look-at-the-bitter-lesson.md), no wake, no bump
 !seen-again bump
 !seen-again webhook
+# keyword-hit-stats: dry fixture runs never write data/hn-keyword-hits.tsv
+!keyword-hits: appended

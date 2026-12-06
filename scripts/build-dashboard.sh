@@ -70,6 +70,26 @@ done_count="$(grep -c '^- \[x\]' build/BACKLOG.md || true)"
     echo "- data/hn-frontpage.json not found"
   fi
   echo
+  echo "### HN keyword hits (last 7 days)"
+  echo
+  # keyword-hit-stats: hits per keyword in data/hn-keywords.txt from data/hn-keyword-hits.tsv; 0 = dead keyword
+  if [ -f data/hn-keywords.txt ]; then
+    cut7="$(date -d '7 days ago' +%s)"
+    recent="$( [ -f data/hn-keyword-hits.tsv ] && tail -n +2 data/hn-keyword-hits.tsv | while IFS=$'\t' read -r ts kw _rest; do
+      s="$(date -d "$ts" +%s 2>/dev/null || echo 0)"; [ "$s" -ge "$cut7" ] && printf '%s\n' "$kw"; done )"
+    echo "| Keyword | Hits (7d) | Last hit (PT) |"
+    echo "|---|---|---|"
+    while IFS= read -r kw; do
+      kw="$(printf '%s' "$kw" | tr -d '\r')"; [ -z "$kw" ] && continue; [ "${kw:0:1}" = "#" ] && continue
+      c="$(printf '%s\n' "$recent" | grep -cxF -- "$kw" || true)"
+      last="$( [ -f data/hn-keyword-hits.tsv ] && awk -F'\t' -v k="$kw" 'NR>1 && $2==k {t=$1} END {print t}' data/hn-keyword-hits.tsv)"
+      if [ "$c" = 0 ]; then st=" (dead)"; else st=""; fi
+      echo "| \`$kw\` | $c$st | ${last:-never} |"
+    done < data/hn-keywords.txt
+  else
+    echo "- data/hn-keywords.txt not found"
+  fi
+  echo
   echo "### Last chain"
   echo
   if [ -f data/chain-last.md ]; then

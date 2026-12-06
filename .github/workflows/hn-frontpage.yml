@@ -73,3 +73,6 @@ jobs:
           NOTIFY_SKIP_COMMENT: ${{ inputs.fixture != '' && 'true' || 'false' }}
           SEEN_AGAIN_FORCE_UNBUILT: ${{ inputs.force_unbuilt || 'false' }}
         run: bash scripts/hn-watch-notify.sh "${{ inputs.fixture || '/tmp/hn-new.json' }}"
+
+      - name: Commit keyword hits
+        run: bash scripts/hn-commit-keyword-hits.sh
