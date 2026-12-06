@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 06:18:23 PST",
+  "fetched_at": "2026-12-06 06:21:25 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50716565,
       "title": "How Hot Are Mitochondria?",
       "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 71
+      "score": 74
     },
     {
       "rank": 2,
@@ -21,21 +21,21 @@
       "id": 50780836,
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 306
+      "score": 307
     },
     {
       "rank": 4,
       "id": 50775641,
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 1161
+      "score": 1162
     },
     {
       "rank": 5,
       "id": 50722008,
       "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
       "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "score": 241
+      "score": 245
     },
     {
       "rank": 6,
@@ -63,7 +63,7 @@
       "id": 50780204,
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 236
+      "score": 237
     },
     {
       "rank": 10,
