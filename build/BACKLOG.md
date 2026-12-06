@@ -158,7 +158,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **dup-key-autofix** — When `scripts/workflow-dup-keys.py` finds duplicates in build-ci, open or comment on a "Workflow dup keys" issue listing each file:line/key and POST `{event:'workflow-dup-keys', dups, run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder wakes to merge the duplicate block. Prove it with a dispatch input that points the checker at a planted bad file and the HTTP status in the log.
 
-- [ ] **workflow-trigger-map** — Script that reads every workflow's `on:` block (via the same strict loader) and writes `data/workflow-map.md`: a table of workflow, triggers, schedules, which secrets/webhooks it POSTs to and which workflows it dispatches (grep `gh workflow run` / `uses: ./`), and have build-dashboard link it. Prove it with one run and the table.
+- [x] **workflow-trigger-map** — Script that reads every workflow's `on:` block (via the same strict loader) and writes `data/workflow-map.md`: a table of workflow, triggers, schedules, which secrets/webhooks it POSTs to and which workflows it dispatches (grep `gh workflow run` / `uses: ./`), and have build-dashboard link it. Prove it with one run and the table. Shipped in `build/receipts/2026-12-06-workflow-trigger-map.md` (`scripts/workflow-map.py`, `.github/workflows/workflow-map.yml`, dashboard "Workflow map" section).
 
 - [ ] **events-bot-ratio** — Extend `scripts/github-events-snapshot.sh` to add a `summary` block to `data/github-events.json`: counts per event type and per actor (bot vs human) over the 15 events, and have `build-dashboard.sh` render it as an "Activity" section. Prove it with one dispatch and the rendered section.
 
@@ -210,3 +210,6 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **quiet-wake-restarts-chain** — The `repo-quiet` wake (289 min quiet today) only pokes the builder. Have github-events.yml also `gh workflow run build-chain.yml` when quiet for 3x the threshold, and include the dispatched chain run URL in the webhook body, so a long stall refreshes snapshots even if the builder is busy. Prove it with a forced threshold dispatch showing the chain run URL.
 
+- [ ] **workflow-map-orphans** — Have `scripts/workflow-map.py` add an "Orphans" section: workflows with no schedule, no push/issue trigger and no incoming dispatch/call/workflow_run edge (only reachable by hand), and webhook secrets referenced by no workflow, and fail build-ci softly (summary warning) when one appears. Prove it with one run listing the current orphans (or "none").
+
+- [ ] **workflow-map-mermaid** — Render the Edges table as a Mermaid `flowchart LR` block in `data/workflow-map.md` (workflows as boxes, webhook secrets as round nodes for the routines they wake), so GitHub draws the loop graph inline. Prove it with the rendered file on github.com showing the diagram.

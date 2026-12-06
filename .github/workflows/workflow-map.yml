@@ -1,0 +1,33 @@
+name: workflow-map
+# Write data/workflow-map.md (triggers, schedules, webhook POSTs, dispatch edges for every workflow)
+# whenever a workflow file changes, daily, or on demand, and commit it.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/**"
+      - "scripts/workflow-map.py"
+  schedule:
+    - cron: "15 16 * * *"
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write workflow map
+        run: |
+          pip install -q pyyaml
+          python3 scripts/workflow-map.py . data/workflow-map.md
+      - name: Commit map
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/workflow-map.md
+          git commit -m "data: workflow map [skip ci]" || { echo "nothing new to commit"; exit 0; }
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((i*3)); done

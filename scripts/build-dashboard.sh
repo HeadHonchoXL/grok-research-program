@@ -51,6 +51,14 @@ done_count="$(grep -c '^- \[x\]' build/BACKLOG.md || true)"
     echo "- data/repo-pulse.json not found"
   fi
   echo
+  echo "## Workflow map"
+  echo
+  if [ -f data/workflow-map.md ]; then
+    echo "- [data/workflow-map.md](../data/workflow-map.md): $(grep -m1 '^Totals:' data/workflow-map.md | sed 's/^Totals: //')"
+  else
+    echo "- data/workflow-map.md not found"
+  fi
+  echo
   echo "## Snapshots"
   echo
   echo "### HN top 3"
