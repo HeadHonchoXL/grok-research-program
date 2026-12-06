@@ -42,9 +42,37 @@ comment_url="$(gh issue comment "$num" --repo "$repo" --body-file /tmp/hn-commen
 echo "comment: $comment_url"
 echo "comment_url=$comment_url" >> "${GITHUB_OUTPUT:-/dev/null}"
 
+# hn-watch-to-backlog: new stories whose title mentions GitHub Actions / webhook / agent become
+# "Look at: <title>" issues labeled build, then label-to-backlog is dispatched for each one
+# (issues opened with GITHUB_TOKEN don't fire issues:labeled, so we dispatch it directly).
+# FORCE_KEYWORD=true treats the first new story as a match to prove the path.
+look_at_urls=()
+while IFS= read -r story; do
+  [ -z "$story" ] && continue
+  title="$(jq -r .title <<<"$story")"
+  forced="$(jq -r '.forced_keyword // false' <<<"$story")"
+  if grep -qiE 'github actions|webhook|agent' <<<"$title" || [ "$forced" = "true" ]; then
+    {
+      echo "HN story that matched the build keywords (GitHub Actions / webhook / agent)$( [ "$forced" = "true" ] && echo ' (forced match via force_keyword dispatch input)')."
+      echo
+      echo "Look at this story and decide what to build from it: $(jq -r .url <<<"$story")"
+      echo "HN discussion: https://news.ycombinator.com/item?id=$(jq -r .id <<<"$story")"
+      echo "Found by hn-frontpage run: $run_url"
+    } > /tmp/look-at-body.md
+    gh label create build --repo "$repo" --color 0E8A16 2>/dev/null || true
+    look_url="$(gh issue create --repo "$repo" --title "Look at: $title" --label build --body-file /tmp/look-at-body.md)"
+    echo "opened look-at issue: $look_url"
+    look_at_urls+=("$look_url")
+    gh workflow run label-to-backlog.yml --repo "$repo" -f issue="${look_url##*/}" && echo "dispatched label-to-backlog for #${look_url##*/}"
+  fi
+done < <(jq -c --arg force "${FORCE_KEYWORD:-false}" '.new | to_entries[] | .value + {forced_keyword: ($force == "true" and .key == 0)}' "$difffile")
+look_at_json="$(printf '%s
+' "${look_at_urls[@]:-}" | jq -R . | jq -s 'map(select(length > 0))')"
+echo "look-at issues: $look_at_json"
+
 if [ -z "${BUILD_HH_WEBHOOK_URL:-}" ]; then echo "BUILD_HH_WEBHOOK_URL not set, skipping webhook"; exit 0; fi
-body="$(jq -n --arg run_url "$run_url" --arg comment_url "$comment_url" --slurpfile s "$difffile" \
-  '{event:"hn-new-story", titles: [$s[0].new[].title], climbing: [$s[0].climbing[] | {title, prev_score, score, gain}], run_url:$run_url, comment_url:$comment_url}')"
+body="$(jq -n --arg run_url "$run_url" --arg comment_url "$comment_url" --argjson look_at "$look_at_json" --slurpfile s "$difffile" \
+  '{event:"hn-new-story", titles: [$s[0].new[].title], climbing: [$s[0].climbing[] | {title, prev_score, score, gain}], run_url:$run_url, comment_url:$comment_url, look_at_issues:$look_at}')"
 code="$(curl -sS -o /tmp/hn-webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
   -H "Authorization: Bearer ${BUILD_HH_WEBHOOK_KEY:-}" -H "Content-Type: application/json" -d "$body")"
 echo "webhook HTTP status: $code"

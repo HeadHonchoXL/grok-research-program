@@ -15,11 +15,16 @@ on:
         description: "Score gain that counts as Climbing (default 100; set low to prove the path)"
         type: string
         default: "100"
+      force_keyword:
+        description: "Treat the first new story as a GitHub Actions/webhook/agent match (opens a Look at: issue labeled build)"
+        type: boolean
+        default: false
   workflow_call:
 
 permissions:
   contents: write
   issues: write
+  actions: write
 
 jobs:
   snapshot:
@@ -53,4 +58,5 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
           BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+          FORCE_KEYWORD: ${{ inputs.force_keyword || 'false' }}
         run: bash scripts/hn-watch-notify.sh /tmp/hn-new.json
