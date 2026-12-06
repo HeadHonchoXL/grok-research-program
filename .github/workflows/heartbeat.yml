@@ -1,0 +1,47 @@
+name: heartbeat
+# Twice an hour: append one line to data/heartbeat.log and poke the HH builder webhook.
+on:
+  schedule:
+    - cron: "0,30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  beat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Poke HH builder (webhook)
+        id: poke
+        env:
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+        run: |
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          BODY="$(jq -n --arg event heartbeat --arg sha "$GITHUB_SHA" --arg run_url "$RUN_URL" '{event: $event, sha: $sha, run_url: $run_url}')"
+          code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+            -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" \
+            -H "Content-Type: application/json" \
+            -d "$BODY")" || code=000
+          echo "webhook HTTP status: $code"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "run_url=$RUN_URL" >> "$GITHUB_OUTPUT"
+
+      - name: Append heartbeat line and commit
+        env:
+          CODE: ${{ steps.poke.outputs.code }}
+          RUN_URL: ${{ steps.poke.outputs.run_url }}
+        run: |
+          mkdir -p data
+          line="$(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M:%S %Z') $GITHUB_EVENT_NAME webhook=$CODE $RUN_URL"
+          echo "$line" >> data/heartbeat.log
+          echo "$line"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/heartbeat.log
+          git commit -m "data: heartbeat [skip ci]"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          if [ "$CODE" != "200" ]; then echo "webhook did not return 200"; exit 1; fi
