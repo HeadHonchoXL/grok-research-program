@@ -42,7 +42,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **hn-watch-to-backlog** — When an HN story title contains "GitHub Actions", "webhook", or "agent", have `hn-watch-notify.sh` also open an issue labeled `build` titled "Look at: <title>" so label-to-backlog turns it into a backlog item. Prove it with one forced keyword match and the new backlog line. Shipped in `build/receipts/2026-12-06-hn-watch-to-backlog.md` (real match: run 47659572501 opened #109, backlog commit 7001356).
 
-- [ ] **look-at-dedupe** — Before `hn-watch-notify.sh` opens a "Look at:" issue, search open and closed issues for the same HN item id (it is in the body) and skip if one exists, so a story that drops out and re-enters the top 10 doesn't create a second backlog line. Prove it by re-running the notify script locally on the #109 story and showing it skips.
+- [x] **look-at-dedupe** — Before `hn-watch-notify.sh` opens a "Look at:" issue, search open and closed issues for the same HN item id (it is in the body) and skip if one exists, so a story that drops out and re-enters the top 10 doesn't create a second backlog line. Prove it by re-running the notify script locally on the #109 story and showing it skips. Shipped in `build/receipts/2026-12-06-look-at-dedupe.md` (#109 skipped on re-run).
+
+- [ ] **look-at-seen-again-comment** — When look-at-dedupe skips a story, comment on the existing "Look at:" issue (e.g. #109) with "seen again in the HN top 10" plus rank, score and the run URL, so a re-entering story adds signal instead of vanishing. Prove it with one local run on the #109 fixture and the comment URL.
+
+- [ ] **hn-notify-fixture-test-in-ci** — Add `tests/fixtures/hn-109.json` and a build-ci step that runs `NOTIFY_SKIP_COMMENT=true HN_WATCH_DRY=1 bash scripts/hn-watch-notify.sh tests/fixtures/hn-109.json` and fails unless the output has `look-at-dedupe: HN item 50779419 already has issue #109`, so the dedupe path is checked on every push. Prove it with one build-ci run log.
 
 - [ ] **hn-keywords-file** — Move the build keywords out of the script into `data/hn-keywords.txt` (one regex per line: GitHub Actions, webhook, agent, plus MCP, LLM, cron) so they can be changed with a /build or a commit, and have the HN watch comment mark matched stories with the keyword that hit. Prove it with one forced run showing the keyword in the comment.
 
