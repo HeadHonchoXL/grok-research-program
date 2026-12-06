@@ -13,7 +13,7 @@ on:
 
 permissions:
   contents: write
-  issues: read
+  issues: write
 
 jobs:
   issue-ops:
@@ -32,6 +32,12 @@ jobs:
           out="$(bash scripts/issue-ops-build.sh)"
           echo "$out"
           idea="$(printf '%s\n' "$out" | sed -n 's/^idea=//p')"
+          line="$(printf '%s\n' "$out" | tail -n 1)"
+          {
+            echo "line<<EOF_LINE"
+            echo "$line"
+            echo "EOF_LINE"
+          } >> "$GITHUB_OUTPUT"
           {
             echo "idea<<EOF_IDEA"
             echo "$idea"
@@ -41,6 +47,7 @@ jobs:
           tail -n 3 build/BACKLOG.md
 
       - name: Commit backlog
+        id: commit
         if: github.event_name == 'issue_comment'
         run: |
           git config user.name "github-actions[bot]"
@@ -49,6 +56,17 @@ jobs:
           git commit -m "backlog: /build from issue #${{ github.event.issue.number }}"
           git pull --rebase
           git push
+          echo "sha=$(git log -1 --format=%H --grep='backlog: /build from issue #${{ github.event.issue.number }}')" >> "$GITHUB_OUTPUT"
+
+      - name: Ack on the issue (reply + rocket)
+        if: github.event_name == 'issue_comment'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LINE: ${{ steps.append.outputs.line }}
+          SHA: ${{ steps.commit.outputs.sha }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_ID: ${{ github.event.comment.id }}
+        run: bash scripts/issue-ops-ack.sh
 
       - name: Wake HH builder (webhook)
         if: github.event_name == 'issue_comment'
