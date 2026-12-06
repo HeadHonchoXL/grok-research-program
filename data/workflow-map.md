@@ -1,12 +1,13 @@
 # Workflow trigger map
 
-Generated: 2026-12-06 10:38 PT by scripts/workflow-map.py (22 workflows)
+Generated: 2026-12-06 10:39 PT by scripts/workflow-map.py (23 workflows)
 
 | Workflow | Triggers | Schedules | POSTs to (secret URL) | Dispatches / calls | Other secrets |
 |---|---|---|---|---|---|
 | `build-chain.yml` | schedule, workflow_dispatch | `15 */3 * * *` | BUILD_HH_WEBHOOK_URL | github-status.yml, hn-frontpage.yml, repo-pulse.yml, build-dashboard.yml (call) | BUILD_HH_WEBHOOK_KEY |
 | `build-ci.yml` | push, workflow_dispatch | - | BUILD_HH_WEBHOOK_URL, GROKBOT_B_WEBHOOK_URL | hn-frontpage.yml | BUILD_HH_WEBHOOK_KEY, GROKBOT_B_WEBHOOK_KEY |
 | `build-dashboard.yml` | schedule, push[3 paths], workflow_dispatch, workflow_call | `45 * * * *` | - | - | - |
+| `close-built-look-at.yml` | push[1 paths], schedule, workflow_dispatch | `17 */3 * * *` | - | - | - |
 | `daily-green-check.yml` | schedule, workflow_dispatch, workflow_call | `15 16 * * *` | - | - | - |
 | `daily-summary.yml` | schedule, workflow_dispatch | `0 15 * * *` | GROKBOT_WEBHOOK_URL | - | GROKBOT_WEBHOOK_KEY |
 | `event-ask.yml` | issue_comment(created), workflow_dispatch | - | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
@@ -53,4 +54,4 @@ Generated: 2026-12-06 10:38 PT by scripts/workflow-map.py (22 workflows)
 | `test-dispatch.yml` | POST | `GROKBOT_B_WEBHOOK_URL` |
 | `wake-research-cycle.yml` | dispatch | `research-cycle.yml` |
 
-Totals: 22 workflows, 6 dispatch edges, 1 workflow_call edges, 13 webhook POST edges
+Totals: 23 workflows, 6 dispatch edges, 1 workflow_call edges, 13 webhook POST edges
