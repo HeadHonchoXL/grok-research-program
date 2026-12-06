@@ -1,0 +1,149 @@
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:15.8792078Z PASS fixture move
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:15.8799948Z PASS fixture line count 1
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:15.8993096Z PASS fixture idempotent
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:15.9177812Z PASS unknown issue exit 2
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:15.9398293Z PASS live: no unchecked line for #109 (exit 2 reported)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:15.9407304Z bump-look-at test: PASS
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:15.9440464Z PASS tests/bump-look-at-test.sh (exit 0, 0s)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:16.4245793Z ok: #109 would close as completed
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:16.4258929Z ok: #110 leaving open
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:16.4271371Z ok: #999999 no backlog line
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:16.4297778Z ok: #109 slug parsed
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:16.4309866Z ok: closed count 0
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:16.4310463Z close-built-look-at-test: PASS
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:16.4351702Z PASS tests/close-built-look-at-test.sh (exit 0, 1s)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:16.4833977Z issue-ops-keyword-test: PASS
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:16.4865955Z PASS tests/issue-ops-keyword-test.sh (exit 0, 0s)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:17.7418598Z PASS: 47686518794 (rejected push) -> push-race
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:19.0058458Z PASS: 47686521192 (clean) -> not push-race
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:19.0099505Z PASS tests/push-race-test.sh (exit 0, 3s)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:22.6869330Z FAIL hn-109-forced
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:22.6873185Z PASS hn-109
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:22.6873606Z PASS hn-111
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:22.6874017Z PASS hn-climb
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:22.6874877Z BAD: control run failed (exit 1)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.0947834Z FAIL hn-109-forced
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.0948647Z FAIL hn-109
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.0948879Z PASS hn-111
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.0949177Z PASS hn-climb
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.0950465Z ok: planted run failed (exit 1)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.0961784Z ok: planted line reported as present
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.0973607Z ok: hn-109 marked FAIL
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.0974132Z FAIL run-fixtures-negative-test
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.1017249Z FAIL tests/run-fixtures-negative-test.sh (exit 1, 7s)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.5004904Z PASS ahead listed with 1 unpushed
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.5005400Z PASS dirty listed with 1 dirty file
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.5005905Z PASS shipped not listed
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.5006280Z PASS count line
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.5309865Z unshipped-builds test: PASS
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:26.5343651Z PASS tests/unshipped-builds-test.sh (exit 0, 0s)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:27.8552993Z validate-test: PASS (actionlint 0 problems, YAML parse OK, bash -n OK)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:27.8586903Z PASS tests/validate-test.sh (exit 0, 1s)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:28.0486369Z workflow-dup-keys-test: PASS
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:28.0519132Z PASS tests/workflow-dup-keys-test.sh (exit 0, 1s)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:28.6648628Z would-close-handler-test: PASS
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:28.6681074Z PASS tests/would-close-handler-test.sh (exit 0, 0s)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:29.9369113Z   ok: look-at-dedupe: HN item 50779419 already has issue #109
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:29.9404362Z   ok: treating built #109 as unbuilt
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:29.9531945Z   ok: seen-again: #109 backlog line already built, not labeling hot
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:29.9567095Z PASS hn-109-forced
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:31.0877007Z   ok: look-at-dedupe: HN item 50779419 already has issue #109
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:31.0977034Z   ok: seen-again: #109 backlog line already built, not labeling hot
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:31.1177298Z   ok: seen-again: #109 already built (build/receipts/2026-12-06-look-at-the-bitter-lesson.md), no wake, no bump
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:31.1248388Z PASS hn-109
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:31.5121901Z   ok: ### New
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:31.5158004Z   ok: How Hot Are Mitochondria?
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:31.5310383Z PASS hn-111
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0235404Z   ok: climbing stories: 1
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0272350Z   ok: ### Climbing
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0310514Z   ok: 100 → 250 points (+150)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0311001Z PASS hn-climb
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0341113Z PASS tests/run-fixtures.sh (exit 0, 4s)
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0363890Z | `tests/bump-look-at-test.sh` | PASS | 0 | 0s |
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0364560Z | `tests/close-built-look-at-test.sh` | PASS | 0 | 1s |
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0365093Z | `tests/issue-ops-keyword-test.sh` | PASS | 0 | 0s |
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0365434Z | `tests/push-race-test.sh` | PASS | 0 | 3s |
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0365786Z | `tests/run-fixtures-negative-test.sh` | FAIL | 1 | 7s |
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0366176Z | `tests/unshipped-builds-test.sh` | PASS | 0 | 0s |
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0366512Z | `tests/validate-test.sh` | PASS | 0 | 1s |
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0366996Z | `tests/workflow-dup-keys-test.sh` | PASS | 0 | 1s |
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0367564Z | `tests/would-close-handler-test.sh` | PASS | 0 | 0s |
+build-ci	Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)	2026-12-06T18:47:32.0368070Z | `tests/run-fixtures.sh` | PASS | 0 | 4s |
+build-ci	Run checks	2026-12-06T18:47:33.1884045Z C-001-01 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:33.3739417Z C-001-02 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:33.5254676Z C-001-03 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:34.2963787Z C-001-04 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:34.5906358Z C-001-05 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:34.7647673Z C-001-06 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:34.9112236Z C-001-07 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:35.0595754Z C-001-08 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:35.3084586Z C-001-09 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:35.3713412Z C-001-10 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:35.4354012Z C-001-11 FAIL (exit 4)
+build-ci	Run checks	2026-12-06T18:47:35.7637731Z C-001-12 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:35.8552209Z C-001-13 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:36.0590337Z C-001-15 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:36.2066034Z C-002-01 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:36.3975384Z C-002-02 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:36.5446715Z C-002-03 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:36.6832533Z C-002-04 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:36.8176527Z C-002-05 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:36.8812494Z C-002-06 FAIL (exit 1)
+build-ci	Run checks	2026-12-06T18:47:37.0163215Z C-002-07 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:37.2139854Z C-002-08 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:37.3088791Z C-002-09 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:37.4282275Z C-002-10 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:37.6218791Z C-002-11 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:37.7960723Z C-004-01 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:37.9343897Z C-004-02 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:38.2339420Z C-004-03 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:38.6477169Z C-004-04 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:38.8245717Z C-004-05 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:38.9652589Z C-004-06 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:39.0940614Z C-004-07 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:39.3615313Z C-004-08 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:39.4978076Z C-004-09 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:39.5746969Z C-004-10 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:39.7073248Z C-004-11 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:39.8046343Z C-004-12 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:40.0105113Z C-004-13 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:40.1048689Z C-004-14 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:40.3431055Z C-004-15 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:40.5866021Z C-004-16 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:40.7467260Z C-005-01 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:40.9294748Z C-005-02 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:41.0823606Z C-005-03 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:41.2130160Z C-005-04 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:41.3949274Z C-005-05 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:41.5637752Z C-005-06 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:41.7237188Z C-005-07 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:41.8168092Z C-005-08 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:42.5870496Z C-005-09 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:42.7496680Z C-006-01 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:42.9883184Z C-006-02 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:43.0829992Z C-006-03 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:46.1494915Z C-006-04 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:46.1951402Z C-006-05 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:46.2586470Z C-006-06 FAIL (exit 3)
+build-ci	Run checks	2026-12-06T18:47:46.4140064Z C-006-07 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:46.6026534Z C-006-08 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:46.7424855Z C-006-09 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:46.9888330Z C-006-11 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:47.2611277Z C-006-12 FAIL (exit 1)
+build-ci	Run checks	2026-12-06T18:47:47.5399107Z C-006-20 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:47.6830245Z C-006-21 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:47.8943409Z C-006-22 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:48.0232962Z C-006-23 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:48.2005100Z C-007-30 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:48.4219798Z C-007-31 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:48.5743241Z C-007-32 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:48.9553813Z C-007-33 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:49.3125620Z C-007-34 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:49.3856394Z C-007-35 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:49.4749857Z C-007-36 FAIL (exit 3)
+build-ci	Run checks	2026-12-06T18:47:49.5638261Z C-007-37 FAIL (exit 3)
+build-ci	Run checks	2026-12-06T18:47:49.7106415Z C-007-38 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:50.0137757Z C-007-39 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:50.1117479Z C-007-40 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:50.2491267Z C-007-41 PASS (exit 0)
+build-ci	Run checks	2026-12-06T18:47:50.5416543Z C-007-42 PASS (exit 0)

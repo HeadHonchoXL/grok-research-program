@@ -1,0 +1,25 @@
+++ git rev-parse --short HEAD
+++ date '+%Y-%m-%d %H:%M %Z'
++ echo '# box re-run at 2b5ab35 2026-12-06 10:52 PST'
+# box re-run at 2b5ab35 2026-12-06 10:52 PST
++ bash tests/run-fixtures-negative-test.sh
+== control: untouched fixture copy in /tmp/tmp.IjUxpbYtzm ==
+PASS hn-109-forced
+PASS hn-109
+PASS hn-111
+PASS hn-climb
+fixtures: 4 passed, 0 failed, 0 skipped
+ok: control run passed (exit 0)
+== planted: hn-109.expect + '!look-at-dedupe: HN item 50779419' ==
+PASS hn-109-forced
+  present (must be absent): look-at-dedupe: HN item 50779419
+FAIL hn-109
+PASS hn-111
+PASS hn-climb
+fixtures: 3 passed, 1 failed, 0 skipped
+ok: planted run failed (exit 1)
+ok: planted line reported as present
+ok: hn-109 marked FAIL
+PASS run-fixtures-negative-test
++ echo exit=0
+exit=0
