@@ -270,7 +270,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **builder-asks-log-first** — When the HH builder wakes, have a script `scripts/builder-context.sh <slug>` run `event-ask.sh` on the backlog slug and its key words and print the top hits (prior commits, receipts, comments), so a builder sees that earlier runs already built part of an item (as happened with event-log/event-search for #109) before starting. Prove it on one slug whose hits include an existing commit.
 
-- [ ] **ask-webhook-answer-in-body** — Put the first 1500 characters of the /ask answer into the event-ask webhook body as `answer`, so the woken builder can act on the result without opening the issue. Prove it with one /ask run and HTTP 200.
+- [x] **ask-webhook-answer-in-body** — Shipped in `build/receipts/2026-12-06-ask-webhook-answer-in-body.md` (run 47687329906, body echoed with answer, HTTP 200). Original: Put the first 1500 characters of the /ask answer into the event-ask webhook body as `answer`, so the woken builder can act on the result without opening the issue. Prove it with one /ask run and HTTP 200.
+
+- [ ] **builder-acts-on-ask-answer** — When the HH builder is woken by `{event:'event-ask', answer}`, have `scripts/builder-context.sh` (or a new `scripts/ask-to-backlog.py`) parse the answer's hit lines and, when a hit names an unchecked backlog slug, append "seen in /ask <query>: <reply_url>" under that line, so /ask results feed the queue. Prove it with one /ask on a backlog slug and the annotated line.
+
+- [ ] **ask-from-hn-watch** — When hn-watch-notify posts a new HN story, also dispatch event-ask.yml with the story title's key words (issue = the HN watch issue #70), so every new story gets an automatic check of what the repo already did on that topic. Prove it with one hn-frontpage run whose child event-ask run replies on #70.
 
 - [ ] **tests-in-webhook-body** — Have `tests/run-all.sh` write `/tmp/run-all.json` (`[{script, result, exit, secs}]`) and add it as `tests` to the build-ci HH webhook body, so a red build-ci wake names the failing test script without opening the run. Prove it with one build-ci run whose webhook body (echoed in the log) lists every script.
 
