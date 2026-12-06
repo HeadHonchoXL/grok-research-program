@@ -195,3 +195,22 @@ T3 done: 0 confirmed, 0 overturned.
 - Receipts: tests/cycle-007/receipts/wh-build-ci-47687894775/.
 
 T3 done: 0 new, 0 overturned (webhook run 47687894775).
+
+
+## Webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687848806 (sha cbacbbc, result=fail), 2026-12-06 PST
+
+Box re-run at main de9df3b, receipts in `tests/cycle-007/receipts/wh-build-ci-47687848806/`, results in `tests/cycle-007/results-wh-build-ci-47687848806.tsv`.
+
+| Claim | Issue | Actions (cbacbbc) | Box (de9df3b) | Label now | T3 verdict | Why |
+| --- | --- | --- | --- | --- | --- | --- |
+| validate.sh | - | FAIL (SC2016 issue-ops-build.yml:106) | PASS exit 0 | - | build regression, fixed | builder fix 20baba5 (issue-ops-help-lint-fix) is on main |
+| C-001-04 | #5 | FAIL 1 | PASS 0 | tested-pass | CONFIRMED | failed only because validate.sh failed at cbacbbc |
+| C-005-09 | #80 | FAIL 1 | PASS 0 | tested-pass | CONFIRMED | same cause; already overturned and restored by run 47687730281 |
+| C-001-11 | #12 | FAIL 4 | PASS 0 | tested-pass | CONFIRMED | known Actions-only fail |
+| C-002-06 | #25 | FAIL 1 | PASS 0 | tested-pass | CONFIRMED | known Actions-only fail |
+| C-006-06 | #117 | FAIL 3 | PASS 0 | tested-pass | CONFIRMED | exit 3 = gh with no GH_TOKEN on Actions (C-005-21) |
+| C-007-36 | #151 | FAIL 3 | PASS 0 | tested-pass | CONFIRMED | exit 3 = "gh failed" on Actions, same no-GH_TOKEN cause |
+| C-007-37 | #153 | FAIL 3 | PASS 0 | tested-pass | CONFIRMED | same |
+| C-006-12 | #123 | FAIL 1 | FAIL 1 | tested-fail | CONFIRMED | "MISSING: keep working as written"; claim is false |
+
+9 checked, 8 confirmed, 0 overturned, 0 HOLD. No verdict changed. The run is green in the GitHub UI because the checks step reports result=fail to the webhook instead of failing the job.

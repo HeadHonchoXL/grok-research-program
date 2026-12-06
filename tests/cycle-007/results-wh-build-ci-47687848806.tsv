@@ -1,0 +1,10 @@
+claim_id	verdict	exit_code	receipt_path	ran_at
+validate.sh	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687848806/validate.log	2026-12-06 10:56 PST
+C-001-04 (#5)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687848806/issue-5.log	2026-12-06 10:56 PST
+C-001-11 (#12)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687848806/issue-12.log	2026-12-06 10:56 PST
+C-002-06 (#25)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687848806/issue-25.log	2026-12-06 10:56 PST
+C-006-06 (#117)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687848806/issue-117.log	2026-12-06 10:56 PST
+C-006-12 (#123)	FAIL	1	tests/cycle-007/receipts/wh-build-ci-47687848806/issue-123.log	2026-12-06 10:56 PST
+C-007-36 (#151)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687848806/issue-151.log	2026-12-06 10:56 PST
+C-007-37 (#153)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687848806/issue-153.log	2026-12-06 10:56 PST
+C-005-09 (#80)	PASS	0	tests/cycle-007/receipts/wh-build-ci-47687848806/issue-80.log	2026-12-06 10:56 PST

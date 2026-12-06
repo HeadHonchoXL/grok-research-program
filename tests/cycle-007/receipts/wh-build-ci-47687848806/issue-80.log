@@ -1,0 +1,10 @@
+# issue #80 C-005-09 (findings/cycle-005/claims/C-005-09.md, the file build-ci runs)  ran_at=2026-12-06 10:56 PST  sha=de9df3b  host=grok-bot-vm-562412892
+tests/cycle-001/run.sh OK
+tests/cycle-002/run.sh OK
+tests/cycle-003/run.sh OK
+tests/cycle-004/run.sh OK
+tests/cycle-005/run.sh OK
+tests/cycle-006/run.sh OK
+tests/cycle-007/run.sh OK
+tests/cycle-008/run.sh OK
+RESULT: PASS

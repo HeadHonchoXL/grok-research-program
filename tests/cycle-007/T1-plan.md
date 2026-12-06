@@ -126,3 +126,14 @@ No open claim issue lacks a T3 comment, so the plan is the webhook's fail only. 
 | C-005-01 rescope | #83 | box | run-claim.sh on the #83 issue body | exit 0 | yes |
 
 T1 done: 3 planned, 3 runnable now.
+
+
+## Webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687848806 (sha cbacbbc, result=fail), 2026-12-06 PST
+
+No open needs-test/agent-test/tested-* issue lacked a T3 comment, so this run plans only what the webhook names: the 8 claims that FAILed inside that build-ci run, plus scripts/validate.sh (the build-level fail: tests/validate-test.sh failed on SC2016 at .github/workflows/issue-ops-build.yml:106).
+
+| Claim | Runs on | How | Pass when |
+| --- | --- | --- | --- |
+| validate.sh | box, current main | `bash scripts/validate.sh` | exit 0 |
+| C-001-04 #5, C-001-11 #12, C-002-06 #25, C-006-06 #117, C-006-12 #123, C-007-36 #151, C-007-37 #153 | box, current main | `bash scripts/run-claim.sh tests/cycle-007/claims-from-issues/issue-N.md` via tests/cycle-007/run-wh-build-ci-47687848806.sh | exit 0; verdict must match the issue's label |
+| C-005-09 #80 | box, current main | `bash scripts/run-claim.sh findings/cycle-005/claims/C-005-09.md` (the file build-ci runs; C-005-09 is also #91, a reused ID) | exit 0 |

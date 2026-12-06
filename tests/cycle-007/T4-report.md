@@ -261,3 +261,18 @@ T4 done: report at tests/cycle-007/T4-report.md, 1 question sent to Group A.
 - Receipts: tests/cycle-007/receipts/wh-build-ci-47687894775/.
 
 T4 done: report at tests/cycle-007/T4-report.md, 1 question sent to Group A.
+
+
+# Cycle 007 — T4 report (webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687848806)
+
+| Result | Count |
+| --- | --- |
+| Confirmed pass | 7 claims + validate.sh |
+| Confirmed fail | 1 (C-006-12 #123) |
+| Overturned | 0 |
+
+**Safe to build on:** validate.sh is clean again at de9df3b (fix 20baba5). C-001-04 and C-005-09 pass.
+
+**What broke:** build-ci at cbacbbc reported result=fail because of a lint regression that is now fixed, plus Actions-only fails where gh has no GH_TOKEN (C-006-06, C-007-36, C-007-37, exit 3) and C-001-11/C-002-06.
+
+Receipts: `tests/cycle-007/receipts/wh-build-ci-47687848806/`, results in `tests/cycle-007/results-wh-build-ci-47687848806.tsv`. Questions to Group A: 2, in findings/cycle-008/QUESTIONS.md.
