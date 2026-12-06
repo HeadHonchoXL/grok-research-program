@@ -1,5 +1,6 @@
 name: build-chain
 # Fan out: dispatch github-status, hn-frontpage and repo-pulse at once, wait for every child, write data/chain-last.md (one row per child), and commit it.
+# Then a final workflow_call job refreshes build/DASHBOARD.md from the fresh snapshots (needs: chain).
 on:
   schedule:
     - cron: "15 */3 * * *"
@@ -48,3 +49,12 @@ jobs:
             -d "$BODY")" || code=000
           echo "webhook HTTP status: $code"
           echo "webhook HTTP status: $code" >> "$GITHUB_STEP_SUMMARY"
+
+  dashboard:
+    # Final step of the chain: rebuild build/DASHBOARD.md from the snapshots the children just wrote.
+    needs: chain
+    if: always()
+    uses: ./.github/workflows/build-dashboard.yml
+    permissions:
+      contents: write
+      actions: read
