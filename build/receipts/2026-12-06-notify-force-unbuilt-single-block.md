@@ -13,4 +13,5 @@ build-ci 47687325490 failed only on `tests/run-fixtures-negative-test.sh`: "BAD:
 - Local: `bash tests/run-fixtures-negative-test.sh` still red on the box, but for box-only reasons (hn-111 / hn-climb / hn-109-forced also fail locally in plain `tests/run-fixtures.sh`, which is 4/4 on Actions). Filed as backlog item local-fixtures-match-ci.
 - Actions: pushed to main; build-ci result for this push is below.
 
-BUILD_CI_RESULT_PLACEHOLDER
+## build-ci result
+Run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687657393 (sha 013d02f): `tests/run-fixtures-negative-test.sh | PASS | 0 | 7s` (was FAIL in 47687325490). HH webhook HTTP 200. Checks still `fail` overall, now from a different script: `tests/validate-test.sh | FAIL` plus the standing research claim reds (C-001-04, C-001-11, C-002-06, C-005-09, C-006-06, C-006-12, C-007-36, C-007-37). That is the next red for the loop.
