@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 06:14:17 PST",
+  "fetched_at": "2026-12-06 06:15:56 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50781297,
       "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
       "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "score": 277
+      "score": 278
     },
     {
       "rank": 2,
@@ -35,7 +35,7 @@
       "id": 50722008,
       "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
       "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "score": 237
+      "score": 240
     },
     {
       "rank": 6,
@@ -56,7 +56,7 @@
       "id": 50728683,
       "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
       "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-      "score": 83
+      "score": 85
     },
     {
       "rank": 9,
@@ -70,7 +70,7 @@
       "id": 50779419,
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 407
+      "score": 409
     }
   ]
 }
