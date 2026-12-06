@@ -12,7 +12,7 @@ on:
         default: "7"
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 jobs:
@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Comment dead keywords and wake builder
         env:
@@ -33,3 +35,16 @@ jobs:
           export RUN_URL
           bash scripts/dead-keywords.sh | tee /tmp/dead-kw.out
           grep -q 'dead-keywords webhook HTTP status: 200' /tmp/dead-kw.out
+
+      - name: Swap dead keywords (dead-keyword-swap-handler)
+        env:
+          DEAD_SWAP_DAYS: "14"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          sed -n 's/^webhook body: //p' /tmp/dead-kw.out | tail -1 > /tmp/dead-kw-wake.json
+          bash scripts/dead-keyword-swap.sh /tmp/dead-kw-wake.json | tee /tmp/dead-kw-swap.out
+          if [ "$(git log -1 --format=%s)" = "data: swap dead keywords" ]; then
+            git pull -q --rebase origin main && git push origin HEAD:main && echo "dead-keyword-swap: pushed $(git rev-parse --short HEAD)"
+          fi
+          { echo "### dead-keyword-swap"; echo; echo '```'; cat /tmp/dead-kw-swap.out; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
