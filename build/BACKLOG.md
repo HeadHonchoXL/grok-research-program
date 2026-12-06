@@ -84,7 +84,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **close-built-look-at-in-chain** — Call `scripts/close-built-look-at.sh` (no args) from build-chain.yml after the snapshots, so a Look at: issue whose line gets checked off by any route (builder push, bump, backfill) is closed within 3 hours even if close-built-look-at.yml never fired. Prove it with one chain run log line `built-look-at-closes: closed N`.
 
-- [ ] **close-built-dry-in-webhook** — Have build-ci run `CLOSE_DRY=1 bash scripts/close-built-look-at.sh` (live issues, real backlog) and add `would_close: [N..]` to the HH webhook body, so the woken builder sees built-but-open Look at: issues without querying GitHub. Prove it with one build-ci log echoing the field (no secrets).
+- [x] **close-built-dry-in-webhook** — Shipped in `build/receipts/2026-12-06-close-built-dry-in-webhook.md` (build-ci run 47687106472: "webhook body would_close: []", HTTP 200; local forced run gave [109]). Original: Have build-ci run `CLOSE_DRY=1 bash scripts/close-built-look-at.sh` (live issues, real backlog) and add `would_close: [N..]` to the HH webhook body, so the woken builder sees built-but-open Look at: issues without querying GitHub. Prove it with one build-ci log echoing the field (no secrets).
+
+- [ ] **would-close-handler** — When the HH builder is woken by build-ci with a non-empty `would_close`, run `bash scripts/close-built-look-at.sh <N..>` for exactly those issues (no GitHub search), so built-but-open Look at: issues close on the next wake. Prove it by planting one checked line for open #110 in a temp backlog (`BACKLOG=`) and showing the close dry-run picks it.
+
+- [ ] **would-close-forced-input** — Add a `close_dry_issues` workflow_dispatch input to build-ci that passes explicit issue numbers to the dry-close step (e.g. `109`), so the non-empty `would_close: [109]` path is proven on Actions, not only locally. Prove it with one dispatch whose log shows `webhook body would_close: [109]`.
 
 - [ ] **look-at-missing-line-backfill** — Open issue #110 ("Look at: OpenSSH adds support for composite ML-DSA 87 / ECDSA p384", label build) has no `(from issue #110` backlog line, so nothing ever builds or closes it. Have close-built-look-at.sh (or a sibling script) append a line via the label-to-backlog format for any open build-labeled Look at: issue with no line, commit it, and POST `{event:'look-at-backfill', issues}` to `BUILD_HH_WEBHOOK_URL`. Prove it with #110's new line.
 
