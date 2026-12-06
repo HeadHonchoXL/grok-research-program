@@ -93,9 +93,19 @@ while IFS= read -r story; do
         echo "forced-test: #$existing is a forced test issue, no seen-again for it ($title)"
         continue
       fi
+      # seen-again-skip-built-bump-wake: a Look at: issue whose backlog line is already checked off still gets the
+      # seen-again comment (signal), but no builder wake and no backlog bump, so a built story re-entering the
+      # top 10 stops spending builder wakes (#109 woke the builder 10+ times after it was built).
+      built_line="$(grep -m1 "^- \[x\].*(from issue #$existing[^0-9]" "$(dirname "$0")/../build/BACKLOG.md" 2>/dev/null || true)"
+      built_receipt="$(grep -o 'build/receipts/[^`) ]*\.md' <<<"$built_line" | head -1 || true)"
       # look-at-seen-again-comment: a re-entering story adds signal to the existing issue.
       seen_body="seen again in the HN top 10: #$(jq -r .rank <<<"$story") · $(jq -r .score <<<"$story") points · [discuss](https://news.ycombinator.com/item?id=$item_id) ($(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M %Z'))
 Run: $run_url"
+      if [ -n "$built_line" ]; then
+        seen_body="$seen_body
+Already built: ${built_receipt:-backlog line checked off} (no builder wake, no backlog bump)"
+        echo "seen-again: #$existing already built (${built_receipt:-checked}), no wake, no bump"
+      fi
       if [ "${HN_WATCH_DRY:-}" = "1" ] || [ "${SEEN_AGAIN_SKIP:-false}" = "true" ]; then
         echo "seen-again: would comment on #$existing: $seen_body"
       else
@@ -103,7 +113,9 @@ Run: $run_url"
         echo "seen-again comment: $seen_url"
         look_at_urls+=("$seen_url")
         # seen-again-wake-event: tell the HH builder a Look at: story came back, so it can bump that backlog line.
-        if [ -n "${BUILD_HH_WEBHOOK_URL:-}" ]; then
+        if [ -n "$built_line" ]; then
+          echo "seen-again wake: skipped, #$existing already built"
+        elif [ -n "${BUILD_HH_WEBHOOK_URL:-}" ]; then
           seen_evt="$(jq -n --argjson issue "$existing" --argjson rank "$(jq .rank <<<"$story")" --argjson score "$(jq .score <<<"$story")" \
             --arg comment_url "$seen_url" --arg run_url "$run_url" --arg title "$title" \
             '{event:"look-at-seen-again", issue:$issue, title:$title, rank:$rank, score:$score, comment_url:$comment_url, run_url:$run_url}')"
@@ -113,7 +125,7 @@ Run: $run_url"
         else echo "seen-again webhook: BUILD_HH_WEBHOOK_URL not set, skipping"; fi
         # seen-again-bump-in-workflow: move this issue's backlog line to the top of the open list and
         # commit it in the same job, so a returning story jumps the queue even while the builder sleeps.
-        if [ "${SEEN_AGAIN_BUMP:-true}" = "true" ]; then
+        if [ "${SEEN_AGAIN_BUMP:-true}" = "true" ] && [ -z "$built_line" ]; then
           root="$(cd "$(dirname "$0")/.." && pwd)"
           git -C "$root" pull -q --rebase origin main 2>/dev/null || echo "seen-again bump: pull failed, bumping on local copy"
           set +e; NO_COMMIT=1 python3 "$root/scripts/bump-look-at.py" "$existing" "$root/build/BACKLOG.md"; bump_rc=$?; set -e

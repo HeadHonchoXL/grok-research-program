@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Dispatch hn-frontpage.yml on a fixture, wait for that run, and check its log has the seen-again webhook 200 line.
 # Usage: bash scripts/fixture-dispatch-check.sh [fixture] [expect]
-# Defaults: tests/fixtures/hn-109.json, "seen-again webhook HTTP status: 200"
+# Defaults: tests/fixtures/hn-109.json, "seen-again wake: skipped, #109 already built" (seen-again-skip-built-bump-wake: built #109 no longer wakes)
 # Writes the child run URL and result to $GITHUB_STEP_SUMMARY when set, and to stdout.
 set -u
 cd "$(dirname "$0")/.."
 FIXTURE="${1:-tests/fixtures/hn-109.json}"
-EXPECT="${2:-seen-again webhook HTTP status: 200}"
+EXPECT="${2:-seen-again wake: skipped, #109 already built}"
 REF="${FIXTURE_REF:-main}"
 start="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 echo "dispatching hn-frontpage.yml ref=$REF fixture=$FIXTURE at $start"
