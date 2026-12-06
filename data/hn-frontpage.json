@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 10:59:33 PST",
+  "fetched_at": "2026-12-06 10:59:49 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -28,14 +28,14 @@
       "id": 50716851,
       "title": "I Randomly Started Caring About Coconut Water",
       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "score": 71
+      "score": 72
     },
     {
       "rank": 5,
       "id": 50784058,
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "score": 115
+      "score": 116
     },
     {
       "rank": 6,
