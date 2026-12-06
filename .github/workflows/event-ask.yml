@@ -71,7 +71,10 @@ jobs:
           REPLY_URL: ${{ steps.reply.outputs.url }}
         run: |
           RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
-          BODY="$(jq -n --arg event event-ask --arg issue "$ISSUE" --rawfile query /tmp/query.txt --arg hits "$HITS" --arg reply_url "$REPLY_URL" --arg run_url "$RUN_URL" '{event:$event, issue:$issue, query:$query, hits:$hits, reply_url:$reply_url, run_url:$run_url}')"
+          head -c 1500 /tmp/answer.md > /tmp/answer-1500.md
+          BODY="$(jq -n --arg event event-ask --arg issue "$ISSUE" --rawfile query /tmp/query.txt --arg hits "$HITS" --arg reply_url "$REPLY_URL" --arg run_url "$RUN_URL" --rawfile answer /tmp/answer-1500.md '{event:$event, issue:$issue, query:$query, hits:$hits, reply_url:$reply_url, run_url:$run_url, answer:$answer}')"
+          echo "webhook body (answer is first 1500 chars of the reply):"
+          printf '%s\n' "$BODY" | jq .
           code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
             -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" -H "Content-Type: application/json" -d "$BODY")" || code=000
           echo "webhook HTTP status: $code"
