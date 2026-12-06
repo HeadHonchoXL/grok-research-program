@@ -1,0 +1,51 @@
+name: receipts-wake-group-a
+# When a new or changed build receipt lands on main, wake the Group A research routine.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "build/receipts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  wake-group-a:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Collect receipt files
+        id: files
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && [ -n "${BEFORE:-}" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
+            files="$(git diff --name-only "$BEFORE" "$GITHUB_SHA" -- build/receipts)"
+          else
+            files="$(ls -t build/receipts/*.md | head -n 1)"
+          fi
+          echo "receipt files:"
+          echo "$files"
+          printf '%s\n' "$files" | jq -R . | jq -sc 'map(select(length>0))' > /tmp/files.json
+          cat /tmp/files.json
+
+      - name: Wake Group A (webhook)
+        env:
+          GROKBOT_WEBHOOK_URL: ${{ secrets.GROKBOT_WEBHOOK_URL }}
+          GROKBOT_WEBHOOK_KEY: ${{ secrets.GROKBOT_WEBHOOK_KEY }}
+        run: |
+          BODY="$(jq -n --arg event "build-receipts" --arg sha "$GITHUB_SHA" \
+            --argjson files "$(cat /tmp/files.json)" \
+            --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            '{event: $event, sha: $sha, files: $files, run_url: $run_url}')"
+          echo "$BODY"
+          code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$GROKBOT_WEBHOOK_URL" \
+            -H "Authorization: Bearer $GROKBOT_WEBHOOK_KEY" \
+            -H "Content-Type: application/json" \
+            -d "$BODY")"
+          echo "webhook HTTP status: $code"
+          [ "$code" = "200" ]
