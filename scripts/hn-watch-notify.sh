@@ -62,6 +62,16 @@ while IFS= read -r story; do
     existing="$(gh issue list --repo "$repo" --state all --limit 500 --search '"Look at:" in:title' --json number,body       --jq '[.[] | select(.body | test("item\\?id='"$item_id"'([^0-9]|$)"))][0].number // empty')"
     if [ -n "$existing" ]; then
       echo "look-at-dedupe: HN item $item_id already has issue #$existing, skipping ($title)"
+      # look-at-seen-again-comment: a re-entering story adds signal to the existing issue.
+      seen_body="seen again in the HN top 10: #$(jq -r .rank <<<"$story") · $(jq -r .score <<<"$story") points · [discuss](https://news.ycombinator.com/item?id=$item_id) ($(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M %Z'))
+Run: $run_url"
+      if [ "${HN_WATCH_DRY:-}" = "1" ] || [ "${SEEN_AGAIN_SKIP:-false}" = "true" ]; then
+        echo "seen-again: would comment on #$existing: $seen_body"
+      else
+        seen_url="$(gh issue comment "$existing" --repo "$repo" --body "$seen_body")"
+        echo "seen-again comment: $seen_url"
+        look_at_urls+=("$seen_url")
+      fi
       continue
     fi
     if [ "${HN_WATCH_DRY:-}" = "1" ]; then echo "dry run: would open \"Look at: $title\" (HN item $item_id)"; continue; fi
