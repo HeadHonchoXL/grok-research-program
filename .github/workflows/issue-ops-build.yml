@@ -104,11 +104,13 @@ jobs:
           set +e
           out="$(bash scripts/issue-ops-keyword.sh 2>&1)"; rc=$?
           echo "$out"
-          { echo "out<<EOF_OUT"; echo "$out"; echo "EOF_OUT"; } >> "$GITHUB_OUTPUT"
-          echo "rc=$rc" >> "$GITHUB_OUTPUT"
-          echo "status=$(printf '%s\n' "$out" | sed -n 's/^status=//p')" >> "$GITHUB_OUTPUT"
-          echo "keyword=$(printf '%s\n' "$out" | sed -n 's/^keyword=//p')" >> "$GITHUB_OUTPUT"
-          echo "count=$(printf '%s\n' "$out" | sed -n 's/^count=//p')" >> "$GITHUB_OUTPUT"
+          {
+            echo "out<<EOF_OUT"; echo "$out"; echo "EOF_OUT"
+            echo "rc=$rc"
+            echo "status=$(printf '%s\n' "$out" | sed -n 's/^status=//p')"
+            echo "keyword=$(printf '%s\n' "$out" | sed -n 's/^keyword=//p')"
+            echo "count=$(printf '%s\n' "$out" | sed -n 's/^count=//p')"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Commit keywords file
         id: commit
@@ -144,7 +146,8 @@ jobs:
             react=confused
             head="Keyword not added: $(printf '%s\n' "$OUT" | sed -n 's/^error=//p')"
           fi
-          body="$(printf '%s\n\nCurrent keywords:\n\`\`\`\n%s\n\`\`\`\n\nRun: %s\n' "$head" "$list" "$run_url")"
+          fence='```'
+          body="$(printf '%s\n\nCurrent keywords:\n%s\n%s\n%s\n\nRun: %s\n' "$head" "$fence" "$list" "$fence" "$run_url")"
           gh api -X POST "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT_ID/reactions" -f content="$react" >/dev/null || true
           url="$(gh issue comment "$ISSUE_NUMBER" --body "$body")"
           echo "reply: $url"

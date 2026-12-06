@@ -267,3 +267,10 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **ci-red-since-keywords** — build-ci has reported `checks result: fail` since 5c932b5 (keywords-from-issue-ops code, run 47686353107): research tests C-001-04 and C-005-09 in `tests/cycle-003/run.sh` newly fail (C-001-11, C-006-06, C-006-12 and C-002-06 were already red in 47686280150). Find what each checks, fix the repo or the test, and prove it with a build-ci run whose `checks result: pass`.
 
 - [ ] **regex-expect-negative-test** — Add `tests/run-fixtures-regex-test.sh` (picked up by run-all.sh) that copies fixtures into a temp `FIXTURE_DIR`, plants one `~` line that cannot match and one `!~` line that does, and passes only when run-fixtures.sh exits 1 with both `missing regex:` and `regex present (must be absent):` in its output, so the new line types can't silently break. Prove it with one build-ci summary listing the script as PASS.
+
+- [x] **build-ci-red-validate-fix** — build-ci went red at 5c932b5 because actionlint/shellcheck flagged SC2129 + SC2016 in issue-ops-build.yml, which failed C-001-04 (validate.sh). Fixed the two run blocks. Shipped in `build/receipts/2026-12-06-build-ci-red-validate-fix.md`.
+
+- [ ] **validate-in-run-all** — Add `tests/validate-test.sh` (picked up by run-all.sh) that runs `scripts/validate.sh` and copies any actionlint/shellcheck lines into `$GITHUB_STEP_SUMMARY`, so a lint break shows in the test table by name and not only as claim C-001-04 inside cycle-003. Prove it with one build-ci summary listing validate-test.
+
+- [ ] **fail-reason-in-webhook** — When build-ci's result is `fail`, add `reasons: [..]` to the HH webhook body (FAIL claim ids from cycle-003, failing run-all scripts, dup-key hits), so the woken builder knows what broke without reading logs. Prove it with one forced fail and the echoed body (no secrets).
+
