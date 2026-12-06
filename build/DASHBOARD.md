@@ -1,15 +1,16 @@
 # Build dashboard
 
-Generated: 2026-12-06 10:54:34 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 10:57:09 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
-- Open items: 105
-- Done items: 75
+- Open items: 108
+- Done items: 78
 
 Open items:
 
-- ship-runs-validate-first
+- sweep-skip-reason-detail
+- sweep-in-heartbeat-wake
 - fixture-env-in-all-copiers
 - snapshot-conflict-helper-shared
 - force-conflict-in-fixture-dispatch
@@ -114,34 +115,36 @@ Open items:
 - fixture-stub-refresh-in-chain
 - lint-before-push-in-builder
 - cycle-003-red-claims-triage
+- ship-build-fixtures-in-builder-worktree
+- ship-build-hn-workflow-path
 
 ## Last 10 receipts
 
-- [2026-12-06-hn-watch-score-climb.md](receipts/2026-12-06-hn-watch-score-climb.md)
+- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
+- [2026-12-06-look-at-seen-again-comment.md](receipts/2026-12-06-look-at-seen-again-comment.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
-- [2026-12-06-build-ci-red-validate-fix.md](receipts/2026-12-06-build-ci-red-validate-fix.md)
-- [2026-12-06-build-dashboard.md](receipts/2026-12-06-build-dashboard.md)
-- [2026-12-06-builder-own-worktree.md](receipts/2026-12-06-builder-own-worktree.md)
-- [2026-12-06-built-look-at-closes.md](receipts/2026-12-06-built-look-at-closes.md)
-- [2026-12-06-bump-look-at-in-ci.md](receipts/2026-12-06-bump-look-at-in-ci.md)
-- [2026-12-06-bump-test-live-issue-from-hot.md](receipts/2026-12-06-bump-test-live-issue-from-hot.md)
-- [2026-12-06-chain-child-push-race-flag.md](receipts/2026-12-06-chain-child-push-race-flag.md)
-- [2026-12-06-chain-fanout.md](receipts/2026-12-06-chain-fanout.md)
+- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
+- [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
+- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
+- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
+- [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
+- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| event-ask | completed | skipped | issue_comment | 2026-12-06T18:54:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688118000 |
-| issue-ops-keyword | in_progress |  | issue_comment | 2026-12-06T18:54:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688117881 |
-| issue-ops-build | completed | skipped | issue_comment | 2026-12-06T18:54:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688117799 |
-| issue-ops-build | completed | skipped | issue_comment | 2026-12-06T18:54:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688114959 |
-| event-ask | completed | skipped | issue_comment | 2026-12-06T18:54:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688114949 |
-| issue-ops-keyword | in_progress |  | issue_comment | 2026-12-06T18:54:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688114933 |
-| test-dispatch | completed | skipped | issues | 2026-12-06T18:54:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688110938 |
-| label-to-backlog | completed | skipped | issues | 2026-12-06T18:54:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688110891 |
-| build-ci | in_progress |  | push | 2026-12-06T18:54:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688105201 |
-| close-built-look-at | completed | success | push | 2026-12-06T18:54:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688105195 |
+| receipts-wake-group-a | in_progress |  | push | 2026-12-06T18:57:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688365342 |
+| build-ci | in_progress |  | push | 2026-12-06T18:57:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688365339 |
+| close-built-look-at | in_progress |  | push | 2026-12-06T18:57:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688365321 |
+| sticky-build-issue | in_progress |  | push | 2026-12-06T18:57:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688365303 |
+| build-dashboard | in_progress |  | push | 2026-12-06T18:57:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688365262 |
+| event-log | completed | success | workflow_run | 2026-12-06T18:56:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688333114 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-06T18:56:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688311413 |
+| event-ask | completed | skipped | issue_comment | 2026-12-06T18:56:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688269305 |
+| issue-ops-keyword | completed | skipped | issue_comment | 2026-12-06T18:56:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688269258 |
+| issue-ops-build | completed | skipped | issue_comment | 2026-12-06T18:56:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688269227 |
 
 ## GitHub status
 
@@ -165,10 +168,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en) — 494 points
-- #2 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 174 points
-- #3 [How fast can *you* break an elliptic curve?](https://ecdlp.live/) — 58 points
-- Snapshot fetched: 2026-12-06 10:51:26 PST
+- #1 [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en) — 508 points
+- #2 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 176 points
+- #3 [How fast can *you* break an elliptic curve?](https://ecdlp.live/) — 59 points
+- Snapshot fetched: 2026-12-06 10:56:37 PST
 
 ### Last chain
 
@@ -184,7 +187,7 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/github-events.json` | 2026-12-06 10:26 PST | 28 min | fresh |
-| `data/github-status.json` | 2026-12-06 10:50 PST | 3 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-06 10:51 PST | 3 min | fresh |
-| `data/repo-pulse.json` | 2026-12-06 10:51 PST | 3 min | fresh |
+| `data/github-events.json` | 2026-12-06 10:26 PST | 31 min | fresh |
+| `data/github-status.json` | 2026-12-06 10:50 PST | 6 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-06 10:56 PST | 0 min | fresh |
+| `data/repo-pulse.json` | 2026-12-06 10:51 PST | 6 min | fresh |
