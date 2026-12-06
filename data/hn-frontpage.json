@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 10:55:13 PST",
+  "fetched_at": "2026-12-06 10:55:53 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50784883,
       "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 507
+      "score": 508
     },
     {
       "rank": 2,
@@ -49,21 +49,21 @@
       "id": 50783703,
       "title": "LLM UI Smells and How to Avoid Them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 381
+      "score": 382
     },
     {
       "rank": 8,
       "id": 50785466,
       "title": "Mid-conversation system instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "score": 29
+      "score": 30
     },
     {
       "rank": 9,
       "id": 50716565,
       "title": "How Hot Are Mitochondria?",
       "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 218
+      "score": 219
     },
     {
       "rank": 10,
