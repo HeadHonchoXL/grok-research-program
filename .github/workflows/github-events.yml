@@ -1,0 +1,28 @@
+name: github-events
+# Fetch the latest 15 public GitHub events for this repo into data/github-events.json and commit it.
+on:
+  schedule:
+    - cron: "45 * * * *"
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch repo events
+        run: bash scripts/github-events-snapshot.sh | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/github-events.json
+          git commit -m "data: github events snapshot [skip ci]" || echo "nothing new to commit"
+          git pull --rebase
+          git push
