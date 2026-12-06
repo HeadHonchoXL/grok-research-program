@@ -8,11 +8,6 @@
 #           printing "sweep: SHIPPED <slug>" or "sweep: REFUSED <slug> (exit N)" per folder (SKIP lines say why others were left).
 #           SKIP lines name the dirty tracked files. A folder whose only dirty tracked files are data/* and is at least
 #           UNSHIPPED_DATA_RESET_MIN_AGE minutes old (default 60) gets "git checkout -- data/" (sweep: RESET) and is shipped.
-#           A folder with non-data dirty files that is at least UNSHIPPED_DROP_MIN_AGE minutes old (default 60) and whose
-#           work is already on origin/main (its receipt, a "build: <slug>" commit, or files its receipt names) prints
-#           "sweep: DROP-CANDIDATE <slug> (already on main: <files>)" instead of SKIP.
-#   --drop-shipped: with --ship, remove each DROP-CANDIDATE folder (scripts/builder-worktree.sh --remove <slug>) after
-#           saving its unpushed commits as a patch in $BUILDER_WORKTREE_BASE/.dropped/<slug>.patch (sweep: DROPPED).
 # sweep-stale-deleted-file: a folder that would SKIP for non-data dirty files, is at least UNSHIPPED_DROP_MIN_AGE minutes
 #           old (default 60), and whose work is already on origin/main (its receipt build/receipts/*-<slug>.md, files from
 #           "build: <slug>" commits on main, or files its unpushed commits added) prints
@@ -49,21 +44,6 @@ on_main_files() {
 minage="${UNSHIPPED_SHIP_MIN_AGE:-20}"
 dataage="${UNSHIPPED_DATA_RESET_MIN_AGE:-60}"
 cands=()
-
-# on_main <slug>: print what of this folder's work is already on origin/main (empty = nothing found).
-on_main() {
-  local slug="$1" dir="$base/$1" hits=() f c rcpt
-  for f in $(git -C "$main" ls-tree -r --name-only origin/main build/receipts/ | grep -- "-$slug\.md$"); do hits+=("$f"); done
-  for c in $(git -C "$main" log origin/main --format=%h -F --grep="build: $slug" -n 5); do hits+=("commit:$c"); done
-  [ "${#hits[@]}" -gt 0 ] || return 0
-  rcpt=$(git -C "$dir" ls-tree -r --name-only HEAD build/receipts/ | grep -- "-$slug\.md$" | head -1)
-  if [ -n "$rcpt" ]; then
-    for f in $(git -C "$dir" show "HEAD:$rcpt" | grep -o '`[^` ]*`' | tr -d '`' | grep -E '^(\.github|scripts|tests|data|build)/' | sort -u); do
-      git -C "$main" cat-file -e "origin/main:$f" 2>/dev/null && hits+=("$f")
-    done
-  fi
-  printf '%s\n' "${hits[@]}" | awk '!seen[$0]++' | tr '\n' ' ' | sed 's/ $//'
-}
 [ "${UNSHIPPED_NO_FETCH:-}" = 1 ] || git -C "$main" fetch -q origin main 2>/dev/null || true
 now=$(date +%s)
 total=0; listed=0
@@ -102,7 +82,7 @@ echo "unshipped: $listed of $total builder folders"
 if [ "$ship" = 1 ]; then
   echo
   echo "sweep: shipping folders with unpushed commits, clean tracked tree, age >= ${minage}m"
-  shipped=0; refused=0; skipped=0; dropc=0; dropped=0
+  shipped=0; refused=0; skipped=0
   for c in "${cands[@]}"; do
     IFS='|' read -r slug tdirty mins <<<"$c"
     if [ "$tdirty" -gt 0 ]; then
@@ -131,23 +111,7 @@ if [ "$ship" = 1 ]; then
             echo "sweep: no-drop $slug (${mins}m old but nothing from it found on origin/main)"
           fi
         fi
-        if [ "$nondata" -gt 0 ] && [ "$mins" -ge "$dropage" ]; then
-          om="$(on_main "$slug")"
-          if [ -n "$om" ]; then
-            echo "sweep: DROP-CANDIDATE $slug (already on main: $om) [dirty: $dfiles]"
-            if [ "$dropship" = 1 ]; then
-              mkdir -p "$base/.dropped"
-              git -C "$base/$slug" format-patch -q --stdout origin/main..HEAD > "$base/.dropped/$slug.patch"
-              git -C "$base/$slug" diff HEAD > "$base/.dropped/$slug.dirty.diff"
-              bash "$main/scripts/builder-worktree.sh" --remove "$slug" | sed 's/^/  /'
-              echo "sweep: DROPPED $slug (patch saved: $base/.dropped/$slug.patch)"; dropped=$((dropped+1))
-            fi
-            dropc=$((dropc+1)); continue
-          fi
-        fi
-        if [ "$nondata" = 0 ]; then why="only data/ dirty but ${mins}m old, under ${dataage}m"
-        elif [ "$mins" -lt "$dropage" ]; then why="$nondata non-data file(s), ${mins}m old, under ${dropage}m for drop check"
-        else why="$nondata non-data file(s), work not found on main"; fi
+        if [ "$nondata" = 0 ]; then why="only data/ dirty but ${mins}m old, under ${dataage}m"; else why="$nondata non-data file(s)"; fi
         echo "sweep: SKIP $slug ($tdirty uncommitted tracked files: $dfiles; $why)"; skipped=$((skipped+1)); continue
       fi
     fi
@@ -160,6 +124,6 @@ if [ "$ship" = 1 ]; then
       echo "sweep: REFUSED $slug (exit $rc)"; refused=$((refused+1))
     fi
   done
-  echo "sweep: shipped $shipped, refused $refused, skipped $skipped, drop-candidates $dropc, dropped $dropped"
+  echo "sweep: shipped $shipped, refused $refused, skipped $skipped"
 fi
 exit 0

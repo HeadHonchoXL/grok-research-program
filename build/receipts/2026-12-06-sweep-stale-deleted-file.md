@@ -35,3 +35,9 @@ Before dropping, the orphan receipt `build/receipts/2026-12-06-keywords-from-iss
 
 ## Actions
 Pushed with `bash scripts/ship-build.sh sweep-stale-deleted-file`; the push starts build-ci.yml, which posts back to the HH builder webhook.
+
+## Follow-up (second builder run, same item)
+Two builder runs took this item at once in the same worktree; b506dbd swept in the second run's half-finished duplicate block
+(an `on_main` function plus a second DROP-CANDIDATE branch that read an unset `$dropship`). Removed it so only the shipped
+`on_main_files` path remains. Checked: `bash -n` + shellcheck clean, `bash tests/unshipped-builds-test.sh` PASS,
+`SHIP_DRY=1 bash scripts/unshipped-builds.sh --ship` ends `sweep: shipped 0, refused 0, skipped 1`.
