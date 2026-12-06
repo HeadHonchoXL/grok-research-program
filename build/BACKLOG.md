@@ -83,3 +83,5 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **claim-tests-red-list** — build-ci keeps going red on the same research claim tests (C-001-04, C-001-11, C-002-06). Add a step that writes the failing claim IDs and their last 10 output lines to `data/claim-tests-red.md` and labels each matching claim issue `tested-fail`, so the red is triaged instead of silent. Prove it with one run and the file.
 
 - [ ] **issue-ops-react** — label-to-backlog test. When issue-ops-build appends a /build idea, react with a rocket on the comment. Filed to prove label-to-backlog. (from issue #66: https://github.com/HeadHonchoXL/grok-research-program/issues/66, label build)
+
+- [ ] **label-to-backlog-ack** — After label-to-backlog appends an issue, comment the new backlog line and commit link on that issue and close it as moved to the backlog. Prove it by labeling one issue build and showing the reply comment and the closed state. (from issue #69: https://github.com/HeadHonchoXL/grok-research-program/issues/69, label build)
