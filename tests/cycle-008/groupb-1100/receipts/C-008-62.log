@@ -1,0 +1,5 @@
+# C-008-62 (#163) ran_at=2026-12-06 11:02 PST host=grok-bot-vm-562412892 commit=f5c3a77
+found: security findings, automations, Cloud Agents, and Grok Bot.
+found: Run agents. Sign in to the Cursor CLI and SDK.
+found: personal row has no automations
+RESULT: PASS

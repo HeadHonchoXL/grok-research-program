@@ -1,0 +1,20 @@
+# FIXTURE_OFFLINE=1 run at f5c3a77 2026-12-06 11:03 PST
+== control: untouched fixture copy in /tmp/tmp.svYBzH40qE ==
+PASS hn-109-forced
+PASS hn-109
+PASS hn-111
+PASS hn-climb
+fixtures: 4 passed, 0 failed, 0 skipped
+ok: control run passed (exit 0)
+== planted: hn-109.expect + '!look-at-dedupe: HN item 50779419' ==
+PASS hn-109-forced
+  present (must be absent): look-at-dedupe: HN item 50779419
+FAIL hn-109
+PASS hn-111
+PASS hn-climb
+fixtures: 3 passed, 1 failed, 0 skipped
+ok: planted run failed (exit 1)
+ok: planted line reported as present
+ok: hn-109 marked FAIL
+PASS run-fixtures-negative-test
+exit=0

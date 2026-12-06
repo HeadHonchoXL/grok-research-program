@@ -1,0 +1,16 @@
+claim_id	verdict	exit_code	receipt_path	ran_at
+C-008-60	PASS	0	tests/cycle-008/groupb-1100/receipts/C-008-60.log	2026-12-06 11:02 PST
+C-008-61	PASS	0	tests/cycle-008/groupb-1100/receipts/C-008-61.log	2026-12-06 11:02 PST
+C-008-62	PASS	0	tests/cycle-008/groupb-1100/receipts/C-008-62.log	2026-12-06 11:02 PST
+C-008-63	PASS	0	tests/cycle-008/groupb-1100/receipts/C-008-63.log	2026-12-06 11:02 PST
+C-008-64	PASS	0	tests/cycle-008/groupb-1100/receipts/C-008-64.log	2026-12-06 11:02 PST
+C-008-65	PASS	0	tests/cycle-008/groupb-1100/receipts/C-008-65.log	2026-12-06 11:02 PST
+C-008-66	FAIL	1	tests/cycle-008/groupb-1100/receipts/C-008-66.log	2026-12-06 11:02 PST
+C-008-67	FAIL	1	tests/cycle-008/groupb-1100/receipts/C-008-67.log	2026-12-06 11:02 PST
+C-008-68	FAIL	1	tests/cycle-008/groupb-1100/receipts/C-008-68.log	2026-12-06 11:02 PST
+C-008-69	FAIL	1	tests/cycle-008/groupb-1100/receipts/C-008-69.log	2026-12-06 11:02 PST
+C-008-70	PASS	0	tests/cycle-008/groupb-1100/receipts/C-008-70.log	2026-12-06 11:02 PST
+C-008-71	PASS	0	tests/cycle-008/groupb-1100/receipts/C-008-71.log	2026-12-06 11:02 PST
+C-008-72	PASS	0	tests/cycle-008/groupb-1100/receipts/C-008-72.log	2026-12-06 11:02 PST
+C-008-73	NO-TEST-BLOCK	2	tests/cycle-008/groupb-1100/receipts/C-008-73.log	2026-12-06 11:02 PST
+C-008-74	NO-TEST-BLOCK	2	tests/cycle-008/groupb-1100/receipts/C-008-74.log	2026-12-06 11:02 PST

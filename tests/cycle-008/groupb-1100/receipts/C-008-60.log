@@ -1,0 +1,6 @@
+# C-008-60 (#161) ran_at=2026-12-06 11:02 PST host=grok-bot-vm-562412892 commit=f5c3a77
+found: Command-line and API automations calling agent will keep wor
+absent (good): https://docs.grok.com/build/agents-window/cloud-agent
+absent (good): https://docs.grok.com/build/agents-window/cloud-agent/automations
+absent (good): https://docs.grok.com/build/agents-window/integrations/github
+RESULT: PASS

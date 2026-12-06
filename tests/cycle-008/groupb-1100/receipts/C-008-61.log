@@ -1,0 +1,4 @@
+# C-008-61 (#162) ran_at=2026-12-06 11:02 PST host=grok-bot-vm-562412892 commit=f5c3a77
+found: Authenticate it with a team service account
+found: Team permission areas, except automations.
+RESULT: PASS
