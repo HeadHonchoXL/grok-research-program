@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# T2 runner for cycle-003: runs every claim marked "Testable here: yes", saves raw receipts, writes results.tsv.
+# T2 runner for cycle-003: runs every claim marked "Testable here: yes" (cycles 001+002+...), saves raw receipts, writes results.tsv.
 cd "$(dirname "$0")/../.."
 c=cycle-003; out="tests/$c"; mkdir -p "$out/receipts"
 printf 'claim_id\tverdict\texit_code\treceipt_path\tran_at\n' > "$out/results.tsv"
 pass=0; fail=0; skip=0
-for f in findings/cycle-002/claims/C-*.md; do
+for f in findings/cycle-*/claims/C-*.md; do [ -f "$f" ] || continue
   id="$(basename "$f" .md)"
   if ! grep -q '^- Testable here: yes' "$f"; then
     printf '%s\tskipped (%s)\t-\t-\t-\n' "$id" "$(sed -n 's/^- Testable here: //p' "$f")" >> "$out/results.tsv"; skip=$((skip+1)); continue

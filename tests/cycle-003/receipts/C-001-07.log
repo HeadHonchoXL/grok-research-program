@@ -1,0 +1,3 @@
+# C-001-07  ran_at=2026-12-06 04:53 PST  host=grok-bot-vm-562412892
+found: rejects a bot actor unless listed in allowed_bots
+RESULT: PASS
