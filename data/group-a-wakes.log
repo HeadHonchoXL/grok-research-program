@@ -51,3 +51,4 @@
 2026-12-06 11:08:07 PST | sha=5671d27 | files=build/receipts/2026-12-06-drop-shipped-in-builder-header.md | http=200 | http_b=200 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689521624
 2026-12-06 11:08:59 PST | sha=39f88b8 | files=build/receipts/2026-12-06-salvage-test-in-ship-gate.md | http=400 | http_b=400 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689615268
 2026-12-06 11:09:18 PST | sha=8ab1997 | files=build/receipts/2026-12-06-gh-rate-limit-backoff-note.md | http=400 | http_b=400 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689650092
+2026-12-06 11:10:08 PST | sha=cff61f7 | files=build/receipts/2026-12-06-dashboard-gh-403-tolerant.md | http=400 | http_b=400 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689735308
