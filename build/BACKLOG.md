@@ -56,7 +56,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **seen-again-bump-in-workflow** — Have `scripts/hn-watch-notify.sh` call `NO_COMMIT=1 python3 scripts/bump-look-at.py <issue>` right after posting a seen-again comment and commit the moved line in the same hn-frontpage job, so a returning story jumps the queue even when the builder is asleep. Prove it with one fixture run whose commit is `backlog: bump #N (seen again)`.
 
-- [ ] **bump-look-at-in-ci** — Add a build-ci step that copies build/BACKLOG.md to a temp file, runs `python3 scripts/bump-look-at.py 109 <tmp>` and fails unless the first `- [ ]` line in the temp file contains `(from issue #109` (or exit 2 is reported when no line exists), so the mover is tested on every push. Prove it with one build-ci run log.
+- [x] **bump-look-at-in-ci** — Add a build-ci step that copies build/BACKLOG.md to a temp file, runs `python3 scripts/bump-look-at.py 109 <tmp>` and fails unless the first `- [ ]` line in the temp file contains `(from issue #109` (or exit 2 is reported when no line exists), so the mover is tested on every push. Prove it with one build-ci run log. Shipped in `build/receipts/2026-12-06-bump-look-at-in-ci.md` (`tests/bump-look-at-test.sh` + fixture `tests/fixtures/backlog-bump.md`, build-ci step "bump-look-at test").
+
+- [ ] **ci-tests-dir-runner** — build-ci now has one step per test script (hn-notify-fixture, bump-look-at-test). Replace them with one step that runs every `tests/*-test.sh` and `tests/hn-*.sh`, prints PASS/FAIL per script into `$GITHUB_STEP_SUMMARY`, and fails the result if any fails, so a new test is a one-file drop with no workflow edit. Prove it with one build-ci run whose summary lists 2+ scripts.
+
+- [ ] **bump-test-live-issue-from-hot** — Have `tests/bump-look-at-test.sh` pick the live issue number from the newest open `hot`-labeled "Look at:" issue (`gh issue list -l hot`) instead of hard-coding #109, falling back to 109, so the live-copy check follows whatever story is currently hot. Prove it with one build-ci log naming the chosen issue.
 
 - [ ] **fixture-dispatch-in-ci** — Have build-ci (on push to scripts/hn-*.sh) dispatch `hn-frontpage.yml -f fixture=tests/fixtures/hn-109.json` and check its log has `seen-again webhook HTTP status: 200`, so the whole seen-again path is tested end to end on Actions after each change. Prove it with one build-ci run linking the child run.
 

@@ -36,6 +36,13 @@ jobs:
           bash tests/hn-notify-fixture.sh
           echo "exit=$?" >> "$GITHUB_OUTPUT"
 
+      - name: bump-look-at test (backlog mover on #109)
+        id: bumptest
+        run: |
+          set +e
+          bash tests/bump-look-at-test.sh
+          echo "exit=$?" >> "$GITHUB_OUTPUT"
+
       - name: Run checks
         id: checks
         run: |
@@ -47,6 +54,7 @@ jobs:
           fi
           if [ "${{ steps.dupkeys.outputs.exit }}" != "0" ]; then result=fail; echo "workflow duplicate-key check failed"; fi
           if [ "${{ steps.hnfixture.outputs.exit }}" != "0" ]; then result=fail; echo "hn notify fixture test failed"; fi
+          if [ "${{ steps.bumptest.outputs.exit }}" != "0" ]; then result=fail; echo "bump-look-at test failed"; fi
           if [ "${{ inputs.force_fail }}" = "true" ]; then result=fail; echo "force_fail input set"; fi
           echo "result=$result" >> "$GITHUB_OUTPUT"
           echo "checks result: $result"
