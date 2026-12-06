@@ -1,0 +1,71 @@
+name: issue-ops-build
+# A comment starting with "/build " on any issue appends a new unchecked item to build/BACKLOG.md,
+# commits it, and wakes the HH builder webhook. workflow_dispatch is a dry run (no commit, no POST).
+on:
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+    inputs:
+      idea:
+        description: "Idea text (as if commented '/build <idea>')"
+        required: true
+        default: "dry-run-idea — test line from workflow_dispatch"
+
+permissions:
+  contents: write
+  issues: read
+
+jobs:
+  issue-ops:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.comment.body, '/build ')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Append idea to backlog
+        id: append
+        env:
+          COMMENT_BODY: ${{ github.event_name == 'workflow_dispatch' && format('/build {0}', inputs.idea) || github.event.comment.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number || 'dry-run' }}
+          COMMENT_URL: ${{ github.event.comment.html_url || 'dry-run' }}
+        run: |
+          out="$(bash scripts/issue-ops-build.sh)"
+          echo "$out"
+          idea="$(printf '%s\n' "$out" | sed -n 's/^idea=//p')"
+          {
+            echo "idea<<EOF_IDEA"
+            echo "$idea"
+            echo "EOF_IDEA"
+          } >> "$GITHUB_OUTPUT"
+          echo "--- tail of build/BACKLOG.md ---"
+          tail -n 3 build/BACKLOG.md
+
+      - name: Commit backlog
+        if: github.event_name == 'issue_comment'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add build/BACKLOG.md
+          git commit -m "backlog: /build from issue #${{ github.event.issue.number }}"
+          git pull --rebase
+          git push
+
+      - name: Wake HH builder (webhook)
+        if: github.event_name == 'issue_comment'
+        env:
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+          IDEA: ${{ steps.append.outputs.idea }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_URL: ${{ github.event.comment.html_url }}
+        run: |
+          BODY="$(jq -n --arg event "issue-ops" --arg idea "$IDEA" --argjson issue "$ISSUE_NUMBER" \
+            --arg comment_url "$COMMENT_URL" \
+            --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            '{event: $event, idea: $idea, issue: $issue, comment_url: $comment_url, run_url: $run_url}')"
+          code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+            -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" \
+            -H "Content-Type: application/json" \
+            -d "$BODY")"
+          echo "webhook HTTP status: $code"
+          [ "$code" = "200" ]
