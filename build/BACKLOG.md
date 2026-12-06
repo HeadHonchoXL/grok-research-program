@@ -20,7 +20,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **repo-pulse** — Script and workflow that write `data/repo-pulse.json` from the public GitHub API and `gh`: open issue count, latest commit SHA and message, latest tag, and the last 10 workflow run conclusions. Commit it on a schedule plus `workflow_dispatch`. Run the script once and keep the file. Shipped in `build/receipts/2026-12-06-repo-pulse.md`.
 
-- [ ] **heartbeat** — A workflow on a schedule (twice an hour, at :00 and :30) that appends one line to `data/heartbeat.log` (Pacific time, run URL) and POSTs to `BUILD_HH_WEBHOOK_URL` with `{event:'heartbeat', sha, run_url}` so the builder keeps getting work pokes. Commit the log. Prove one run wrote a line and the webhook returned 200.
+- [x] **heartbeat** — A workflow on a schedule (twice an hour, at :00 and :30) that appends one line to `data/heartbeat.log` (Pacific time, run URL) and POSTs to `BUILD_HH_WEBHOOK_URL` with `{event:'heartbeat', sha, run_url}` so the builder keeps getting work pokes. Commit the log. Prove one run wrote a line and the webhook returned 200. Shipped in `build/receipts/2026-12-06-heartbeat.md`.
 
 - [ ] **sticky-build-issue** — A workflow that finds or creates a "Build loop" issue and, after each push under `build/`, comments the open backlog items plus the latest receipt. Prove it with the issue URL and the comment.
 
@@ -69,3 +69,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **pulse-red-run-wake** — After `repo-pulse` writes `data/repo-pulse.json`, if any of the last 10 runs has conclusion `failure`, POST `{event:'repo-pulse-red', failed:[{workflow,url}], run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder wakes to look at the red run. Prove it with the HTTP status in the Actions log (force it with a dispatch input that treats `skipped` as red).
 
 - [ ] **pulse-in-dashboard** — Add a "Pulse" section to `scripts/build-dashboard.sh` from `data/repo-pulse.json`: open issues, latest commit, and a success/failure/skipped count over the last 10 runs. Prove it with one dashboard dispatch and the rendered section.
+
+- [ ] **heartbeat-dispatch-chain** — Have `heartbeat.yml` also run `gh workflow run build-chain.yml` on every beat (needs `actions: write`) and record the dispatched chain run URL in the same `data/heartbeat.log` line, so every 30 minutes the snapshots refresh on their own. Prove it with one heartbeat line that carries a chain run URL.
+
+- [ ] **heartbeat-gap-alarm** — Have `daily-green-check` (or a small step in `heartbeat.yml`) read the last line of `data/heartbeat.log`; when the previous beat is more than 75 minutes old (GitHub skipped scheduled runs), open or comment on a "Heartbeat gap" issue with the gap length and POST `{event:'heartbeat-gap', minutes, run_url}` to `BUILD_HH_WEBHOOK_URL`. Prove it with a forced gap via a dispatch input.
