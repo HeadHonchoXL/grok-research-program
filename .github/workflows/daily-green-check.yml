@@ -1,0 +1,36 @@
+name: daily-green-check
+# Every workflow should have at least one successful run in the last 24 hours.
+# Writes data/green-check.md and opens/comments on the "Build self-check" issue when one is not green.
+on:
+  schedule:
+    - cron: "15 16 * * *"
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+  actions: read
+  issues: write
+
+jobs:
+  green-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check every workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/green-check.sh
+
+      - name: Show table
+        run: cat data/green-check.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit table
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/green-check.md
+          git commit -m "data: green check [skip ci]" || echo "nothing new to commit"
+          git pull --rebase
+          git push
