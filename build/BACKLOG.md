@@ -118,3 +118,5 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **chain-wake-handler** — The HH builder now gets `{event:'build-chain', conclusion, children}` pokes every 3 hours. Add `scripts/chain-wake-summary.sh` that turns that payload (passed as a file or stdin) into a one-line `data/chain-wakes.log` entry (Pacific time, conclusion, per-child conclusions, parent URL), and call it from build-chain.yml right after the POST so every wake leaves a durable trail. Prove it with two lines from two chain runs.
 
 - [ ] **chain-webhook-fans-group-a** — Have the build-chain POST step also send the same body to `GROKBOT_WEBHOOK_URL` (bearer `GROKBOT_WEBHOOK_KEY`) when `conclusion` is `success`, so Group A research picks up fresh snapshots (status, HN, pulse) every 3 hours. Prove both HTTP statuses in one run log.
+
+- [ ] **issue-ops-ack-smoke** — Smoke test for issue-ops-ack: this comment should get a rocket reaction and a reply with the new backlog line and commit link. Filed by the HH builder; safe to check off once the reply is shown. (from issue #40: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458736076)
