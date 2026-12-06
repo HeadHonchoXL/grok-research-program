@@ -62,7 +62,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **ci-tests-dir-runner** — build-ci now has one step per test script (hn-notify-fixture, bump-look-at-test). Replace them with one step that runs every `tests/*-test.sh` and `tests/hn-*.sh`, prints PASS/FAIL per script into `$GITHUB_STEP_SUMMARY`, and fails the result if any fails, so a new test is a one-file drop with no workflow edit. Prove it with one build-ci run whose summary lists 2+ scripts. Shipped in `build/receipts/2026-12-06-ci-tests-dir-runner.md` (`tests/run-all.sh`, run 47685771977).
 
-- [ ] **bump-test-live-issue-from-hot** — Have `tests/bump-look-at-test.sh` pick the live issue number from the newest open `hot`-labeled "Look at:" issue (`gh issue list -l hot`) instead of hard-coding #109, falling back to 109, so the live-copy check follows whatever story is currently hot. Prove it with one build-ci log naming the chosen issue.
+- [x] **bump-test-live-issue-from-hot** — Have `tests/bump-look-at-test.sh` pick the live issue number from the newest open `hot`-labeled "Look at:" issue (`gh issue list -l hot`) instead of hard-coding #109, falling back to 109, so the live-copy check follows whatever story is currently hot. Prove it with one build-ci log naming the chosen issue. Shipped in `build/receipts/2026-12-06-bump-test-live-issue-from-hot.md` (code 0672196, build-ci run 47685771977 log: "live issue: #109 (newest open hot Look at: issue)").
 
 - [ ] **fixture-dispatch-in-ci** — Have build-ci (on push to scripts/hn-*.sh) dispatch `hn-frontpage.yml -f fixture=tests/fixtures/hn-109.json` and check its log has `seen-again webhook HTTP status: 200`, so the whole seen-again path is tested end to end on Actions after each change. Prove it with one build-ci run linking the child run.
 
@@ -225,3 +225,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **run-all-in-webhook** — Have `tests/run-all.sh` also write `/tmp/run-all.json` (`[{script, result, exit, secs}]`) and add it as `tests` to the build-ci HH webhook body, so a red build-ci wake names the failing test script. Prove it with one run whose webhook body (echoed without secrets) lists both scripts.
 
 - [ ] **event-ask-test** — Add `tests/event-ask-test.sh` (picked up by run-all with no workflow edit) that runs `bash scripts/event-ask.sh '"bitter lesson"'` and fails unless it reports 1+ hits including issue #109, so the /ask path is checked on every push. Prove it with one build-ci summary listing 3 scripts.
+
+- [ ] **receipt-gap-backfill** — Today bump-test-live-issue-from-hot shipped code (0672196) with no receipt and an open backlog line until a later wake found it. Add `scripts/receipt-gap-backfill.sh` that, for each `build: <slug>` commit on main with no `build/receipts/*-<slug>.md`, greps the newest build-ci run log for that slug's test output and writes a draft receipt plus checks the line off. Prove it on one planted gap.
+
+- [ ] **hot-issue-fixture-in-ci** — When the live hot issue picked by bump-look-at-test is not #109, also run `tests/run-fixtures.sh` against a fixture generated from that issue's HN item (title/id from the issue body), so a newly hot story gets the dedupe path tested too. Prove it with BUMP_ISSUE=111 and the generated fixture passing.
