@@ -13,6 +13,30 @@ echo "new stories in top 10: $count_new"
 echo "climbing stories: $count_climb"
 if [ "$count_new" = "0" ] && [ "$count_climb" = "0" ]; then echo "nothing entered or climbed the top 10"; exit 0; fi
 
+# hn-keywords-file: build keywords live in data/hn-keywords.txt (one grep -iE regex per line, # comments).
+kw_file="${HN_KEYWORDS_FILE:-$(dirname "$0")/../data/hn-keywords.txt}"
+match_kw() { # prints the first keyword line that matches $1, or nothing
+  [ -f "$kw_file" ] || { grep -qiE 'github actions|webhook|agent' <<<"$1" && grep -oiE 'github actions|webhook|agent' <<<"$1" | head -1; return 0; }
+  while IFS= read -r kw; do
+    kw="$(printf '%s' "$kw" | tr -d '\r')"; [ -z "$kw" ] && continue; [ "${kw:0:1}" = "#" ] && continue
+    if grep -qiE -- "$kw" <<<"$1"; then echo "$kw"; return 0; fi
+  done < "$kw_file"
+}
+echo "keywords: $(grep -vE '^(#|$)' "$kw_file" 2>/dev/null | paste -sd '|' -)"
+# tag every new/climbing story with the keyword that hit (null when none)
+tagged=/tmp/hn-diff-tagged.json
+jq -c '.' "$difffile" > "$tagged"
+for sect in new climbing; do
+  n="$(jq ".$sect | length" "$tagged")"
+  for ((i=0; i<n; i++)); do
+    t="$(jq -r ".$sect[$i].title" "$tagged")"
+    k="$(match_kw "$t")"
+    jq --arg k "$k" --arg s "$sect" --argjson i "$i" '.[$s][$i].keyword = (if $k == "" then null else $k end)' "$tagged" > "$tagged.tmp" && mv "$tagged.tmp" "$tagged"
+    [ -n "$k" ] && echo "keyword hit: $k <- $t"
+  done
+done
+difffile="$tagged"
+
 num="$(gh issue list --repo "$repo" --state open --search '"HN watch" in:title' --json number,title \
   --jq '[.[] | select(.title == "HN watch")][0].number // empty')"
 if [ -z "$num" ]; then
@@ -27,12 +51,12 @@ fi
   echo
   if [ "$count_new" != "0" ]; then
     echo "### New"
-    jq -r '.new[] | "- #\(.rank) [\(.title)](\(.url)) — \(.score) points · [discuss](https://news.ycombinator.com/item?id=\(.id))"' "$difffile"
+    jq -r '.new[] | "- #\(.rank) [\(.title)](\(.url)) — \(.score) points · [discuss](https://news.ycombinator.com/item?id=\(.id))\(if .keyword then " · 🔑 `\(.keyword)`" else "" end)"' "$difffile"
     echo
   fi
   if [ "$count_climb" != "0" ]; then
     echo "### Climbing"
-    jq -r '.climbing[] | "- #\(.rank) [\(.title)](\(.url)) — \(.prev_score) → \(.score) points (+\(.gain)) · [discuss](https://news.ycombinator.com/item?id=\(.id))"' "$difffile"
+    jq -r '.climbing[] | "- #\(.rank) [\(.title)](\(.url)) — \(.prev_score) → \(.score) points (+\(.gain)) · [discuss](https://news.ycombinator.com/item?id=\(.id))\(if .keyword then " · 🔑 `\(.keyword)`" else "" end)"' "$difffile"
     echo
   fi
   echo "Run: $run_url"
@@ -56,7 +80,8 @@ while IFS= read -r story; do
   [ -z "$story" ] && continue
   title="$(jq -r .title <<<"$story")"
   forced="$(jq -r '.forced_keyword // false' <<<"$story")"
-  if grep -qiE 'github actions|webhook|agent' <<<"$title" || [ "$forced" = "true" ]; then
+  hit="$(jq -r '.keyword // empty' <<<"$story")"
+  if [ -n "$hit" ] || [ "$forced" = "true" ]; then
     # look-at-dedupe: skip if any open or closed "Look at:" issue already carries this HN item id.
     item_id="$(jq -r .id <<<"$story")"
     existing="$(gh issue list --repo "$repo" --state all --limit 500 --search '"Look at:" in:title' --json number,body       --jq '[.[] | select(.body | test("item\\?id='"$item_id"'([^0-9]|$)"))][0].number // empty')"
@@ -97,7 +122,7 @@ Run: $run_url"
     fi
     if [ "${HN_WATCH_DRY:-}" = "1" ]; then echo "dry run: would open \"Look at: $title\" (HN item $item_id)"; continue; fi
     {
-      echo "HN story that matched the build keywords (GitHub Actions / webhook / agent)$( [ "$forced" = "true" ] && echo ' (forced match via force_keyword dispatch input)')."
+      echo "HN story that matched the build keywords in data/hn-keywords.txt$( [ -n "$hit" ] && echo " (keyword: \`$hit\`)")$( [ "$forced" = "true" ] && echo ' (forced match via force_keyword dispatch input)')."
       echo
       echo "Look at this story and decide what to build from it: $(jq -r .url <<<"$story")"
       echo "HN discussion: https://news.ycombinator.com/item?id=$(jq -r .id <<<"$story")"

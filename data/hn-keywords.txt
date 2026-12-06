@@ -1,0 +1,9 @@
+# HN build keywords: one case-insensitive extended regex per line (grep -iE).
+# A new HN top-10 story whose title matches any line becomes a "Look at:" issue labeled build,
+# and the HN watch comment marks it with the keyword that hit. Edit with a commit or a /build idea.
+github actions
+webhook
+agent
+\bMCP\b
+\bLLMs?\b
+\bcron\b
