@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 12:04:05 PST",
+  "fetched_at": "2026-12-06 12:59:32 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50784883,
       "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 575
+      "score": 620
     },
     {
       "rank": 2,
       "id": 50785014,
       "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 234
+      "score": 279
     },
     {
       "rank": 3,
       "id": 50785772,
       "title": "How fast can you break an elliptic curve?",
       "url": "https://ecdlp.live/",
-      "score": 113
+      "score": 137
     },
     {
       "rank": 4,
       "id": 50716851,
       "title": "I Randomly Started Caring About Coconut Water",
       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "score": 123
+      "score": 164
     },
     {
       "rank": 5,
       "id": 50784058,
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "score": 155
+      "score": 182
     },
     {
       "rank": 6,
-      "id": 50785466,
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "score": 52
-    },
-    {
-      "rank": 7,
       "id": 50783703,
       "title": "LLM UI Smells and How to Avoid Them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 438
+      "score": 485
+    },
+    {
+      "rank": 7,
+      "id": 50787332,
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "score": 47
     },
     {
       "rank": 8,
       "id": 50785178,
       "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
       "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-      "score": 48
+      "score": 56
     },
     {
       "rank": 9,
-      "id": 50716565,
-      "title": "How Hot Are Mitochondria?",
-      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 236
+      "id": 50785466,
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "score": 65
     },
     {
       "rank": 10,
-      "id": 50786310,
-      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
-      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-      "score": 14
+      "id": 50787125,
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "score": 11
     }
   ]
 }
