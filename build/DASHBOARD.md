@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-06 08:27:20 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 09:26:54 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -87,39 +87,39 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-06T16:27:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47673117672 |
-| event-search | completed | success | schedule | 2026-12-06T16:24:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47672849653 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-06T15:59:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47670258411 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-06T15:59:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47670256150 |
-| github-status | completed | success | workflow_dispatch | 2026-12-06T15:59:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47670253790 |
-| build-chain | completed | success | schedule | 2026-12-06T15:59:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47670243149 |
-| event-log | completed | success | schedule | 2026-12-06T15:58:27Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47670145711 |
-| hn-frontpage | completed | success | schedule | 2026-12-06T15:53:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47669711264 |
-| heartbeat | completed | success | schedule | 2026-12-06T15:36:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47667997767 |
-| daily-summary | completed | success | schedule | 2026-12-06T15:36:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47667928101 |
+| build-dashboard | in_progress |  | schedule | 2026-12-06T17:26:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47679157953 |
+| event-search | completed | success | schedule | 2026-12-06T17:22:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47678773934 |
+| daily-green-check | completed | success | schedule | 2026-12-06T17:04:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47676829731 |
+| event-log | completed | success | schedule | 2026-12-06T16:59:53Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47676381754 |
+| hn-frontpage | completed | success | schedule | 2026-12-06T16:55:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47675976013 |
+| heartbeat | completed | success | schedule | 2026-12-06T16:38:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47674222414 |
+| github-status | completed | success | schedule | 2026-12-06T16:33:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47673796767 |
+| repo-pulse | completed | success | schedule | 2026-12-06T16:29:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47673321114 |
+| github-events | completed | success | schedule | 2026-12-06T16:28:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47673227883 |
+| build-dashboard | completed | success | schedule | 2026-12-06T16:27:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47673117672 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-06 07:59:43 PST
+- Snapshot fetched: 2026-12-06 08:33:55 PST
 
 ## Pulse
 
 - Open issues: 118
-- Latest commit: `c5a4f60` data: hn frontpage snapshot (github-actions[bot], 2026-12-06T15:59:45Z)
+- Latest commit: `208cc36` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-06T16:28:27Z)
 - Latest tag: none
-- Last 10 runs: 6 success / 0 failure / 0 skipped / 4 other (in progress, cancelled)
-- Pulse fetched: 2026-12-06 07:59:50 PST
+- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-06 08:29:29 PST
 
 ## Snapshots
 
 ### HN top 3
 
-- #1 [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) — 211 points
-- #2 [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria) — 147 points
-- #3 [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) — 172 points
-- Snapshot fetched: 2026-12-06 07:59:45 PST
+- #1 [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en) — 167 points
+- #2 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 25 points
+- #3 [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria) — 181 points
+- Snapshot fetched: 2026-12-06 08:55:40 PST
 
 ### Last chain
 
@@ -134,7 +134,7 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/github-events.json` | 2026-12-06 07:27 PST | 59 min | fresh |
-| `data/github-status.json` | 2026-12-06 07:59 PST | 27 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-06 07:59 PST | 27 min | fresh |
-| `data/repo-pulse.json` | 2026-12-06 07:59 PST | 27 min | fresh |
+| `data/github-events.json` | 2026-12-06 08:28 PST | 58 min | fresh |
+| `data/github-status.json` | 2026-12-06 08:33 PST | 53 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-06 08:55 PST | 31 min | fresh |
+| `data/repo-pulse.json` | 2026-12-06 08:29 PST | 57 min | fresh |
