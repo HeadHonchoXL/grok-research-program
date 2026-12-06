@@ -1,0 +1,5 @@
+# C-004-06  ran_at=2026-12-06 05:54 PST  host=grok-bot-vm-562412892
+found: The Cursor GitHub App connected to the org or account that owns the repo
+found: GitHub Issues
+found: GitHub Actions workflows and secrets
+RESULT: PASS

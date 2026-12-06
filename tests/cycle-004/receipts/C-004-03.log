@@ -1,0 +1,4 @@
+# C-004-03  ran_at=2026-12-06 05:54 PST  host=grok-bot-vm-562412892
+found: When Slack or GitHub isn't connected, the Bot shows a card to connect it.
+found: Triggers start runs only for new activity, not for anything from before they existed.
+RESULT: PASS

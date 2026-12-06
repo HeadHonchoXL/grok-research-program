@@ -1,0 +1,5 @@
+# C-004-14  ran_at=2026-12-06 05:54 PST  host=grok-bot-vm-562412892
+found: `HOLD`
+found: Judge only GitHub-observable evidence
+found: Do not fix what you review
+RESULT: PASS

@@ -1,0 +1,4 @@
+# C-004-02  ran_at=2026-12-06 05:54 PST  host=grok-bot-vm-562412892
+found: Each GitHub App installation belongs to one Grok Build account or team
+found: GitHub installation is already connected to another Grok Build target.
+RESULT: PASS

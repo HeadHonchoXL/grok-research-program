@@ -1,0 +1,4 @@
+# C-004-12  ran_at=2026-12-06 05:54 PST  host=grok-bot-vm-562412892
+found: This event will only trigger a workflow run if the workflow file exists on the default branch.
+found: With the exception of workflow_dispatch and repository_dispatch
+RESULT: PASS
