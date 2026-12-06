@@ -1,0 +1,7 @@
+# C-006-04  cmd=bash scripts/run-claim.sh findings/cycle-006/claims/C-006-04.md  ran_at=2026-12-06 06:23 PST  host=grok-bot-vm-562412892
+curl: (22) The requested URL returned error: 429
+curl: (22) The requested URL returned error: 429
+with retry: exit=0 requests=2 body=ok
+no retry: exit=22 body=rate limit
+RESULT: PASS
+exit=0

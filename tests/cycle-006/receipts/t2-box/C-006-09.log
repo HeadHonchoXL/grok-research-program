@@ -1,0 +1,6 @@
+# C-006-09  cmd=bash scripts/run-claim.sh findings/cycle-006/claims/C-006-09.md  ran_at=2026-12-06 06:23 PST  host=grok-bot-vm-562412892
+found: so you don't need a public webhook URL, a GitHu
+found: --cursor-events
+absent as expected: Premium
+RESULT: PASS
+exit=0

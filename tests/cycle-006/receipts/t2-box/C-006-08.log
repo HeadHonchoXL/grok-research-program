@@ -1,0 +1,5 @@
+# C-006-08  cmd=bash scripts/run-claim.sh findings/cycle-006/claims/C-006-08.md  ran_at=2026-12-06 06:23 PST  host=grok-bot-vm-562412892
+found: Every Bot reply counts toward your usage, includin
+found: A Bot can send an asynchronous message to another 
+RESULT: PASS
+exit=0

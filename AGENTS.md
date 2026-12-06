@@ -40,7 +40,7 @@ Never invent a source. If something came from memory or an earlier chat and wasn
 
 ### Claim (R3)
 
-One file per claim at `findings/cycle-NNN/claims/C-NNN-XX.md`:
+One file per claim at `findings/cycle-NNN/claims/C-NNN-XX.md`. Number from the highest existing XX in that folder and never reuse an ID (two writers reused C-005-01..10 in cycle 005):
 
 ````
 # C-NNN-XX: <claim in one sentence, true or false>

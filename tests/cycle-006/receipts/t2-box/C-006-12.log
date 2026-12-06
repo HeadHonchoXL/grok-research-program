@@ -1,0 +1,5 @@
+# C-006-12  cmd=bash scripts/run-claim.sh findings/cycle-006/claims/C-006-12.md  ran_at=2026-12-06 06:23 PST  host=grok-bot-vm-562412892
+found: rename line
+MISSING: keep working as written
+RESULT: FAIL (exit 1)
+exit=1

@@ -1,0 +1,5 @@
+# C-006-11  cmd=bash scripts/run-claim.sh findings/cycle-006/claims/C-006-11.md  ran_at=2026-12-06 06:23 PST  host=grok-bot-vm-562412892
+found: no credits on scheduled checks
+found: Sentry events
+RESULT: PASS
+exit=0
