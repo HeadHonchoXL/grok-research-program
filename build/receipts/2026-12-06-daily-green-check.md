@@ -22,3 +22,18 @@ Local: `GREEN_CHECK_NO_ISSUE=1 bash scripts/green-check.sh` → `wrote data/gree
 Issue path proven: "Build self-check" issue https://github.com/HeadHonchoXL/grok-research-program/issues/42 (3 comments so far).
 
 Note: two builder runs picked this item at the same time; the duplicate `scripts/daily-green-check.sh` was removed and `scripts/green-check.sh` is the one the workflow uses.
+
+## Follow-up fixes (second HH builder run, 05:49 PST)
+
+A second builder run built the same item in parallel; its duplicate script was folded into this one:
+
+- Removed the duplicate `scripts/daily-green-check.sh`; `scripts/green-check.sh` is the single script the workflow runs.
+- `green-check.sh` now honors `GREEN_CHECK_HOURS` (default 24), and the workflow has a `workflow_dispatch` input `hours` that feeds it.
+- The check no longer flags itself: when running inside Actions, `daily-green-check.yml` is marked green as "this run" instead of NOT GREEN because its own run is still in progress (run 47656833161 had flagged itself).
+- Issue path proved locally with a 1-hour window (`GREEN_CHECK_HOURS=1`, daily-summary and research-cycle went red): opened https://github.com/HeadHonchoXL/grok-research-program/issues/42, second run commented https://github.com/HeadHonchoXL/grok-research-program/issues/42#issuecomment-7458420225.
+
+```
+gh workflow run daily-green-check.yml --ref main
+```
+
+- Run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657188111 — success, `Not green: 0`, self row reads `green | this run`.
