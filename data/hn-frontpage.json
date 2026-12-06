@@ -1,5 +1,5 @@
 {
-  "fetched_at": "forced-conflict decoy",
+  "fetched_at": "2026-12-06 10:50:57 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -12,7 +12,7 @@
     {
       "rank": 2,
       "id": 50785014,
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
       "score": 173
     },
