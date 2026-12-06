@@ -24,7 +24,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **sticky-build-issue** — A workflow that finds or creates a "Build loop" issue and, after each push under `build/`, comments the open backlog items plus the latest receipt. Prove it with the issue URL and the comment. Shipped in `build/receipts/2026-12-06-sticky-build-issue.md` (issue #59).
 
-- [ ] **wake-research-cycle** — A workflow that runs `gh workflow run research-cycle.yml` when `findings/**` is pushed, records the dispatched run URL in `data/research-cycle-kick.md`, and commits that file. Prove it with the dispatched run URL.
+- [x] **wake-research-cycle** — A workflow that runs `gh workflow run research-cycle.yml` when `findings/**` is pushed, records the dispatched run URL in `data/research-cycle-kick.md`, and commits that file. Prove it with the dispatched run URL. Shipped in `build/receipts/2026-12-06-wake-research-cycle.md`.
 
 - [ ] **label-to-backlog** — A workflow on `issues` labeled `build`: append the issue title and body as a new unchecked backlog item, commit, and POST to `BUILD_HH_WEBHOOK_URL` with `{event:'label-to-backlog', issue, title}`. Prove it by labeling one issue and showing the new backlog line.
 
@@ -77,3 +77,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **sticky-issue-webhook** — After `sticky-build-issue` comments on the "Build loop" issue (#59), POST `{event:'sticky-build-issue', issue_url, comment_url, open_count, run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder gets the comment link as its work poke. Prove it with the HTTP status in the Actions log.
 
 - [ ] **sticky-issue-edit-body** — Instead of only piling up comments, also rewrite the "Build loop" issue body (`gh issue edit --body-file`) with the current open backlog and the last 5 receipts, so the issue's top always shows the live state. Prove it with the edited body after one push under `build/`.
+
+- [ ] **research-kick-wakes-group-a** — After `wake-research-cycle` dispatches research-cycle, wait for that child run to finish, write its conclusion into the same `data/research-cycle-kick.md` row, and POST `{event:'research-kick', child_run_url, conclusion, findings}` to `GROKBOT_WEBHOOK_URL` so Group A learns its push was picked up. Prove it with the HTTP status in the Actions log.
+
+- [ ] **claim-tests-red-list** — build-ci keeps going red on the same research claim tests (C-001-04, C-001-11, C-002-06). Add a step that writes the failing claim IDs and their last 10 output lines to `data/claim-tests-red.md` and labels each matching claim issue `tested-fail`, so the red is triaged instead of silent. Prove it with one run and the file.
