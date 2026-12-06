@@ -7,6 +7,11 @@ on:
     paths:
       - "build/receipts/**"
   workflow_dispatch:
+    inputs:
+      force_bad_url:
+        description: "Send the Group A wake to a bad URL (tests the group-a-wake-failed builder wake)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -39,7 +44,12 @@ jobs:
         env:
           GROKBOT_WEBHOOK_URL: ${{ secrets.GROKBOT_WEBHOOK_URL }}
           GROKBOT_WEBHOOK_KEY: ${{ secrets.GROKBOT_WEBHOOK_KEY }}
+          FORCE_BAD_URL: ${{ inputs.force_bad_url }}
         run: |
+          if [ "${FORCE_BAD_URL:-false}" = "true" ]; then
+            echo "force_bad_url: sending Group A wake to https://example.invalid/group-a-hook"
+            GROKBOT_WEBHOOK_URL="https://example.invalid/group-a-hook"
+          fi
           BODY="$(jq -n --arg event "build-receipts" --arg sha "$GITHUB_SHA" \
             --argjson files "$(cat /tmp/files.json)" \
             --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
@@ -90,5 +100,20 @@ jobs:
           git pull --rebase origin main
           git push
 
+      - name: Wake HH builder when Group A wake was not 200
+        if: always() && steps.wake.outputs.code != '200'
+        env:
+          CODE: ${{ steps.wake.outputs.code }}
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+        run: |
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          BODY="$(jq -n --arg event "group-a-wake-failed" --arg http "${CODE:-000}" --arg sha "$GITHUB_SHA" --arg run_url "$RUN_URL"             '{event: $event, http: $http, sha: $sha, run_url: $run_url}')"
+          echo "$BODY"
+          hh="$(curl -sS -o /tmp/hh-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL"             -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY"             -H "Content-Type: application/json"             -d "$BODY")" || hh=000
+          echo "group-a-wake-failed HH webhook HTTP status: $hh"
+          echo "group-a-wake-failed HH webhook HTTP status: $hh" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Fail if either wake was not 200
+        if: ${{ !inputs.force_bad_url }}
         run: '[ "${{ steps.wake.outputs.code }}" = "200" ] && [ "${{ steps.wakeb.outputs.code }}" = "200" ]'
