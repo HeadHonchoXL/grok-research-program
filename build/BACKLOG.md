@@ -66,7 +66,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **ci-step-results-in-webhook** — Add a `checks` object to the build-ci HH webhook body (`{validate, cycle003, dupkeys, hn_fixture}` each pass/fail) and write the same table to `$GITHUB_STEP_SUMMARY`, so a red build-ci wake names which check broke. Prove it with one passing run's summary showing every check.
 
-- [ ] **hn-keywords-file** — Move the build keywords out of the script into `data/hn-keywords.txt` (one regex per line: GitHub Actions, webhook, agent, plus MCP, LLM, cron) so they can be changed with a /build or a commit, and have the HN watch comment mark matched stories with the keyword that hit. Prove it with one forced run showing the keyword in the comment.
+- [x] **hn-keywords-file** — Move the build keywords out of the script into `data/hn-keywords.txt` (one regex per line: GitHub Actions, webhook, agent, plus MCP, LLM, cron) so they can be changed with a /build or a commit, and have the HN watch comment mark matched stories with the keyword that hit. Prove it with one forced run showing the keyword in the comment. Shipped in `build/receipts/2026-12-06-hn-keywords-file.md` (run 47660566849, comment https://github.com/HeadHonchoXL/grok-research-program/issues/70#issuecomment-7458951127).
+
+- [ ] **keywords-from-issue-ops** — A `/keyword <regex>` comment (handled in issue-ops-build) appends the regex to `data/hn-keywords.txt`, commits, and replies with the line count and the current keyword list, so the HN watch can be steered from any issue. Prove it with one comment and the changed file.
+
+- [ ] **keyword-hit-stats** — Have `hn-watch-notify.sh` append one TSV row per keyword hit (Pacific time, keyword, HN id, title, run URL) to `data/hn-keyword-hits.tsv`, and have `build-dashboard.sh` show hits per keyword over the last 7 days so dead keywords are easy to spot. Prove it with two rows from two runs and the rendered section.
 
 - [x] **hn-in-chain** — Add `hn-frontpage.yml` as a second child in `build-chain.yml` next to `github-status` (both via `workflow_call`), so one chain run refreshes both snapshots. Prove it with one chain run where both child jobs succeed. Shipped in `build/receipts/2026-12-06-hn-in-chain.md` (run 47659557966, all 3 children green).
 
