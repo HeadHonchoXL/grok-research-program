@@ -29,8 +29,8 @@ jobs:
         id: dupkeys
         run: |
           set +e
-          python3 scripts/workflow-dup-keys.py .
-          echo "exit=$?" >> "$GITHUB_OUTPUT"
+          python3 scripts/workflow-dup-keys.py . 2>&1 | tee /tmp/dupkeys.out
+          echo "exit=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
 
       - name: Test suite (tests/run-all.sh runs every tests/*-test.sh, tests/run-*.sh, tests/hn-*.sh)
         id: tests
@@ -47,9 +47,11 @@ jobs:
           set +e
           # ci-step-results-in-webhook: one pass/fail per check, into the summary and the HH webhook body
           validate=pass; cycle003=pass; dupkeys=pass; run_all=pass; hn_fixture=pass
-          if ! bash scripts/validate.sh; then validate=fail; fi
+          bash scripts/validate.sh > /tmp/validate.out 2>&1; vrc=$?; cat /tmp/validate.out
+          [ "$vrc" = 0 ] || validate=fail
           if [ -f tests/cycle-003/run.sh ]; then
-            if ! bash tests/cycle-003/run.sh; then cycle003=fail; fi
+            bash tests/cycle-003/run.sh > /tmp/cycle003.out 2>&1; crc=$?; cat /tmp/cycle003.out
+            [ "$crc" = 0 ] || cycle003=fail
           else
             cycle003=missing
           fi
@@ -70,6 +72,14 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
           echo "checks=$checks" >> "$GITHUB_OUTPUT"
           echo "checks: $checks"
+          # fail-reason-in-webhook: short reasons (FAIL claim ids, failing run-all scripts, dup-key hits, lint lines)
+          FORCE_FAIL="${{ inputs.force_fail }}" bash scripts/ci-fail-reasons.sh > /tmp/reasons.json
+          reasons="$(cat /tmp/reasons.json)"; [ -n "$reasons" ] || reasons='[]'
+          echo "reasons=$reasons" >> "$GITHUB_OUTPUT"
+          echo "reasons: $reasons"
+          if [ "$result" != pass ]; then
+            { echo; echo "**fail reasons:**"; echo; printf '%s' "$reasons" | jq -r '.[] | "- " + .'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
           echo "result=$result" >> "$GITHUB_OUTPUT"
           echo "checks result: $result"
 
@@ -94,6 +104,7 @@ jobs:
           CHECK_RESULT: ${{ steps.checks.outputs.result }}
           WOULD_CLOSE: ${{ steps.dryclose.outputs.would_close }}
           CHECKS: ${{ steps.checks.outputs.checks }}
+          REASONS: ${{ steps.checks.outputs.reasons }}
         run: |
           if [ -z "${BUILD_HH_WEBHOOK_URL:-}" ]; then
             echo "BUILD_HH_WEBHOOK_URL is not set"
@@ -103,6 +114,7 @@ jobs:
             CHECK_RESULT=fail
           fi
           [ -n "${CHECKS:-}" ] || CHECKS='{}'
+          [ -n "${REASONS:-}" ] || REASONS='[]'
           COMMIT_MESSAGE="$(git log -1 --format=%B)"
           BODY="$(jq -n \
             --arg event "build-ci" \
@@ -112,7 +124,9 @@ jobs:
             --arg commit_message "$COMMIT_MESSAGE" \
             --argjson would_close "${WOULD_CLOSE:-[]}" \
             --argjson checks "$CHECKS" \
-            '{event: $event, sha: $sha, result: $result, run_url: $run_url, commit_message: $commit_message, would_close: $would_close, checks: $checks}')"
+            --argjson reasons "$REASONS" \
+            '{event: $event, sha: $sha, result: $result, run_url: $run_url, commit_message: $commit_message, would_close: $would_close, checks: $checks} + (if $result == "pass" then {} else {reasons: $reasons} end)')"
+          echo "webhook body reasons: $(printf '%s' "$BODY" | jq -c '.reasons // "none (pass)"')"
           echo "webhook body checks: $(printf '%s' "$BODY" | jq -c .checks)"
           echo "webhook body would_close: $(printf '%s' "$BODY" | jq -c .would_close)"
           code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
