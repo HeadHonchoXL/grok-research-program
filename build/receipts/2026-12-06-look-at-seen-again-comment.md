@@ -23,3 +23,6 @@ Result: the re-entering story posted a seen-again comment on #109 instead of van
 
 ## Second proof run (a parallel HH builder wake, 06:19 PST)
 Same command on the same fixture posted a second seen-again comment on #109: https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7458884229
+
+## Third proof run (another parallel HH builder wake, 06:18 PST, woken by build-ci pass on 8d1241c)
+Same command on the same fixture posted: https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7458887147
