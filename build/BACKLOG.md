@@ -50,11 +50,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **issue-ops-ack** — After issue-ops-build appends a /build idea, reply on the same issue with the new backlog line and the commit link, and react with a rocket on the triggering comment. (from issue #40: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458376968)
 
-- [x] **group-a-wake-log** — Have `receipts-wake-group-a.yml` append one line per wake (Pacific time, sha, receipt files, HTTP status, run URL) to `data/group-a-wakes.log` and commit it with `[skip ci]`, so there is a durable record of every time Group A was poked. Prove it with two lines from two real runs. Shipped in `build/receipts/2026-12-06-group-a-wake-log.md` (run 47659235791 line on main; 2 more runs woke Group A with 200 but lost the push race).
-
-- [ ] **logs-on-data-branch** — Append-only logs (`data/group-a-wakes.log`, `data/heartbeat.log`, future wake logs) lose pushes to main because something else pushes every few seconds (`cannot lock ref 'refs/heads/main'`). Write them to a dedicated `data-logs` branch that only log steps touch (checkout that branch, append, push), and have `build-dashboard.sh` read them from there with `git show origin/data-logs:<file>`. Prove it with three back-to-back receipt pushes all landing a line.
-
-- [ ] **group-a-wake-count-in-dashboard** — Add a "Group A wakes" line to `build/DASHBOARD.md`: wakes in the last 24h, non-200 count, and the latest line from `data/group-a-wakes.log`. Prove it with one dashboard dispatch.
+- [ ] **group-a-wake-log** — Have `receipts-wake-group-a.yml` append one line per wake (Pacific time, sha, receipt files, HTTP status, run URL) to `data/group-a-wakes.log` and commit it with `[skip ci]`, so there is a durable record of every time Group A was poked. Prove it with two lines from two real runs.
 
 - [ ] **receipt-wake-group-b-too** — Fan the receipt wake out: the same push on `build/receipts/**` also POSTs `{event:'build-receipts', sha, files, run_url}` to `GROKBOT_B_WEBHOOK_URL` (bearer `GROKBOT_B_WEBHOOK_KEY`) so the Group B test routine can test each new build. Prove both HTTP statuses in one run log.
 
@@ -110,15 +106,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **status-comment-on-change-only** — Have `scripts/status-comment.sh` compare the new indicator with the previous commit's `data/github-status.json` and only comment on "Daily summary" (#67) when the indicator or description changed (plus a `force` dispatch input), and POST `{event:'github-status-change', from, to, run_url}` to `BUILD_HH_WEBHOOK_URL` on a change. Prove it with one forced run's HTTP status and one unchanged run that skips the comment.
 
-<<<<<<< HEAD
 - [x] **workflow-dup-key-check** — Add a step to `build-ci.yml` that parses every `.github/workflows/*.yml` with a strict YAML loader that rejects duplicate keys (e.g. Python `yaml` with a custom loader) and fails with the file and key, since overlapping builder runs stacked `issues: write` three times in github-status.yml. Prove it with one run that lists 0 duplicates. Shipped in `build/receipts/2026-12-06-workflow-dup-key-check.md` (run 47659245195, 0 duplicates).
 
 - [ ] **dup-key-autofix** — When `scripts/workflow-dup-keys.py` finds duplicates in build-ci, open or comment on a "Workflow dup keys" issue listing each file:line/key and POST `{event:'workflow-dup-keys', dups, run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder wakes to merge the duplicate block. Prove it with a dispatch input that points the checker at a planted bad file and the HTTP status in the log.
 
 - [ ] **workflow-trigger-map** — Script that reads every workflow's `on:` block (via the same strict loader) and writes `data/workflow-map.md`: a table of workflow, triggers, schedules, which secrets/webhooks it POSTs to and which workflows it dispatches (grep `gh workflow run` / `uses: ./`), and have build-dashboard link it. Prove it with one run and the table.
-=======
-- [x] **workflow-dup-key-check** — Add a step to `build-ci.yml` that parses every `.github/workflows/*.yml` with a strict YAML loader that rejects duplicate keys (e.g. Python `yaml` with a custom loader) and fails with the file and key, since overlapping builder runs stacked `issues: write` three times in github-status.yml. Prove it with one run that lists 0 duplicates. Shipped in `build/receipts/2026-12-06-workflow-dup-key-check.md` (CI run 47659245195, 0 duplicates).
->>>>>>> 01f2ec7 (build: workflow-dup-key-check + hn-watch-score-climb (receipts, check off))
 
 - [ ] **events-bot-ratio** — Extend `scripts/github-events-snapshot.sh` to add a `summary` block to `data/github-events.json`: counts per event type and per actor (bot vs human) over the 15 events, and have `build-dashboard.sh` render it as an "Activity" section. Prove it with one dispatch and the rendered section.
 
