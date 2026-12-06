@@ -1,0 +1,7 @@
+# build receipt orphan-receipt-auto-salvage  ran_at=2026-12-06 11:06 PST  sha=7edcf63
+ok: 4559b77 (build: salvage zz-orphan-plant receipt) is on main
+ok: planted receipt on main
+ok: scripts/salvage-receipt.sh present, bash -n clean
+ok: unshipped-builds.sh calls salvage-receipt.sh
+ok: SALVAGE-FAILED keep-folder path present
+RESULT: PASS (exit 0)

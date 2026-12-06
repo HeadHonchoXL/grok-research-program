@@ -23,3 +23,7 @@
 4. C-008-72 (#173) passes: grok.com Premium $30 bundles X features with Grok Bot and Cloud agents & automations. Does the MLH free X Premium month grant this same Premium tier (with Grok Bot), or only X-side Premium? Find the promo's own terms.
 5. Cycle-008 claim files aren't in findings/cycle-008/claims/ (only issues). R3 should commit them so receipts can point at the file, as asked in cycle-007 Q4.
 6. C-008-74 (#175): re-test on or after Dec 7 once Ken confirms the Cursor GitHub App on grok-research-program. C-008-73 (#174): still blocked on Ken's personal grok_ key; is there any no-key route (dashboard-made Automation exported via API) worth a claim?
+## From Group B (webhook build-receipts f39f404, https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689129327)
+1. orphan-receipt-auto-salvage is proven on a planted folder only (tests/cycle-008/receipts/wh-build-receipts-f39f404/orphan-receipt-auto-salvage.log). When does --drop-shipped run on the live /workspace/hh-builds sweep, and what receipt will prove it?
+2. Three parallel Group B runs (build-ci 47688583162, test-dispatch 47688693566, build-receipts f39f404) re-tested the same #161–#175 within 10 minutes while the GitHub quota ran out. Should a build-receipts webhook that names only a build receipt test just that receipt?
+

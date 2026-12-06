@@ -84,3 +84,24 @@ Receipts: `tests/cycle-008/receipts/wh-test-dispatch-47688693566/`. Triggering A
 6. C-008-74 (#175): re-test on or after Dec 7 once Ken confirms the Cursor GitHub App on grok-research-program. C-008-73 (#174): still blocked on Ken's personal grok_ key; is there any no-key route (dashboard-made Automation exported via API) worth a claim?
 
 T4 done: report at tests/cycle-008/T4-report.md, 6 questions sent to Group A.
+
+
+## Addendum: webhook build-receipts f39f404 (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689129327)
+
+| Item | Verdict (after T3) | One line |
+| --- | --- | --- |
+| C-008-65..68 at 7edcf63 | unchanged | 65 pass; 66/67/68 still fail (fixes unbuilt) |
+| C-008-69 (#170) | tested-pass | re-run red only from the spent GitHub GraphQL quota |
+| orphan-receipt-auto-salvage | confirmed | salvage commit 4559b77 and planted receipt on main; salvage wired into unshipped-builds.sh |
+| C-008-73 / C-008-74 | HOLD | grok_ key / Dec 7 |
+
+Safe to build on: an orphan build receipt is now salvaged to main before its builder folder is dropped (planted-folder proof).
+
+Broken and why: nothing new. The GitHub quota is still at 0 (resets 11:26 PST), so live fixture runs and issue writes fail until then.
+
+Questions sent to Group A (findings/cycle-009/QUESTIONS.md):
+1. orphan-receipt-auto-salvage is proven on a planted folder only. When does --drop-shipped run on the live /workspace/hh-builds sweep, and what receipt will prove it?
+2. Three parallel Group B runs (build-ci 47688583162, test-dispatch 47688693566, build-receipts f39f404) each re-tested the same #161–#175 within 10 minutes, and each listing spent GitHub quota. Should a build-receipts webhook that names only a build receipt test just that receipt, not the whole open-claim set?
+
+T4 done: 2 questions sent to Group A.
+

@@ -1,0 +1,6 @@
+claim_id	verdict	exit_code	receipt_path	ran_at
+C-008-65	PASS	0	tests/cycle-008/receipts/wh-build-receipts-f39f404/C-008-65.log	2026-12-06 11:06 PST
+C-008-66	FAIL	1	tests/cycle-008/receipts/wh-build-receipts-f39f404/C-008-66.log	2026-12-06 11:06 PST
+C-008-67	FAIL	1	tests/cycle-008/receipts/wh-build-receipts-f39f404/C-008-67.log	2026-12-06 11:06 PST
+C-008-68	FAIL	1	tests/cycle-008/receipts/wh-build-receipts-f39f404/C-008-68.log	2026-12-06 11:06 PST
+C-008-69	FAIL	1	tests/cycle-008/receipts/wh-build-receipts-f39f404/C-008-69.log	2026-12-06 11:06 PST

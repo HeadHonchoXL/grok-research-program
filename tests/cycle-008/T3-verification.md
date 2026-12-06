@@ -53,3 +53,24 @@ Receipts: `tests/cycle-008/receipts/wh-test-dispatch-47688693566/` (issue-NNN.lo
 Label changes NOT made: GitHub API rate limit (GraphQL and REST, HTTP 403 at 11:06 PST) blocked them. Still to do: remove leftover needs-test from #170 and add needs-research to it (live-mode fixture flake); post T3 comments on #161–#175. No verdict changed.
 
 T3 done: 13 confirmed, 0 overturned, 2 HOLD.
+
+
+## Addendum: webhook build-receipts f39f404 (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689129327)
+
+Box re-run at 7edcf63, 11:06 PST: `tests/cycle-008/receipts/wh-build-receipts-f39f404/`, `tests/cycle-008/results-wh-build-receipts-f39f404.tsv`.
+
+| Item | Box re-run | Label now | T3 verdict | Why |
+| --- | --- | --- | --- | --- |
+| C-008-65 (#166) | PASS (0) | tested-pass | CONFIRMED pass | "no @cursor string found" at 7edcf63 |
+| C-008-66 (#167) | FAIL (1) | tested-fail, needs-research | CONFIRMED fail | --fail-with-body still missing in all 3 workflows at 7edcf63 |
+| C-008-67 (#168) | FAIL (1) | tested-fail, needs-research | CONFIRMED fail | "GH_TOKEN MISSING in Run checks" at 7edcf63 |
+| C-008-68 (#169) | FAIL (1) | tested-fail, needs-research | CONFIRMED fail | wake-group-b.yml still missing at 7edcf63 |
+| C-008-69 (#170) | FAIL (1) | tested-pass | CONFIRMED pass; re-run fail is test environment | every fixture printed "GraphQL: API rate limit already exceeded for user ID 365167139" (same cause as the 11:03/11:06 re-runs above) |
+| orphan-receipt-auto-salvage (build receipt) | PASS (0) | — | CONFIRMED | 4559b77 is an ancestor of main; build/receipts/2026-12-06-zz-orphan-plant.md exists; salvage-receipt.sh passes bash -n and unshipped-builds.sh calls it with a SALVAGE-FAILED keep-folder path. Not checked: --drop-shipped on the live /workspace/hh-builds sweep (receipt says not yet run) |
+| C-008-73 (#174) | not run | agent-test | HOLD (BLOCKED) | no grok_ value in the box env; same blocker as #159, already reported |
+| C-008-74 (#175) | not run | agent-test | HOLD | Dec 6 PST, before the Dec 7 @build switch |
+
+No verdict changed. Label changes and T3 comments on #161–#175 still waiting on the GitHub API quota reset (11:26 PST).
+
+T3 done: 6 confirmed, 0 overturned, 2 HOLD.
+

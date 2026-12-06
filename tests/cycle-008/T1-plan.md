@@ -49,3 +49,17 @@ Source: open issues labeled needs-test / agent-test / tested-pass / tested-fail 
 Receipts must hold the raw run-claim output with RESULT line, ran_at and host.
 
 T1 done: 15 planned, 13 runnable now.
+
+
+## Addendum: webhook build-receipts f39f404 (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689129327)
+
+Scope: same #161–#175 set (no T3 comment posted yet: GitHub API quota is at 0 until 11:26 PST), plus the webhook's build receipt.
+
+| Item | Runs on | How | Pass when |
+| --- | --- | --- | --- |
+| C-008-65..69 re-run at current main (7edcf63) | box | `bash tests/cycle-008/run-wh-build-receipts-f39f404.sh` | each claim's own test block exit code |
+| orphan-receipt-auto-salvage (build/receipts/2026-12-06-orphan-receipt-auto-salvage.md) | box | same script | 4559b77 on main, planted receipt on main, salvage-receipt.sh present + bash -n clean + called by unshipped-builds.sh, SALVAGE-FAILED keep-folder path present |
+| C-008-73 / C-008-74 | agent | — | not runnable: personal grok_ key missing / before Dec 7 |
+
+T1 done: 7 planned, 6 runnable now.
+
