@@ -1,2 +1,4 @@
 # look-at-dedupe recognizes the bitter-lesson story as already filed under #109
 look-at-dedupe: HN item 50779419 already has issue #109
+# and must never open a second Look at: issue for it
+!dry run: would open
