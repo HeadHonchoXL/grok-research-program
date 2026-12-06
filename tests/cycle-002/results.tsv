@@ -1,19 +1,34 @@
 claim_id	verdict	exit_code	receipt_path	ran_at
-C-001-01	PASS	0	tests/cycle-002/receipts/C-001-01.log	2026-12-06 01:24 PST
-C-001-02	PASS	0	tests/cycle-002/receipts/C-001-02.log	2026-12-06 01:24 PST
-C-001-03	PASS	0	tests/cycle-002/receipts/C-001-03.log	2026-12-06 01:24 PST
-C-001-04	PASS	0	tests/cycle-002/receipts/C-001-04.log	2026-12-06 01:24 PST
-C-001-05	PASS	0	tests/cycle-002/receipts/C-001-05.log	2026-12-06 01:24 PST
-C-001-06	PASS	0	tests/cycle-002/receipts/C-001-06.log	2026-12-06 01:24 PST
-C-001-07	PASS	0	tests/cycle-002/receipts/C-001-07.log	2026-12-06 01:24 PST
-C-001-08	PASS	0	tests/cycle-002/receipts/C-001-08.log	2026-12-06 01:24 PST
-C-001-09	PASS	0	tests/cycle-002/receipts/C-001-09.log	2026-12-06 01:24 PST
-C-001-10	PASS	0	tests/cycle-002/receipts/C-001-10.log	2026-12-06 01:24 PST
-C-001-11	PASS	0	tests/cycle-002/receipts/C-001-11.log	2026-12-06 01:24 PST
-C-001-12	PASS	0	tests/cycle-002/receipts/C-001-12.log	2026-12-06 01:24 PST
-C-001-13	PASS	0	tests/cycle-002/receipts/C-001-13.log	2026-12-06 01:24 PST
+C-001-01	PASS	0	tests/cycle-002/receipts/C-001-01.log	2026-12-06 04:50 PST
+C-001-02	PASS	0	tests/cycle-002/receipts/C-001-02.log	2026-12-06 04:50 PST
+C-001-03	PASS	0	tests/cycle-002/receipts/C-001-03.log	2026-12-06 04:50 PST
+C-001-04	PASS	0	tests/cycle-002/receipts/C-001-04.log	2026-12-06 04:50 PST
+C-001-05	PASS	0	tests/cycle-002/receipts/C-001-05.log	2026-12-06 04:50 PST
+C-001-06	PASS	0	tests/cycle-002/receipts/C-001-06.log	2026-12-06 04:50 PST
+C-001-07	PASS	0	tests/cycle-002/receipts/C-001-07.log	2026-12-06 04:50 PST
+C-001-08	PASS	0	tests/cycle-002/receipts/C-001-08.log	2026-12-06 04:50 PST
+C-001-09	PASS	0	tests/cycle-002/receipts/C-001-09.log	2026-12-06 04:50 PST
+C-001-10	PASS	0	tests/cycle-002/receipts/C-001-10.log	2026-12-06 04:50 PST
+C-001-11	PASS	0	tests/cycle-002/receipts/C-001-11.log	2026-12-06 04:50 PST
+C-001-12	PASS	0	tests/cycle-002/receipts/C-001-12.log	2026-12-06 04:50 PST
+C-001-13	PASS	0	tests/cycle-002/receipts/C-001-13.log	2026-12-06 04:50 PST
 C-001-14	PASS (GitHub Actions)	0	tests/cycle-002/receipts/C-001-14-actions.md	2026-12-06 01:23 PST
-C-001-15	PASS	0	tests/cycle-002/receipts/C-001-15.log	2026-12-06 01:24 PST
+C-001-15	PASS	0	tests/cycle-002/receipts/C-001-15.log	2026-12-06 04:50 PST
 C-001-16	PENDING (agent-test baseline; needs 7 days)	-	tests/cycle-002/receipts/C-001-16-agent.md	2026-12-06 01:25 PST
 C-001-17	BLOCKED (needs cursor.com sign-in in box browser)	-	tests/cycle-002/receipts/C-001-17-agent.md	2026-12-06 01:26 PST
+C-002-01	PASS	0	tests/cycle-002/receipts/C-002-01.log	2026-12-06 04:50 PST
+C-002-02	PASS	0	tests/cycle-002/receipts/C-002-02.log	2026-12-06 04:50 PST
+C-002-03	PASS	0	tests/cycle-002/receipts/C-002-03.log	2026-12-06 04:50 PST
+C-002-04	PASS	0	tests/cycle-002/receipts/C-002-04.log	2026-12-06 04:50 PST
+C-002-05	PASS	0	tests/cycle-002/receipts/C-002-05.log	2026-12-06 04:50 PST
+C-002-06	PASS	0	tests/cycle-002/receipts/C-002-06.log	2026-12-06 04:50 PST
+C-002-07	PASS	0	tests/cycle-002/receipts/C-002-07.log	2026-12-06 04:50 PST
+C-002-08	PASS	0	tests/cycle-002/receipts/C-002-08.log	2026-12-06 04:50 PST
+C-002-09	PASS	0	tests/cycle-002/receipts/C-002-09.log	2026-12-06 04:50 PST
+C-002-10	PASS	0	tests/cycle-002/receipts/C-002-10.log	2026-12-06 04:50 PST
+C-002-11	PASS	0	tests/cycle-002/receipts/C-002-11.log	2026-12-06 04:50 PST
+C-002-12	skipped (needs-grokbot-ui)	-	-	-
+C-002-13	skipped (needs-github)	-	-	-
+C-002-14	skipped (needs-grokbot-ui)	-	-	-
+C-002-15	skipped (needs-grokbot-ui)	-	-	-
 C-001-02	PASS (live webhook)	0	tests/cycle-002/receipts/C-001-02-live.md	2026-12-06 01:23 PST

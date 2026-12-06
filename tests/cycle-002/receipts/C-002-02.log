@@ -1,0 +1,3 @@
+# C-002-02  ran_at=2026-12-06 04:50 PST  host=grok-bot-vm-562412892
+match: GitHub, Microsoft Teams, Linear, Sentry, and PagerDuty triggers use apps connected to your Cursor account
+RESULT: PASS

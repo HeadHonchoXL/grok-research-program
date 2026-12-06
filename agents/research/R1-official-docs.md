@@ -7,10 +7,10 @@
 **Sources, in this order:**
 1. Grok Bot docs: https://docs.grok.com/grok-bot/overview and everything linked from it (skills, routines, routine triggers, group chats, permissions).
 2. Grok Build docs: https://docs.grok.com/build/agents-window/cloud-agent/automations, https://docs.grok.com/build/agents-window/integrations/github, https://docs.grok.com/build/agents-window/cloud-agent.
-3. grok.com news and guides: https://grok.com/news, https://grok.com/guides/bot/grok-bot-101.
+3. grok.com news, guides, pricing and changelog: https://grok.com/news, https://grok.com/guides/bot/grok-bot-101, https://grok.com/pricing (plan gates), https://grok.com/product/bot/changelog.
 4. x.ai: https://x.ai/news, https://x.ai/bot/guides.
 5. GitHub Actions docs (https://docs.github.com/en/actions) for anything the workflows depend on.
-6. The tools we compare against, from their own docs: Claude Code GitHub Actions, run-gemini-cli, Jules.
+6. The tools we compare against, from their own docs: Claude Code GitHub Actions, run-gemini-cli (read the raw README at raw.githubusercontent.com). Jules shuts down Dec 31, 2026 (C-002-08), so it's dropped.
 
 **Do:** open every page you cite this cycle. Quote exact words. Note the page's "Last updated" date if it shows one. Answer every question in `QUESTIONS.md` that an official source can answer, and say which you couldn't.
 
