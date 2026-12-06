@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 13:58:03 PST",
+  "fetched_at": "2026-12-06 14:00:48 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,28 +7,28 @@
       "id": 50784883,
       "title": "Making open-source models reliable research assistants for mathematicians",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 660
+      "score": 662
     },
     {
       "rank": 2,
       "id": 50785014,
       "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 328
+      "score": 333
     },
     {
       "rank": 3,
       "id": 50785772,
       "title": "How fast can you break an elliptic curve?",
       "url": "https://ecdlp.live/",
-      "score": 168
+      "score": 172
     },
     {
       "rank": 4,
       "id": 50787332,
       "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "score": 168
+      "score": 176
     },
     {
       "rank": 5,
@@ -39,38 +39,38 @@
     },
     {
       "rank": 6,
-      "id": 50783703,
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 522
+      "id": 50788058,
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "score": 5
     },
     {
       "rank": 7,
+      "id": 50783703,
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "score": 525
+    },
+    {
+      "rank": 8,
       "id": 50736518,
       "title": "Quantization Everywhere with Rotated Fourier Surrogate",
       "url": "https://arxiv.org/abs/2612.00568",
       "score": 18
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": 50784058,
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
       "score": 202
     },
     {
-      "rank": 9,
-      "id": 50788058,
-      "title": "Show HN: German Enigma Machine Walkthrough",
-      "url": "https://raemond.com/enigma/",
-      "score": 4
-    },
-    {
       "rank": 10,
       "id": 50785178,
       "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
       "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-      "score": 69
+      "score": 70
     }
   ]
 }
