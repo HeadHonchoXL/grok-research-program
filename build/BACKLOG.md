@@ -106,7 +106,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **status-comment-on-change-only** — Have `scripts/status-comment.sh` compare the new indicator with the previous commit's `data/github-status.json` and only comment on "Daily summary" (#67) when the indicator or description changed (plus a `force` dispatch input), and POST `{event:'github-status-change', from, to, run_url}` to `BUILD_HH_WEBHOOK_URL` on a change. Prove it with one forced run's HTTP status and one unchanged run that skips the comment.
 
-- [ ] **workflow-dup-key-check** — Add a step to `build-ci.yml` that parses every `.github/workflows/*.yml` with a strict YAML loader that rejects duplicate keys (e.g. Python `yaml` with a custom loader) and fails with the file and key, since overlapping builder runs stacked `issues: write` three times in github-status.yml. Prove it with one run that lists 0 duplicates.
+- [x] **workflow-dup-key-check** — Add a step to `build-ci.yml` that parses every `.github/workflows/*.yml` with a strict YAML loader that rejects duplicate keys (e.g. Python `yaml` with a custom loader) and fails with the file and key, since overlapping builder runs stacked `issues: write` three times in github-status.yml. Prove it with one run that lists 0 duplicates. Shipped in `build/receipts/2026-12-06-workflow-dup-key-check.md` (run 47659245195, 0 duplicates).
+
+- [ ] **dup-key-autofix** — When `scripts/workflow-dup-keys.py` finds duplicates in build-ci, open or comment on a "Workflow dup keys" issue listing each file:line/key and POST `{event:'workflow-dup-keys', dups, run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder wakes to merge the duplicate block. Prove it with a dispatch input that points the checker at a planted bad file and the HTTP status in the log.
+
+- [ ] **workflow-trigger-map** — Script that reads every workflow's `on:` block (via the same strict loader) and writes `data/workflow-map.md`: a table of workflow, triggers, schedules, which secrets/webhooks it POSTs to and which workflows it dispatches (grep `gh workflow run` / `uses: ./`), and have build-dashboard link it. Prove it with one run and the table.
 
 - [ ] **events-bot-ratio** — Extend `scripts/github-events-snapshot.sh` to add a `summary` block to `data/github-events.json`: counts per event type and per actor (bot vs human) over the 15 events, and have `build-dashboard.sh` render it as an "Activity" section. Prove it with one dispatch and the rendered section.
 
