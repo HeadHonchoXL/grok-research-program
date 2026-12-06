@@ -50,7 +50,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **issue-ops-ack** — After issue-ops-build appends a /build idea, reply on the same issue with the new backlog line and the commit link, and react with a rocket on the triggering comment. (from issue #40: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458376968)
 
-- [ ] **group-a-wake-log** — Have `receipts-wake-group-a.yml` append one line per wake (Pacific time, sha, receipt files, HTTP status, run URL) to `data/group-a-wakes.log` and commit it with `[skip ci]`, so there is a durable record of every time Group A was poked. Prove it with two lines from two real runs.
+- [x] **group-a-wake-log** — Have `receipts-wake-group-a.yml` append one line per wake (Pacific time, sha, receipt files, HTTP status, run URL) to `data/group-a-wakes.log` and commit it with `[skip ci]`, so there is a durable record of every time Group A was poked. Prove it with two lines from two real runs. Shipped in `build/receipts/2026-12-06-group-a-wake-log.md` (lines from runs 47659235791 and 47659332876 on main; 2 other runs woke Group A with 200 but lost the push race).
+
+- [ ] **logs-on-data-branch** — Append-only logs (`data/group-a-wakes.log`, `data/heartbeat.log`, future wake logs) lose pushes to main because something else pushes every few seconds (`cannot lock ref 'refs/heads/main'`). Write them to a dedicated `data-logs` branch that only log steps touch (checkout that branch, append, push), and have `build-dashboard.sh` read them from there with `git show origin/data-logs:<file>`. Prove it with three back-to-back receipt pushes all landing a line.
+
+- [ ] **group-a-wake-count-in-dashboard** — Add a "Group A wakes" line to `build/DASHBOARD.md`: wakes in the last 24h, non-200 count, and the latest line from `data/group-a-wakes.log`. Prove it with one dashboard dispatch.
 
 - [ ] **receipt-wake-group-b-too** — Fan the receipt wake out: the same push on `build/receipts/**` also POSTs `{event:'build-receipts', sha, files, run_url}` to `GROKBOT_B_WEBHOOK_URL` (bearer `GROKBOT_B_WEBHOOK_KEY`) so the Group B test routine can test each new build. Prove both HTTP statuses in one run log.
 
