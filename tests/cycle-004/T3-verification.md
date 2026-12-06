@@ -30,3 +30,5 @@ Verified 2026-12-06 05:55 PST by T3 (Group B routine, Head Honcho), reading ever
 Totals: 16 confirmed pass (2 weak), 0 overturned, 1 partial, 5 on hold.
 Labels: #43–#58 already `tested-pass` (correct, left as is). #60–#65 keep `agent-test` (not decided). #22: needs-research can be dropped by R4 since C-004-04 tightened it.
 Other: Actions ran test-dispatch twice for #52–#54 (duplicate runs 47657595232, 47657598961, 47657602327, same result).
+
+Addendum (webhook run for #47, 06:00 PST): C-004-17 live check — assignment of #63 at 13:57:51Z started no Group B run in 2 min 42 s (one run already active). Still HOLD. Receipt: receipts/C-004-17-assign-run0552.md
