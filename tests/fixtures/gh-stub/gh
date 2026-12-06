@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# local-fixtures-match-ci: fake `gh` used when FIXTURE_OFFLINE=1. Answers the read calls hn-watch-notify.sh makes
+# from canned JSON in this folder (refresh with scripts/fixture-gh-capture.sh) and turns every write into a no-op
+# that prints "gh-stub: would ..." to stderr, so a fixture run gives the same output on the box and in build-ci.
+dir="$(cd "$(dirname "$0")" && pwd)"
+args=("$@"); jqexpr=""; search=""; num=""
+for ((i=0; i<${#args[@]}; i++)); do
+  case "${args[$i]}" in
+    --jq) jqexpr="${args[$((i+1))]}";;
+    --search) search="${args[$((i+1))]}";;
+  esac
+done
+out() { if [ -n "$jqexpr" ]; then jq -r "$jqexpr" "$1"; else cat "$1"; fi; }
+case "$1 $2" in
+  "issue list")
+    case "$search" in
+      *'HN watch'*) out "$dir/issues-hn-watch.json";;
+      *'Look at:'*) out "$dir/issues-look-at.json";;
+      *) out "$dir/issues-look-at.json";;
+    esac;;
+  "issue view")
+    num="$3"; f="$dir/view-$num.json"; [ -f "$f" ] || f="$dir/view-default.json"; out "$f";;
+  "api "*)
+    num="$(sed -nE 's#.*/issues/([0-9]+)/comments.*#\1#p' <<<"$2")"
+    f="$dir/comments-$num.json"; [ -f "$f" ] || f="$dir/comments-default.json"; out "$f";;
+  *)
+    echo "gh-stub: would gh $*" >&2
+    case "$1 $2" in
+      "issue create"|"issue comment") echo "https://github.com/HeadHonchoXL/grok-research-program/issues/0#gh-stub";;
+    esac;;
+esac
+exit 0

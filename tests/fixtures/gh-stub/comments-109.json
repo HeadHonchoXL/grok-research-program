@@ -1,0 +1,122 @@
+[
+  {
+    "body": "Moved to the build backlog by label-to-backlog.\n\nNew line in build/BACKLOG.md (https://github.com/HeadHonchoXL/grok-research-program/blob/main/build/BACKLOG.md):\n\n~~~\n- [ ] **look-at-the-bitter-lesson** — Look at: The bitter lesson for agent memory. HN story that matched the build keywords (GitHub Actions / webhook / agent). Look at this story and decide what to build from it: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory HN discussion: https://news.ycombinator.com/item?id=50779419 Found by hn-frontpage run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659572501 (from issue #109: https://github.com/HeadHonchoXL/grok-research-program/issues/109, label build)\n~~~\n\nCommit: https://github.com/HeadHonchoXL/grok-research-program/commit/70013569a41a696be339489be89f6409711dfb5b\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659592228\n\nClosing this issue; the HH builder picks it up from the backlog.\n"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 06:18 PST)\nRun: local look-at-seen-again-comment proof (builder run, woken by hn-new-story run 47660003495)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 06:18 PST)\nRun: local run (HH builder, look-at-seen-again-comment)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 06:18 PST)\nRun: local run (HH builder, look-at-seen-again-comment)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 06:19 PST)\nRun: local seen-again-count-label proof (HH builder, woken by build-ci pass 82a0098)"
+  },
+  {
+    "body": "Reopened by seen-again-count-label: seen again 4 times in the HN top 10. Run: local seen-again-count-label proof (HH builder, woken by build-ci pass 82a0098)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 06:19 PST)\nRun: local seen-again-count-label proof (HH builder, 2026-12-06 06:19 PST)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 06:20 PST)\nRun: local seen-again-count-label proof (HH builder, 06:20 PST)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 06:21 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47660341147"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 06:23 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47660566849"
+  },
+  {
+    "body": "/ask \"bitter lesson\""
+  },
+  {
+    "body": "**/ask** `\"bitter lesson\"`\n\n```\nquery '\"bitter lesson\"': 8 hits\n- 2026-12-06T18:29:35Z comment comment on #109\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462531381\n  /ask \"[bitter lesson]\"\n- 2026-12-06T14:13:45Z comment comment on #70\n  https://github.com/HeadHonchoXL/grok-research-program/issues/70#issuecomment-7458814666\n  **HN top 10 update** (2026-12-06 06:13 PST)  ### New - #10 [The [bitter lesson] for agent memory](https://hatchery.build/blog/the-[bitter] … \n- 2026-12-06T14:23:22Z comment comment on #70\n  https://github.com/HeadHonchoXL/grok-research-program/issues/70#issuecomment-7458951127\n  **HN top 10 update** (2026-12-06 06:23 PST)  ### New - #5 [The [bitter lesson] for agent memory](https://hatchery.build/blog/the-[bitter] … \n- 2026-12-06T06:25:17-08:00 commit build: look-at-the-bitter-lesson (event-log code)\n  https://github.com/HeadHonchoXL/grok-research-program/commit/090d94a9a4d7665d72f3a44ffde8babb271c0b8c\n  \n- 2026-12-06T06:24:53-08:00 commit build: look-at-the-bitter-lesson (event-log code) [skip ci]\n  https://github.com/HeadHonchoXL/grok-research-program/commit/6b2cb4f3750b87ffbf504d3119a15cee25db4b21\n  \n- 2026-12-06T06:25:03-08:00 commit build: look-at-the-bitter-lesson (event-log code) [skip ci]\n  https://github.com/HeadHonchoXL/grok-research-program/commit/3abee479ce69c57e41535d08e6d353956a873a56\n  \n- 2026-12-06T10:29:23-08:00 commit build: look-at-the-bitter-lesson (event-ask code) [skip ci]\n  https://github.com/HeadHonchoXL/grok-research-program/commit/1e3c8c425f197d58c42b407a2d31a7ea483c4ca8\n  \n- 2026-12-06T14:13:47Z issue #109 Look at: The bitter lesson for agent memory [open] {build,hot}\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109\n   … https://hatchery.build/blog/the-[bitter-lesson]-for-agent-memory HN discussion: https://news.ycombinator.com/item?id=50779419 Found by hn-frontpage run … \n```\n\n_Searched 1295 raw events in data/event-search.jsonl (commits, receipts, logs, issues, comments, runs)._\n\n[run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47685595021)\n"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:33 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47685978629"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:33 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47685995121"
+  },
+  {
+    "body": "Backlog line **look-at-the-bitter-lesson** for this issue is already built and checked off, so removing the `hot` label (hot-skips-built-lines).\nReceipt: https://github.com/HeadHonchoXL/grok-research-program/blob/main/build/receipts/2026-12-06-look-at-the-bitter-lesson.md\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686061253"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:35 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686159306"
+  },
+  {
+    "body": "Backlog line **look-at-the-bitter-lesson** for this issue is already built and checked off, so removing the `hot` label (hot-skips-built-lines).\nReceipt: https://github.com/HeadHonchoXL/grok-research-program/blob/main/build/receipts/2026-12-06-look-at-the-bitter-lesson.md\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/local"
+  },
+  {
+    "body": "Backlog line **look-at-the-bitter-lesson** for this issue is already built and checked off, so removing the `hot` label (hot-skips-built-lines).\nReceipt: https://github.com/HeadHonchoXL/grok-research-program/blob/main/build/receipts/2026-12-06-look-at-the-bitter-lesson.md\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686199848"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:35 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686242204"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:37 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686425738"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:38 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686537735\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:39 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686554201\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:39 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686581681\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "Closing as completed: backlog line **look-at-the-bitter-lesson** is checked off (built-look-at-closes). Dedupe still sees this closed issue, so the story won't open a second Look at: issue. Run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686618441"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:41 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686740567\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:41 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686770018\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:42 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686878907\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:42 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686870419\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:43 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686949278"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:43 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686957730"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:45 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687153797\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "**/ask** `\"bitter lesson\"`\n\n```\nquery '\"bitter lesson\"': 8 hits\n- 2026-12-06T18:29:49Z comment comment on #109\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462534792\n  **/ask** `\"[bitter lesson]\"`  ``` query '\"[bitter lesson]\"': 8 hits - 2026-12-06T18:29:35Z comment comment on #109   https://github.com/HeadHonchoXL/grok-research-program … \n- 2026-12-06T14:13:45Z comment comment on #70\n  https://github.com/HeadHonchoXL/grok-research-program/issues/70#issuecomment-7458814666\n  **HN top 10 update** (2026-12-06 06:13 PST)  ### New - #10 [The [bitter lesson] for agent memory](https://hatchery.build/blog/the-[bitter] … \n- 2026-12-06T14:23:22Z comment comment on #70\n  https://github.com/HeadHonchoXL/grok-research-program/issues/70#issuecomment-7458951127\n  **HN top 10 update** (2026-12-06 06:23 PST)  ### New - #5 [The [bitter lesson] for agent memory](https://hatchery.build/blog/the-[bitter] … \n- 2026-12-06T10:30:35-08:00 commit build: look-at-the-bitter-lesson\n  https://github.com/HeadHonchoXL/grok-research-program/commit/55b2b15557b72130948401ee88f0fae37b73b58a\n  \n- 2026-12-06T18:29:35Z comment comment on #109\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462531381\n  /ask \"[bitter lesson]\"\n- 2026-12-06T18:34:11Z comment comment on #109\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462599235\n  Backlog line **look-at-the-[bitter-lesson]** for this issue is already built and checked off, so removing the `hot` label (hot-skips-built … \n- 2026-12-06T18:35:29Z comment comment on #109\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462618170\n  Backlog line **look-at-the-[bitter-lesson]** for this issue is already built and checked off, so removing the `hot` label (hot-skips-built … \n- 2026-12-06T18:35:34Z comment comment on #109\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462619364\n  Backlog line **look-at-the-[bitter-lesson]** for this issue is already built and checked off, so removing the `hot` label (hot-skips-built … \n```\n\n_Searched 1754 raw events in data/event-search.jsonl (commits, receipts, logs, issues, comments, runs)._\n\n[run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687291267)\n"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:46 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687300617\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "**/ask** `\"bitter lesson\"`\n\n```\nquery '\"bitter lesson\"': 8 hits\n- 2026-12-06T18:29:49Z comment comment on #109\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462534792\n  **/ask** `\"[bitter lesson]\"`  ``` query '\"[bitter lesson]\"': 8 hits - 2026-12-06T18:29:35Z comment comment on #109   https://github.com/HeadHonchoXL/grok-research-program … \n- 2026-12-06T18:46:31Z comment comment on #109\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462781162\n  **/ask** `\"[bitter lesson]\"`  ``` query '\"[bitter lesson]\"': 8 hits - 2026-12-06T18:29:49Z comment comment on #109   https://github.com/HeadHonchoXL/grok-research-program … \n- 2026-12-06T14:13:45Z comment comment on #70\n  https://github.com/HeadHonchoXL/grok-research-program/issues/70#issuecomment-7458814666\n  **HN top 10 update** (2026-12-06 06:13 PST)  ### New - #10 [The [bitter lesson] for agent memory](https://hatchery.build/blog/the-[bitter] … \n- 2026-12-06T14:23:22Z comment comment on #70\n  https://github.com/HeadHonchoXL/grok-research-program/issues/70#issuecomment-7458951127\n  **HN top 10 update** (2026-12-06 06:23 PST)  ### New - #5 [The [bitter lesson] for agent memory](https://hatchery.build/blog/the-[bitter] … \n- 2026-12-06T10:30:35-08:00 commit build: look-at-the-bitter-lesson\n  https://github.com/HeadHonchoXL/grok-research-program/commit/55b2b15557b72130948401ee88f0fae37b73b58a\n  \n- 2026-12-06T18:29:35Z comment comment on #109\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462531381\n  /ask \"[bitter lesson]\"\n- 2026-12-06T18:34:11Z comment comment on #109\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462599235\n  Backlog line **look-at-the-[bitter-lesson]** for this issue is already built and checked off, so removing the `hot` label (hot-skips-built … \n- 2026-12-06T18:35:29Z comment comment on #109\n  https://github.com/HeadHonchoXL/grok-research-program/issues/109#issuecomment-7462618170\n  Backlog line **look-at-the-[bitter-lesson]** for this issue is already built and checked off, so removing the `hot` label (hot-skips-built … \n```\n\n_Searched 1764 raw events in data/event-search.jsonl (commits, receipts, logs, issues, comments, runs)._\n\n[run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687329906)\n"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:47 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687368164"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:50 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687702082\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:50 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687721718\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:51 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687758083\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:51 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687790957\nAlready built: build/receipts/2026-12-06-look-at-the-bitter-lesson.md (no builder wake, no backlog bump)"
+  },
+  {
+    "body": "seen again in the HN top 10: #5 · 212 points · [discuss](https://news.ycombinator.com/item?id=50779419) (2026-12-06 10:51 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687795787"
+  }
+]

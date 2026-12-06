@@ -13,6 +13,12 @@ set -uo pipefail
 cd "$(dirname "$0")/.."
 pass=0; fail=0; skip=0
 FIXTURE_DIR="${FIXTURE_DIR:-tests/fixtures}"
+# local-fixtures-match-ci: FIXTURE_OFFLINE=1 puts tests/fixtures/gh-stub/gh first on PATH, so issue lookups come from
+# canned JSON (refresh: scripts/fixture-gh-capture.sh) and the box and build-ci see identical issue data.
+if [ "${FIXTURE_OFFLINE:-0}" = "1" ]; then
+  export PATH="$PWD/tests/fixtures/gh-stub:$PATH"
+  echo "offline: gh stubbed from tests/fixtures/gh-stub ($(command -v gh))"
+fi
 for json in "$FIXTURE_DIR"/*.json; do
   name="$(basename "$json" .json)"; expect="$FIXTURE_DIR/$name.expect"
   if [ ! -f "$expect" ]; then echo "SKIP $name (no $expect)"; skip=$((skip+1)); continue; fi

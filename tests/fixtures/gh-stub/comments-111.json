@@ -1,0 +1,11 @@
+[
+  {
+    "body": "Moved to the build backlog by label-to-backlog.\n\nNew line in build/BACKLOG.md (https://github.com/HeadHonchoXL/grok-research-program/blob/main/build/BACKLOG.md):\n\n~~~\n- [ ] **look-at-how-hot-are** — Look at: How Hot Are Mitochondria?. HN story that matched the build keywords (GitHub Actions / webhook / agent) (forced match via force_keyword dispatch input). Look at this story and decide what to build from it: https://matthewleighton.substack.com/p/how-hot-are-mitochondria HN discussion: https://news.ycombinator.com/item?id=50716565 Found by hn-frontpage run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47660003495 (from issue #111: https://github.com/HeadHonchoXL/grok-research-program/issues/111, label build)\n~~~\n\nCommit: https://github.com/HeadHonchoXL/grok-research-program/commit/f8eb06d3fd9948f42525cd15da6a7764cc28d4ea\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47660027694\n\nClosing this issue; the HH builder picks it up from the backlog.\n"
+  },
+  {
+    "body": "seen again in the HN top 10: #7 · 180 points · [discuss](https://news.ycombinator.com/item?id=50716565) (2026-12-06 06:25 PST)\nRun: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47660771603"
+  },
+  {
+    "body": "Forced test, not a real match: this Look at: issue came from a force_keyword run, so label-to-backlog added no backlog line. It stays here so look-at-dedupe still sees the HN item. Run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47685318737"
+  }
+]
