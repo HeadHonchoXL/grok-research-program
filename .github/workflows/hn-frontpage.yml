@@ -1,19 +1,30 @@
 name: hn-frontpage
 # Fetch the Hacker News top 10, write data/hn-frontpage.json, and commit it.
+# Then diff against the previous snapshot: stories that entered the top 10 get commented on the
+# "HN watch" issue and POSTed to the HH builder webhook as {event:'hn-new-story', titles, run_url}.
 on:
   schedule:
     - cron: "15 * * * *"
   workflow_dispatch:
+    inputs:
+      force_new:
+        description: "Treat the current #1 story as new (proves the comment + webhook path)"
+        type: boolean
+        default: false
   workflow_call:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   snapshot:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Keep previous snapshot
+        run: cp data/hn-frontpage.json /tmp/hn-prev.json 2>/dev/null || echo '{"stories":[]}' > /tmp/hn-prev.json
 
       - name: Fetch HN front page
         run: bash scripts/hn-frontpage-snapshot.sh
@@ -26,3 +37,16 @@ jobs:
           git commit -m "data: hn frontpage snapshot" || echo "nothing new to commit"
           git pull --rebase
           git push
+
+      - name: Diff top 10
+        run: |
+          bash scripts/hn-diff.sh /tmp/hn-prev.json data/hn-frontpage.json "${{ inputs.force_new || 'false' }}" > /tmp/hn-new.json
+          cat /tmp/hn-new.json
+
+      - name: Comment HN watch + wake HH builder
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+        run: bash scripts/hn-watch-notify.sh /tmp/hn-new.json
