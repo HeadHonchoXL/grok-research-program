@@ -54,7 +54,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **fixture-dispatch-in-ci** — Have build-ci (on push to scripts/hn-*.sh) dispatch `hn-frontpage.yml -f fixture=tests/fixtures/hn-109.json` and check its log has `seen-again webhook HTTP status: 200`, so the whole seen-again path is tested end to end on Actions after each change. Prove it with one build-ci run linking the child run.
 
-- [ ] **hn-notify-fixture-test-in-ci** — Add `tests/fixtures/hn-109.json` and a build-ci step that runs `NOTIFY_SKIP_COMMENT=true HN_WATCH_DRY=1 bash scripts/hn-watch-notify.sh tests/fixtures/hn-109.json` and fails unless the output has `look-at-dedupe: HN item 50779419 already has issue #109`, so the dedupe path is checked on every push. Prove it with one build-ci run log.
+- [x] **hn-notify-fixture-test-in-ci** — Add `tests/fixtures/hn-109.json` and a build-ci step that runs `NOTIFY_SKIP_COMMENT=true HN_WATCH_DRY=1 bash scripts/hn-watch-notify.sh tests/fixtures/hn-109.json` and fails unless the output has `look-at-dedupe: HN item 50779419 already has issue #109`, so the dedupe path is checked on every push. Prove it with one build-ci run log. Shipped in `build/receipts/2026-12-06-hn-notify-fixture-test-in-ci.md` (`tests/hn-notify-fixture.sh`, build-ci step "HN notify fixture test").
+
+- [ ] **ci-fixture-suite** — Turn `tests/hn-notify-fixture.sh` into `tests/run-fixtures.sh` that runs every `tests/fixtures/*.json` with a matching `tests/fixtures/<name>.expect` (one required output line per line), so new dedupe / climbing / keyword cases are a two-file drop with no workflow edit. Add a climbing fixture (one story with gain 150) whose expect line is the "### Climbing" heading. Prove it with one build-ci run passing 2+ fixtures.
+
+- [ ] **ci-step-results-in-webhook** — Add a `checks` object to the build-ci HH webhook body (`{validate, cycle003, dupkeys, hn_fixture}` each pass/fail) and write the same table to `$GITHUB_STEP_SUMMARY`, so a red build-ci wake names which check broke. Prove it with one passing run's summary showing every check.
 
 - [ ] **hn-keywords-file** — Move the build keywords out of the script into `data/hn-keywords.txt` (one regex per line: GitHub Actions, webhook, agent, plus MCP, LLM, cron) so they can be changed with a /build or a commit, and have the HN watch comment mark matched stories with the keyword that hit. Prove it with one forced run showing the keyword in the comment.
 
