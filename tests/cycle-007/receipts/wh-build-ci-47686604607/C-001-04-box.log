@@ -1,0 +1,15 @@
+# C-001-04 ran_at=2026-12-06 10:41 PST host=grok-bot-vm-562412892 claim=findings/cycle-001/claims/C-001-04.md
+tests/cycle-004/run.sh OK
+tests/cycle-005/run.sh OK
+tests/cycle-006/run.sh OK
+tests/cycle-007/run.sh OK
+tests/cycle-008/run.sh OK
+RESULT: FAIL (exit 1)
+exit=1
+
+# RERUN C-001-04 ran_at=2026-12-06 10:42 PST claim=findings/cycle-001/claims/C-001-04.md
+tests/cycle-006/run.sh OK
+tests/cycle-007/run.sh OK
+tests/cycle-008/run.sh OK
+RESULT: PASS
+exit=0

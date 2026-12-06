@@ -1,0 +1,5 @@
+# C-006-12 ran_at=2026-12-06 10:42 PST host=grok-bot-vm-562412892 claim=findings/cycle-006/claims/C-006-12.md
+MISSING: rename line
+MISSING: keep working as written
+RESULT: FAIL (exit 1)
+exit=1
