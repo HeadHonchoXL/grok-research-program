@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Fan-out chain: dispatch several child workflows at once, wait for every child,
 # and write data/chain-last.md with one table row per child
-# (workflow, run URL, status, conclusion, duration).
+# (workflow, run URL, status, conclusion, duration), plus a fixture-dispatch row
+# (scripts/fixture-dispatch-check.sh: seen-again path end to end, PASS/FAIL).
 # Needs gh signed in (GH_TOKEN in Actions).
 # Usage: bash scripts/build-chain.sh [child.yml ...]
 # Default children: github-status.yml hn-frontpage.yml repo-pulse.yml
@@ -68,6 +69,20 @@ for c in "${CHILDREN[@]}"; do
   rows+="| \`$c\` | $url | $status | $conclusion | ${dur}s |"$'\n'
   [ "$conclusion" = "success" ] || all_ok=0
 done
+
+# 5. Seen-again end-to-end check: dispatch hn-frontpage on the #109 fixture AFTER the fan-out is done
+#    (so its run lookup can't grab the chain's own hn-frontpage child) and add it as one more row.
+#    Turn off with CHAIN_FIXTURE_DISPATCH=0.
+if [ "${CHAIN_FIXTURE_DISPATCH:-1}" != "0" ]; then
+  fd_start=$(date +%s)
+  fd_out="$(bash scripts/fixture-dispatch-check.sh 2>&1)"
+  echo "$fd_out"
+  fd_url="$(printf '%s\n' "$fd_out" | sed -n 's/^child run: //p' | head -1)"
+  fd_res="$(printf '%s\n' "$fd_out" | sed -n 's/^fixture-dispatch: //p' | head -1)"
+  fd_dur=$(( $(date +%s) - fd_start ))
+  rows+="| \`fixture-dispatch\` | ${fd_url:-not found} | completed | ${fd_res:-FAIL} | ${fd_dur}s |"$'\n'
+  [ "${fd_res:-FAIL}" = "PASS" ] || all_ok=0
+fi
 
 overall=success; [ "$all_ok" = 1 ] || overall=failure
 cat > "$OUT" <<EOF

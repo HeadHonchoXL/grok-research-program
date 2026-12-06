@@ -1,5 +1,5 @@
 name: build-chain
-# Fan out: dispatch github-status, hn-frontpage and repo-pulse at once, wait for every child, write data/chain-last.md (one row per child), and commit it.
+# Fan out: dispatch github-status, hn-frontpage and repo-pulse at once, wait for every child, then run scripts/fixture-dispatch-check.sh (seen-again path on the #109 fixture), write data/chain-last.md (one row per child plus a fixture-dispatch row), and commit it.
 # Then a final workflow_call job refreshes build/DASHBOARD.md from the fresh snapshots (needs: chain).
 on:
   schedule:
