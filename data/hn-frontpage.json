@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 05:59:33 PST",
+  "fetched_at": "2026-12-06 06:01:03 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,7 +14,7 @@
       "id": 50716565,
       "title": "How Hot Are Mitochondria?",
       "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 55
+      "score": 57
     },
     {
       "rank": 3,
@@ -39,31 +39,31 @@
     },
     {
       "rank": 6,
-      "id": 50781605,
-      "title": "Minisign 2 Is Here",
-      "url": "https://00f.net/2026/12/04/minisign2/",
-      "score": 124
-    },
-    {
-      "rank": 7,
       "id": 50722008,
       "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
       "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
       "score": 225
     },
     {
+      "rank": 7,
+      "id": 50781605,
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "score": 124
+    },
+    {
       "rank": 8,
       "id": 50728683,
       "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
       "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-      "score": 80
+      "score": 81
     },
     {
       "rank": 9,
       "id": 50780204,
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 229
+      "score": 230
     },
     {
       "rank": 10,
