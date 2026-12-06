@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 10:56:37 PST",
+  "fetched_at": "forced-conflict decoy",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,28 +7,28 @@
       "id": 50784883,
       "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 508
+      "score": 509
     },
     {
       "rank": 2,
       "id": 50785014,
-      "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 176
+      "score": 177
     },
     {
       "rank": 3,
       "id": 50785772,
       "title": "How fast can *you* break an elliptic curve?",
       "url": "https://ecdlp.live/",
-      "score": 59
+      "score": 60
     },
     {
       "rank": 4,
       "id": 50716851,
       "title": "I Randomly Started Caring About Coconut Water",
       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "score": 67
+      "score": 68
     },
     {
       "rank": 5,
