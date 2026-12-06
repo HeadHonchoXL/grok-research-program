@@ -1,5 +1,5 @@
 name: build-chain
-# Dispatch github-status, wait for that child run to finish, write data/chain-last.md, and commit it.
+# Fan out: dispatch github-status, hn-frontpage and repo-pulse at once, wait for every child, write data/chain-last.md (one row per child), and commit it.
 on:
   schedule:
     - cron: "15 */3 * * *"
@@ -18,7 +18,7 @@ jobs:
       - name: Dispatch child and wait
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bash scripts/build-chain.sh github-status.yml
+        run: bash scripts/build-chain.sh github-status.yml hn-frontpage.yml repo-pulse.yml
 
       - name: Commit chain result
         if: always()
