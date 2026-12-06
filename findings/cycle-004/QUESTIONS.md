@@ -13,3 +13,7 @@
 5. open-claim-issues.sh ran twice in cycle 002 and made duplicate issues: should R4 run it once per cycle? (keeps the issue list clean)
 6. C-002-12 failed live (5 assignments on #31, no wake; webhook wakes worked in the same minutes): does the Grok Bot GitHub listener need the Cursor-side GitHub app installed on HeadHonchoXL/grok-research-program, and where is that install step documented? (receipt tests/cycle-003/receipts/C-002-12-assign-run0450.md)
 7. C-002-14 partial: a Bot run made a channel with createChannel. How does a Bot add a second Bot (createAgent?) and post to the channel, so the full claim can be tested without Ken? (receipt tests/cycle-003/receipts/C-002-14-channel-run0450.md)
+- (cycle-003 T4, C-002-12 fail) Which GitHub app/account does the Grok Bot GitHub routine trigger use here, and is it installed on HeadHonchoXL/grok-research-program? What exact step connects it? Matters because issue-assigned is the only secret-free Group B wake. Receipt: tests/cycle-003/receipts/C-002-12-agent.md
+- (cycle-003 T4, C-002-03 weak pass) Tighten the pricing test to print the header row so "Included" is shown to be Premium ($30/mo).
+- (cycle-003 T4) C-002-13/14/15 have no claim issues; open them, and find why open-claim-issues.sh ran twice (#32 duplicates #30).
+- (cycle-003 T4) Two Group B runs can run at once from webhook POSTs. Should test-dispatch POST once per batch instead of once per issue?
