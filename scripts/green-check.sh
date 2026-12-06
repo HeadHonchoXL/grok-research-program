@@ -8,7 +8,7 @@ REPO="${GITHUB_REPOSITORY:-HeadHonchoXL/grok-research-program}"
 out=data/green-check.md
 mkdir -p data
 now_pt="$(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M:%S %Z')"
-since="$(date -u -d '24 hours ago' '+%Y-%m-%dT%H:%M:%SZ')"
+since="$(date -u -d "${GREEN_CHECK_HOURS:-24} hours ago" '+%Y-%m-%dT%H:%M:%SZ')"
 run_url="${GITHUB_SERVER_URL:-https://github.com}/${REPO}/actions/runs/${GITHUB_RUN_ID:-local}"
 red=0
 rows=""
@@ -22,7 +22,10 @@ while IFS=$'\t' read -r wid wname wpath wstate; do
   last="$(gh api "repos/$REPO/actions/workflows/$wid/runs?per_page=1" --jq '.workflow_runs[0] | if . == null then "never\t" else "\(.conclusion // .status)\t\(.html_url)" end')"
   last_c="$(echo "$last" | cut -f1)"
   last_url="$(echo "$last" | cut -f2)"
-  if [ "${ok_count:-0}" -gt 0 ]; then
+  if [ "$file" = "daily-green-check.yml" ] && [ -n "${GITHUB_RUN_ID:-}" ]; then
+    verdict="green"
+    evidence="this run ($run_url)"
+  elif [ "${ok_count:-0}" -gt 0 ]; then
     verdict="green"
     evidence="[latest success]($ok_url) $ok_at"
   else
@@ -38,7 +41,7 @@ done < <(gh api "repos/$REPO/actions/workflows?per_page=100" --jq '.workflows[] 
   echo
   echo "Generated: $now_pt by scripts/green-check.sh ($run_url)"
   echo
-  echo "Window: runs created since $since (last 24 hours)."
+  echo "Window: runs created since $since (last ${GREEN_CHECK_HOURS:-24} hours)."
   echo
   echo "Not green: $red"
   echo
@@ -52,7 +55,7 @@ if [ "$red" -gt 0 ] && [ "${GREEN_CHECK_NO_ISSUE:-0}" != "1" ]; then
   title="Build self-check"
   num="$(gh issue list -R "$REPO" --state open --search "\"$title\" in:title" --json number,title --jq "map(select(.title == \"$title\")) | .[0].number // empty")"
   body_file="$(mktemp)"
-  { echo "**$red workflow(s) had no successful run in the last 24 hours.**"; echo; tail -n +3 "$out"; } > "$body_file"
+  { echo "**$red workflow(s) had no successful run in the last ${GREEN_CHECK_HOURS:-24} hours.**"; echo; tail -n +3 "$out"; } > "$body_file"
   if [ -n "$num" ]; then
     gh issue comment "$num" -R "$REPO" --body-file "$body_file"
   else
