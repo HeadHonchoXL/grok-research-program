@@ -1,13 +1,24 @@
 # Cycle 003 — T1 test plan
 
-Planned 2026-12-06 04:55 PST by T1 (Group B routine, woken by the test-dispatch webhook for issue #27, run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651543884).
-Scope: open issues labeled needs-test / agent-test / tested-pass / tested-fail with no T3 comment = #20–#35, #37 (claims C-002-01 … C-002-15). Duplicates from a double run of open-claim-issues.sh: #30/#32 (C-002-11), #31/#34 (C-002-12), #35/#38 (C-002-14), #37/#39 (C-002-15); the first open one is canonical.
+Planned 2026-12-06 by T1 (Group B routine, Head Honcho), woken by test-dispatch webhook for #26 (C-002-07, tested-pass, run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651538731).
+Scope: open claim issues with no T3 comment yet: #20–#32 (cycle-002 claims C-002-01…C-002-12, #32 is a duplicate of #30). Box regression re-run of every cycle-001/002 claim with a test block is included.
 
-| Claim | Runs on | How | Pass when | Runnable now? |
-| --- | --- | --- | --- | --- |
-| C-002-01 … C-002-11 | box | `bash tests/cycle-003/run.sh` (calls `bash scripts/run-claim.sh findings/cycle-002/claims/C-002-XX.md`) | exit 0 and the receipt prints the claim's own sentence / API value | yes |
-| C-002-01 … C-002-11 | GitHub Actions | test-dispatch already ran on each `needs-test` label at ~12:50 UTC (runs 47651502645 … 47651567999) | Actions comment shows RESULT: PASS and label is tested-pass | yes (runs exist) |
-| C-002-12 | Grok Bot routine + GitHub | add a GitHub `issue-assigned` listener on this repo to the Group B routine, assign claim issue #31 to HeadHonchoXL, watch the routine's run list | a new Group B run starts within a minute of the assignment | yes |
-| C-002-13 | Grok Build Automations | open cursor.com/automations in the box browser; if signed in on Premium+, create the label automation and label a smoke issue | a cloud agent starts from the label | needs cursor.com sign-in (checked this run) |
-| C-002-14 | Grok Bot app | create a group chat with two Bots and send a message | group accepts a message | needs a second Bot / app UI |
-| C-002-15 | Grok Bot app | compare 7 days of routine runs/day with the C-001-16 baseline | fewer runs/day, no missed POST | needs 7 days (on/after 2026-12-13) |
+| Claim | Issue | Runs on | How | Pass when | Runnable now? |
+| --- | --- | --- | --- | --- | --- |
+| C-002-01 | #20 | box + github | `bash scripts/run-claim.sh findings/cycle-002/claims/C-002-01.md`; Actions comment on issue | exit 0 and match line names "an issue is assigned" as a routine trigger | yes |
+| C-002-02 | #21 | box + github | same, C-002-02 | match line says GitHub triggers use apps connected to the Cursor account | yes |
+| C-002-03 | #22 | box + github | same, C-002-03 | pricing row "Cloud agents & automations" reads Not included / Not included / Included | yes |
+| C-002-04 | #23 | box + github | same, C-002-04 | doc says workflow_dispatch / schedule runs don't match | yes |
+| C-002-05 | #24 | box + github | same, C-002-05 | doc says 200 response includes backgroundComposerId | yes |
+| C-002-06 | #25 | box + github | same, C-002-06 | latest research-cycle run concluded success | yes |
+| C-002-07 | #26 | box + github | same, C-002-07 | GitHub doc sentence on 60 days without activity in public repos | yes |
+| C-002-08 | #27 | box + github | same, C-002-08 | "Jules will wind down on December 31, 2026" | yes |
+| C-002-09 | #28 | box + github | same, C-002-09 | README names event and schedule triggers | yes |
+| C-002-10 | #29 | box + github | same, C-002-10 | changelog lists GitHub and webhooks as instant triggers | yes |
+| C-002-11 | #30, #32 | box + github | same, C-002-11 | repo description contains "verification roles" | yes |
+| C-002-12 | #31 | grokbot (agent) | add GitHub `issue-assigned` listener to a routine, assign #31, watch routine lastRun for a new run; control with a webhook POST | a new routine run starts within ~1 min of the assignment | yes (with UpdateRoutine on the Group B routine) |
+| C-002-13 | none | grokbot / cursor.com | needs cursor.com sign-in in box browser (same block as C-001-17) | — | no: no issue opened, needs sign-in |
+| C-002-14 | none | grokbot UI | needs a person in the Grok Bot app (New group chat) | — | no: no issue opened, needs app UI |
+| C-002-15 | none | grokbot | 7 days of run records after webhook-only switch | — | no: no issue opened, needs 7 days |
+
+Receipts: `tests/cycle-003/receipts/C-*.log` (box), Actions run URLs in `results.tsv`, `receipts/C-002-12-agent.md` (agent).

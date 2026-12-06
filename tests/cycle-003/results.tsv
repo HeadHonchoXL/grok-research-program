@@ -27,7 +27,32 @@ C-002-08	PASS	0	tests/cycle-003/receipts/C-002-08.log	2026-12-06 04:59 PST
 C-002-09	PASS	0	tests/cycle-003/receipts/C-002-09.log	2026-12-06 04:59 PST
 C-002-10	PASS	0	tests/cycle-003/receipts/C-002-10.log	2026-12-06 04:59 PST
 C-002-11	PASS	0	tests/cycle-003/receipts/C-002-11.log	2026-12-06 04:59 PST
-C-002-12	skipped (needs-grokbot-ui)	-	-	-
-C-002-13	skipped (needs-github)	-	-	-
-C-002-14	skipped (needs-grokbot-ui)	-	-	-
-C-002-15	skipped (needs-grokbot-ui)	-	-	-
+C-002-12	FAIL (agent-test)	-	tests/cycle-003/receipts/C-002-12-agent.md	2026-12-06 04:59 PST
+C-002-13	BLOCKED (needs cursor.com sign-in)	-	tests/cycle-003/receipts/C-002-13-agent.md	2026-12-06 04:59 PST
+C-002-14	UNTESTED (partial: createChannel exists)	-	tests/cycle-003/receipts/C-002-14-agent.md	2026-12-06 04:59 PST
+C-002-15	PENDING (baseline; needs 7 days)	-	tests/cycle-003/receipts/C-002-15-agent.md	2026-12-06 04:59 PST
+C-002-01	PASS (GitHub Actions)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651502645	2026-12-06 04:59 PST
+C-002-02	PASS (GitHub Actions)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651508477	2026-12-06 04:59 PST
+C-002-03	PASS (GitHub Actions)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651513799	2026-12-06 04:59 PST
+C-002-04	PASS (GitHub Actions)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651521044	2026-12-06 04:59 PST
+C-002-05	PASS (GitHub Actions)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651527314	2026-12-06 04:59 PST
+C-002-06	PASS (GitHub Actions)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651532719	2026-12-06 04:59 PST
+C-002-07	PASS (GitHub Actions)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651538731	2026-12-06 04:59 PST
+C-002-08	PASS (GitHub Actions)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651543884	2026-12-06 04:59 PST
+C-002-09	PASS (GitHub Actions)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651550147	2026-12-06 04:59 PST
+C-002-10	PASS (GitHub Actions)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651555004	2026-12-06 04:59 PST
+C-002-11	PASS (GitHub Actions)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651878642	2026-12-06 04:59 PST
+C-002-01	PASS (GitHub Actions, #20)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651502645	2026-12-06 04:50 PST
+C-002-02	PASS (GitHub Actions, #21)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651508477	2026-12-06 04:50 PST
+C-002-03	PASS (GitHub Actions, #22)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651513799	2026-12-06 04:50 PST
+C-002-04	PASS (GitHub Actions, #23)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651521044	2026-12-06 04:50 PST
+C-002-05	PASS (GitHub Actions, #24)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651527314	2026-12-06 04:50 PST
+C-002-06	PASS (GitHub Actions, #25)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651532719	2026-12-06 04:50 PST
+C-002-07	PASS (GitHub Actions, #26)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651538731	2026-12-06 04:50 PST
+C-002-08	PASS (GitHub Actions, #27)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651543884	2026-12-06 04:50 PST
+C-002-09	PASS (GitHub Actions, #28)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651550147	2026-12-06 04:50 PST
+C-002-10	PASS (GitHub Actions, #29)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651555004	2026-12-06 04:50 PST
+C-002-11	PASS (GitHub Actions, #30)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651560448	2026-12-06 04:50 PST
+C-002-11	PASS (GitHub Actions, #32 duplicate)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651567999	2026-12-06 04:50 PST
+C-002-11	PASS (GitHub Actions re-dispatch, #30)	0	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47651878642	2026-12-06 04:54 PST
+C-002-12	FAIL (agent-test: no wake on issue-assigned)	-	tests/cycle-003/receipts/C-002-12-agent.md	2026-12-06 04:59 PST
