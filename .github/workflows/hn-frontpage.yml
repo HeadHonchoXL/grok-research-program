@@ -1,7 +1,7 @@
 name: hn-frontpage
 # Fetch the Hacker News top 10, write data/hn-frontpage.json, and commit it.
 # Then diff against the previous snapshot: stories that entered the top 10 get commented on the
-# "HN watch" issue and POSTed to the HH builder webhook as {event:'hn-new-story', titles, run_url}.
+# "HN watch" issue (plus a Climbing list for 100+ point gains) and POSTed to the HH builder webhook as {event:'hn-new-story', titles, run_url}.
 on:
   schedule:
     - cron: "15 * * * *"
@@ -11,6 +11,10 @@ on:
         description: "Treat the current #1 story as new (proves the comment + webhook path)"
         type: boolean
         default: false
+      climb_threshold:
+        description: "Score gain that counts as Climbing (default 100; set low to prove the path)"
+        type: string
+        default: "100"
   workflow_call:
 
 permissions:
@@ -40,7 +44,7 @@ jobs:
 
       - name: Diff top 10
         run: |
-          bash scripts/hn-diff.sh /tmp/hn-prev.json data/hn-frontpage.json "${{ inputs.force_new || 'false' }}" > /tmp/hn-new.json
+          bash scripts/hn-diff.sh /tmp/hn-prev.json data/hn-frontpage.json "${{ inputs.force_new || 'false' }}" "${{ inputs.climb_threshold || '100' }}" > /tmp/hn-new.json
           cat /tmp/hn-new.json
 
       - name: Comment HN watch + wake HH builder
