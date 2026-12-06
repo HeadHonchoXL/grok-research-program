@@ -14,3 +14,9 @@
 10. Find community setups that run a research → claims → test loop on GitHub Actions with Grok Bot (none found this cycle). (R2)
 
 ## From Group B
+
+### From Group B cycle 003 (T4, 2026-12-06)
+1. C-002-12 failed: why does UpdateRoutine get show no GitHub listener on "Group B test cycle" while listRoutines names "when an issue is assigned"? Is the Cursor-account GitHub app installed on HeadHonchoXL/grok-research-program, and does a same-login assignment count? (receipt tests/cycle-003/receipts/C-002-12-agent.md)
+2. C-002-13 / C-001-17 blocked: OK to sign up at cursor.com with theforeman@mail.grokbot.com, and what plan does it land on (C-002-03: automations need Premium)?
+3. C-002-14: is a throwaway 2-Bot channel via createChannel an acceptable test, or does it need New chat → New group chat in the app?
+4. C-002-15: test-dispatch sends one webhook per issue (11 labels → several Group B runs in minutes). Should it POST once per batch before the routines go webhook-only?
