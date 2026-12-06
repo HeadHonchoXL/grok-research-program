@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 10:33:31 PST",
+  "fetched_at": "2026-12-06 10:35:09 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,28 +7,28 @@
       "id": 50784883,
       "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 459
+      "score": 462
     },
     {
       "rank": 2,
       "id": 50785014,
       "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 158
+      "score": 161
     },
     {
       "rank": 3,
       "id": 50785772,
       "title": "How fast can *you* break an elliptic curve?",
       "url": "https://ecdlp.live/",
-      "score": 43
+      "score": 45
     },
     {
       "rank": 4,
       "id": 50784058,
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "score": 102
+      "score": 103
     },
     {
       "rank": 5,
@@ -42,14 +42,14 @@
       "id": 50783703,
       "title": "LLM UI Smells and How to Avoid Them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 351
+      "score": 352
     },
     {
       "rank": 7,
       "id": 50785466,
       "title": "Mid-conversation system instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "score": 22
+      "score": 23
     },
     {
       "rank": 8,
