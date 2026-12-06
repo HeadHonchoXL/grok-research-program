@@ -38,7 +38,12 @@ fi
   echo "Run: $run_url"
 } > /tmp/hn-comment.md
 cat /tmp/hn-comment.md
-comment_url="$(gh issue comment "$num" --repo "$repo" --body-file /tmp/hn-comment.md)"
+if [ "${HN_WATCH_DRY:-}" = "1" ]; then comment_url="(dry run, no comment)"; else
+if [ "${NOTIFY_SKIP_COMMENT:-false}" = "true" ]; then
+  comment_url="(skipped: NOTIFY_SKIP_COMMENT=true)"
+else
+  comment_url="$(gh issue comment "$num" --repo "$repo" --body-file /tmp/hn-comment.md)"
+fi; fi
 echo "comment: $comment_url"
 echo "comment_url=$comment_url" >> "${GITHUB_OUTPUT:-/dev/null}"
 
@@ -52,6 +57,22 @@ while IFS= read -r story; do
   title="$(jq -r .title <<<"$story")"
   forced="$(jq -r '.forced_keyword // false' <<<"$story")"
   if grep -qiE 'github actions|webhook|agent' <<<"$title" || [ "$forced" = "true" ]; then
+    # look-at-dedupe: skip if any open or closed "Look at:" issue already carries this HN item id.
+    item_id="$(jq -r .id <<<"$story")"
+    existing="$(gh issue list --repo "$repo" --state all --limit 500 --search '"Look at:" in:title' --json number,body       --jq "[.[] | select(.body | contains("item?id=$item_id"))][0].number // empty")"
+    if [ -n "$existing" ]; then
+      echo "look-at-dedupe: HN item $item_id already has issue #$existing, skipping ($title)"
+      continue
+    fi
+    # look-at-dedupe: skip if any open or closed issue already carries this HN item id in its body
+    hn_id="$(jq -r .id <<<"$story")"
+    existing="$(gh issue list --repo "$repo" --state all --limit 50 --search "item?id=$hn_id in:body" --json number,body \
+      --jq "[.[] | select(.body | contains(\"item?id=$hn_id\"))][0].number // empty")"
+    if [ -n "$existing" ]; then
+      echo "look-at-dedupe: HN item $hn_id already has issue #$existing, skipping \"Look at: $title\""
+      continue
+    fi
+    if [ "${HN_WATCH_DRY:-}" = "1" ]; then echo "dry run: would open \"Look at: $title\" (HN item $hn_id)"; continue; fi
     {
       echo "HN story that matched the build keywords (GitHub Actions / webhook / agent)$( [ "$forced" = "true" ] && echo ' (forced match via force_keyword dispatch input)')."
       echo
