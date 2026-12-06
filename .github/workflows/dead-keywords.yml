@@ -1,0 +1,35 @@
+name: dead-keywords
+# Weekly (Mondays 16:00 UTC = 8am PT): comment HN keywords with no hit in 7 days on the "HN watch" issue
+# with /keyword suggestions, and POST {event:'dead-keywords'} to the HH builder webhook.
+on:
+  schedule:
+    - cron: "0 16 * * 1"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Look-back window in days"
+        required: false
+        default: "7"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  dead:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Comment dead keywords and wake builder
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          DEAD_KW_DAYS: ${{ inputs.days || '7' }}
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+        run: |
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          export RUN_URL
+          bash scripts/dead-keywords.sh | tee /tmp/dead-kw.out
+          grep -q 'dead-keywords webhook HTTP status: 200' /tmp/dead-kw.out
