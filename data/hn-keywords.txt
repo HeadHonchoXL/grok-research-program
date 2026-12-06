@@ -7,3 +7,4 @@ agent
 \bMCP\b
 \bLLMs?\b
 \bcron\b
+\bCI\b
