@@ -1,0 +1,25 @@
+# Unshipped builder worktree sweeps
+
+Newest first. Written by `scripts/sweep-log.sh` (runs `scripts/unshipped-builds.sh --ship`) at the start of builder wakes.
+
+## 2026-12-06 10:58 PST — wake: heartbeat-test
+
+```
+unshipped: 14 of 41 builder folders
+sweep: shipping folders with unpushed commits, clean tracked tree, age >= 20m
+sweep: SKIP fail-reason-in-webhook (0m old, under 20m, may still be in use)
+sweep: SKIP keywords-from-issue-ops (1 uncommitted tracked files)
+sweep: SKIP sweep-skip-reason-detail (0m old, under 20m, may still be in use)
+sweep: shipped 0, refused 0, skipped 3
+```
+
+## 2026-12-06 10:58 PST — wake: build-ci
+
+```
+unshipped: 15 of 41 builder folders
+sweep: shipping folders with unpushed commits, clean tracked tree, age >= 20m
+sweep: SKIP keyword-hit-stats (0m old, under 20m, may still be in use)
+sweep: SKIP keywords-from-issue-ops (1 uncommitted tracked files)
+sweep: shipped 0, refused 0, skipped 2
+```
+
