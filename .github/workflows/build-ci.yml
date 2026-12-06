@@ -38,21 +38,38 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set +e
-          bash tests/run-all.sh
-          echo "exit=$?" >> "$GITHUB_OUTPUT"
+          bash tests/run-all.sh 2>&1 | tee /tmp/run-all.out
+          echo "exit=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
 
       - name: Run checks
         id: checks
         run: |
           set +e
-          result=pass
-          if ! bash scripts/validate.sh; then result=fail; fi
+          # ci-step-results-in-webhook: one pass/fail per check, into the summary and the HH webhook body
+          validate=pass; cycle003=pass; dupkeys=pass; run_all=pass; hn_fixture=pass
+          if ! bash scripts/validate.sh; then validate=fail; fi
           if [ -f tests/cycle-003/run.sh ]; then
-            if ! bash tests/cycle-003/run.sh; then result=fail; fi
+            if ! bash tests/cycle-003/run.sh; then cycle003=fail; fi
+          else
+            cycle003=missing
           fi
-          if [ "${{ steps.dupkeys.outputs.exit }}" != "0" ]; then result=fail; echo "workflow duplicate-key check failed"; fi
-          if [ "${{ steps.tests.outputs.exit }}" != "0" ]; then result=fail; echo "tests/run-all.sh had a failing script (see summary)"; fi
+          if [ "${{ steps.dupkeys.outputs.exit }}" != "0" ]; then dupkeys=fail; echo "workflow duplicate-key check failed"; fi
+          if [ "${{ steps.tests.outputs.exit }}" != "0" ]; then run_all=fail; echo "tests/run-all.sh had a failing script (see summary)"; fi
+          if grep -qE '^FAIL tests/(hn-|run-fixtures)' /tmp/run-all.out 2>/dev/null; then hn_fixture=fail; fi
+          if ! grep -qE '^(PASS|FAIL) tests/(hn-|run-fixtures)' /tmp/run-all.out 2>/dev/null; then hn_fixture=missing; fi
+          result=pass
+          for c in "$validate" "$cycle003" "$dupkeys" "$run_all" "$hn_fixture"; do [ "$c" = pass ] || result=fail; done
           if [ "${{ inputs.force_fail }}" = "true" ]; then result=fail; echo "force_fail input set"; fi
+          checks="$(jq -cn --arg validate "$validate" --arg cycle003 "$cycle003" --arg dupkeys "$dupkeys"             --arg run_all "$run_all" --arg hn_fixture "$hn_fixture"             '{validate: $validate, cycle003: $cycle003, dupkeys: $dupkeys, run_all: $run_all, hn_fixture: $hn_fixture}')"
+          {
+            echo "### build-ci checks: $result"
+            echo
+            echo "| check | result |"
+            echo "|---|---|"
+            printf '%s' "$checks" | jq -r 'to_entries[] | "| \(.key) | \(.value) |"'
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "checks=$checks" >> "$GITHUB_OUTPUT"
+          echo "checks: $checks"
           echo "result=$result" >> "$GITHUB_OUTPUT"
           echo "checks result: $result"
 
@@ -76,6 +93,7 @@ jobs:
           BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
           CHECK_RESULT: ${{ steps.checks.outputs.result }}
           WOULD_CLOSE: ${{ steps.dryclose.outputs.would_close }}
+          CHECKS: ${{ steps.checks.outputs.checks }}
         run: |
           if [ -z "${BUILD_HH_WEBHOOK_URL:-}" ]; then
             echo "BUILD_HH_WEBHOOK_URL is not set"
@@ -84,6 +102,7 @@ jobs:
           if [ -z "${CHECK_RESULT:-}" ]; then
             CHECK_RESULT=fail
           fi
+          [ -n "${CHECKS:-}" ] || CHECKS='{}'
           COMMIT_MESSAGE="$(git log -1 --format=%B)"
           BODY="$(jq -n \
             --arg event "build-ci" \
@@ -92,7 +111,9 @@ jobs:
             --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
             --arg commit_message "$COMMIT_MESSAGE" \
             --argjson would_close "${WOULD_CLOSE:-[]}" \
-            '{event: $event, sha: $sha, result: $result, run_url: $run_url, commit_message: $commit_message, would_close: $would_close}')"
+            --argjson checks "$CHECKS" \
+            '{event: $event, sha: $sha, result: $result, run_url: $run_url, commit_message: $commit_message, would_close: $would_close, checks: $checks}')"
+          echo "webhook body checks: $(printf '%s' "$BODY" | jq -c .checks)"
           echo "webhook body would_close: $(printf '%s' "$BODY" | jq -c .would_close)"
           code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
             -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" \
