@@ -170,7 +170,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **logs-on-data-branch** — Append-only logs (`data/group-a-wakes.log`, `data/heartbeat.log`, future wake logs) lose pushes to main because something else pushes every few seconds (`cannot lock ref 'refs/heads/main'`). Write them to a dedicated `data-logs` branch that only log steps touch (checkout that branch, append, push), and have `build-dashboard.sh` read them from there with `git show origin/data-logs:<file>`. Prove it with three back-to-back receipt pushes all landing a line.
 
-- [ ] **group-a-wake-count-in-dashboard** — Add a "Group A wakes" line to `build/DASHBOARD.md`: wakes in the last 24h, non-200 count, and the latest line from `data/group-a-wakes.log`. Prove it with one dashboard dispatch.
+- [x] **group-a-wake-count-in-dashboard** — Add a "Group A wakes" line to `build/DASHBOARD.md`: wakes in the last 24h, non-200 count, and the latest line from `data/group-a-wakes.log`. Prove it with one dashboard dispatch. Shipped in `build/receipts/2026-12-06-group-a-wake-count-in-dashboard.md` (code 25e22b8, dashboard run 47688948469: 45 wakes/24h, 0 non-200).
+
+- [ ] **group-b-wake-count-in-dashboard** — data/group-a-wakes.log lines now carry `http_b=` (the Group B fan-out). Extend the "Group A wakes" dashboard section to also count Group B: wakes with an `http_b=` field in the last 24h and non-200 `http_b`, so both routine fan-outs are visible in one place. Prove it with one dashboard dispatch and a planted `http_b=500` line locally.
+
+- [ ] **group-a-non200-wakes-builder** — When the receipts-wake workflow logs a non-200 `http=` to data/group-a-wakes.log, also POST `{event:'group-a-wake-failed', http, sha, run_url}` to `BUILD_HH_WEBHOOK_URL` so a broken Group A webhook wakes the builder instead of silently counting up on the dashboard. Prove it with a dispatch input that forces a bad URL and the HH webhook HTTP 200 in the log.
 
 - [ ] **receipt-wake-group-b-too** — Fan the receipt wake out: the same push on `build/receipts/**` also POSTs `{event:'build-receipts', sha, files, run_url}` to `GROKBOT_B_WEBHOOK_URL` (bearer `GROKBOT_B_WEBHOOK_KEY`) so the Group B test routine can test each new build. Prove both HTTP statuses in one run log.
 
