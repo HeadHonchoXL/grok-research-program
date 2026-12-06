@@ -1,41 +1,33 @@
 claim_id	verdict	exit_code	receipt_path	ran_at
-C-001-01	PASS	0	tests/cycle-003/receipts/C-001-01.log	2026-12-06 04:54 PST
-C-001-02	PASS	0	tests/cycle-003/receipts/C-001-02.log	2026-12-06 04:54 PST
-C-001-03	PASS	0	tests/cycle-003/receipts/C-001-03.log	2026-12-06 04:54 PST
-C-001-04	PASS	0	tests/cycle-003/receipts/C-001-04.log	2026-12-06 04:54 PST
-C-001-05	PASS	0	tests/cycle-003/receipts/C-001-05.log	2026-12-06 04:54 PST
-C-001-06	PASS	0	tests/cycle-003/receipts/C-001-06.log	2026-12-06 04:54 PST
-C-001-07	PASS	0	tests/cycle-003/receipts/C-001-07.log	2026-12-06 04:54 PST
-C-001-08	PASS	0	tests/cycle-003/receipts/C-001-08.log	2026-12-06 04:54 PST
-C-001-09	PASS	0	tests/cycle-003/receipts/C-001-09.log	2026-12-06 04:54 PST
-C-001-10	PASS	0	tests/cycle-003/receipts/C-001-10.log	2026-12-06 04:54 PST
-C-001-11	PASS	0	tests/cycle-003/receipts/C-001-11.log	2026-12-06 04:54 PST
-C-001-12	PASS	0	tests/cycle-003/receipts/C-001-12.log	2026-12-06 04:54 PST
-C-001-13	PASS	0	tests/cycle-003/receipts/C-001-13.log	2026-12-06 04:54 PST
+C-001-01	PASS	0	tests/cycle-003/receipts/C-001-01.log	2026-12-06 04:59 PST
+C-001-02	PASS	0	tests/cycle-003/receipts/C-001-02.log	2026-12-06 04:59 PST
+C-001-03	PASS	0	tests/cycle-003/receipts/C-001-03.log	2026-12-06 04:59 PST
+C-001-04	PASS	0	tests/cycle-003/receipts/C-001-04.log	2026-12-06 04:59 PST
+C-001-05	PASS	0	tests/cycle-003/receipts/C-001-05.log	2026-12-06 04:59 PST
+C-001-06	PASS	0	tests/cycle-003/receipts/C-001-06.log	2026-12-06 04:59 PST
+C-001-07	PASS	0	tests/cycle-003/receipts/C-001-07.log	2026-12-06 04:59 PST
+C-001-08	PASS	0	tests/cycle-003/receipts/C-001-08.log	2026-12-06 04:59 PST
+C-001-09	PASS	0	tests/cycle-003/receipts/C-001-09.log	2026-12-06 04:59 PST
+C-001-10	PASS	0	tests/cycle-003/receipts/C-001-10.log	2026-12-06 04:59 PST
+C-001-11	PASS	0	tests/cycle-003/receipts/C-001-11.log	2026-12-06 04:59 PST
+C-001-12	PASS	0	tests/cycle-003/receipts/C-001-12.log	2026-12-06 04:59 PST
+C-001-13	PASS	0	tests/cycle-003/receipts/C-001-13.log	2026-12-06 04:59 PST
 C-001-14	skipped (needs-github)	-	-	-
-C-001-15	PASS	0	tests/cycle-003/receipts/C-001-15.log	2026-12-06 04:54 PST
+C-001-15	PASS	0	tests/cycle-003/receipts/C-001-15.log	2026-12-06 04:59 PST
 C-001-16	skipped (needs-grokbot-ui)	-	-	-
 C-001-17	skipped (needs-github)	-	-	-
-C-002-01	PASS	0	tests/cycle-003/receipts/C-002-01.log	2026-12-06 04:54 PST
-C-002-02	PASS	0	tests/cycle-003/receipts/C-002-02.log	2026-12-06 04:54 PST
-C-002-03	PASS	0	tests/cycle-003/receipts/C-002-03.log	2026-12-06 04:54 PST
-C-002-04	PASS	0	tests/cycle-003/receipts/C-002-04.log	2026-12-06 04:54 PST
-C-002-05	PASS	0	tests/cycle-003/receipts/C-002-05.log	2026-12-06 04:54 PST
-C-002-06	PASS	0	tests/cycle-003/receipts/C-002-06.log	2026-12-06 04:54 PST
-C-002-07	PASS	0	tests/cycle-003/receipts/C-002-07.log	2026-12-06 04:54 PST
-C-002-08	PASS	0	tests/cycle-003/receipts/C-002-08.log	2026-12-06 04:54 PST
-C-002-09	PASS	0	tests/cycle-003/receipts/C-002-09.log	2026-12-06 04:54 PST
-C-002-10	PASS	0	tests/cycle-003/receipts/C-002-10.log	2026-12-06 04:54 PST
-C-002-11	PASS	0	tests/cycle-003/receipts/C-002-11.log	2026-12-06 04:54 PST
+C-002-01	PASS	0	tests/cycle-003/receipts/C-002-01.log	2026-12-06 04:59 PST
+C-002-02	PASS	0	tests/cycle-003/receipts/C-002-02.log	2026-12-06 04:59 PST
+C-002-03	PASS	0	tests/cycle-003/receipts/C-002-03.log	2026-12-06 04:59 PST
+C-002-04	PASS	0	tests/cycle-003/receipts/C-002-04.log	2026-12-06 04:59 PST
+C-002-05	PASS	0	tests/cycle-003/receipts/C-002-05.log	2026-12-06 04:59 PST
+C-002-06	PASS	0	tests/cycle-003/receipts/C-002-06.log	2026-12-06 04:59 PST
+C-002-07	PASS	0	tests/cycle-003/receipts/C-002-07.log	2026-12-06 04:59 PST
+C-002-08	PASS	0	tests/cycle-003/receipts/C-002-08.log	2026-12-06 04:59 PST
+C-002-09	PASS	0	tests/cycle-003/receipts/C-002-09.log	2026-12-06 04:59 PST
+C-002-10	PASS	0	tests/cycle-003/receipts/C-002-10.log	2026-12-06 04:59 PST
+C-002-11	PASS	0	tests/cycle-003/receipts/C-002-11.log	2026-12-06 04:59 PST
 C-002-12	skipped (needs-grokbot-ui)	-	-	-
 C-002-13	skipped (needs-github)	-	-	-
 C-002-14	skipped (needs-grokbot-ui)	-	-	-
 C-002-15	skipped (needs-grokbot-ui)	-	-	-
-C-002-12	NO WAKE SEEN (inconclusive)	-	tests/cycle-003/receipts/C-002-12-agent.md	2026-12-06 04:55 PST
-C-002-13	BLOCKED (needs cursor.com sign-in)	-	tests/cycle-003/receipts/C-002-13-agent.md	2026-12-06 04:55 PST
-C-002-14	NOT RUN (needs second Bot)	-	tests/cycle-003/receipts/C-002-14-agent.md	2026-12-06 04:55 PST
-C-002-15	PENDING (needs 7 days)	-	tests/cycle-003/receipts/C-002-15-agent.md	2026-12-06 04:55 PST
-C-002-12\tno run observed (agent)\t-\ttests/cycle-003/receipts/C-002-12-agent.md\t2026-12-06 04:58 PST
-C-002-13\tBLOCKED (needs Premium+ cursor.com)\t-\ttests/cycle-003/receipts/C-002-13-agent.md\t2026-12-06 04:58 PST
-C-002-14\tnot run (needs 2nd Bot)\t-\ttests/cycle-003/receipts/C-002-14-agent.md\t2026-12-06 04:58 PST
-C-002-15\tpending (timers still on)\t-\ttests/cycle-003/receipts/C-002-15-agent.md\t2026-12-06 04:58 PST
