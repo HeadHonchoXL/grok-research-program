@@ -30,7 +30,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **status-sticky-comment** — After each `github-status` snapshot, comment the current indicator and description on the "Daily summary" issue (create that issue if it is missing). Prove it with the comment URL. Shipped in `build/receipts/2026-12-06-status-sticky-comment.md` (issue #67, run 47658619476).
 
-- [ ] **github-events-snapshot** — Script and workflow that fetch the public GitHub events API for this repo (`https://api.github.com/repos/HeadHonchoXL/grok-research-program/events`) and write the latest 15 events (type, actor, created_at) to `data/github-events.json`, then commit. Run the script once and keep the file.
+- [x] **github-events-snapshot** — Script and workflow that fetch the public GitHub events API for this repo (`https://api.github.com/repos/HeadHonchoXL/grok-research-program/events`) and write the latest 15 events (type, actor, created_at) to `data/github-events.json`, then commit. Run the script once and keep the file. Shipped in `build/receipts/2026-12-06-github-events-snapshot.md` (run 47658673822).
 
 - [x] **chain-fanout** — Extend `scripts/build-chain.sh` to take several child workflows (e.g. `github-status.yml`, `hn-frontpage.yml`, `repo-pulse.yml` as they land), dispatch them all at once, wait for every child, and write one table row per child (workflow, run URL, conclusion, duration) to `data/chain-last.md`. Prove it with one dispatch that fans out to at least two children. Shipped in `build/receipts/2026-12-06-chain-fanout.md`.
 
@@ -106,3 +106,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **status-comment-on-change-only** — Have `scripts/status-comment.sh` compare the new indicator with the previous commit's `data/github-status.json` and only comment on "Daily summary" (#67) when the indicator or description changed (plus a `force` dispatch input), and POST `{event:'github-status-change', from, to, run_url}` to `BUILD_HH_WEBHOOK_URL` on a change. Prove it with one forced run's HTTP status and one unchanged run that skips the comment.
 
 - [ ] **workflow-dup-key-check** — Add a step to `build-ci.yml` that parses every `.github/workflows/*.yml` with a strict YAML loader that rejects duplicate keys (e.g. Python `yaml` with a custom loader) and fails with the file and key, since overlapping builder runs stacked `issues: write` three times in github-status.yml. Prove it with one run that lists 0 duplicates.
+
+- [ ] **events-bot-ratio** — Extend `scripts/github-events-snapshot.sh` to add a `summary` block to `data/github-events.json`: counts per event type and per actor (bot vs human) over the 15 events, and have `build-dashboard.sh` render it as an "Activity" section. Prove it with one dispatch and the rendered section.
+
+- [ ] **events-quiet-wake** — When the newest event in `data/github-events.json` is older than 60 minutes (the repo went quiet), have `github-events.yml` POST `{event:'repo-quiet', minutes, last_event, run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder restarts the loop. Prove it with a dispatch input that forces the quiet threshold to 0 and the HTTP status in the log.
