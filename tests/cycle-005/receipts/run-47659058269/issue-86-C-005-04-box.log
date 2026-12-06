@@ -1,0 +1,6 @@
+# issue #86 C-005-04 box run 2026-12-06 06:11:46 PST HEAD 2a69cd0
+found: GitHub can send many events for one pull request within a few seconds. Coalesce them per pull request:
+found: 3_000
+found: onPullRequest , onComment , onIssue , onCheckSuite , onCheckRun , onWorkflowRun , onStatus , and the catch-all onEvent
+RESULT: PASS
+exit=0

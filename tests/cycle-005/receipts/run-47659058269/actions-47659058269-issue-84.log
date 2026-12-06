@@ -1,0 +1,8 @@
+# Actions run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659058269 (issue #84, event=issues, conclusion=success, head b9e6c1d) — excerpt of gh run view --log
+run-claim	T2 run the test block	2026-12-06T14:08:37.6202345Z found: A 200 response means the routine accepted the request: a run started
+run-claim	T2 run the test block	2026-12-06T14:08:37.6203198Z found: Any other response means no run started
+run-claim	T2 run the test block	2026-12-06T14:08:37.6203858Z found: Runs per hour, all your routines together 300 Runs per hour, one routine 200
+run-claim	T2 run the test block	2026-12-06T14:08:37.6208372Z found: A run past either hourly limit fails with Automation run rate limit exceeded and isn't retried; rerun it yourself, or resend the webhook call.
+run-claim	T2 run the test block	2026-12-06T14:08:37.6209421Z RESULT: PASS
+run-claim	Comment result and swap labels	2026-12-06T14:08:38.3304286Z https://github.com/HeadHonchoXL/grok-research-program/issues/84#issuecomment-7458742553
+run-claim	Comment result and swap labels	2026-12-06T14:08:39.8393177Z https://github.com/HeadHonchoXL/grok-research-program/issues/84

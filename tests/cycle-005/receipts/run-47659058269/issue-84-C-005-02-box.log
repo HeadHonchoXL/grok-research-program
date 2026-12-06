@@ -1,0 +1,7 @@
+# issue #84 C-005-02 box run 2026-12-06 06:11:43 PST HEAD 2a69cd0
+found: A 200 response means the routine accepted the request: a run started
+found: Any other response means no run started
+found: Runs per hour, all your routines together 300 Runs per hour, one routine 200
+found: A run past either hourly limit fails with Automation run rate limit exceeded and isn't retried; rerun it yourself, or resend the webhook call.
+RESULT: PASS
+exit=0

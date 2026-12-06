@@ -1,0 +1,7 @@
+# issue #88 C-005-06 box run 2026-12-06 06:11:49 PST HEAD 2a69cd0
+found: 1.4.0 trigger line
+no 10% rollout text on https://grok.com/product/bot/changelog
+no 10% rollout text on https://docs.grok.com/grok-bot/routine-triggers
+no 10% rollout text on https://docs.grok.com/grok-bot/skills-routines-and-automations
+RESULT: PASS
+exit=0

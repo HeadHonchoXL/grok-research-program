@@ -73,3 +73,10 @@ Totals: 6 confirmed, 0 overturned, 1 HOLD. No label changes. #85–#91 reuse IDs
 | C-005-14 | #96 | tested-pass | PASS box + Actions 47659130793 | CONFIRMED | full Included/Not included table text in order, 'stay on GitHub' sentence and app requirement found |
 | C-005-11 | #93 | agent-test | HOLD | HOLD | Bot not available to a routine run; no receipt of it running |
 Totals: 4 confirmed, 0 overturned, 1 HOLD. Label change: #94 agent-test -> tested-fail (+needs-research).
+
+## Run woken by #84 (Actions 47659058269), ~06:16 PST
+| Claim | Issue | Label before | Evidence | T3 | Why |
+| --- | --- | --- | --- | --- | --- |
+| C-005-02 (dup id) | #84 | tested-pass | Actions 47659058269 (success, head b9e6c1d) + box re-run | CONFIRMED (unchanged) | Run log shows the four full doc sentences (200 = run started; other = no run; 300/200 hourly limits; over-limit fails, not retried, resend) and RESULT: PASS, then the label swap. Not a nav-link match. |
+Independent box re-runs of #85–#90, #92, #95, #96 give the same exit codes as the runs 2/3 verdicts already posted (8 PASS, #92 FAIL), so no verdict changes. #91, #93, #94 left to runs 2/3 receipts (#94 tested-fail per run3 receipt). Every open claim issue now has a T3 comment from a parallel run; no duplicate T3 comments were posted except the #84 re-check this run was woken for.
+Totals this run: 1 confirmed, 0 overturned, 0 HOLD, no label changes.

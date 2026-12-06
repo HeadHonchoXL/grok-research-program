@@ -1,0 +1,6 @@
+# issue #95 C-005-13 box run 2026-12-06 06:12:44 PST HEAD 458ca29
+found: docs sentence
+{"message":"You must authenticate with an access token authorized to a GitHub App in order to list installations","documentation_url":"https://docs.github.com/rest/apps/installations#list-app-installations-accessible-to-the-user-access-token","status":"403"}gh: You must authenticate with an access token authorized to a GitHub App in order to list installations (HTTP 403)
+found: refused with 403/401
+RESULT: PASS
+exit=0

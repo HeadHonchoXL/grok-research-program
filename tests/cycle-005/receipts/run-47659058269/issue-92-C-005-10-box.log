@@ -1,0 +1,5 @@
+# issue #92 C-005-10 box run 2026-12-06 06:11:53 PST HEAD 2a69cd0
+status check: NO
+fails the step: NO
+RESULT: FAIL (exit 1)
+exit=1

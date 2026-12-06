@@ -1,0 +1,6 @@
+# issue #96 C-005-14 box run 2026-12-06 06:12:47 PST HEAD 458ca29
+found: What syncs Included Not included Git history, branches, and tags GitHub Issues Code you can browse and search on Origin GitHub Actions workflows and secrets
+found: Issues and CI configuration stay on GitHub.
+found: The Cursor GitHub App connected to the org or account that owns the repo
+RESULT: PASS
+exit=0

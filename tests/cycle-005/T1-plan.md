@@ -32,3 +32,6 @@ These issues have no claim files in findings/cycle-005/claims (the files hold th
 | C-005-13 | #95 | box + Actions | run3.sh 95 | docs sentence + HTTP 403/401 |
 | C-005-14 | #96 | box + Actions | run3.sh 96 | three Origin mirror phrases |
 Runnable now: 5 of 5 tried; #93 needs the app.
+
+## Run woken by #84 (test-dispatch Actions 47659058269), ~06:13 PST
+Plan: verify #84 from the Actions run log and an independent box re-run of the issue's own `bash test` block (`gh issue view N --json body --jq .body | bash scripts/run-claim.sh -`); pass = all four doc sentences found. Same box re-run for every open claim issue with no T3 comment at start (#85–#90, #92, #95, #96). #91/#93/#94 are agent tests; parallel runs 2 and 3 already own them, so not re-planned.

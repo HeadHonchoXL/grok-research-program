@@ -58,3 +58,13 @@ C-005-14(#96)	PASS	0	tests/cycle-005/receipts/run3/issue-96-C-005-14.log	2026-12
 C-005-12(#94)	FAIL	-	tests/cycle-005/receipts/run3/issue-94-C-005-12-agent.md	2026-12-06 06:15 PST
 C-005-11(#93)	HOLD	-	tests/cycle-005/receipts/run3/issue-93-C-005-11-agent.md	2026-12-06 06:15 PST
 C-005-09(#91)	HOLD	-	tests/cycle-005/receipts/run3/issue-91-C-005-09-agent.md	2026-12-06 06:15 PST
+C-005-02(#84)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-84-C-005-02-box.log	2026-12-06 06:14 PST
+C-005-03(#85)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-85-C-005-03-box.log	2026-12-06 06:14 PST
+C-005-04(#86)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-86-C-005-04-box.log	2026-12-06 06:14 PST
+C-005-05(#87)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-87-C-005-05-box.log	2026-12-06 06:14 PST
+C-005-06(#88)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-88-C-005-06-box.log	2026-12-06 06:14 PST
+C-005-07(#89)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-89-C-005-07-box.log	2026-12-06 06:14 PST
+C-005-08(#90)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-90-C-005-08-box.log	2026-12-06 06:14 PST
+C-005-10(#92)	FAIL	1	tests/cycle-005/receipts/run-47659058269/issue-92-C-005-10-box.log	2026-12-06 06:14 PST
+C-005-13(#95)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-95-C-005-13-box.log	2026-12-06 06:14 PST
+C-005-14(#96)	PASS	0	tests/cycle-005/receipts/run-47659058269/issue-96-C-005-14-box.log	2026-12-06 06:14 PST

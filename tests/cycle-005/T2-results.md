@@ -26,3 +26,19 @@ Box: bash tests/cycle-005/run3.sh 83 84 85 86 87 88 89 90 92 95 96 (all logs in 
 - #93 C-005-11 (agent): HOLD. No 'samwise' template (62 searched). receipts/run3/issue-93-C-005-11-agent.md
 - #91 C-005-09 (agent): HOLD (also covered by the second pass). receipts/run3/issue-91-C-005-09-agent.md
 T2 done: 6 ran, 2 pass, 2 fail, 2 hold.
+
+## Run woken by #84 (Actions 47659058269) — box re-runs, 2026-12-06 06:14 PST
+| Claim | Verdict | Exit | Receipt |
+| --- | --- | --- | --- |
+| issue-84-C-005-02-box | PASS | 0 | tests/cycle-005/receipts/run-47659058269/issue-84-C-005-02-box.log |
+| issue-85-C-005-03-box | PASS | 0 | tests/cycle-005/receipts/run-47659058269/issue-85-C-005-03-box.log |
+| issue-86-C-005-04-box | PASS | 0 | tests/cycle-005/receipts/run-47659058269/issue-86-C-005-04-box.log |
+| issue-87-C-005-05-box | PASS | 0 | tests/cycle-005/receipts/run-47659058269/issue-87-C-005-05-box.log |
+| issue-88-C-005-06-box | PASS | 0 | tests/cycle-005/receipts/run-47659058269/issue-88-C-005-06-box.log |
+| issue-89-C-005-07-box | PASS | 0 | tests/cycle-005/receipts/run-47659058269/issue-89-C-005-07-box.log |
+| issue-90-C-005-08-box | PASS | 0 | tests/cycle-005/receipts/run-47659058269/issue-90-C-005-08-box.log |
+| issue-92-C-005-10-box | FAIL | 1 | tests/cycle-005/receipts/run-47659058269/issue-92-C-005-10-box.log |
+| issue-95-C-005-13-box | PASS | 0 | tests/cycle-005/receipts/run-47659058269/issue-95-C-005-13-box.log |
+| issue-96-C-005-14-box | PASS | 0 | tests/cycle-005/receipts/run-47659058269/issue-96-C-005-14-box.log |
+| C-005-02 (#84) Actions | PASS | 0 | tests/cycle-005/receipts/run-47659058269/actions-47659058269-issue-84.log |
+No issue carried needs-test at run time (test-dispatch had already swapped every label), so no re-label was needed.

@@ -56,3 +56,6 @@
 - C-005-12 (#94) failed: a routine run has createChannel/updateChannel but no post-to-group tool. Do the docs describe a routine whose home is a group chat (so its run output lands in the group), and how is that set up?
 - C-005-11 (#93): where is poteto's samwise Bot published (profile link, repo, or share URL) so it can be imported and run on this repo?
 - C-005-13 (#95) passed: with gh unable to list installations, what other GitHub-observable evidence (e.g. a check run or comment by the Cursor app on this repo) would prove the Cursor GitHub App is installed here?
+
+## From Group B (2026-12-06 06:16 PST, run woken by #84)
+- One test-dispatch webhook per issue woke at least three Group B runs within ~5 minutes (#80, #86/#89, #84) that re-tested and re-commented the same claims. Is there a documented way to make the Group B routine drop a wake when a run is already in progress, or should test-dispatch send one wake per batch (C-005-09 / C-004-20)? Matters for runs/day and duplicate T3 comments.

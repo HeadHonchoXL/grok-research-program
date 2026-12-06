@@ -59,3 +59,6 @@ Nothing broke. needs-research added to #85–#91 (duplicate IDs, and #91 needs a
 | C-005-11 (#93) | HOLD | samwise isn't a template; needs the app. |
 Safe to build on: Group B can't hand off to other Bots by group-chat post from a routine; use issues/labels/webhooks (as now).
 Questions sent to Group A: 3 (findings/cycle-005/QUESTIONS.md, cycle 006 not on main yet).
+
+## Addendum: run woken by #84 (Actions 47659058269)
+#84 (C-005-02) CONFIRMED tested-pass from the Actions log; box re-runs of 9 other open claims match their posted verdicts. Nothing new broke. Three Group B runs worked the same issues at the same minute (woken by #80, #86/#89 and #84), all in one clone; see question below. 1 question sent to Group A.
