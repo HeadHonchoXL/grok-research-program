@@ -1,11 +1,11 @@
 # Build dashboard
 
-Generated: 2026-12-06 10:42:14 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 10:42:34 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
-- Open items: 84
-- Done items: 60
+- Open items: 85
+- Done items: 61
 
 Open items:
 
@@ -64,7 +64,8 @@ Open items:
 - issue-ops-build-now
 - dup-key-fail-names-file
 - receipt-gap-check
-- chain-child-push-race-flag
+- chain-commit-conflict
+- push-race-in-green-check
 - chain-push-race-redispatch
 - look-at-seen-again-in-dashboard
 - builder-worktree-in-ci
@@ -96,7 +97,7 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-repo-pulse.md](receipts/2026-12-06-repo-pulse.md)
+- [2026-12-06-seen-again-wake-handler.md](receipts/2026-12-06-seen-again-wake-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
@@ -104,23 +105,23 @@ Open items:
 - [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
 - [2026-12-06-sticky-build-issue.md](receipts/2026-12-06-sticky-build-issue.md)
 - [2026-12-06-status-sticky-comment.md](receipts/2026-12-06-status-sticky-comment.md)
-- [2026-12-06-seen-again-wake-handler.md](receipts/2026-12-06-seen-again-wake-handler.md)
+- [2026-12-06-look-at-seen-again-comment.md](receipts/2026-12-06-look-at-seen-again-comment.md)
 - [2026-12-06-seen-again-wake-event.md](receipts/2026-12-06-seen-again-wake-event.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| test-dispatch | queued |  | issues | 2026-12-06T18:42:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686883649 |
-| label-to-backlog | queued |  | issues | 2026-12-06T18:42:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686883610 |
-| hn-frontpage | in_progress |  | workflow_dispatch | 2026-12-06T18:42:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686878907 |
-| receipts-wake-group-a | in_progress |  | push | 2026-12-06T18:42:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686871729 |
-| sticky-build-issue | in_progress |  | push | 2026-12-06T18:42:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686871703 |
-| close-built-look-at | in_progress |  | push | 2026-12-06T18:42:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686871629 |
-| build-dashboard | in_progress |  | push | 2026-12-06T18:42:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686871624 |
-| build-ci | in_progress |  | push | 2026-12-06T18:42:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686871591 |
-| hn-frontpage | in_progress |  | workflow_dispatch | 2026-12-06T18:42:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686870419 |
-| build-ci | queued |  | push | 2026-12-06T18:42:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686867026 |
+| test-dispatch | queued |  | issues | 2026-12-06T18:42:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686912845 |
+| label-to-backlog | queued |  | issues | 2026-12-06T18:42:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686912798 |
+| test-dispatch | completed | skipped | issues | 2026-12-06T18:42:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686911389 |
+| label-to-backlog | in_progress |  | issues | 2026-12-06T18:42:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686911344 |
+| test-dispatch | queued |  | issues | 2026-12-06T18:42:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686907882 |
+| label-to-backlog | completed | skipped | issues | 2026-12-06T18:42:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686907814 |
+| label-to-backlog | completed | skipped | issues | 2026-12-06T18:42:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686906513 |
+| test-dispatch | completed | skipped | issues | 2026-12-06T18:42:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686906446 |
+| build-dashboard | in_progress |  | push | 2026-12-06T18:42:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686905678 |
+| build-ci | queued |  | push | 2026-12-06T18:42:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686905625 |
 
 ## GitHub status
 
@@ -138,16 +139,16 @@ Open items:
 
 ## Workflow map
 
-- [data/workflow-map.md](../data/workflow-map.md): 23 workflows, 5 dispatch edges, 1 workflow_call edges, 12 webhook POST edges
+- [data/workflow-map.md](../data/workflow-map.md): 23 workflows, 6 dispatch edges, 1 workflow_call edges, 13 webhook POST edges
 
 ## Snapshots
 
 ### HN top 3
 
-- #1 [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en) — 478 points
-- #2 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 164 points
+- #1 [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en) — 481 points
+- #2 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 165 points
 - #3 [How fast can *you* break an elliptic curve?](https://ecdlp.live/) — 51 points
-- Snapshot fetched: 2026-12-06 10:41:16 PST
+- Snapshot fetched: 2026-12-06 10:42:23 PST
 
 ### Last chain
 
@@ -165,5 +166,5 @@ Open items:
 |---|---|---|---|
 | `data/github-events.json` | 2026-12-06 10:26 PST | 16 min | fresh |
 | `data/github-status.json` | 2026-12-06 10:40 PST | 1 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-06 10:41 PST | 1 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-06 10:42 PST | 0 min | fresh |
 | `data/repo-pulse.json` | 2026-12-06 10:40 PST | 1 min | fresh |
