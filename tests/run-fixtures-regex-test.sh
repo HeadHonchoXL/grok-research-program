@@ -9,9 +9,7 @@
 # Picked up by tests/run-all.sh with no workflow edit. Needs GH_TOKEN (issues read), same as run-fixtures.sh.
 set -uo pipefail
 cd "$(dirname "$0")/.."
-tmp="$(mktemp -d)"; trap 'rm -rf "$tmp"' EXIT
-cp tests/fixtures/*.json tests/fixtures/*.expect "$tmp"/
-cp tests/fixtures/*.env "$tmp"/ 2>/dev/null || true
+tmp="$(bash tests/lib/fixture-copy.sh)"; trap 'rm -rf "$tmp"' EXIT  # fixture-env-in-all-copiers: every fixture file type
 nomatch='~zz-never-printed-[0-9]{9}-regex-plant'
 yesmatch='!~look-at-dedupe: HN item 5077941[0-9]'
 printf '%s\n%s\n' "$nomatch" "$yesmatch" >> "$tmp/hn-109.expect"

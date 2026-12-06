@@ -6,9 +6,7 @@
 # Picked up by tests/run-all.sh with no workflow edit. Needs GH_TOKEN (issues read), same as run-fixtures.sh.
 set -uo pipefail
 cd "$(dirname "$0")/.."
-tmp="$(mktemp -d)"; trap 'rm -rf "$tmp"' EXIT
-cp tests/fixtures/*.json tests/fixtures/*.expect "$tmp"/
-cp tests/fixtures/*.env "$tmp"/ 2>/dev/null || true  # notify-force-unbuilt-single-block: per-fixture env files
+tmp="$(bash tests/lib/fixture-copy.sh)"; trap 'rm -rf "$tmp"' EXIT  # fixture-env-in-all-copiers: every fixture file type
 ok=1
 
 echo "== control: untouched fixture copy in $tmp =="
