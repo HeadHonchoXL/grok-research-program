@@ -2,10 +2,19 @@
 # Tests scripts/bump-look-at.py on every push (build-ci step "bump-look-at test").
 # 1) Fixture backlog: the #109 line must move to the first "- [ ]" slot, and a second run must say "already at top".
 # 2) Unknown issue on the fixture must exit 2.
-# 3) Live build/BACKLOG.md copy: issue ${BUMP_ISSUE:-109} must either move to the top (exit 0) or report no line (exit 2).
+# 3) Live build/BACKLOG.md copy: the live issue must either move to the top (exit 0) or report no line (exit 2).
+#    Live issue = $BUMP_ISSUE if set, else the newest open "hot"-labeled "Look at:" issue (gh issue list -l hot), else 109.
 set -u
 cd "$(dirname "$0")/.."
-ISSUE="${BUMP_ISSUE:-109}"
+ISSUE="${BUMP_ISSUE:-}"
+if [ -n "$ISSUE" ]; then
+  echo "live issue: #$ISSUE (from BUMP_ISSUE)"
+else
+  ISSUE="$(gh issue list -l hot --state open --search 'Look at: in:title' --json number,title,createdAt \
+    --jq '[.[] | select(.title | startswith("Look at:"))] | sort_by(.createdAt) | last | .number // empty' 2>/dev/null || true)"
+  if [ -n "$ISSUE" ]; then echo "live issue: #$ISSUE (newest open hot Look at: issue)"
+  else ISSUE=109; echo "live issue: #109 (fallback, no open hot Look at: issue found)"; fi
+fi
 fail=0
 tmp="$(mktemp -d)"
 

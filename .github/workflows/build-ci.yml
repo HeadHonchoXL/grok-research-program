@@ -36,8 +36,10 @@ jobs:
           bash tests/hn-notify-fixture.sh
           echo "exit=$?" >> "$GITHUB_OUTPUT"
 
-      - name: bump-look-at test (backlog mover on #109)
+      - name: bump-look-at test (backlog mover, live issue = newest hot Look at:)
         id: bumptest
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set +e
           bash tests/bump-look-at-test.sh
