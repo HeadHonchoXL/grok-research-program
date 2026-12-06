@@ -61,3 +61,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **group-b-fail-log** — Have the Group B fail-wake step in `build-ci.yml` also write one line per wake (Pacific time, sha, run URL, HTTP status) into the job summary (`$GITHUB_STEP_SUMMARY`), and have `daily-green-check` count how many build-ci runs failed in the last 24h and list them in `data/green-check.md`. Prove it with a forced-fail run summary and the updated table.
 
 - [ ] **ci-fail-auto-issue** — When build-ci's checks `result` is `fail` on a push (not a forced dispatch), open or comment on a "build-ci red" issue with the sha, commit message, and run URL; close it on the next passing push. Prove it with one forced red (via a temporary dispatch input that opens the issue) and the issue URL.
+
+- [ ] **ci-fail-issue** — When `build-ci` checks fail, also open (or comment on) a "build-ci red" issue with the sha, commit message, run URL and the last 30 lines of the failing check output; when a later run passes, comment the green run URL and close it. Prove it with one `force_fail=true` dispatch (issue opened) and one normal pass (issue closed).
+
+- [ ] **group-b-wake-log** — Have the build-ci Group B step append one line per wake (Pacific time, sha, result, HTTP status, run URL) to `data/group-b-wakes.log` and commit it with `[skip ci]` (needs `contents: write` on that job). Prove it with a line from a real `force_fail=true` dispatch.
