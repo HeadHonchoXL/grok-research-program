@@ -9,3 +9,4 @@ agent
 \bcron\b
 \bCI\b
 \bautomation\b
+\bmath\b
