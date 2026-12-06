@@ -1,0 +1,26 @@
+name: close-built-look-at
+on:
+  push:
+    branches: [main]
+    paths: ['build/BACKLOG.md']
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: 'Dry run (1 = print only)'
+        required: false
+        default: '0'
+permissions:
+  contents: read
+  issues: write
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Close built Look at issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLOSE_DRY: ${{ github.event.inputs.dry || '0' }}
+        run: bash scripts/close-built-look-at.sh | tee -a "$GITHUB_STEP_SUMMARY"
