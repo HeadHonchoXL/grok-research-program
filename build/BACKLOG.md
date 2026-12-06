@@ -40,7 +40,11 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **hn-watch-score-climb** — Extend `scripts/hn-diff.sh` to also flag stories already in the top 10 whose score rose by 100+ since the previous snapshot, and list them under a "Climbing" heading in the same HN watch comment (#70). Prove it with a run whose comment has a Climbing line (add a dispatch input that lowers the threshold). Shipped in `build/receipts/2026-12-06-hn-watch-score-climb.md` (run 47659139626).
 
-- [ ] **hn-watch-to-backlog** — When an HN story title contains "GitHub Actions", "webhook", or "agent", have `hn-watch-notify.sh` also open an issue labeled `build` titled "Look at: <title>" so label-to-backlog turns it into a backlog item. Prove it with one forced keyword match and the new backlog line.
+- [x] **hn-watch-to-backlog** — When an HN story title contains "GitHub Actions", "webhook", or "agent", have `hn-watch-notify.sh` also open an issue labeled `build` titled "Look at: <title>" so label-to-backlog turns it into a backlog item. Prove it with one forced keyword match and the new backlog line. Shipped in `build/receipts/2026-12-06-hn-watch-to-backlog.md` (real match: run 47659572501 opened #109, backlog commit 7001356).
+
+- [ ] **look-at-dedupe** — Before `hn-watch-notify.sh` opens a "Look at:" issue, search open and closed issues for the same HN item id (it is in the body) and skip if one exists, so a story that drops out and re-enters the top 10 doesn't create a second backlog line. Prove it by re-running the notify script locally on the #109 story and showing it skips.
+
+- [ ] **hn-keywords-file** — Move the build keywords out of the script into `data/hn-keywords.txt` (one regex per line: GitHub Actions, webhook, agent, plus MCP, LLM, cron) so they can be changed with a /build or a commit, and have the HN watch comment mark matched stories with the keyword that hit. Prove it with one forced run showing the keyword in the comment.
 
 - [ ] **hn-in-chain** — Add `hn-frontpage.yml` as a second child in `build-chain.yml` next to `github-status` (both via `workflow_call`), so one chain run refreshes both snapshots. Prove it with one chain run where both child jobs succeed.
 
