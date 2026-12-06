@@ -29,3 +29,22 @@ jobs:
           git commit -m "data: build-chain result" || echo "nothing new to commit"
           git pull --rebase origin main
           git push
+      - name: POST chain result to HH builder webhook
+        if: always()
+        env:
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+        run: |
+          PARENT_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          CONCLUSION="$(grep -m1 '^- Overall:' data/chain-last.md | sed 's/^- Overall: //')"
+          CHILDREN="$(grep -E '^\| `' data/chain-last.md | awk -F'|' '{gsub(/[ `]/,"",$2); gsub(/ /,"",$3); gsub(/ /,"",$5); print $2"\t"$3"\t"$5}' | jq -R -s 'split("\n") | map(select(length>0) | split("\t") | {workflow: .[0], run_url: .[1], conclusion: .[2]})')"
+          CHILD_URL="$(echo "$CHILDREN" | jq -r '[.[].run_url] | join(" ")')"
+          BODY="$(jq -n --arg event build-chain --arg parent_run_url "$PARENT_URL" --arg child_run_url "$CHILD_URL" --arg conclusion "${CONCLUSION:-unknown}" --argjson children "$CHILDREN" \
+            '{event: $event, parent_run_url: $parent_run_url, child_run_url: $child_run_url, conclusion: $conclusion, children: $children}')"
+          echo "$BODY"
+          code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+            -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" \
+            -H "Content-Type: application/json" \
+            -d "$BODY")" || code=000
+          echo "webhook HTTP status: $code"
+          echo "webhook HTTP status: $code" >> "$GITHUB_STEP_SUMMARY"
