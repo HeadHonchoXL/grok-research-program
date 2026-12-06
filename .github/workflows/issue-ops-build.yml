@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   issue-ops:
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.comment.body, '/build ')
+    if: github.event_name == 'workflow_dispatch' || (startsWith(github.event.comment.body, '/build ') && !contains(fromJSON('["/build help","/build list"]'), github.event.comment.body))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -87,6 +87,49 @@ jobs:
             -d "$BODY")"
           echo "webhook HTTP status: $code"
           [ "$code" = "200" ]
+
+  help:
+    # issue-ops-help: a comment that is exactly "/build help" or "/build list" replies with the open backlog
+    # (slug and first sentence) instead of appending, then wakes the HH builder.
+    if: github.event_name == 'issue_comment' && contains(fromJSON('["/build help","/build list"]'), github.event.comment.body)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Reply with open backlog
+        id: reply
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_ID: ${{ github.event.comment.id }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
+        run: |
+          out="$(bash scripts/issue-ops-help.sh)"
+          open="$(printf '%s\n' "$out" | sed -n 's/^open=//p')"
+          list="$(printf '%s\n' "$out" | sed -n '/^--- list ---$/,$p' | tail -n +2)"
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          printf '**Open backlog: %s items** (reply to `%s`, from build/BACKLOG.md at %s)\n\n%s\n\nAdd one with `/build <slug> — <idea>`.\n\nRun: %s\n' \
+            "$open" "$COMMENT_BODY" "${GITHUB_SHA::7}" "$list" "$run_url" > /tmp/help-reply.md
+          gh api -X POST "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT_ID/reactions" -f content=eyes >/dev/null || true
+          url="$(gh issue comment "$ISSUE_NUMBER" --body-file /tmp/help-reply.md)"
+          echo "reply: $url"
+          echo "open=$open" >> "$GITHUB_OUTPUT"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+
+      - name: Wake HH builder (webhook)
+        env:
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          OPEN: ${{ steps.reply.outputs.open }}
+          REPLY_URL: ${{ steps.reply.outputs.url }}
+        run: |
+          BODY="$(jq -n --arg event "issue-ops-help" --argjson issue "$ISSUE_NUMBER" --arg open "$OPEN" --arg reply_url "$REPLY_URL" \
+            --arg run_url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            '{event: $event, issue: $issue, open: ($open|tonumber? // $open), reply_url: $reply_url, run_url: $run_url}')"
+          code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+            -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" -H "Content-Type: application/json" -d "$BODY")"
+          echo "webhook HTTP status: $code"
 
   keyword:
     # "/keyword <regex>" on any issue appends the regex to data/hn-keywords.txt, commits, and replies
