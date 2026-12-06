@@ -127,3 +127,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **issue-ops-fail-ack** — If issue-ops-build's append or commit step fails, react with `confused` on the triggering comment and reply with the failing run URL (`if: failure()` step), so a broken /build never goes silent. Prove it with a forced failure (e.g. a `/build` comment with an empty idea that the append step rejects) and the reply URL.
 - [ ] **issue-ops-in-dashboard** — Add an "Issue ops" section to `scripts/build-dashboard.sh` listing the last 5 `backlog: /build from issue #N` commits with their slug, issue link, and whether that line is checked off yet. Prove it with one dashboard dispatch and the rendered section.
+
+- [ ] **issue-ops-ack-fail-reply** — When the /build comment cannot be appended (empty idea, or the push fails), have issue-ops-build reply on the issue with the error line and react with a confused emoji instead of failing silently. Prove it with one `/build ` comment with no idea text and the reply URL.
+
+- [ ] **issue-ops-build-now** — A `/build-now <slug> — <idea>` comment inserts the line as the FIRST unchecked item in `build/BACKLOG.md` and POSTs `{event:'issue-ops', priority:'now', idea}` to `BUILD_HH_WEBHOOK_URL`, so a comment can jump the queue for the very next builder wake. Prove it with one comment and the line at the top of the open list.

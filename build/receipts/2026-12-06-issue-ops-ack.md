@@ -1,21 +1,21 @@
-# Receipt: issue-ops-ack (+ issue-ops-ack-smoke, issue-ops-react)
+# Receipt: issue-ops-ack (2026-12-06)
 
-Date: 2026-12-06 06:10 PST
-Built in: 4b41349 "build: issue-ops-ack (workflow + script)" — `scripts/issue-ops-ack.sh` + "Ack on the issue (reply + rocket)" step in `.github/workflows/issue-ops-build.yml`.
+- Date: 2026-12-06 06:08 PST (America/Los_Angeles)
+- Built by: HH builder routine, woken by build-ci pass on 3f953af (build: label-to-backlog-ack)
+- Also covers backlog item **issue-ops-react** (rocket on the /build comment).
 
-## Command (smoke)
-Posted on issue #40:
-`/build issue-ops-ack-smoke — Smoke test for issue-ops-ack: ...`
-https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458736076
+## What shipped
+- `scripts/issue-ops-ack.sh` — reacts with a rocket on the /build comment (`gh api .../issues/comments/<id>/reactions -f content=rocket`) and replies on the same issue with the new backlog line, the backlog commit link and the run link.
+- `.github/workflows/issue-ops-build.yml` — `issues: write`; the append step now outputs the full backlog `line`; the commit step outputs the backlog commit `sha`; new step "Ack on the issue (reply + rocket)" runs between the commit and the HH webhook POST.
 
-## Actions run
-https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659025713 — conclusion: success
-Steps: Append idea to backlog ✅, Commit backlog ✅, Ack on the issue (reply + rocket) ✅, Wake HH builder (webhook) ✅
+## Real run
+```
+gh issue comment 40 --body "/build issue-ops-ack-smoke — Smoke test for issue-ops-ack: ..."
+```
+- /build comment: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458736076 → reaction on it: `rocket`
+- Run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47659025713 (success)
+- Backlog commit by the workflow: https://github.com/HeadHonchoXL/grok-research-program/commit/e2727be0e2eacc751a4a741153d67def83fb50cb (`backlog: /build from issue #40`)
+- Ack reply: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458738276 (new backlog line + commit link + run link)
+- Log: `reaction: rocket`, `webhook HTTP status: 200`
 
-## What happened
-- Backlog commit: https://github.com/HeadHonchoXL/grok-research-program/commit/e2727be0e2eacc751a4a741153d67def83fb50cb (new line `issue-ops-ack-smoke`).
-- Rocket reaction on the triggering comment: `[{"content":"rocket","user":"github-actions[bot]"}]` (gh api .../issues/comments/7458736076/reactions).
-- Reply comment with the backlog line, commit link and run link: https://github.com/HeadHonchoXL/grok-research-program/issues/40#issuecomment-7458738276
-- The webhook step woke the HH builder (this run) with `{event:'issue-ops', idea, issue:40, comment_url, run_url}`.
-
-Result: TESTED, works end to end. Also covers backlog item `issue-ops-react` (rocket on /build comment).
+Tested end to end: /build comment → backlog commit → rocket + reply on the issue → HH webhook 200.
