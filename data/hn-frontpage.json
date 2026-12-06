@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 06:09:01 PST",
+  "fetched_at": "2026-12-06 06:09:28 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -42,7 +42,7 @@
       "id": 50722008,
       "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
       "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "score": 233
+      "score": 234
     },
     {
       "rank": 7,
@@ -63,14 +63,14 @@
       "id": 50780204,
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 235
+      "score": 236
     },
     {
       "rank": 10,
       "id": 50719589,
       "title": "Dexterity assessment of hospital workers: prospective comparative study",
       "url": "https://www.bmj.com/content/387/bmj-2024-081814",
-      "score": 7
+      "score": 8
     }
   ]
 }
