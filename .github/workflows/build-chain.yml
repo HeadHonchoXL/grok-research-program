@@ -1,0 +1,31 @@
+name: build-chain
+# Dispatch github-status, wait for that child run to finish, write data/chain-last.md, and commit it.
+on:
+  schedule:
+    - cron: "15 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  chain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Dispatch child and wait
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/build-chain.sh github-status.yml
+
+      - name: Commit chain result
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
+          git add data/chain-last.md
+          git commit -m "data: build-chain result" || echo "nothing new to commit"
+          git push
