@@ -83,3 +83,4 @@ C-005-26(#108)	PASS	0	tests/cycle-005/receipts/run4/issue-108-C-005-26-box.log	2
 C-005-25(#107)	HOLD	-	tests/cycle-005/receipts/run4/issue-107-C-005-25-agent.md	2026-12-06 06:16 PST
 C-001-16(#17)	HOLD	-	tests/cycle-005/receipts/run4/C-001-16-agent.md	2026-12-06 06:16 PST
 C-001-17(#18)	HOLD	-	tests/cycle-005/receipts/run4/C-001-17-agent.md	2026-12-06 06:16 PST
+C-005-25(#107)	HOLD	-	tests/cycle-005/receipts/run-wh108/issue-107-C-005-25-agent.md	2026-12-06 06:16 PST

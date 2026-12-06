@@ -1,0 +1,3 @@
+# T3 extra check for #102: full token-types sentence (ran 2026-12-06 06:15 PST)
+This endpoint works with the following fine-grained token types : GitHub App installation access tokens The fine-grained token does not require any permissions. This endpoint can be used without authentication if only public resources are requested. Parameters fo
+This endpoint works with the following fine-grained token types : GitHub App installation access tokens The fine-grained token does not require any permissions. This endpoint can be used without authentication if only public resources are requested. HTTP response

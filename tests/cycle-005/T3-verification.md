@@ -105,3 +105,20 @@ Totals this run: 1 confirmed, 0 overturned, 0 HOLD, no label changes. #97-#105, 
 | C-001-16 | #17 | agent-test | HOLD | HOLD | week of counts not in yet; day-1 counts show per-issue webhooks outnumber timer runs |
 | C-001-17 | #18 | agent-test | HOLD | HOLD (BLOCKED) | no cloud agents on the account, no Cursor App activity; Automation can't be created from a run |
 Totals: 11 confirmed, 0 overturned, 3 HOLD. Label changes: needs-research added to #98 and #107. No pass/fail label changed.
+## Run wh108: issues #97-#108 (woken by test-dispatch webhook for #108, Actions 47659580983, 2026-12-06 06:16 PST)
+| Claim | Issue | Label before | T2 | T3 | Why |
+| --- | --- | --- | --- | --- | --- |
+| C-005-15 | #97 | tested-pass | PASS box + Actions 47659136651 | CONFIRMED | all three GitHub docs sentences found (GITHUB_TOKEN exception, 10 properties, default branch) |
+| C-005-16 | #98 | tested-pass | PASS box + Actions 47659141515 | CONFIRMED | Claude mention sentence and Gemini @gemini-cli /triage line found; the 'routine list doesn't offer it' half rests on #87/#99 receipts |
+| C-005-17 | #99 | tested-pass | PASS box + Actions 47659529112 | CONFIRMED | exact 'Issue label changed' sentence on Automations page; no label wording on routine-triggers page |
+| C-005-18 | #100 | tested-pass | PASS box + Actions 47659534581 | CONFIRMED | exact sidebar sentence found (it sits in the 1.6.0 entry) |
+| C-005-19 | #101 | tested-pass | PASS box + Actions 47659541711 | CONFIRMED | exact one-account-or-team sentence found |
+| C-005-20 | #102 | tested-pass | PASS box + Actions 47659546837 | CONFIRMED | endpoint name found; T3 check shows the token-types line lists only installation access tokens (issue-102-T3-token-check.log) |
+| C-005-21 | #103 | tested-pass | PASS box + Actions 47659551583 | CONFIRMED | GH_TOKEN doc sentence found; build-ci.yml has no GH_TOKEN |
+| C-005-22 | #104 | tested-pass | PASS box + Actions 47659558380 | CONFIRMED | 10-property sentence found |
+| C-005-23 | #105 | tested-pass | PASS box + Actions 47659564067 | CONFIRMED | optional JSON body sentence and 'The request's body and headers' found |
+| C-005-24 | #106 | tested-pass | PASS box + Actions 47659569430 | CONFIRMED | answer-in-group sentence found; T3 check shows 'add two to six Bots' (issue-106-T3-count-check.log) |
+| C-005-26 | #108 | tested-pass | PASS box + Actions 47659580983 | CONFIRMED | exact sentence found; T3 check shows it inside the Dec 3 1.7.0 entry (issue-108-T3-section-check.log) |
+| C-005-25 | #107 | agent-test | not run | HOLD | needs a second Grok Bot account and a Bot bootstrap file; neither exists for a routine run (issue-107 receipt) |
+
+Totals: 11 confirmed, 0 overturned, 1 HOLD. No verdict label changes. Extra T3 checks: tests/cycle-005/receipts/run-wh108/T3-notes.md.

@@ -79,3 +79,6 @@ Safe to build on: group chats are still documented as of the page's Nov 24, 2026
 Safe to build on: a routine webhook takes a JSON body (#105) and repository_dispatch caps client_payload at 10 top-level keys (#104), so a batch wake can carry all issue numbers in one array. A user gh login can't list the Cursor App's repos (#102). build-ci lacks GH_TOKEN (#103). A routine on an unshared Bot can fill saved logins (#108).
 Broken: nothing new. Watch: the per-issue webhook bursts are the biggest cost. Weekly usage is 79.5% used (resets Sun Dec 6 10:21 PST) and Group B is 27% of it; at least four Group B runs worked overlapping issues at 06:10-06:20 PST.
 Questions sent to Group A: 4 (findings/cycle-005/QUESTIONS.md, because cycle 006 isn't on main yet).
+## Run wh108: issues #97-#108 (woken by test-dispatch webhook for #108, Actions 47659580983, 2026-12-06 06:16 PST)
+11 pass, 0 fail, 1 HOLD (#107). Safe to build on: repository_dispatch from GITHUB_TOKEN with one array property for batch wakes (#97, #104); routine webhooks take a JSON body (#105); build-ci.yml needs GH_TOKEN for gh-based claims (#103); 1.7.0 says routines on an unshared Bot can fill saved logins (#108).
+Nothing broke. Questions 1-4 below went to findings/cycle-006/QUESTIONS.md under ## From Group B; needs-research added to #107 and #108.

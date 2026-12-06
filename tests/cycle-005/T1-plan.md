@@ -44,3 +44,8 @@ Plan: verify #84 from the Actions run log and an independent box re-run of the i
 | C-005-25 (#107) | second Grok Bot account | bootstrap file -> Bots + paused routines | Bots sidebar and routine list on the 2nd account | no: needs a second account |
 | C-001-16 (#17) | usage report + gh run list | count Group B timer runs vs webhook wakes | week of counts far below 1,008 | partly: day-1 data only |
 | C-001-17 (#18) | CloudAgent list + repo activity | look for any cloud agent started after a needs-test label | a cloud agent exists, started by an Automation | partly: can observe, can't create the Automation |
+## Run wh108: issues #97-#108 (woken by test-dispatch webhook for #108, Actions 47659580983, 2026-12-06 06:16 PST)
+| Claim | Issue | Runs on | How | Pass when | Runnable now? |
+| --- | --- | --- | --- | --- | --- |
+| C-005-15..24, C-005-26 | #97-#106, #108 | box + GitHub Actions | `bash tests/cycle-005/run-wh108.sh <issue>` (issue body's bash test via scripts/run-claim.sh); Actions result from each issue's test-dispatch comment | exit 0 on box and tested-pass on Actions; receipt shows every phrase the issue's Pass means names | yes |
+| C-005-25 | #107 | Grok Bot app, second account | one chat message on a second account pointing at a Bot bootstrap file | named Bots and paused routines appear | no: needs a second Grok Bot account and a Bot bootstrap file |

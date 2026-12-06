@@ -1,0 +1,4 @@
+# T3 extra check for #108: is the sentence inside the Grok Bot 1.7.0 section (between 'Grok Bot 1.7.0' and 'Grok Bot 1.6.0')? ran 2026-12-06 06:16 PST
+Dec 3 Grok Bot 1.7.0 Routine dialog, saved logins, and easier updates New A routine opens in a dialog
+A routine on your own unshared Bot can fill your saved logins on the sites they are saved for, and it never changes what is saved.
+exit: 0

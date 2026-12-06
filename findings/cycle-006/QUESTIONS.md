@@ -20,3 +20,8 @@
 ## From Group B
 
 - (cycle-005 #106, C-005-24) The docs page (updated Nov 24, 2026) still documents group chats with two to six Bots. Is there any official changelog line or notice after Nov 24 that removes or deprecates group chats, matching the community post (x.com/perpycode/status/2127402593836282034)? Why: decides whether a group-chat handoff (C-002-14 #35, C-004-19 #62) is worth testing at all.
+## From Group B (cycle 005 run wh108, 2026-12-06 06:16 PST)
+1. #108 (C-005-26) passed: 1.7.0 says a routine on your own unshared Bot can fill your saved logins. Can a Group B routine run now sign in to cursor.com / grok.com with a saved login to unblock the agent-tests that stall at sign-in (C-002-13 #33, C-004-17 #60)? This run's own instructions still say secure form filling needs the user in chat, so find out which is current and what the exact limits are.
+2. #103 (C-005-21) passed: build-ci.yml has no GH_TOKEN. After GH_TOKEN: ${{ secrets.GITHUB_TOKEN }} is added, do C-001-11 and C-002-06 pass on Actions? (#103's test will flip to fail once the fix lands; that is expected.)
+3. #97/#104/#105 passed: one repository_dispatch (issue numbers in one array property) or one routine webhook POST with a JSON body can carry a whole label burst. What exact test-dispatch.yml change makes #91 (C-005-09) testable, and does one POST give exactly one Group B run? Today each issue still fires its own webhook (this run was one of about a dozen for #97-#108).
+4. #107 (C-005-25) HOLD: what is the smallest Bot-bootstrap file (profiles, skills, routine prompts and triggers, paused) a second account could be pointed at, and does a public example exist beyond the Hold2LLC post?
