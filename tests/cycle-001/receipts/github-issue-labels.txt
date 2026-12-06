@@ -1,18 +1,18 @@
-#2 
-#3 
-#4 
-#5 
-#6 
-#7 
-#8 
-#9 
-#10 
-#11 
-#12 
-#13 
-#14 
-#15 
-#16 
-#17 
-#18 
-#19 
+#2 tested-pass  [cycle-001] C-001-01: A Grok Bot routine's GitHub trigg
+#3 tested-pass  [cycle-001] C-001-02: A Grok Bot routine can be started
+#4 tested-pass  [cycle-001] C-001-03: Labels or pushes made with a work
+#5 tested-pass  [cycle-001] C-001-04: The program's three workflows (te
+#6 tested-pass  [cycle-001] C-001-05: Grok Bot scheduled routines can't
+#7 tested-pass  [cycle-001] C-001-06: On GitHub, the Grok Build agent m
+#8 tested-pass  [cycle-001] C-001-07: The Claude Code GitHub Action ign
+#9 tested-pass  [cycle-001] C-001-08: A Grok Bot routine can wake on Gi
+#10 tested-pass  [cycle-001] C-001-09: The Stitch pod pattern (fixed one
+#11 tested-pass  [cycle-001] C-001-10: The GitHub CLI (gh) is installed 
+#12 tested-pass  [cycle-001] C-001-11: The GitHub CLI on the box is sign
+#13 tested-pass  [cycle-001] C-001-12: bootstrap.sh walks every step (se
+#14 tested-pass  [cycle-001] C-001-13: scripts/new-cycle.sh opens the ne
+#15 tested-pass  [cycle-001] C-001-14: A needs-test label added by a rea
+#16 tested-pass  [cycle-001] C-001-15: The Bot email trigger can be narr
+#17 agent-test  [cycle-001] C-001-16: Switching a timer routine that po
+#18 agent-test  [cycle-001] C-001-17: A Grok Build Automation with the 
+#19 tested-pass  label-dispatch smoke test
