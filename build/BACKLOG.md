@@ -88,7 +88,8 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **issue-ops-react** — label-to-backlog test. When issue-ops-build appends a /build idea, react with a rocket on the comment. Filed to prove label-to-backlog. (from issue #66: https://github.com/HeadHonchoXL/grok-research-program/issues/66, label build)
 
-- [ ] **label-to-backlog-ack** — After label-to-backlog appends an issue, comment the new backlog line and commit link on that issue and close it as moved to the backlog. Prove it by labeling one issue build and showing the reply comment and the closed state. (from issue #69: https://github.com/HeadHonchoXL/grok-research-program/issues/69, label build)
+- [x] **label-to-backlog-ack** — After label-to-backlog appends an issue, comment the new backlog line and commit link on that issue and close it as moved to the backlog. Prove it by labeling one issue build and showing the reply comment and the closed state. (from issue #69: https://github.com/HeadHonchoXL/grok-research-program/issues/69, label build) Shipped in `build/receipts/2026-12-06-label-to-backlog-ack.md` (issue #71 closed, run 47658591472).
+
 - [ ] **chain-child-red-wake** — When any fan-out child in `build-chain.yml` ends non-success, POST `{event:'build-chain-red', failed:[{workflow,run_url,conclusion}], parent_run_url}` to `BUILD_HH_WEBHOOK_URL` and comment the failing rows on the "Build loop" issue (#59), so a red child wakes the builder. Prove it with a dispatch input that adds a deliberately failing child (e.g. `test-dispatch.yml` with a fail input) and the HTTP status in the log.
 
 - [ ] **chain-history-log** — Have `build-chain.sh` also append each fan-out row (Pacific time, workflow, conclusion, duration, run URL) to `data/chain-history.tsv`, and have `build-dashboard.sh` show average child duration and success rate per workflow over the last 20 rows. Prove it with two chain runs and the rendered dashboard section.
@@ -101,7 +102,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [ ] **label-to-backlog-dedupe-title** — When label-to-backlog runs on an issue whose slug already exists in `build/BACKLOG.md`, comment on the issue with the existing line instead of appending a second copy. Prove it by re-labeling issue #69 and showing the comment and no new line.
 
-- [ ] **label-ack-smoke** — Smoke test for label-to-backlog-ack: labeling this issue build should append it to the backlog, comment the line and commit link here, and close it. Filed by the HH builder to prove label-to-backlog-ack end to end. Safe to keep checked off once the ack comment and closed state are shown. (from issue #71: https://github.com/HeadHonchoXL/grok-research-program/issues/71, label build)
+- [x] **label-ack-smoke** — Smoke test for label-to-backlog-ack: labeling this issue build should append it to the backlog, comment the line and commit link here, and close it. Filed by the HH builder to prove label-to-backlog-ack end to end. Safe to keep checked off once the ack comment and closed state are shown. (from issue #71: https://github.com/HeadHonchoXL/grok-research-program/issues/71, label build)
 
 - [ ] **status-comment-on-change-only** — Have `scripts/status-comment.sh` compare the new indicator with the previous commit's `data/github-status.json` and only comment on "Daily summary" (#67) when the indicator or description changed (plus a `force` dispatch input), and POST `{event:'github-status-change', from, to, run_url}` to `BUILD_HH_WEBHOOK_URL` on a change. Prove it with one forced run's HTTP status and one unchanged run that skips the comment.
 
@@ -110,3 +111,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **events-bot-ratio** — Extend `scripts/github-events-snapshot.sh` to add a `summary` block to `data/github-events.json`: counts per event type and per actor (bot vs human) over the 15 events, and have `build-dashboard.sh` render it as an "Activity" section. Prove it with one dispatch and the rendered section.
 
 - [ ] **events-quiet-wake** — When the newest event in `data/github-events.json` is older than 60 minutes (the repo went quiet), have `github-events.yml` POST `{event:'repo-quiet', minutes, last_event, run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder restarts the loop. Prove it with a dispatch input that forces the quiet threshold to 0 and the HTTP status in the log.
+
+- [ ] **label-build-now** — A second label, `build-now`: label-to-backlog inserts that issue's line as the FIRST unchecked item in `build/BACKLOG.md` (instead of appending at the end), so the HH builder takes it on the very next wake. Prove it by labeling one issue `build-now` and showing the line at the top of the open list plus the next builder receipt for it.
+
+- [ ] **receipt-closes-source-issue** — When a receipt lands for a backlog line that carries `(from issue #N ...)`, comment the receipt link on issue #N (reopening context for whoever filed it). Hook it into `receipts-wake-group-a.yml` or a new `on: push` `build/receipts/**` workflow. Prove it with this receipt's line pointing back to #69 and the comment URL.
