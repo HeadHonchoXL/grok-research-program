@@ -87,6 +87,12 @@ while IFS= read -r story; do
     existing="$(gh issue list --repo "$repo" --state all --limit 500 --search '"Look at:" in:title' --json number,body       --jq '[.[] | select(.body | test("item\\?id='"$item_id"'([^0-9]|$)"))][0].number // empty')"
     if [ -n "$existing" ]; then
       echo "look-at-dedupe: HN item $item_id already has issue #$existing, skipping ($title)"
+      # forced-look-at-autoclose: a forced-test Look at: issue (off-topic story opened by force_keyword) gets no
+      # seen-again comment, wake or bump unless the story now hits a real keyword.
+      if [ -z "$hit" ] && gh issue view "$existing" --repo "$repo" --json labels --jq '[.labels[].name] | index("forced-test")' | grep -qv null; then
+        echo "forced-test: #$existing is a forced test issue, no seen-again for it ($title)"
+        continue
+      fi
       # look-at-seen-again-comment: a re-entering story adds signal to the existing issue.
       seen_body="seen again in the HN top 10: #$(jq -r .rank <<<"$story") · $(jq -r .score <<<"$story") points · [discuss](https://news.ycombinator.com/item?id=$item_id) ($(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M %Z'))
 Run: $run_url"
@@ -148,7 +154,14 @@ Run: $run_url"
       echo "Found by hn-frontpage run: $run_url"
     } > /tmp/look-at-body.md
     gh label create build --repo "$repo" --color 0E8A16 2>/dev/null || true
-    look_url="$(gh issue create --repo "$repo" --title "Look at: $title" --label build --body-file /tmp/look-at-body.md)"
+    # forced-look-at-autoclose: a forced match with no real keyword hit is tagged forced-test, so label-to-backlog
+    # closes it with a "forced test" comment instead of adding a backlog line (dedupe still sees it).
+    look_labels="build"
+    if [ -z "$hit" ] && [ "$forced" = "true" ]; then
+      gh label create forced-test --repo "$repo" --color BFD4F2 --description "Look at: issue opened by a forced keyword test, not a real match" 2>/dev/null || true
+      look_labels="build,forced-test"
+    fi
+    look_url="$(gh issue create --repo "$repo" --title "Look at: $title" --label "$look_labels" --body-file /tmp/look-at-body.md)"
     echo "opened look-at issue: $look_url"
     look_at_urls+=("$look_url")
     gh workflow run label-to-backlog.yml --repo "$repo" -f issue="${look_url##*/}" && echo "dispatched label-to-backlog for #${look_url##*/}"

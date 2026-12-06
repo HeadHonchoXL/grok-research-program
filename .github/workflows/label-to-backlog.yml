@@ -29,11 +29,28 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           NUM: ${{ github.event.issue.number || inputs.issue }}
         run: |
-          gh issue view "$NUM" --repo "$GITHUB_REPOSITORY" --json number,title,body,url > /tmp/issue.json
+          gh issue view "$NUM" --repo "$GITHUB_REPOSITORY" --json number,title,body,url,labels > /tmp/issue.json
           cat /tmp/issue.json
           echo "number=$(jq -r .number /tmp/issue.json)" >> "$GITHUB_OUTPUT"
+          forced="$(jq -r '[.labels[].name] | index("forced-test") != null' /tmp/issue.json)"
+          echo "forced-test: $forced"
+          echo "forced=$forced" >> "$GITHUB_OUTPUT"
+
+      # forced-look-at-autoclose: forced keyword test issues are closed, never appended to the backlog.
+      - name: Close forced-test issue
+        if: steps.issue.outputs.forced == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUM: ${{ steps.issue.outputs.number }}
+        run: |
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          comment_url="$(gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body "Forced test, not a real match: this Look at: issue came from a force_keyword run, so label-to-backlog added no backlog line. It stays here so look-at-dedupe still sees the HN item. Run: $RUN_URL")"
+          echo "forced-test comment: $comment_url"
+          gh issue close "$NUM" --repo "$GITHUB_REPOSITORY" --reason "not planned"
+          echo "state: $(gh issue view "$NUM" --repo "$GITHUB_REPOSITORY" --json state -q .state)"
 
       - name: Append issue to backlog
+        if: steps.issue.outputs.forced != 'true'
         run: |
           ISSUE_NUMBER="$(jq -r .number /tmp/issue.json)"
           ISSUE_TITLE="$(jq -r .title /tmp/issue.json)"
@@ -46,6 +63,7 @@ jobs:
           tail -n 2 build/BACKLOG.md
 
       - name: Commit backlog
+        if: steps.issue.outputs.forced != 'true'
         id: commit
         run: |
           git config user.name "github-actions[bot]"
@@ -59,6 +77,7 @@ jobs:
           echo "commit_url=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$sha" >> "$GITHUB_OUTPUT"
 
       - name: Ack on issue and close it
+        if: steps.issue.outputs.forced != 'true'
         id: ack
         env:
           GH_TOKEN: ${{ github.token }}
@@ -87,6 +106,7 @@ jobs:
           echo "state: $(gh issue view "$NUM" --repo "$GITHUB_REPOSITORY" --json state -q .state)"
 
       - name: Wake HH builder (webhook)
+        if: steps.issue.outputs.forced != 'true'
         env:
           BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
           BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
