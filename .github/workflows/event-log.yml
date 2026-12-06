@@ -1,0 +1,51 @@
+name: event-log
+# Append-only event log of the build loop (commits, runs, receipts, issues) + SQL report.
+# From "The bitter lesson for agent memory": keep raw events, query them, don't pre-summarise.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      sql:
+        description: "Optional SQL to run over table events (printed to the step summary)"
+        type: string
+        default: ""
+  workflow_run:
+    workflows: [build-ci]
+    types: [completed]
+
+permissions:
+  contents: write
+  actions: read
+  issues: read
+
+jobs:
+  event-log:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 300
+      - name: Ingest new events
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/event-log.py ingest
+      - name: Write report
+        run: |
+          python3 scripts/event-log.py report
+          cat data/event-log-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Ad-hoc query
+        if: inputs.sql != ''
+        env:
+          SQL: ${{ inputs.sql }}
+        run: |
+          { echo "## Ad-hoc query"; echo; echo "$SQL"; echo; python3 scripts/event-log.py query "$SQL"; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/events.jsonl data/event-log-report.md
+          if git diff --cached --quiet; then echo "no new events"; exit 0; fi
+          git commit -m "data: event log [skip ci]"
+          for _ in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 5; done
+          exit 1
