@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 06:05:54 PST",
+  "fetched_at": "2026-12-06 06:08:33 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,49 +7,49 @@
       "id": 50781297,
       "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
       "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "score": 274
+      "score": 276
     },
     {
       "rank": 2,
       "id": 50716565,
       "title": "How Hot Are Mitochondria?",
       "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 62
+      "score": 66
     },
     {
       "rank": 3,
       "id": 50780836,
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 301
+      "score": 304
     },
     {
       "rank": 4,
       "id": 50775641,
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 1159
+      "score": 1160
     },
     {
       "rank": 5,
       "id": 50781892,
       "title": "Intel confirms Hyper-Threading flaw in several CPUs",
       "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "score": 178
+      "score": 180
     },
     {
       "rank": 6,
       "id": 50722008,
       "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
       "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "score": 228
+      "score": 232
     },
     {
       "rank": 7,
       "id": 50781605,
       "title": "Minisign 2 Is Here",
       "url": "https://00f.net/2026/12/04/minisign2/",
-      "score": 124
+      "score": 126
     },
     {
       "rank": 8,
@@ -63,14 +63,14 @@
       "id": 50780204,
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 233
+      "score": 235
     },
     {
       "rank": 10,
-      "id": 50779419,
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 403
+      "id": 50719589,
+      "title": "Dexterity assessment of hospital workers: prospective comparative study",
+      "url": "https://www.bmj.com/content/387/bmj-2024-081814",
+      "score": 7
     }
   ]
 }
