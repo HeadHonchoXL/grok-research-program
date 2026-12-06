@@ -18,7 +18,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **build-ci-fail-wakes-group-b** — Extend `build-ci.yml` so that when the checks `result` is `fail`, it also POSTs to `GROKBOT_B_WEBHOOK_URL` with `{event:'build-ci', sha, result, run_url}` to wake the Group B test routine. Leave the existing HH builder POST as-is. Prove the new step is in the file and that a dispatch still returns HTTP 200 for the HH webhook. Shipped in `build/receipts/2026-12-06-build-ci-fail-wakes-group-b.md`.
 
-- [ ] **repo-pulse** — Script and workflow that write `data/repo-pulse.json` from the public GitHub API and `gh`: open issue count, latest commit SHA and message, latest tag, and the last 10 workflow run conclusions. Commit it on a schedule plus `workflow_dispatch`. Run the script once and keep the file.
+- [x] **repo-pulse** — Script and workflow that write `data/repo-pulse.json` from the public GitHub API and `gh`: open issue count, latest commit SHA and message, latest tag, and the last 10 workflow run conclusions. Commit it on a schedule plus `workflow_dispatch`. Run the script once and keep the file. Shipped in `build/receipts/2026-12-06-repo-pulse.md`.
 
 - [ ] **heartbeat** — A workflow on a schedule (twice an hour, at :00 and :30) that appends one line to `data/heartbeat.log` (Pacific time, run URL) and POSTs to `BUILD_HH_WEBHOOK_URL` with `{event:'heartbeat', sha, run_url}` so the builder keeps getting work pokes. Commit the log. Prove one run wrote a line and the webhook returned 200.
 
@@ -65,3 +65,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **ci-fail-issue** — When `build-ci` checks fail, also open (or comment on) a "build-ci red" issue with the sha, commit message, run URL and the last 30 lines of the failing check output; when a later run passes, comment the green run URL and close it. Prove it with one `force_fail=true` dispatch (issue opened) and one normal pass (issue closed).
 
 - [ ] **group-b-wake-log** — Have the build-ci Group B step append one line per wake (Pacific time, sha, result, HTTP status, run URL) to `data/group-b-wakes.log` and commit it with `[skip ci]` (needs `contents: write` on that job). Prove it with a line from a real `force_fail=true` dispatch.
+
+- [ ] **pulse-red-run-wake** — After `repo-pulse` writes `data/repo-pulse.json`, if any of the last 10 runs has conclusion `failure`, POST `{event:'repo-pulse-red', failed:[{workflow,url}], run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder wakes to look at the red run. Prove it with the HTTP status in the Actions log (force it with a dispatch input that treats `skipped` as red).
+
+- [ ] **pulse-in-dashboard** — Add a "Pulse" section to `scripts/build-dashboard.sh` from `data/repo-pulse.json`: open issues, latest commit, and a success/failure/skipped count over the last 10 runs. Prove it with one dashboard dispatch and the rendered section.
