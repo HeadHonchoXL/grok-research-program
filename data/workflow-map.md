@@ -1,6 +1,6 @@
 # Workflow trigger map
 
-Generated: 2026-12-06 11:01 PT by scripts/workflow-map.py (23 workflows)
+Generated: 2026-12-06 11:04 PT by scripts/workflow-map.py (24 workflows)
 
 | Workflow | Triggers | Schedules | POSTs to (secret URL) | Dispatches / calls | Other secrets |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@ Generated: 2026-12-06 11:01 PT by scripts/workflow-map.py (23 workflows)
 | `close-built-look-at.yml` | push[1 paths], schedule, workflow_dispatch | `17 */3 * * *` | - | - | - |
 | `daily-green-check.yml` | schedule, workflow_dispatch, workflow_call | `15 16 * * *` | - | - | - |
 | `daily-summary.yml` | schedule, workflow_dispatch | `0 15 * * *` | GROKBOT_WEBHOOK_URL | - | GROKBOT_WEBHOOK_KEY |
+| `dead-keywords.yml` | schedule, workflow_dispatch | `0 16 * * 1` | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
 | `event-ask.yml` | issue_comment(created), workflow_dispatch | - | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
 | `event-log.yml` | schedule, workflow_dispatch, workflow_run(completed) | `17 * * * *` | - | - | - |
 | `event-search.yml` | schedule, workflow_dispatch, workflow_call | `35 * * * *` | - | - | - |
@@ -41,6 +42,7 @@ Generated: 2026-12-06 11:01 PT by scripts/workflow-map.py (23 workflows)
 | `build-ci.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
 | `build-ci.yml` | POST | `GROKBOT_B_WEBHOOK_URL` |
 | `daily-summary.yml` | POST | `GROKBOT_WEBHOOK_URL` |
+| `dead-keywords.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
 | `event-ask.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
 | `build-ci` | workflow_run -> | `event-log.yml` |
 | `github-events.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
@@ -55,4 +57,4 @@ Generated: 2026-12-06 11:01 PT by scripts/workflow-map.py (23 workflows)
 | `test-dispatch.yml` | POST | `GROKBOT_B_WEBHOOK_URL` |
 | `wake-research-cycle.yml` | dispatch | `research-cycle.yml` |
 
-Totals: 23 workflows, 6 dispatch edges, 1 workflow_call edges, 14 webhook POST edges
+Totals: 24 workflows, 6 dispatch edges, 1 workflow_call edges, 15 webhook POST edges
