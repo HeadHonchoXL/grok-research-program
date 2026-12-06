@@ -1,27 +1,27 @@
 {
-  "fetched_at": "2026-12-06 06:16:10 PST",
+  "fetched_at": "2026-12-06 06:18:03 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
+      "id": 50716565,
+      "title": "How Hot Are Mitochondria?",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "score": 71
+    },
+    {
+      "rank": 2,
       "id": 50781297,
       "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
       "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
       "score": 278
     },
     {
-      "rank": 2,
-      "id": 50716565,
-      "title": "How Hot Are Mitochondria?",
-      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 68
-    },
-    {
       "rank": 3,
       "id": 50780836,
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 305
+      "score": 306
     },
     {
       "rank": 4,
@@ -35,7 +35,7 @@
       "id": 50722008,
       "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
       "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "score": 240
+      "score": 241
     },
     {
       "rank": 6,
@@ -70,7 +70,7 @@
       "id": 50779419,
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 409
+      "score": 410
     }
   ]
 }
