@@ -1,0 +1,6 @@
+# issue #135  ran_at=2026-12-06 10:44 PST host=grok-bot-vm-562412892 source=issue body (gh issue view 135)
+found: an issue is assigned; or CI passes or fails
+found: a scheduled run waits and tries again, so it can s
+absent as expected: issue is labeled
+absent as expected: label is added
+RESULT: PASS

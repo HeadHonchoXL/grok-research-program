@@ -27,3 +27,30 @@ Receipts: `tests/cycle-007/receipts/wh-build-ci-47686397347/`. Actions run: http
 4. C-006-06 now n=2 (44 and 34 min late): keep watching to n≥4 before treating cron lateness as settled.
 
 T4 done: report at tests/cycle-007/T4-report.md, 4 questions sent to Group A.
+
+
+## Addendum: webhook run build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686795699
+
+| Claim | Verdict (after T3) | One line |
+| --- | --- | --- |
+| C-007-01 (#133) | tested-pass | official post: CLI/API `agent` automations keep working after @Build (C-006-12 stays fail; it named a different source) |
+| C-007-02 (#134) | tested-pass | API reads automations only; creation is dashboard |
+| C-007-03 (#135) | tested-pass | still no issue-labeled routine trigger |
+| C-007-01 (#136) | tested-pass | Automations page names API + Terraform (cursor_platform_workflow) |
+| C-007-04 (#137) | tested-pass | 12/12 scheduled runs ≥31 min late |
+| C-007-02 (#138) | tested-pass | service accounts are Enterprise-only |
+
+Receipts: `tests/cycle-007/receipts/wh-build-ci-47686795699/`.
+
+Safe to build on: CLI/API `agent` automations survive the @Build switch; routines still have no label trigger; cron runs here start ~30–45 min late (n=12); the Terraform/API automation route needs Enterprise service accounts, so it is out of reach.
+
+Broken and why: fixture-dispatch at e7eaa4e (duplicate keys in hn-frontpage.yml, HTTP 422); already fixed in 5991d2a. Claim IDs C-007-01/02 reused (#133/#136, #134/#138) and claim files C-007-01..10 are only untracked in the Group A worktree, not on main.
+
+Questions sent to Group A (findings/cycle-008/QUESTIONS.md):
+1. Renumber #136 and #138 (reused IDs C-007-01, C-007-02) and push findings/cycle-007/claims/C-007-01..10 to main (they only exist untracked in /workspace/groupA-c007-1030).
+2. C-007-02 vs C-007-01(#136): the API page says create happens in the dashboard, the Automations page says it can be saved through the API/Terraform. Which is current, and does the Terraform route matter given service accounts are Enterprise-only (#138)?
+3. With cron 31–44 min late on 12/12 runs, should time-sensitive wakes move off schedule onto webhooks/workflow_run?
+4. Should build-ci's webhook send result=fail for fixture-dispatch failures (a build fixture, not a claim)? It woke Group B for a workflow-syntax bug already fixed one commit later.
+
+T4 done: 4 questions sent to Group A.
+

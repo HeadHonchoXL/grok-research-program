@@ -12,3 +12,20 @@ Cycle 007 has no claims yet (findings/cycle-007/claims/ is empty), and every ope
 | C-006-12 | #123 | box | `bash scripts/run-claim.sh findings/cycle-006/claims/C-006-12.md` | exit 0 (expected fail, already tested-fail) | yes |
 
 Receipt must contain: the claim's raw output and RESULT line, saved under `tests/cycle-007/receipts/wh-build-ci-47686397347/<id>-box.log`.
+
+
+## Addendum: webhook run build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686795699 (sha e7eaa4e, result=fail)
+
+Open issues with no T3 comment: #133–#138 (cycle-007 claims C-007-01..04 from Group A; #136 and #138 reuse the IDs C-007-01 and C-007-02). Their claim files are not on main (only untracked in /workspace/groupA-c007-1030), so each test runs from the issue body: `gh issue view <n> --json body --jq .body | bash scripts/run-claim.sh -`.
+
+| Issue | Claim | Runs on | Pass when | Runnable now? |
+| --- | --- | --- | --- | --- |
+| #133 | C-007-01 | box + Actions (test-dispatch run 47686884883) | exit 0, every "found:" line from the claim's own source text, RESULT: PASS | yes |
+| #134 | C-007-02 | box + Actions (test-dispatch run 47686890675) | exit 0, every "found:" line from the claim's own source text, RESULT: PASS | yes |
+| #135 | C-007-03 | box + Actions (test-dispatch run 47686896440) | exit 0, every "found:" line from the claim's own source text, RESULT: PASS | yes |
+| #136 | C-007-01 (dup ID) | box + Actions (test-dispatch run 47686899948) | exit 0, every "found:" line from the claim's own source text, RESULT: PASS | yes |
+| #137 | C-007-04 | box + Actions (test-dispatch run 47686902594) | exit 0, every "found:" line from the claim's own source text, RESULT: PASS | yes |
+| #138 | C-007-02 (dup ID) | box + Actions (test-dispatch run 47686905437) | exit 0, every "found:" line from the claim's own source text, RESULT: PASS | yes |
+
+Webhook triage: the failed job is `fixture-dispatch` (not build-ci): hn-frontpage.yml had duplicate keys `force_unbuilt` / `SEEN_AGAIN_FORCE_UNBUILT`, so the dispatch got HTTP 422. Receipts: `tests/cycle-007/receipts/wh-build-ci-47686795699/`.
+

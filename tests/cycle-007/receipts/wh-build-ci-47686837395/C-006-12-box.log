@@ -1,0 +1,3 @@
+found: rename line
+MISSING: keep working as written
+RESULT: FAIL (exit 1)

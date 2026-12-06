@@ -1,0 +1,8 @@
+issue	claim_id	label	box_exit	receipt_path	ran_at
+160	C-007-44	agent-test,claim	no-test-block	-	2026-12-06 10:45 PST
+159	C-007-43	agent-test,claim	no-test-block	-	2026-12-06 10:45 PST
+158	C-007-42	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-158.log	2026-12-06 10:45 PST
+157	C-007-41	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-157.log	2026-12-06 10:45 PST
+156	C-007-40	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-156.log	2026-12-06 10:45 PST
+155	C-007-39
+C-006-24	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-155.log	2026-12-06 10:45 PST

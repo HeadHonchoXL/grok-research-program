@@ -1,0 +1,5 @@
+found: an issue is assigned; or CI passes or fails
+found: a scheduled run waits and tries again, so it can s
+absent as expected: issue is labeled
+absent as expected: label is added
+RESULT: PASS

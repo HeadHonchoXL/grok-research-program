@@ -14,3 +14,22 @@ No label changes: every issue's label already matches. No verdict changed.
 The build-ci `result=fail` that woke this run is a standing CI-environment problem: the "Run checks" step runs tests/cycle-003/run.sh without GH_TOKEN, so the gh-based claims fail on every push (and C-001-04/C-005-09 validate.sh fails on the runner). As long as that holds, every build-ci push sends result=fail and wakes Group B.
 
 T3 done: 6 confirmed, 0 overturned (5 CI fails attributed to the runner environment, not the claims).
+
+
+## Addendum: webhook run build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686795699
+
+| Issue | Claim | Actions (test-dispatch) | Box re-run | Label now | T3 verdict | Why |
+| --- | --- | --- | --- | --- | --- | --- |
+| #133 | C-007-01 | PASS run 47686884883 | PASS (0) | tested-pass | CONFIRMED pass | both quoted lines ("switch to @Build starting December 7", "Command-line and API automations calling agent wil…") come from the grok.com post body |
+| #134 | C-007-02 | PASS run 47686890675 | PASS (0) | tested-pass | CONFIRMED pass | API page says endpoints read automations and create/edit/delete happens in the Automations dashboard |
+| #135 | C-007-03 | PASS run 47686896440 | PASS (0) | tested-pass | CONFIRMED pass | trigger row ends at "an issue is assigned; or CI passes or fails"; "issue is labeled"/"label is added" absent; late-start line present |
+| #136 | C-007-01 (dup ID) | PASS run 47686899948 | PASS (0) | tested-pass | CONFIRMED pass | Automations page names API and cursor_platform_workflow (Terraform) |
+| #137 | C-007-04 | PASS run 47686902594 | PASS (0) | tested-pass | CONFIRMED pass | 12 scheduled runs across 5 workflows, 31–44 min late, under_10 = 0 (meets ≥10 runs) |
+| #138 | C-007-02 (dup ID) | PASS run 47686905437 | PASS (0) | tested-pass | CONFIRMED pass | service-accounts page: "Service accounts are available on the Enterprise p[lan]" |
+
+No label changes needed for verdicts; needs-research added to #136 and #138 only for the reused claim IDs. No verdict changed.
+
+The webhook's result=fail is the fixture-dispatch job at e7eaa4e (duplicate workflow keys in hn-frontpage.yml → HTTP 422), not a claim. build-ci's own job passed in that run. Fixed by 5991d2a (dedupe force_unbuilt input/env); build-ci runs on 5991d2a and e1ce938 concluded success.
+
+T3 done: 6 confirmed, 0 overturned.
+

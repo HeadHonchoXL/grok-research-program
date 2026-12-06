@@ -2,3 +2,9 @@ claim_id	verdict	exit_code	receipt_path	ran_at
 C-007-01	PASS	0	tests/cycle-007/receipts/C-007-01.log	2026-12-06 10:41 PST
 C-007-02	PASS	0	tests/cycle-007/receipts/C-007-02.log	2026-12-06 10:41 PST
 C-007-03	PASS	0	tests/cycle-007/receipts/C-007-03.log	2026-12-06 10:41 PST
+C-007-01#133	PASS	0	tests/cycle-007/receipts/wh-build-ci-47686795699/issue-133-box.log	2026-12-06 10:44 PST
+C-007-02#134	PASS	0	tests/cycle-007/receipts/wh-build-ci-47686795699/issue-134-box.log	2026-12-06 10:44 PST
+C-007-03#135	PASS	0	tests/cycle-007/receipts/wh-build-ci-47686795699/issue-135-box.log	2026-12-06 10:44 PST
+C-007-01#136	PASS	0	tests/cycle-007/receipts/wh-build-ci-47686795699/issue-136-box.log	2026-12-06 10:44 PST
+C-007-04#137	PASS	0	tests/cycle-007/receipts/wh-build-ci-47686795699/issue-137-box.log	2026-12-06 10:44 PST
+C-007-02#138	PASS	0	tests/cycle-007/receipts/wh-build-ci-47686795699/issue-138-box.log	2026-12-06 10:44 PST

@@ -1,0 +1,9 @@
+tests/cycle-001/run.sh OK
+tests/cycle-002/run.sh OK
+tests/cycle-003/run.sh OK
+tests/cycle-004/run.sh OK
+tests/cycle-005/run.sh OK
+tests/cycle-006/run.sh OK
+tests/cycle-007/run.sh OK
+tests/cycle-008/run.sh OK
+RESULT: PASS
