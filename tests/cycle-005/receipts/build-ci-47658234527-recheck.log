@@ -1,0 +1,81 @@
+# build-ci run 47658234527 (sha 93456ee) recheck  ran_at=2026-12-06 06:02 PST host=grok-bot-vm-562412892
+## Actions log lines
+build-ci	Run checks	2026-12-06T14:00:24.7080293Z ^[[36;1mecho "checks result: $result"^[[0m
+build-ci	Run checks	2026-12-06T14:00:27.6552915Z C-001-04 FAIL (exit 1)
+build-ci	Run checks	2026-12-06T14:00:29.2980894Z C-001-11 FAIL (exit 4)
+build-ci	Run checks	2026-12-06T14:00:33.6981360Z C-002-06 FAIL (exit 1)
+build-ci	Run checks	2026-12-06T14:00:39.3156403Z pass=38 fail=3 skipped=13
+build-ci	Run checks	2026-12-06T14:00:39.3158936Z checks result: fail
+## box: C-001-04
+== actionlint v1.7.12 (shellcheck: version: 0.11.0)
+.github/workflows/heartbeat.yml:37:9: shellcheck reported issue in this script: SC2034:warning:9:1: i appears unused. Verify use (or export if used externally) [shellcheck]
+   |
+37 |         run: |
+   |         ^~~~
+.github/workflows/label-to-backlog.yml:36:9: shellcheck reported issue in this script: SC2155:warning:1:8: Declare and assign separately to avoid masking return values [shellcheck]
+   |
+36 |         run: |
+   |         ^~~~
+.github/workflows/label-to-backlog.yml:36:9: shellcheck reported issue in this script: SC2155:warning:2:8: Declare and assign separately to avoid masking return values [shellcheck]
+   |
+36 |         run: |
+   |         ^~~~
+.github/workflows/label-to-backlog.yml:36:9: shellcheck reported issue in this script: SC2155:warning:3:8: Declare and assign separately to avoid masking return values [shellcheck]
+   |
+36 |         run: |
+   |         ^~~~
+.github/workflows/label-to-backlog.yml:36:9: shellcheck reported issue in this script: SC2155:warning:4:8: Declare and assign separately to avoid masking return values [shellcheck]
+   |
+36 |         run: |
+   |         ^~~~
+.github/workflows/wake-research-cycle.yml:25:9: shellcheck reported issue in this script: SC2034:warning:6:1: i appears unused. Verify use (or export if used externally) [shellcheck]
+   |
+25 |         run: |
+   |         ^~~~
+== YAML parse
+.github/workflows/build-chain.yml OK jobs=chain triggers=schedule,workflow_dispatch
+.github/workflows/build-ci.yml OK jobs=build-ci triggers=push,workflow_dispatch
+.github/workflows/build-dashboard.yml OK jobs=dashboard triggers=schedule,push,workflow_dispatch,workflow_call
+.github/workflows/daily-green-check.yml OK jobs=green-check triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/daily-summary.yml OK jobs=summary triggers=schedule,workflow_dispatch
+.github/workflows/github-status.yml OK jobs=snapshot triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/heartbeat.yml OK jobs=beat triggers=schedule,workflow_dispatch
+.github/workflows/hn-frontpage.yml OK jobs=snapshot triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/issue-ops-build.yml OK jobs=issue-ops triggers=issue_comment,workflow_dispatch
+.github/workflows/label-to-backlog.yml OK jobs=label-to-backlog triggers=issues,workflow_dispatch
+.github/workflows/receipts-wake-group-a.yml OK jobs=wake-group-a triggers=push,workflow_dispatch
+.github/workflows/repo-pulse.yml OK jobs=pulse triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/research-cycle.yml OK jobs=cycle triggers=schedule,workflow_dispatch
+.github/workflows/sticky-build-issue.yml OK jobs=comment triggers=push,workflow_dispatch
+.github/workflows/test-dispatch.yml OK jobs=run-claim triggers=issues,workflow_dispatch
+.github/workflows/wake-research-cycle.yml OK jobs=kick triggers=push,workflow_dispatch
+== bash -n
+scripts/bootstrap.sh OK
+scripts/build-chain.sh OK
+scripts/build-dashboard.sh OK
+scripts/create-labels.sh OK
+scripts/fetch-text.sh OK
+scripts/github-status-snapshot.sh OK
+scripts/green-check.sh OK
+scripts/hn-frontpage-snapshot.sh OK
+scripts/issue-ops-build.sh OK
+scripts/label-to-backlog.sh OK
+scripts/new-cycle.sh OK
+scripts/open-claim-issues.sh OK
+scripts/repo-pulse.sh OK
+scripts/run-claim.sh OK
+scripts/sticky-build-issue.sh OK
+scripts/validate.sh OK
+scripts/wake-research-cycle.sh OK
+tests/cycle-001/run.sh OK
+tests/cycle-002/run.sh OK
+tests/cycle-003/run.sh OK
+tests/cycle-004/run.sh OK
+tests/cycle-005/run.sh OK
+RESULT: FAIL (exit 1)
+## box: C-001-11
+https://github.com/HeadHonchoXL/grok-research-program owner=HeadHonchoXL
+RESULT: PASS
+## box: C-002-06
+latest research-cycle run: success 47658280655 2026-12-06T14:00:46Z
+RESULT: PASS

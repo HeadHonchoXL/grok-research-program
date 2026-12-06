@@ -17,3 +17,6 @@ Verified 2026-12-06 06:02 PST from the receipts in tests/cycle-005/receipts/ and
 Checked verdicts: 3 build claims + 11 agent-test (HOLD). Totals: 2 confirmed, 1 overturned (a test fail, not a claim fail), 0 passes on missing evidence.
 Changed vs label before the cycle: none of the issue labels change. The only change is C-001-04's check result: it passed in the earlier build-ci runs (e.g. the 05:50 run, only C-001-11 and C-002-06 failed) and fails now because the lint scope grew, not because the claim became false.
 T3 did not edit any test or workflow; fixes go back as questions (see T4).
+
+## Addendum: build-ci 47658234527 (sha 93456ee, the Cycle 005 commit) woke Group B with result=fail
+Same three fails as above (C-001-04 exit 1, C-001-11 exit 4, C-002-06 exit 1; pass=38 fail=3 skipped=13). Box recheck: C-001-04 FAIL (same validate.sh scope drift), C-001-11 PASS, C-002-06 PASS (run 47658280655). Receipt: tests/cycle-005/receipts/build-ci-47658234527-recheck.log. No verdict or label changes; T4 questions 1-2 still cover it.
