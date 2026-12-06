@@ -105,6 +105,25 @@ Run: $run_url"
             -H "Authorization: Bearer ${BUILD_HH_WEBHOOK_KEY:-}" -H "Content-Type: application/json" -d "$seen_evt")"
           echo "seen-again webhook HTTP status: $seen_code"
         else echo "seen-again webhook: BUILD_HH_WEBHOOK_URL not set, skipping"; fi
+        # seen-again-bump-in-workflow: move this issue's backlog line to the top of the open list and
+        # commit it in the same job, so a returning story jumps the queue even while the builder sleeps.
+        if [ "${SEEN_AGAIN_BUMP:-true}" = "true" ]; then
+          root="$(cd "$(dirname "$0")/.." && pwd)"
+          git -C "$root" pull -q --rebase origin main 2>/dev/null || echo "seen-again bump: pull failed, bumping on local copy"
+          set +e; NO_COMMIT=1 python3 "$root/scripts/bump-look-at.py" "$existing" "$root/build/BACKLOG.md"; bump_rc=$?; set -e
+          if [ "$bump_rc" = "0" ] && ! git -C "$root" diff --quiet -- build/BACKLOG.md; then
+            git -C "$root" add build/BACKLOG.md
+            git -C "$root" commit -q -m "backlog: bump #$existing (seen again)" -m "Run: $run_url"
+            pushed=no
+            for i in 1 2 3; do
+              if git -C "$root" pull -q --rebase origin main && git -C "$root" push -q origin HEAD:main; then pushed=yes; break; fi
+              sleep 5
+            done
+            echo "seen-again bump: committed $(git -C "$root" rev-parse --short HEAD) 'backlog: bump #$existing (seen again)' pushed=$pushed"
+          else
+            echo "seen-again bump: no change for #$existing (rc=$bump_rc)"
+          fi
+        fi
       fi
       # seen-again-count-label: at 3+ "seen again" comments, label the issue hot and reopen it if closed.
       seen_count="$(gh api "repos/$repo/issues/$existing/comments" --paginate --jq '[.[] | select(.body | startswith("seen again in the HN top 10"))] | length' | awk '{s+=$1} END {print s+0}')"
