@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 10:57:22 PST",
+  "fetched_at": "2026-12-06 10:59:03 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,35 +7,35 @@
       "id": 50784883,
       "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 509
+      "score": 513
     },
     {
       "rank": 2,
       "id": 50785014,
       "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 177
+      "score": 178
     },
     {
       "rank": 3,
       "id": 50785772,
       "title": "How fast can *you* break an elliptic curve?",
       "url": "https://ecdlp.live/",
-      "score": 60
+      "score": 64
     },
     {
       "rank": 4,
       "id": 50716851,
       "title": "I Randomly Started Caring About Coconut Water",
       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "score": 68
+      "score": 70
     },
     {
       "rank": 5,
       "id": 50784058,
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "score": 113
+      "score": 114
     },
     {
       "rank": 6,
@@ -49,21 +49,21 @@
       "id": 50783703,
       "title": "LLM UI Smells and How to Avoid Them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 383
+      "score": 384
     },
     {
       "rank": 8,
       "id": 50785466,
       "title": "Mid-conversation system instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "score": 30
+      "score": 32
     },
     {
       "rank": 9,
       "id": 50716565,
       "title": "How Hot Are Mitochondria?",
       "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 219
+      "score": 220
     },
     {
       "rank": 10,
