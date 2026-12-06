@@ -35,3 +35,4 @@
 2026-12-06 10:54:51 PST | sha=c50c9f6 | files=build/receipts/2026-12-06-ship-runs-validate-first.md | http=200 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688138305
 2026-12-06 10:57:10 PST | sha=6bff0a6 | files=build/receipts/2026-12-06-unshipped-sweep-uses-ship-build.md | http=200 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688365342
 2026-12-06 10:57:37 PST | sha=0a2a0d4 | files=build/receipts/2026-12-06-fixture-env-in-all-copiers.md | http=200 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688412495
+2026-12-06 10:58:04 PST | sha=8082663 | files=build/receipts/2026-12-06-ci-step-results-in-webhook.md | http=200 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688444745
