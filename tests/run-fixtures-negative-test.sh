@@ -8,6 +8,7 @@ set -uo pipefail
 cd "$(dirname "$0")/.."
 tmp="$(mktemp -d)"; trap 'rm -rf "$tmp"' EXIT
 cp tests/fixtures/*.json tests/fixtures/*.expect "$tmp"/
+cp tests/fixtures/*.env "$tmp"/ 2>/dev/null || true  # notify-force-unbuilt-single-block: per-fixture env files
 ok=1
 
 echo "== control: untouched fixture copy in $tmp =="
