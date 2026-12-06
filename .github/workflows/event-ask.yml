@@ -1,0 +1,77 @@
+name: event-ask
+# Ask the raw event log a question from any issue: comment "/ask <words>" (FTS5) or "/ask sql SELECT ...".
+# Replies with the hits and wakes the HH builder. From "The bitter lesson for agent memory" (#109):
+# let the agent search its own event log instead of pre-summarised memory.
+on:
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+    inputs:
+      query:
+        description: "Query (as if commented '/ask <query>')"
+        required: true
+        default: '"seen again"'
+      issue:
+        description: "Issue number to reply on (blank = summary only)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+
+jobs:
+  ask:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.comment.body, '/ask ')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Search the event log
+        id: ask
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
+          INPUT_QUERY: ${{ inputs.query }}
+        run: |
+          if [ -n "$COMMENT_BODY" ]; then q="$(printf '%s' "$COMMENT_BODY" | head -1 | sed 's#^/ask ##')"; else q="$INPUT_QUERY"; fi
+          echo "query: $q"
+          bash scripts/event-ask.sh "$q" > /tmp/answer.md
+          cat /tmp/answer.md | tee -a "$GITHUB_STEP_SUMMARY"
+          hits="$(grep -oE ': [0-9]+ hits' /tmp/answer.md | grep -oE '[0-9]+' | head -1)"
+          echo "hits=${hits:-rows}" >> "$GITHUB_OUTPUT"
+          printf '%s' "$q" > /tmp/query.txt
+
+      - name: Reply on the issue
+        id: reply
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number || inputs.issue }}
+          COMMENT_ID: ${{ github.event.comment.id }}
+        run: |
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          if [ -z "$ISSUE" ]; then echo "no issue; summary only"; exit 0; fi
+          printf '\n[run](%s)\n' "$RUN_URL" >> /tmp/answer.md
+          url="$(gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file /tmp/answer.md)"
+          echo "reply: $url"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          if [ -n "$COMMENT_ID" ]; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT_ID/reactions" -f content=eyes >/dev/null || true
+          fi
+
+      - name: Wake HH builder
+        env:
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+          ISSUE: ${{ github.event.issue.number || inputs.issue }}
+          HITS: ${{ steps.ask.outputs.hits }}
+          REPLY_URL: ${{ steps.reply.outputs.url }}
+        run: |
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          BODY="$(jq -n --arg event event-ask --arg issue "$ISSUE" --rawfile query /tmp/query.txt --arg hits "$HITS" --arg reply_url "$REPLY_URL" --arg run_url "$RUN_URL" '{event:$event, issue:$issue, query:$query, hits:$hits, reply_url:$reply_url, run_url:$run_url}')"
+          code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+            -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" -H "Content-Type: application/json" -d "$BODY")" || code=000
+          echo "webhook HTTP status: $code"
