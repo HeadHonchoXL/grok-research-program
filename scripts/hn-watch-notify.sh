@@ -153,7 +153,7 @@ Run: $run_url"
     look_at_urls+=("$look_url")
     gh workflow run label-to-backlog.yml --repo "$repo" -f issue="${look_url##*/}" && echo "dispatched label-to-backlog for #${look_url##*/}"
   fi
-done < <(jq -c --arg force "${FORCE_KEYWORD:-false}" '.new | to_entries[] | .value + {forced_keyword: ($force == "true" and .key == 0)}' "$difffile")
+done < <(jq -c --arg force "${FORCE_KEYWORD:-false}" '.new | to_entries[] | .value + {forced_keyword: ((.value.forced_keyword // false) or ($force == "true" and .key == 0))}' "$difffile")
 look_at_json="$(printf '%s
 ' "${look_at_urls[@]:-}" | jq -R . | jq -s 'map(select(length > 0))')"
 echo "look-at issues: $look_at_json"
