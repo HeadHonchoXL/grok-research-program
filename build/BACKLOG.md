@@ -10,7 +10,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **build-dashboard** — A workflow that writes `build/DASHBOARD.md` with: open backlog count, the last 10 receipts, the last 10 Actions runs (`gh run list`), and the current GitHub status indicator from `data/github-status.json`. Commit the dashboard on a schedule and whenever `build/` or `data/` changes. Shipped in `build/receipts/2026-12-06-build-dashboard.md`.
 
-- [ ] **issue-ops-build-comment** — A workflow on `issue_comment` (and `workflow_dispatch` for a dry run). When a comment body starts with `/build `, append a new unchecked item to `build/BACKLOG.md`, commit, and POST to `BUILD_HH_WEBHOOK_URL` with `{event:'issue-ops', idea, issue, comment_url}`. Prove it by leaving one `/build` comment and showing the new backlog line.
+- [x] **issue-ops-build-comment** — A workflow on `issue_comment` (and `workflow_dispatch` for a dry run). When a comment body starts with `/build `, append a new unchecked item to `build/BACKLOG.md`, commit, and POST to `BUILD_HH_WEBHOOK_URL` with `{event:'issue-ops', idea, issue, comment_url}`. Prove it by leaving one `/build` comment and showing the new backlog line. Shipped in `build/receipts/2026-12-06-issue-ops-build-comment.md`.
 
 - [x] **receipts-wake-group-a** — A workflow that triggers on pushes that touch `build/receipts/**`. It POSTs to `GROKBOT_WEBHOOK_URL` with `{event:'build-receipts', sha, files, run_url}` so the Group A research routine wakes when a new receipt lands. Prove it with the HTTP status from a real push. Shipped in `build/receipts/2026-12-06-receipts-wake-group-a.md`.
 
@@ -49,3 +49,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **group-a-wake-log** — Have `receipts-wake-group-a.yml` append one line per wake (Pacific time, sha, receipt files, HTTP status, run URL) to `data/group-a-wakes.log` and commit it with `[skip ci]`, so there is a durable record of every time Group A was poked. Prove it with two lines from two real runs.
 
 - [ ] **receipt-wake-group-b-too** — Fan the receipt wake out: the same push on `build/receipts/**` also POSTs `{event:'build-receipts', sha, files, run_url}` to `GROKBOT_B_WEBHOOK_URL` (bearer `GROKBOT_B_WEBHOOK_KEY`) so the Group B test routine can test each new build. Prove both HTTP statuses in one run log.
+
+- [ ] **issue-ops-help** — When a comment on any issue is exactly `/build help` or `/build list`, the issue-ops-build workflow replies with the open backlog items (slug and first sentence) instead of appending. Prove it with the reply comment URL.
+
+- [ ] **issue-ops-claim** — A `/claim <slug>` comment marks that backlog item `[claimed by <commenter>]`, commits, and POSTs `{event:'issue-ops-claim', slug, who}` to `BUILD_HH_WEBHOOK_URL`, so humans or other bots can reserve items the HH builder will then skip. Prove it with one claim and the changed backlog line.
