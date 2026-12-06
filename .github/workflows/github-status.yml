@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  issues: write
+  issues: write
 
 jobs:
   snapshot:
@@ -25,3 +27,17 @@ jobs:
           git add data/github-status.json
           git commit -m "data: github status snapshot" || echo "nothing new to commit"
           git push
+
+      - name: Comment status on Daily summary issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/status-comment.sh
+
+      - name: Comment status on Daily summary issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          export RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          url="$(bash scripts/status-sticky-comment.sh)"
+          echo "status comment: $url"
+          echo "status comment: $url" >> "$GITHUB_STEP_SUMMARY"
