@@ -21,3 +21,7 @@ Check: `gh run view 47658380589 --log | grep -E 'webhook HTTP status|commit: '`
 build-ci run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658335617 (sha d97277e) reported result=fail: C-001-04 (actionlint warnings in heartbeat.yml / label-to-backlog.yml), C-001-11, C-002-06. The actionlint warnings were already fixed in 0c16976; `bash scripts/validate.sh` on HEAD now prints `actionlint: 0 problems` and exits 0. C-001-11 / C-002-06 are research-claim checks that the Cycle 005 recheck (tests/cycle-005) passes on the box; not builder workflows.
 
 Result: tested, works.
+
+## Follow-up fix
+
+- actionlint flagged SC2155 (export with command substitution) in label-to-backlog.yml, which made scripts/validate.sh fail and build-ci red. Split into assign-then-export; scripts/validate.sh now exits 0 locally.
