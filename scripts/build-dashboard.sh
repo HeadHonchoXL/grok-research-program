@@ -51,6 +51,28 @@ done_count="$(grep -c '^- \[x\]' build/BACKLOG.md || true)"
     echo "- data/repo-pulse.json not found"
   fi
   echo
+  echo "## Group A wakes"
+  echo
+  # group-a-wake-count-in-dashboard: receipt-push wakes of the Group A research routine from data/group-a-wakes.log
+  if [ -f data/group-a-wakes.log ]; then
+    cut24="$(date -d '24 hours ago' +%s)"
+    ga_total=0; ga_bad=0
+    while IFS= read -r line; do
+      [ -z "$line" ] && continue
+      ts="$(printf '%s' "$line" | cut -d'|' -f1 | sed 's/ *$//')"
+      s="$(date -d "$ts" +%s 2>/dev/null || echo 0)"
+      [ "$s" -ge "$cut24" ] || continue
+      ga_total=$((ga_total+1))
+      code="$(printf '%s' "$line" | grep -oE '\| http=[^ |]*' | head -1 | sed 's/^| http=//')"
+      [ "$code" = 200 ] || ga_bad=$((ga_bad+1))
+    done < data/group-a-wakes.log
+    echo "- Wakes in the last 24h: $ga_total"
+    echo "- Non-200 in the last 24h: $ga_bad"
+    echo "- Latest: \`$(tail -n 1 data/group-a-wakes.log)\`"
+  else
+    echo "- data/group-a-wakes.log not found"
+  fi
+  echo
   echo "## Workflow map"
   echo
   if [ -f data/workflow-map.md ]; then
