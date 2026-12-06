@@ -60,7 +60,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **bump-look-at-in-ci** — Add a build-ci step that copies build/BACKLOG.md to a temp file, runs `python3 scripts/bump-look-at.py 109 <tmp>` and fails unless the first `- [ ]` line in the temp file contains `(from issue #109` (or exit 2 is reported when no line exists), so the mover is tested on every push. Prove it with one build-ci run log. Shipped in `build/receipts/2026-12-06-bump-look-at-in-ci.md` (`tests/bump-look-at-test.sh` + fixture `tests/fixtures/backlog-bump.md`, build-ci step "bump-look-at test").
 
-- [ ] **ci-tests-dir-runner** — build-ci now has one step per test script (hn-notify-fixture, bump-look-at-test). Replace them with one step that runs every `tests/*-test.sh` and `tests/hn-*.sh`, prints PASS/FAIL per script into `$GITHUB_STEP_SUMMARY`, and fails the result if any fails, so a new test is a one-file drop with no workflow edit. Prove it with one build-ci run whose summary lists 2+ scripts.
+- [x] **ci-tests-dir-runner** — build-ci now has one step per test script (hn-notify-fixture, bump-look-at-test). Replace them with one step that runs every `tests/*-test.sh` and `tests/hn-*.sh`, prints PASS/FAIL per script into `$GITHUB_STEP_SUMMARY`, and fails the result if any fails, so a new test is a one-file drop with no workflow edit. Prove it with one build-ci run whose summary lists 2+ scripts. Shipped in `build/receipts/2026-12-06-ci-tests-dir-runner.md` (`tests/run-all.sh`, run 47685771977).
 
 - [ ] **bump-test-live-issue-from-hot** — Have `tests/bump-look-at-test.sh` pick the live issue number from the newest open `hot`-labeled "Look at:" issue (`gh issue list -l hot`) instead of hard-coding #109, falling back to 109, so the live-copy check follows whatever story is currently hot. Prove it with one build-ci log naming the chosen issue.
 
@@ -221,3 +221,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **tests-in-webhook-body** — Have `tests/run-all.sh` write `/tmp/run-all.json` (`[{script, result, exit, secs}]`) and add it as `tests` to the build-ci HH webhook body, so a red build-ci wake names the failing test script without opening the run. Prove it with one build-ci run whose webhook body (echoed in the log) lists every script.
 
 - [ ] **workflow-map-test** — Drop `tests/workflow-map-test.sh` (picked up by run-all.sh with no workflow edit): run `scripts/workflow-map.py` into a temp file and fail unless every `.github/workflows/*.yml` appears in the table and build-ci shows a BUILD_HH_WEBHOOK_URL edge. Prove it with one build-ci summary listing 3 scripts.
+
+- [ ] **run-all-in-webhook** — Have `tests/run-all.sh` also write `/tmp/run-all.json` (`[{script, result, exit, secs}]`) and add it as `tests` to the build-ci HH webhook body, so a red build-ci wake names the failing test script. Prove it with one run whose webhook body (echoed without secrets) lists both scripts.
+
+- [ ] **event-ask-test** — Add `tests/event-ask-test.sh` (picked up by run-all with no workflow edit) that runs `bash scripts/event-ask.sh '"bitter lesson"'` and fails unless it reports 1+ hits including issue #109, so the /ask path is checked on every push. Prove it with one build-ci summary listing 3 scripts.
