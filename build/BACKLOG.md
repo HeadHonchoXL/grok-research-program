@@ -6,7 +6,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **workflow-chain** — Add `.github/workflows/build-chain.yml` (`workflow_dispatch` and a schedule). It calls `github-status` via `workflow_call` (or `gh workflow run`), waits until that run finishes, writes `data/chain-last.md` with the child run URL and conclusion, and commits the file. Prove the chain finished by running it once and attaching the child run URL in a receipt. Shipped in `build/receipts/2026-12-06-workflow-chain.md`.
 
-- [ ] **hn-frontpage-snapshot** — Script and workflow that fetch the public Hacker News API (`https://hacker-news.firebaseio.com/v0/topstories.json` plus the top 10 item URLs), write `data/hn-frontpage.json` with id, title, url, and score, and commit it on a schedule plus `workflow_dispatch`. Run the script once and keep the output file.
+- [x] **hn-frontpage-snapshot** — Script and workflow that fetch the public Hacker News API (`https://hacker-news.firebaseio.com/v0/topstories.json` plus the top 10 item URLs), write `data/hn-frontpage.json` with id, title, url, and score, and commit it on a schedule plus `workflow_dispatch`. Run the script once and keep the output file. Shipped in `build/receipts/2026-12-06-hn-frontpage-snapshot.md`.
 
 - [ ] **build-dashboard** — A workflow that writes `build/DASHBOARD.md` with: open backlog count, the last 10 receipts, the last 10 Actions runs (`gh run list`), and the current GitHub status indicator from `data/github-status.json`. Commit the dashboard on a schedule and whenever `build/` or `data/` changes.
 
@@ -35,3 +35,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **chain-fanout** — Extend `scripts/build-chain.sh` to take several child workflows (e.g. `github-status.yml`, `hn-frontpage.yml`, `repo-pulse.yml` as they land), dispatch them all at once, wait for every child, and write one table row per child (workflow, run URL, conclusion, duration) to `data/chain-last.md`. Prove it with one dispatch that fans out to at least two children.
 
 - [ ] **chain-result-webhook** — After `build-chain.yml` writes `data/chain-last.md`, POST to `BUILD_HH_WEBHOOK_URL` with `{event:'build-chain', parent_run_url, child_run_url, conclusion}` so a scheduled chain wakes the builder even when no human push happens. Prove it with the HTTP status in the Actions log.
+
+- [ ] **hn-diff-issue** — After each `hn-frontpage` run, compare the new `data/hn-frontpage.json` with the previous commit's copy; when a story enters the top 10, comment its title, score, and link on an "HN watch" issue (create it if missing), and POST `{event:'hn-new-story', titles, run_url}` to `BUILD_HH_WEBHOOK_URL`. Prove it with the issue comment URL.
+
+- [ ] **hn-in-chain** — Add `hn-frontpage.yml` as a second child in `build-chain.yml` next to `github-status` (both via `workflow_call`), so one chain run refreshes both snapshots. Prove it with one chain run where both child jobs succeed.
