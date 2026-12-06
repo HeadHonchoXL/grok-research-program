@@ -1,0 +1,28 @@
+name: hn-frontpage
+# Fetch the Hacker News top 10, write data/hn-frontpage.json, and commit it.
+on:
+  schedule:
+    - cron: "15 * * * *"
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch HN front page
+        run: bash scripts/hn-frontpage-snapshot.sh
+
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/hn-frontpage.json
+          git commit -m "data: hn frontpage snapshot" || echo "nothing new to commit"
+          git pull --rebase
+          git push
