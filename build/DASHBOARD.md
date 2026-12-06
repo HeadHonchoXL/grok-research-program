@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-06 06:06:42 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 06:07:26 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -66,19 +66,46 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| sticky-build-issue | in_progress |  | push | 2026-12-06T14:06:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658867732 |
-| receipts-wake-group-a | in_progress |  | push | 2026-12-06T14:06:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658867730 |
-| build-ci | in_progress |  | push | 2026-12-06T14:06:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658867727 |
-| build-dashboard | in_progress |  | push | 2026-12-06T14:06:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658867720 |
+| build-dashboard | in_progress |  | workflow_dispatch | 2026-12-06T14:07:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658942892 |
+| build-ci | in_progress |  | push | 2026-12-06T14:07:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658937433 |
+| sticky-build-issue | completed | success | push | 2026-12-06T14:06:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658867732 |
+| receipts-wake-group-a | completed | success | push | 2026-12-06T14:06:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658867730 |
+| build-ci | completed | success | push | 2026-12-06T14:06:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658867727 |
+| build-dashboard | completed | success | push | 2026-12-06T14:06:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658867720 |
 | repo-pulse | completed | success | workflow_dispatch | 2026-12-06T14:05:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658790575 |
 | hn-frontpage | completed | success | workflow_dispatch | 2026-12-06T14:05:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658788253 |
 | github-status | completed | success | workflow_dispatch | 2026-12-06T14:05:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658785605 |
 | build-chain | completed | success | workflow_dispatch | 2026-12-06T14:05:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658773431 |
-| build-ci | completed | success | push | 2026-12-06T14:05:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658759989 |
-| sticky-build-issue | completed | success | push | 2026-12-06T14:05:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658759973 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
 - Snapshot fetched: 2026-12-06 06:05:50 PST
+
+## Snapshots
+
+### HN top 3
+
+- #1 [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94) — 274 points
+- #2 [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria) — 62 points
+- #3 [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) — 301 points
+- Snapshot fetched: 2026-12-06 06:05:54 PST
+
+### Last chain
+
+- Finished: 2026-12-06 06:06:05 PST
+- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658773431
+- Overall: success
+- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658785605)
+- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658788253)
+- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47658790575)
+
+### Snapshot age (stale = older than 2 hours, by last commit time)
+
+| File | Last committed (PT) | Age | State |
+|---|---|---|---|
+| `data/github-events.json` | 2026-12-06 06:07 PST | 0 min | fresh |
+| `data/github-status.json` | 2026-12-06 06:07 PST | 0 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-06 06:07 PST | 0 min | fresh |
+| `data/repo-pulse.json` | 2026-12-06 06:07 PST | 0 min | fresh |
