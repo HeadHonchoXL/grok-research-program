@@ -8,3 +8,4 @@ agent
 \bLLMs?\b
 \bcron\b
 \bCI\b
+\bautomation\b
