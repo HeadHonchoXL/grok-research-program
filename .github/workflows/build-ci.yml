@@ -9,10 +9,15 @@ on:
         description: "Force result=fail to exercise the Group B wake"
         type: boolean
         default: false
+      fixture_dispatch:
+        description: "Also dispatch hn-frontpage.yml on tests/fixtures/hn-109.json and check the seen-again webhook 200 line"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
   issues: write
+  actions: write
 
 jobs:
   build-ci:
@@ -109,3 +114,26 @@ jobs:
             echo "group B webhook did not accept the run"
             exit 1
           fi
+
+  fixture-dispatch:
+    # End-to-end seen-again path on Actions: runs when a push touches scripts/hn-*.sh (or on dispatch with fixture_dispatch=true).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Did this push touch scripts/hn-*.sh?
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run=${{ inputs.fixture_dispatch }}" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          changed="$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" 2>/dev/null | grep '^scripts/hn-.*\.sh$' || true)"
+          echo "changed hn scripts: ${changed:-none}"
+          if [ -n "$changed" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; else echo "run=false" >> "$GITHUB_OUTPUT"; echo "fixture-dispatch: skipped (no scripts/hn-*.sh change)" >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Dispatch hn-frontpage on hn-109 fixture and check log
+        if: steps.gate.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FIXTURE_REF: ${{ github.ref_name }}
+        run: bash scripts/fixture-dispatch-check.sh tests/fixtures/hn-109.json
