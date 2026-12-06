@@ -1,0 +1,6 @@
+# issue #139 C-007-05  ran_at=2026-12-06 10:46 PST  host=grok-bot-vm-562412892
+bare curl: test-dispatch
+bare curl: research-cycle
+bare curl: daily-summary
+no wake-group-b.yml
+RESULT: PASS

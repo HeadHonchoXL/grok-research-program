@@ -1,0 +1,4 @@
+# issue #152 C-007-13  ran_at=2026-12-06 10:45 PST  host=grok-bot-vm-562412892
+found: add two to six Bots
+absent as expected: group chat removal
+RESULT: PASS

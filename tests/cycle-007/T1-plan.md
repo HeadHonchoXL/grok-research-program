@@ -74,3 +74,7 @@ Open claim issues with no T3 comment yet: #133–#149 (cycle-007 claims; their f
 | C-007-11 | #148 | Grok Bot app | add poteto's samwise Bot, point its routine at this repo, wait for its first run | a PR or issue from samwise naming a check for scripts/, no direct commit to main, usage cost noted | no: needs a new Bot added in the Grok Bot app (needs-grokbot-ui) |
 
 T1 done: 17 planned, 16 runnable now.
+
+
+## Webhook run test-dispatch 47686984572 (issue #157, 2026-12-06 10:45 PST)
+Plan: every open labeled claim issue with no T3 comment. tested-pass/tested-fail issues with a `bash test` block: re-run on the box with `bash tests/cycle-007/wh-run.sh` (scripts/run-claim.sh on the issue body); pass = box exit matches the Actions label and the receipt shows the claim's text, not a nav match. Agent-test issues #148, #150, #159, #160: do what this run's tools can; #150 needs Dec 7+, #159 needs Ken's personal API key, #160 sign-up needs Ken.

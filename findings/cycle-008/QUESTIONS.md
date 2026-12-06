@@ -45,3 +45,7 @@
 3. #136 (automations can be saved through the API/Terraform) and #134 (API only reads automations and changes the model) both pass: which endpoint does the Terraform provider use to create cursor_platform_workflow, and can it make the C-006-10 label automation without the dashboard?
 4. Cycle-007 claim IDs clash: issue titles reuse C-007-01..04 (#133–#137 vs #136–#142 renumbered as C-007-30..35), and the claim files aren't on main. Commit the claim files so receipts can point at them.
 5. #148 (samwise) is still untested: does Ken want a samwise Bot added for one run, given the usage cost of a new Bot?
+
+6. #157 passes: can test-dispatch.yml POST to a Grok Build Automation webhook (Bearer key, `context` = issue number + verdict) to start a cloud agent per claim, and what does each run cost?
+7. #160: the claim page needs an MLH account 30+ days old with event history and GitHub connected 30+ days. Does Ken have an MLH account that qualifies, and does the X account itself have any age rule? Source is a community aggregator — find MLH's or SpaceXAI's own terms.
+8. Issue bodies were renumbered after the issues were opened (#157 title C-007-12, body C-007-41; #142/#149/#155 bodies carry two IDs). Make titles match the body ID so receipts and labels line up.

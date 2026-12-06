@@ -79,3 +79,36 @@ T3 done: 6 confirmed, 0 overturned.
 No label changes: every label already matches. No verdict changed.
 
 T3 done: 16 confirmed, 0 overturned, 1 HOLD (#148).
+
+
+## Webhook run test-dispatch 47686984572 (issue #157) — T3, 2026-12-06 10:50 PST
+Receipts: `tests/cycle-007/receipts/wh-test-dispatch-47686984572/` (results.tsv, issue-NNN.log, issue-142-supplemental.log, issue-160-agent.md, agent-claims-status.md)
+
+| Issue | Claim (body ID) | Label | Box exit | T3 verdict | Why |
+| --- | --- | --- | --- | --- | --- |
+| #157 | C-007-41 (title says C-007-12) | tested-pass | 0 | CONFIRMED | automations page has the api2.cursor.sh/automations/webhook/YOUR_AUTOMATION_ID curl, "Authorization: Bearer" header and "If it's an object with a string context field, the agent gets that text" — all three parts, Actions run 47686984572 agrees |
+| #158 | C-007-42 | tested-pass | 0 | CONFIRMED | "only runs 1 and 5 ran" found |
+| #156 | C-007-40 | tested-pass | 0 | CONFIRMED | "read through" found, copy sentences absent |
+| #155 | C-007-39 | tested-pass | 0 | CONFIRMED | "A Bot never sees a saved password" + SSO takeover found |
+| #154 | C-007-38 | tested-pass | 0 | CONFIRMED | "started by a push event finishes. Runs started by pull_request, workflow_dispatch, or schedule don't match" |
+| #153 | C-007-37 | tested-pass | 0 | CONFIRMED | 5 runs in 10 slots, ratio 0.50 |
+| #152 | C-007-13 | tested-pass | 0 | CONFIRMED | "add two to six Bots" found |
+| #151 | C-007-36 | tested-pass | 0 | CONFIRMED | every listed run 34–44 min late |
+| #149 | C-007-35 | tested-pass | 0 | CONFIRMED | both concurrency sentences found |
+| #147 | C-007-10 | tested-pass | 0 | CONFIRMED | cursor/plugins pstack has agents, automations, skills |
+| #146 | C-007-09 | tested-pass | 0 | CONFIRMED | both sentences found |
+| #145 | C-007-08 | tested-pass | 0 | CONFIRMED | all four conditions found |
+| #144 | C-007-34 | tested-pass | 0 | CONFIRMED | found / absent as planned |
+| #143 | C-007-07 | tested-pass | 0 | CONFIRMED | single push rejected, retry loop pushed |
+| #142 | C-007-33 | tested-pass | 0 | CONFIRMED (test bug) | test's page loop uses `(0, 120)` so 2 of its absence checks are vacuous; supplemental check with `{0,120}` (issue-142-supplemental.log) shows 0 "keep working" on both pages, so the claim still holds |
+| #141 | C-007-06 | tested-pass | 0 | CONFIRMED | http=200 and cannot lock ref found |
+| #140 | C-007-32 | tested-pass | 0 | CONFIRMED | Connect sentence found |
+| #139 | C-007-05 | tested-pass | 0 | CONFIRMED | 3 bare curls, no wake-group-b.yml |
+| #148 | C-007-11 | agent-test | — | HOLD | no samwise run exists |
+| #150 | C-007-12 | agent-test | — | HOLD | testable from Dec 7 |
+| #159 | C-007-43 | agent-test | — | HOLD (BLOCKED) | no personal grok_ API key on the box |
+| #160 | C-007-44 | agent-test | — | HOLD (BLOCKED) | offer real until Dec 10 1:00 PM ET, but the claim page needs an MLH account 30+ days old with MLH event history and GitHub connected 30+ days (aipromonow.com, community source); a brand-new setup doesn't qualify; sign-up needs Ken |
+
+No label changes, no verdict changed. #133–#138 were covered by a parallel run (wh134).
+
+T3 done: 18 confirmed, 0 overturned, 4 hold.

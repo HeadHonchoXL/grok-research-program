@@ -6,3 +6,21 @@ issue	claim_id	label	box_exit	receipt_path	ran_at
 156	C-007-40	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-156.log	2026-12-06 10:45 PST
 155	C-007-39
 C-006-24	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-155.log	2026-12-06 10:45 PST
+154	C-007-38	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-154.log	2026-12-06 10:45 PST
+153	C-007-37	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-153.log	2026-12-06 10:45 PST
+152	C-007-13	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-152.log	2026-12-06 10:45 PST
+151	C-007-36	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-151.log	2026-12-06 10:45 PST
+150	C-007-12	agent-test,claim	no-test-block	-	2026-12-06 10:45 PST
+149	C-007-35
+C-006-26	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-149.log	2026-12-06 10:45 PST
+148	C-007-11	agent-test,claim	no-test-block	-	2026-12-06 10:45 PST
+147	C-007-10	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-147.log	2026-12-06 10:45 PST
+146	C-007-09	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-146.log	2026-12-06 10:45 PST
+145	C-007-08	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-145.log	2026-12-06 10:46 PST
+144	C-007-34	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-144.log	2026-12-06 10:46 PST
+143	C-007-07	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-143.log	2026-12-06 10:46 PST
+142	C-007-33
+C-006-12	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-142.log	2026-12-06 10:46 PST
+141	C-007-06	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-141.log	2026-12-06 10:46 PST
+140	C-007-32	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-140.log	2026-12-06 10:46 PST
+139	C-007-05	tested-pass,claim	0	tests/cycle-007/receipts/wh-test-dispatch-47686984572/issue-139.log	2026-12-06 10:46 PST
