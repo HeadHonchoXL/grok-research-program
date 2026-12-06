@@ -22,4 +22,4 @@ actionlint: 0 problems
 ...
 validate_exit=0
 ```
-The build-ci run started by this push is listed in the next builder wake. It should report `checks result: pass`, with C-001-04 PASS.
+Verified: build-ci run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47686622407 on 41876e2 reported `C-001-04 PASS`, `checks result: pass`, and HH webhook HTTP 200.
