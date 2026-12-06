@@ -53,4 +53,4 @@ exit=0
 ```
 
 ## Shipped with
-`bash scripts/ship-build.sh ship-build-runs-fixtures` (build-ci run URL in the next section once pushed).
+`bash scripts/ship-build.sh ship-build-runs-fixtures` -> SHIPPED ec1ae85 to main; build-ci run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688245167
