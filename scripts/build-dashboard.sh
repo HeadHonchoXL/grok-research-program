@@ -43,6 +43,14 @@ done_count="$(grep -c '^- \[x\]' build/BACKLOG.md || true)"
     echo "- data/github-status.json not found"
   fi
   echo
+  echo "## Pulse"
+  echo
+  if [ -f data/repo-pulse.json ]; then
+    jq -r '"- Open issues: \(.open_issues)\n- Latest commit: `\(.latest_commit.sha[0:7])` \(.latest_commit.message) (\(.latest_commit.author), \(.latest_commit.date))\n- Latest tag: \(.latest_tag // "none")\n- Last 10 runs: \([.last_runs[] | select(.conclusion == "success")] | length) success / \([.last_runs[] | select(.conclusion == "failure")] | length) failure / \([.last_runs[] | select(.conclusion == "skipped")] | length) skipped / \([.last_runs[] | select(.conclusion != "success" and .conclusion != "failure" and .conclusion != "skipped")] | length) other (in progress, cancelled)\n- Pulse fetched: \(.fetched_at)"' data/repo-pulse.json
+  else
+    echo "- data/repo-pulse.json not found"
+  fi
+  echo
   echo "## Snapshots"
   echo
   echo "### HN top 3"
