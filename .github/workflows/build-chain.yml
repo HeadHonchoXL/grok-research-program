@@ -25,7 +25,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main || true
           git add data/chain-last.md
           git commit -m "data: build-chain result" || echo "nothing new to commit"
+          git pull --rebase origin main
           git push
