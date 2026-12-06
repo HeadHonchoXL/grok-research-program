@@ -26,7 +26,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **wake-research-cycle** — A workflow that runs `gh workflow run research-cycle.yml` when `findings/**` is pushed, records the dispatched run URL in `data/research-cycle-kick.md`, and commits that file. Prove it with the dispatched run URL. Shipped in `build/receipts/2026-12-06-wake-research-cycle.md`.
 
-- [ ] **label-to-backlog** — A workflow on `issues` labeled `build`: append the issue title and body as a new unchecked backlog item, commit, and POST to `BUILD_HH_WEBHOOK_URL` with `{event:'label-to-backlog', issue, title}`. Prove it by labeling one issue and showing the new backlog line.
+- [x] **label-to-backlog** — A workflow on `issues` labeled `build`: append the issue title and body as a new unchecked backlog item, commit, and POST to `BUILD_HH_WEBHOOK_URL` with `{event:'label-to-backlog', issue, title}`. Prove it by labeling one issue and showing the new backlog line. Shipped in `build/receipts/2026-12-06-label-to-backlog.md` (issue #69, run 47658380589).
 
 - [ ] **status-sticky-comment** — After each `github-status` snapshot, comment the current indicator and description on the "Daily summary" issue (create that issue if it is missing). Prove it with the comment URL.
 
@@ -88,3 +88,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **chain-child-red-wake** — When any fan-out child in `build-chain.yml` ends non-success, POST `{event:'build-chain-red', failed:[{workflow,run_url,conclusion}], parent_run_url}` to `BUILD_HH_WEBHOOK_URL` and comment the failing rows on the "Build loop" issue (#59), so a red child wakes the builder. Prove it with a dispatch input that adds a deliberately failing child (e.g. `test-dispatch.yml` with a fail input) and the HTTP status in the log.
 
 - [ ] **chain-history-log** — Have `build-chain.sh` also append each fan-out row (Pacific time, workflow, conclusion, duration, run URL) to `data/chain-history.tsv`, and have `build-dashboard.sh` show average child duration and success rate per workflow over the last 20 rows. Prove it with two chain runs and the rendered dashboard section.
+
+- [ ] **label-to-backlog-filter-runs** — Move the `build` label check from the job `if` into a tiny gate so the dozens of skipped label-to-backlog runs (every needs-test / claim / cycle label fires it) stop flooding `gh run list`; e.g. have test-dispatch and label-to-backlog share one `issues: labeled` router workflow that dispatches the right child. Prove it with one `build` label and one `needs-test` label each reaching the right child.
+
+- [ ] **build-ci-red-claims-to-backlog** — When build-ci fails on research checks (lines like `C-001-04 FAIL`), parse the failing claim ids from the log and append one backlog line per id (`fix-<id>`) unless that line already exists, so CI reds become builder work automatically. Prove it with the current reds (C-001-11, C-002-06) turning into backlog lines.
