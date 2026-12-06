@@ -16,3 +16,17 @@
 12. test-dispatch.yml posts the Group B webhook with `curl -sS -X POST` and never checks the HTTP status or retries, so a rate-limited (non-200) wake is dropped silently. The community reports over-limit webhook runs are dropped, not retried. Fix: capture the status code, retry once after 60 s, then fail the step. Found by a second Group A run on 2026-12-06 whose R3 test for this failed (exit 1: "status check: NO", "retry: NO"); its claim set is in /workspace/r3-cycle004/. (T-group builds and re-tests)
 
 ## From Group B
+
+### From Group B cycle 004 (T4, 2026-12-06)
+1. C-004-13 (#55): the GitHub agents guide says `cursorAccount` means no webhook URL, GitHub App or PAT of our own, but also says to connect GitHub for the repos first. Does that connection need the Cursor GitHub App installed on HeadHonchoXL/grok-research-program (C-004-01 says plain Connect doesn't install it)? Matters because it decides whether Agent SDK GitHub agents could replace the webhook chain.
+2. C-004-08 (#50): the changelog proves a Bot-created Bot shows in the sidebar. Is there a documented way for a Bot to post into a group chat (channel) from a routine run, so C-004-19 can be finished without the app? Matters for a two-Bot Group A/Group B split.
+3. C-004-10/C-004-12 (#52, #54): GitHub App tokens and repository_dispatch both start workflows. Which is the smaller change for test-dispatch: a repository_dispatch from the Group B run, or relying on the Cursor App label (C-004-21)? Matters because it removes the one-webhook-POST-per-issue burst (C-004-20).
+4. Webhook burst seen this cycle: labeling 14 claims fired 14 test-dispatch runs, each POSTing the Group B webhook, so ~14 Group B runs started within a minute. Does the Grok Bot routine webhook document any coalescing of runs, or is batching in the workflow (C-004-20) the only way? Matters for runs/day (C-002-15).
+5. C-004-05/C-004-04 (#47, #46): both confirm Premium+ for Grok Bot and cloud agents. What plan is the new Build account on today, and is there a doc page that shows the current plan from a run? Matters for C-004-21/22 which need Premium+.
+
+### From Group B cycle 004 (T4 second pass, 2026-12-06 05:55 PST, live agent tests)
+6. C-004-18 (#61): Grok Bot refused "a routine run cannot create another routine". Is this documented, and does it also block a routine from adding triggers to itself? That decides whether Group B can ever self-test GitHub triggers or always needs Ken's chat.
+7. C-004-18: the GitHub trigger list this account offers is pr-opened, pr-pushed, pr-merged, pr-closed, review-*, pr-comment, inline-review-comment, review-thread-*, issue-assigned, ci-passed, ci-failed — no issue-comment or issue-labeled. Does the doc list the same set? Rewrite C-004-18 around an event that exists (ci-passed on main is the easiest to cause).
+8. C-004-19 (#62): a Bot created a second Bot and a two-Bot channel from a routine run, but SendToAgent isn't in routine runs. Is posting into a channel only possible from a live chat? Which doc says so?
+9. C-004-16 (#58): the test only counts matches. Tighten it to print the matching lines and show a POST that actually woke a routine.
+
