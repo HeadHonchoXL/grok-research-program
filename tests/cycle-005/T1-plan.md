@@ -1,5 +1,14 @@
 # Cycle 005 — T1 test plan
 
+Planned 2026-12-06 06:00 PST. Trigger: build-ci webhook, sha 88aed7e ("Cycle 004: T1-T4"), result=fail, run https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47657928435 (job success, but "checks result: fail": tests/cycle-003/run.sh pass=38 fail=3 skipped=13).
+Cycle 005 has no claims yet (`findings/cycle-005/claims/` empty, R3 not started), so this cycle re-tests the three build-ci failures and re-checks every open `agent-test` issue. No issue carries `needs-test` or `tested-*` without a T3 comment (checked with gh issue list + view --comments).
+
 | Claim | Runs on | How | Pass when | Runnable now? |
 | --- | --- | --- | --- | --- |
-| C-005-01 | box / github / grokbot | `bash scripts/run-claim.sh findings/cycle-005/claims/C-005-01.md` | exit 0 and output shows … | yes / needs … |
+| C-001-04 (#5) | box | `bash scripts/run-claim.sh findings/cycle-001/claims/C-001-04.md`, then narrow: `actionlint` on only test-dispatch, research-cycle, daily-summary | exit 0. If it fails, receipt shows which file/rule | yes |
+| C-001-11 (#12) | box | `bash scripts/run-claim.sh findings/cycle-001/claims/C-001-11.md` | prints repo URL and owner=HeadHonchoXL | yes |
+| C-002-06 (#25) | box | `bash scripts/run-claim.sh findings/cycle-002/claims/C-002-06.md` | webhook step present, latest research-cycle run = success | yes |
+| C-001-16 (#17), C-001-17 (#18), C-002-13 (#33), C-002-14 (#35), C-002-15 (#37), C-004-17..22 (#60–#65) | Grok Bot app / cursor.com / future date | do what this run can, save a receipt | pass only with a live observation | mostly no: needs Ken's signed-in cursor.com, routine tools, 7 days of data, or 2026-12-07 |
+
+Classification rule for a build-ci failure: REAL (claim false on the box), ENV (passes on the box, fails only on the Actions runner), TEST-BUG (the check no longer matches the claim's words).
+Receipt must contain: command, ran_at, host, raw output, RESULT line.

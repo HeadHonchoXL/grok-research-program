@@ -1,0 +1,11 @@
+# C-001-04 narrowing check ran_at=2026-12-06 05:59 PST
+$ actionlint -no-color .github/workflows/{test-dispatch,research-cycle,daily-summary}.yml
+exit=0 (the three workflows named in the claim)
+$ actionlint -no-color .github/workflows/*.yml | grep -o "^\.github[^:]*" | sort | uniq -c
+      1 .github/workflows/heartbeat.yml
+      4 .github/workflows/label-to-backlog.yml
+      1 .github/workflows/wake-research-cycle.yml
+$ bash -n on every script
+bash -n exit ok
+$ git log first commit of the 3 flagged workflows
+ed42596 05:54 label-to-backlog: workflow [skip ci]

@@ -1,0 +1,67 @@
+# C-001-04  ran_at=2026-12-06 05:59 PST  host=grok-bot-vm-562412892  cmd: bash scripts/run-claim.sh findings/cycle-001/claims/C-001-04.md
+== actionlint v1.7.12 (shellcheck: version: 0.11.0)
+.github/workflows/heartbeat.yml:37:9: shellcheck reported issue in this script: SC2034:warning:9:1: i appears unused. Verify use (or export if used externally) [shellcheck]
+   |
+37 |         run: |
+   |         ^~~~
+.github/workflows/label-to-backlog.yml:36:9: shellcheck reported issue in this script: SC2155:warning:1:8: Declare and assign separately to avoid masking return values [shellcheck]
+   |
+36 |         run: |
+   |         ^~~~
+.github/workflows/label-to-backlog.yml:36:9: shellcheck reported issue in this script: SC2155:warning:2:8: Declare and assign separately to avoid masking return values [shellcheck]
+   |
+36 |         run: |
+   |         ^~~~
+.github/workflows/label-to-backlog.yml:36:9: shellcheck reported issue in this script: SC2155:warning:3:8: Declare and assign separately to avoid masking return values [shellcheck]
+   |
+36 |         run: |
+   |         ^~~~
+.github/workflows/label-to-backlog.yml:36:9: shellcheck reported issue in this script: SC2155:warning:4:8: Declare and assign separately to avoid masking return values [shellcheck]
+   |
+36 |         run: |
+   |         ^~~~
+.github/workflows/wake-research-cycle.yml:25:9: shellcheck reported issue in this script: SC2034:warning:6:1: i appears unused. Verify use (or export if used externally) [shellcheck]
+   |
+25 |         run: |
+   |         ^~~~
+== YAML parse
+.github/workflows/build-chain.yml OK jobs=chain triggers=schedule,workflow_dispatch
+.github/workflows/build-ci.yml OK jobs=build-ci triggers=push,workflow_dispatch
+.github/workflows/build-dashboard.yml OK jobs=dashboard triggers=schedule,push,workflow_dispatch,workflow_call
+.github/workflows/daily-green-check.yml OK jobs=green-check triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/daily-summary.yml OK jobs=summary triggers=schedule,workflow_dispatch
+.github/workflows/github-status.yml OK jobs=snapshot triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/heartbeat.yml OK jobs=beat triggers=schedule,workflow_dispatch
+.github/workflows/hn-frontpage.yml OK jobs=snapshot triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/issue-ops-build.yml OK jobs=issue-ops triggers=issue_comment,workflow_dispatch
+.github/workflows/label-to-backlog.yml OK jobs=label-to-backlog triggers=issues,workflow_dispatch
+.github/workflows/receipts-wake-group-a.yml OK jobs=wake-group-a triggers=push,workflow_dispatch
+.github/workflows/repo-pulse.yml OK jobs=pulse triggers=schedule,workflow_dispatch,workflow_call
+.github/workflows/research-cycle.yml OK jobs=cycle triggers=schedule,workflow_dispatch
+.github/workflows/sticky-build-issue.yml OK jobs=comment triggers=push,workflow_dispatch
+.github/workflows/test-dispatch.yml OK jobs=run-claim triggers=issues,workflow_dispatch
+.github/workflows/wake-research-cycle.yml OK jobs=kick triggers=push,workflow_dispatch
+== bash -n
+scripts/bootstrap.sh OK
+scripts/build-chain.sh OK
+scripts/build-dashboard.sh OK
+scripts/create-labels.sh OK
+scripts/fetch-text.sh OK
+scripts/github-status-snapshot.sh OK
+scripts/green-check.sh OK
+scripts/hn-frontpage-snapshot.sh OK
+scripts/issue-ops-build.sh OK
+scripts/label-to-backlog.sh OK
+scripts/new-cycle.sh OK
+scripts/open-claim-issues.sh OK
+scripts/repo-pulse.sh OK
+scripts/run-claim.sh OK
+scripts/sticky-build-issue.sh OK
+scripts/validate.sh OK
+scripts/wake-research-cycle.sh OK
+tests/cycle-001/run.sh OK
+tests/cycle-002/run.sh OK
+tests/cycle-003/run.sh OK
+tests/cycle-004/run.sh OK
+tests/cycle-005/run.sh OK
+RESULT: FAIL (exit 1)

@@ -1,0 +1,15 @@
+claim_id	verdict	exit_code	receipt_path	ran_at
+C-001-04	FAIL	1	tests/cycle-005/receipts/C-001-04.log	2026-12-06 05:59 PST
+C-001-11	PASS	0	tests/cycle-005/receipts/C-001-11.log	2026-12-06 05:59 PST
+C-002-06	PASS	0	tests/cycle-005/receipts/C-002-06.log	2026-12-06 05:59 PST
+C-001-16	HOLD	-	tests/cycle-005/receipts/C-001-16-agent.md	2026-12-06 05:59 PST
+C-001-17	HOLD	-	tests/cycle-005/receipts/C-001-17-agent.md	2026-12-06 05:59 PST
+C-002-13	HOLD	-	tests/cycle-005/receipts/C-002-13-agent.md	2026-12-06 05:59 PST
+C-002-14	PARTIAL (unchanged)	-	tests/cycle-005/receipts/C-004-19-agent.md	2026-12-06 05:59 PST
+C-002-15	HOLD	-	tests/cycle-005/receipts/C-002-15-agent.md	2026-12-06 05:59 PST
+C-004-17	HOLD	-	tests/cycle-005/receipts/C-002-12-17-agent.md	2026-12-06 05:59 PST
+C-004-18	HOLD	-	tests/cycle-005/receipts/C-004-18-agent.md	2026-12-06 05:59 PST
+C-004-19	PARTIAL (unchanged)	-	tests/cycle-005/receipts/C-004-19-agent.md	2026-12-06 05:59 PST
+C-004-20	HOLD	-	tests/cycle-005/receipts/C-004-20-agent.md	2026-12-06 05:59 PST
+C-004-21	HOLD	-	tests/cycle-005/receipts/C-004-21-agent.md	2026-12-06 05:59 PST
+C-004-22	HOLD	-	tests/cycle-005/receipts/C-004-22-agent.md	2026-12-06 05:59 PST

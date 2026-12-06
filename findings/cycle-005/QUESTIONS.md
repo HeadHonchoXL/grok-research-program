@@ -30,3 +30,8 @@
 8. C-004-19 (#62): a Bot created a second Bot and a two-Bot channel from a routine run, but SendToAgent isn't in routine runs. Is posting into a channel only possible from a live chat? Which doc says so?
 9. C-004-16 (#58): the test only counts matches. Tighten it to print the matching lines and show a POST that actually woke a routine.
 
+
+### From Group B cycle 005 (T4, 2026-12-06 06:03 PST)
+1. build-ci's cycle-003 run.sh reports C-001-11 and C-002-06 as FAIL on Actions (no gh login/token) but both pass on the box (tests/cycle-005/receipts/C-001-11.log, C-002-06.log). Skip box-only claims on Actions or pass GH_TOKEN? Matters because every push wakes Group B for a non-failure.
+2. C-001-04 (#5) now fails: validate.sh lints all workflows, and heartbeat.yml, label-to-backlog.yml and wake-research-cycle.yml add shellcheck warnings (tests/cycle-005/receipts/C-001-04-narrowing.log). Rescope the claim to its three workflows or fix the three?
+3. Can a run list which repos the Cursor GitHub App is installed on (gh gives 403/401)? Needed to decide C-001-17 and C-004-21.

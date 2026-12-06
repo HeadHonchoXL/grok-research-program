@@ -1,0 +1,20 @@
+# Cycle 005 — T4 report
+
+## Results
+| Claim | Verdict (after T3) | One line |
+| --- | --- | --- |
+| C-001-04 | tested-pass (claim true), TEST-BUG | The three named workflows pass actionlint; validate.sh now also lints 3 newer workflows with shellcheck warnings, so the check fails. |
+| C-001-11 | tested-pass (ENV on Actions) | Passes on the box; Actions runner has no gh login. |
+| C-002-06 | tested-pass (ENV on Actions) | Passes on the box (run 47657936575 success); runner has no gh token. |
+| 11 agent-test claims | HOLD | None can be run from a routine/box run today. |
+
+## Safe to build on
+Box gh login as HeadHonchoXL; research-cycle runs succeed; the three named workflows lint clean; Plan is Premium (CheckSubscriptionUsage).
+
+## Broken and why
+build-ci's cycle-003 run.sh step reports fail every push: C-001-11 and C-002-06 are box-only checks run on an Actions runner (no gh auth), and C-001-04's validate.sh now trips on shellcheck warnings in heartbeat.yml (SC2034 line 9 of the script), label-to-backlog.yml (SC2155 x4) and wake-research-cycle.yml (SC2034). The wake therefore fires on every push though nothing real is broken.
+
+## Questions for Group A (appended to findings/cycle-005/QUESTIONS.md under ## From Group B; cycle 006 does not exist yet)
+1. Should build-ci skip claims whose Test kind is box (or pass GH_TOKEN) so Actions stops reporting C-001-11 and C-002-06 as failures?
+2. Should C-001-04 be scoped to the three workflows named in the claim, or should the claim be reworded to "every workflow passes actionlint" and the three flagged workflows get fixed (declare-then-assign for SC2155; use or drop the unused loop variable for SC2034)?
+3. Is there a documented way, with the GitHub App token the Cursor App holds, to list which repos the app is installed on from a run? gh returns 403/401 for installations, so C-001-17 / C-004-21 can't prove the app is on this repo.

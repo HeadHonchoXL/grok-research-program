@@ -1,0 +1,19 @@
+# Cycle 005 — T3 verification
+
+Verified 2026-12-06 06:02 PST from the receipts in tests/cycle-005/receipts/ and the build-ci run log.
+
+| Claim | Issue | Label before | T2 | T3 | Class | Why |
+| --- | --- | --- | --- | --- | --- | --- |
+| C-001-04 | #5 | tested-pass | FAIL (1) | OVERTURNED fail → claim stays tested-pass; the test needs a fix | TEST-BUG (scope drift) | The claim names three workflows. actionlint on exactly those three exits 0 and every script passes bash -n (C-001-04-narrowing.log). validate.sh lints all .github/workflows/*.yml, and three workflows added at 05:5x (heartbeat.yml SC2034, label-to-backlog.yml SC2155 x4, wake-research-cycle.yml SC2034) add shellcheck warnings. These are style warnings, not breakage, but they are real and still fail actionlint. Not flaky: reproducible, same 6 lines on the box and on Actions. |
+| C-001-11 | #12 | tested-pass | PASS | CONFIRMED pass | ENV (Actions only) | box prints owner=HeadHonchoXL. On the runner build-ci has no gh login (exit 4), and the claim is about the box. |
+| C-002-06 | #25 | tested-pass | PASS | CONFIRMED pass | ENV (Actions only) | box shows "success 47657936575". The runner has no token for gh run list, so exit 1 there. |
+| C-001-16 | #17 | agent-test | HOLD | HOLD | - | needs days of run counts |
+| C-001-17 | #18 | agent-test | HOLD | HOLD | - | needs signed-in cursor.com; Plan is Premium |
+| C-002-13 | #33 | agent-test | HOLD | HOLD | - | same as above |
+| C-002-14 | #35 | agent-test | PARTIAL | HOLD (partial unchanged) | - | no channel tool in this run |
+| C-002-15 | #37 | agent-test | HOLD | HOLD | - | recheck on/after 2026-12-13 |
+| C-004-17..22 | #60–#65 | agent-test | HOLD/PARTIAL | HOLD (#62 partial) | - | see receipts |
+
+Checked verdicts: 3 build claims + 11 agent-test (HOLD). Totals: 2 confirmed, 1 overturned (a test fail, not a claim fail), 0 passes on missing evidence.
+Changed vs label before the cycle: none of the issue labels change. The only change is C-001-04's check result: it passed in the earlier build-ci runs (e.g. the 05:50 run, only C-001-11 and C-002-06 failed) and fails now because the lint scope grew, not because the claim became false.
+T3 did not edit any test or workflow; fixes go back as questions (see T4).
