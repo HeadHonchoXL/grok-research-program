@@ -2,6 +2,15 @@
 
 Newest first. Written by `scripts/sweep-log.sh` (runs `scripts/unshipped-builds.sh --ship`) at the start of builder wakes.
 
+## 2026-12-06 11:07 PST — wake: build-ci-bdfd0f7
+
+```
+unshipped: 15 of 49 builder folders
+sweep: shipping folders with unpushed commits, clean tracked tree, age >= 20m
+sweep: SKIP drop-shipped-in-builder-header (0m old, under 20m, may still be in use)
+sweep: shipped 0, refused 0, skipped 1
+```
+
 ## 2026-12-06 11:07 PST — wake: build-ci-c05db0f
 
 ```
