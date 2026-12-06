@@ -14,7 +14,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 
 - [x] **receipts-wake-group-a** — A workflow that triggers on pushes that touch `build/receipts/**`. It POSTs to `GROKBOT_WEBHOOK_URL` with `{event:'build-receipts', sha, files, run_url}` so the Group A research routine wakes when a new receipt lands. Prove it with the HTTP status from a real push. Shipped in `build/receipts/2026-12-06-receipts-wake-group-a.md`.
 
-- [ ] **daily-green-check** — A scheduled workflow that lists every workflow in the repo, checks each had a successful run in the last 24 hours, and opens (or comments on) a "Build self-check" issue when one did not. Also write `data/green-check.md` with the table and commit it. Run it once on `workflow_dispatch` and keep the table.
+- [x] **daily-green-check** — A scheduled workflow that lists every workflow in the repo, checks each had a successful run in the last 24 hours, and opens (or comments on) a "Build self-check" issue when one did not. Also write `data/green-check.md` with the table and commit it. Run it once on `workflow_dispatch` and keep the table. Shipped in `build/receipts/2026-12-06-daily-green-check.md`.
 
 - [ ] **build-ci-fail-wakes-group-b** — Extend `build-ci.yml` so that when the checks `result` is `fail`, it also POSTs to `GROKBOT_B_WEBHOOK_URL` with `{event:'build-ci', sha, result, run_url}` to wake the Group B test routine. Leave the existing HH builder POST as-is. Prove the new step is in the file and that a dispatch still returns HTTP 200 for the HH webhook.
 
@@ -53,3 +53,7 @@ Unchecked items are up for grabs. The HH builder takes the top unchecked item th
 - [ ] **issue-ops-help** — When a comment on any issue is exactly `/build help` or `/build list`, the issue-ops-build workflow replies with the open backlog items (slug and first sentence) instead of appending. Prove it with the reply comment URL.
 
 - [ ] **issue-ops-claim** — A `/claim <slug>` comment marks that backlog item `[claimed by <commenter>]`, commits, and POSTs `{event:'issue-ops-claim', slug, who}` to `BUILD_HH_WEBHOOK_URL`, so humans or other bots can reserve items the HH builder will then skip. Prove it with one claim and the changed backlog line.
+
+- [ ] **green-check-wakes-builder** — When `daily-green-check` finds a workflow NOT GREEN, also POST `{event:'green-check', red, workflows, issue_url, run_url}` to `BUILD_HH_WEBHOOK_URL` so the builder wakes up to fix the broken workflow. Prove it with a forced red run (`GREEN_CHECK_HOURS` set tiny via a dispatch input) and the HTTP status in the log.
+
+- [ ] **green-check-auto-close** — When `daily-green-check` finds everything green and the "Build self-check" issue is open, comment the all-green table and close the issue, so the issue is only open while something is actually broken. Prove it with the close event on issue #42.
