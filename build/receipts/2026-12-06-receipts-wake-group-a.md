@@ -22,4 +22,9 @@ After this run the dispatch fallback was switched from `ls -t` (all checkout fil
 
 ## Run 2 — real push
 
-This receipt's own commit (`build: receipts-wake-group-a`) touches `build/receipts/**`, so pushing it fires the workflow. Result is appended below.
+This receipt's own commit (`build: receipts-wake-group-a`) touches `build/receipts/**`, so pushing it fires the workflow. Result:
+
+- Push of `4a540ed` (`build: receipts-wake-group-a`): https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47656648364 — conclusion `success`, files `["build/receipts/2026-12-06-receipts-wake-group-a.md"]`, `webhook HTTP status: 200`.
+- It also fired on the next push from another builder run, `9038143` (`build: issue-ops-build-comment`): https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47656677798 — conclusion `success`, files `["build/receipts/2026-12-06-issue-ops-build-comment.md"]`, `webhook HTTP status: 200`.
+
+Status: tested. Group A is now woken on every receipt that lands on main.
