@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 14:00:48 PST",
+  "fetched_at": "2026-12-06 14:01:13 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -28,14 +28,14 @@
       "id": 50787332,
       "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "score": 176
+      "score": 180
     },
     {
       "rank": 5,
       "id": 50716851,
       "title": "I Randomly Started Caring About Coconut Water",
       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "score": 204
+      "score": 206
     },
     {
       "rank": 6,
@@ -49,7 +49,7 @@
       "id": 50783703,
       "title": "LLM UI Smells and How to Avoid Them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 525
+      "score": 526
     },
     {
       "rank": 8,
