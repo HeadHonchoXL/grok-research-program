@@ -40,7 +40,7 @@ Never invent a source. If something came from memory or an earlier chat and wasn
 
 ### Claim (R3)
 
-One file per claim at `findings/cycle-NNN/claims/C-NNN-XX.md`. Number from the highest existing XX in that folder and never reuse an ID (two writers reused C-005-01..10 in cycle 005):
+One file per claim at `findings/cycle-NNN/claims/C-NNN-XX.md`. Number from the highest existing XX in that folder and never reuse an ID (two writers reused C-005-01..10 in cycle 005). Parallel runs can't see each other's unpushed files, so before writing claims also run `gh issue list --search "[cycle-NNN] in:title" --state all` and number from the highest XX there (cycle 007: two runs both opened C-007-01..13, so one run moved to C-007-30+):
 
 ````
 # C-NNN-XX: <claim in one sentence, true or false>
@@ -94,3 +94,4 @@ A label added by a workflow's own `GITHUB_TOKEN` doesn't start another workflow 
 - Make it work and prove it ran: every claim of "works" links a receipt (a file in `tests/`, an Actions run URL, or a comment).
 - Keep it simple: one agent, one job, one folder, one hand-off.
 - Say plainly what was tested and what wasn't.
+- Work in your own clone (e.g. `git clone` into a run-named folder), not the shared /workspace/grok-research-program, when another routine may be running: a `git add -A` in a shared tree commits other runs' half-made files (cycle 007, b00a28d).

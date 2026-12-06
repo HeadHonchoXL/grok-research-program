@@ -14,3 +14,18 @@ C-007-03	PASS	0	tests/cycle-007/receipts/wh-build-ci-47686837395/issue-135-box.l
 C-007-30	PASS	0	tests/cycle-007/receipts/wh-build-ci-47686837395/issue-136-box.log	2026-12-06 10:45 PST
 C-007-04	PASS	0	tests/cycle-007/receipts/wh-build-ci-47686837395/issue-137-box.log	2026-12-06 10:45 PST
 C-007-31	PASS	0	tests/cycle-007/receipts/wh-build-ci-47686837395/issue-138-box.log	2026-12-06 10:45 PST
+C-007-30	PASS	0	tests/cycle-007/receipts/C-007-30.log	2026-12-06 10:45 PST
+C-007-31	PASS	0	tests/cycle-007/receipts/C-007-31.log	2026-12-06 10:45 PST
+C-007-32	PASS	0	tests/cycle-007/receipts/C-007-32.log	2026-12-06 10:45 PST
+C-007-33	PASS	0	tests/cycle-007/receipts/C-007-33.log	2026-12-06 10:45 PST
+C-007-34	PASS	0	tests/cycle-007/receipts/C-007-34.log	2026-12-06 10:45 PST
+C-007-35	PASS	0	tests/cycle-007/receipts/C-007-35.log	2026-12-06 10:45 PST
+C-007-36	PASS	0	tests/cycle-007/receipts/C-007-36.log	2026-12-06 10:45 PST
+C-007-37	PASS	0	tests/cycle-007/receipts/C-007-37.log	2026-12-06 10:45 PST
+C-007-38	PASS	0	tests/cycle-007/receipts/C-007-38.log	2026-12-06 10:45 PST
+C-007-39	PASS	0	tests/cycle-007/receipts/C-007-39.log	2026-12-06 10:45 PST
+C-007-40	PASS	0	tests/cycle-007/receipts/C-007-40.log	2026-12-06 10:45 PST
+C-007-41	PASS	0	tests/cycle-007/receipts/C-007-41.log	2026-12-06 10:45 PST
+C-007-42	PASS	0	tests/cycle-007/receipts/C-007-42.log	2026-12-06 10:45 PST
+C-007-43	skipped (needs-grokbot-ui)	-	-	-
+C-007-44	skipped (needs-grokbot-ui)	-	-	-

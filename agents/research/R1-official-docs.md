@@ -5,7 +5,7 @@
 **Read first:** `AGENTS.md`, then `findings/cycle-NNN/QUESTIONS.md` for this cycle's questions.
 
 **Sources, in this order:**
-1. Grok Bot docs: https://docs.grok.com/grok-bot/overview and everything linked from it. Known-good paths (others 404): /grok-bot/skills-routines-and-automations, /grok-bot/routine-triggers, /grok-bot/chat-and-collaboration (group chats), /grok-bot/use-cases, /grok-bot/faq (plan gate).
+1. Grok Bot docs: https://docs.grok.com/grok-bot/overview and everything linked from it. Known-good paths (others 404): /grok-bot/skills-routines-and-automations, /grok-bot/routine-triggers, /grok-bot/chat-and-collaboration (group chats), /grok-bot/use-cases, /grok-bot/faq (plan gate). Also good: /build/agents-window/account/enterprise/service-accounts (Enterprise gate for the Automations API/Terraform route). 404 on Dec 6: /build/changelog, /build/agents-window/cloud-agent/api, /grok-bot/create-and-manage-bots.
 2. Grok Build docs: https://docs.grok.com/build/agents-window/cloud-agent/automations, https://docs.grok.com/build/agents-window/integrations/github, https://docs.grok.com/build/agents-window/cloud-agent (plan gate), https://docs.grok.com/build/agents-window/origin/mirror-github, https://docs.grok.com/build/agents-window/agent-sdk/guides/github. The GitHub integration page's Troubleshooting section is the reference for app-install questions.
 3. grok.com news, guides, pricing and changelog: https://grok.com/news, https://grok.com/guides/bot/grok-bot-101, https://grok.com/pricing (plan gates), https://grok.com/product/bot/changelog.
 4. x.ai: https://x.ai/news, https://x.ai/bot/guides.
