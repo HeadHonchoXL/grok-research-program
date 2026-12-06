@@ -3,10 +3,15 @@
 # (created if missing) and POST {event:'hn-new-story', titles, climbing, run_url, comment_url} to BUILD_HH_WEBHOOK_URL.
 set -euo pipefail
 difffile="${1:?hn-diff json}"
+# notify-own-tmpdir: every scratch file lives in a per-run dir, so two notify runs on one box (fixtures, CI, builders)
+# never read each other's diff (hn-climb printed #109's stories when another run rewrote $T/hn-diff-tagged.json).
+T="$(mktemp -d)"
 repo="${GITHUB_REPOSITORY:-HeadHonchoXL/grok-research-program}"
 run_url="${RUN_URL:-local run}"
+# hn-notify-own-scratch: every run gets its own scratch dir, so two fixture runs on one box never read each other's files
+scratch="$(mktemp -d)"; trap 'rm -rf "$scratch"' EXIT
 # accept the old plain-array format too
-if [ "$(jq -r 'type' "$difffile")" = "array" ]; then jq '{new: ., climbing: []}' "$difffile" > /tmp/hn-diff-obj.json; difffile=/tmp/hn-diff-obj.json; fi
+if [ "$(jq -r 'type' "$difffile")" = "array" ]; then jq '{new: ., climbing: []}' "$difffile" > $scratch/hn-diff-obj.json; difffile=$scratch/hn-diff-obj.json; fi
 count_new="$(jq '.new | length' "$difffile")"
 count_climb="$(jq '.climbing | length' "$difffile")"
 echo "new stories in top 10: $count_new"
@@ -24,7 +29,7 @@ match_kw() { # prints the first keyword line that matches $1, or nothing
 }
 echo "keywords: $(grep -vE '^(#|$)' "$kw_file" 2>/dev/null | paste -sd '|' -)"
 # tag every new/climbing story with the keyword that hit (null when none)
-tagged=/tmp/hn-diff-tagged.json
+tagged=$scratch/hn-diff-tagged.json
 jq -c '.' "$difffile" > "$tagged"
 for sect in new climbing; do
   n="$(jq ".$sect | length" "$tagged")"
@@ -60,13 +65,13 @@ fi
     echo
   fi
   echo "Run: $run_url"
-} > /tmp/hn-comment.md
-cat /tmp/hn-comment.md
+} > $scratch/hn-comment.md
+cat $scratch/hn-comment.md
 if [ "${HN_WATCH_DRY:-}" = "1" ]; then comment_url="(dry run, no comment)"; else
 if [ "${NOTIFY_SKIP_COMMENT:-false}" = "true" ]; then
   comment_url="(skipped: NOTIFY_SKIP_COMMENT=true)"
 else
-  comment_url="$(gh issue comment "$num" --repo "$repo" --body-file /tmp/hn-comment.md)"
+  comment_url="$(gh issue comment "$num" --repo "$repo" --body-file $scratch/hn-comment.md)"
 fi; fi
 echo "comment: $comment_url"
 echo "comment_url=$comment_url" >> "${GITHUB_OUTPUT:-/dev/null}"
@@ -130,7 +135,7 @@ Already built: ${built_receipt:-backlog line checked off} (no builder wake, no b
             --arg comment_url "$seen_url" --arg run_url "$run_url" --arg title "$title" \
             --arg forced "$force_unbuilt" \
             '{event:"look-at-seen-again", issue:$issue, title:$title, rank:$rank, score:$score, comment_url:$comment_url, run_url:$run_url, forced_unbuilt:($forced=="true")}')"
-          seen_code="$(curl -sS -o /tmp/seen-again-webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+          seen_code="$(curl -sS -o $scratch/seen-again-webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
             -H "Authorization: Bearer ${BUILD_HH_WEBHOOK_KEY:-}" -H "Content-Type: application/json" -d "$seen_evt")"
           echo "seen-again webhook HTTP status: $seen_code"
         else echo "seen-again webhook: BUILD_HH_WEBHOOK_URL not set, skipping"; fi
@@ -181,7 +186,7 @@ Already built: ${built_receipt:-backlog line checked off} (no builder wake, no b
       echo "Look at this story and decide what to build from it: $(jq -r .url <<<"$story")"
       echo "HN discussion: https://news.ycombinator.com/item?id=$(jq -r .id <<<"$story")"
       echo "Found by hn-frontpage run: $run_url"
-    } > /tmp/look-at-body.md
+    } > $scratch/look-at-body.md
     gh label create build --repo "$repo" --color 0E8A16 2>/dev/null || true
     # forced-look-at-autoclose: a forced match with no real keyword hit is tagged forced-test, so label-to-backlog
     # closes it with a "forced test" comment instead of adding a backlog line (dedupe still sees it).
@@ -190,7 +195,7 @@ Already built: ${built_receipt:-backlog line checked off} (no builder wake, no b
       gh label create forced-test --repo "$repo" --color BFD4F2 --description "Look at: issue opened by a forced keyword test, not a real match" 2>/dev/null || true
       look_labels="build,forced-test"
     fi
-    look_url="$(gh issue create --repo "$repo" --title "Look at: $title" --label "$look_labels" --body-file /tmp/look-at-body.md)"
+    look_url="$(gh issue create --repo "$repo" --title "Look at: $title" --label "$look_labels" --body-file $scratch/look-at-body.md)"
     echo "opened look-at issue: $look_url"
     look_at_urls+=("$look_url")
     gh workflow run label-to-backlog.yml --repo "$repo" -f issue="${look_url##*/}" && echo "dispatched label-to-backlog for #${look_url##*/}"
@@ -203,7 +208,7 @@ echo "look-at issues: $look_at_json"
 if [ -z "${BUILD_HH_WEBHOOK_URL:-}" ]; then echo "BUILD_HH_WEBHOOK_URL not set, skipping webhook"; exit 0; fi
 body="$(jq -n --arg run_url "$run_url" --arg comment_url "$comment_url" --argjson look_at "$look_at_json" --slurpfile s "$difffile" \
   '{event:"hn-new-story", titles: [$s[0].new[].title], climbing: [$s[0].climbing[] | {title, prev_score, score, gain}], run_url:$run_url, comment_url:$comment_url, look_at_issues:$look_at}')"
-code="$(curl -sS -o /tmp/hn-webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+code="$(curl -sS -o $scratch/hn-webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
   -H "Authorization: Bearer ${BUILD_HH_WEBHOOK_KEY:-}" -H "Content-Type: application/json" -d "$body")"
 echo "webhook HTTP status: $code"
 [ "$code" = "200" ]
