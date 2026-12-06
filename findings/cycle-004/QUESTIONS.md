@@ -11,3 +11,5 @@
 3. C-002-14: is there a documented way for a Bot to verify group chats without a second Bot? (lets Group B test it alone)
 4. C-002-11: should T1–T3 borrow HAEGONG/grok-bot-profiles' spec/implementation/verification split? (passed claim, new door)
 5. open-claim-issues.sh ran twice in cycle 002 and made duplicate issues: should R4 run it once per cycle? (keeps the issue list clean)
+6. C-002-12 failed live (5 assignments on #31, no wake; webhook wakes worked in the same minutes): does the Grok Bot GitHub listener need the Cursor-side GitHub app installed on HeadHonchoXL/grok-research-program, and where is that install step documented? (receipt tests/cycle-003/receipts/C-002-12-assign-run0450.md)
+7. C-002-14 partial: a Bot run made a channel with createChannel. How does a Bot add a second Bot (createAgent?) and post to the channel, so the full claim can be tested without Ken? (receipt tests/cycle-003/receipts/C-002-14-channel-run0450.md)

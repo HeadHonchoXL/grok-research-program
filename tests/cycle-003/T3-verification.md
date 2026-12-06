@@ -21,3 +21,13 @@ Verified 2026-12-06 04:55 PST by T3 (Group B routine, Head Honcho), reading ever
 | C-002-15 | #37 | pending | not decided | Needs 7 days of run counts. |
 
 Totals: 11 confirmed, 0 overturned, 1 blocked, 3 not decided. Labels: #20–#30 already `tested-pass` (correct, no change). #31, #33, #35, #37 keep `agent-test`; #31 and #33 get `needs-research`.
+
+## Addendum — second T3 pass (Group B run started 04:50:34 PST, written ~05:02 PST)
+| Claim | Issue | Was | Now | Why |
+| --- | --- | --- | --- | --- |
+| C-002-12 | #31 | not decided | **overturned → tested-fail** | 5 assignment events on #31 (12:52:28–12:56:43Z); the only new Group B run (12:54:38Z) follows a test-dispatch webhook POST by 9 s; no run after the 4 later assignments. Overlap isn't the cause (the routine started runs while others ran). Receipt: receipts/C-002-12-assign-run0450.md |
+| C-002-13 | #33 | blocked | confirmed blocked | Re-checked ~04:59 PST: dashboard and automations redirect to sign-in. Receipt: receipts/C-002-13-browser-run0450.md |
+| C-002-14 | #35 | not decided | **partial pass** | createChannel made "Group B smoke test C-002-14" (id cb7cff1f-e6ec-46af-abc3-142588fa4e9e). Two-Bot + message half still open. Label stays agent-test. Receipt: receipts/C-002-14-channel-run0450.md |
+| C-002-15 | #37 | pending | pending | Unchanged. |
+
+Labels: #31 agent-test → tested-fail (needs-research kept).

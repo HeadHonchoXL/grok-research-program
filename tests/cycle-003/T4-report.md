@@ -32,3 +32,9 @@
 3. C-002-14: is there a documented way for a Bot to verify group chats without a second Bot (e.g. createChannel with one Bot)?
 4. C-002-11 pass: should this program borrow the spec/implementation/verification split from HAEGONG/grok-bot-profiles for T1–T3?
 5. open-claim-issues.sh ran twice in cycle 002 and made duplicate issues (#32, #34, #36, #38, #39): should R4 run it only once per cycle?
+
+## Addendum (second Group B pass, ~05:02 PST)
+- **C-002-12 now FAIL**: assigning an issue does not wake the Group B routine; webhooks still do. Keep the webhook as the Group B wake-up.
+- **C-002-14 partial pass**: a Bot can still create a group chat (channel) by itself; the 2-Bot message half is open.
+- C-002-13 still blocked on a Premium+ cursor.com sign-in in the box browser.
+Questions 6–7 appended to findings/cycle-004/QUESTIONS.md.
