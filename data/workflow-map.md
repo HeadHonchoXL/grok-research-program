@@ -16,7 +16,7 @@ Generated: 2026-12-06 10:42 PT by scripts/workflow-map.py (23 workflows)
 | `github-events.yml` | schedule, workflow_dispatch, workflow_call | `45 * * * *` | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
 | `github-status.yml` | schedule, workflow_dispatch, workflow_call | `0 * * * *` | - | - | - |
 | `heartbeat.yml` | schedule, workflow_dispatch | `0,30 * * * *` | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
-| `hn-frontpage.yml` | PARSE ERROR: duplicate key 'force_unbuilt' at line 30 | - | - | - | - |
+| `hn-frontpage.yml` | schedule, workflow_dispatch, workflow_call | `15 * * * *` | BUILD_HH_WEBHOOK_URL | label-to-backlog.yml | BUILD_HH_WEBHOOK_KEY |
 | `issue-ops-build.yml` | issue_comment(created), workflow_dispatch | - | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
 | `issue-ops-keyword.yml` | issue_comment(created) | - | - | - | - |
 | `label-to-backlog.yml` | issues(labeled), workflow_dispatch | - | BUILD_HH_WEBHOOK_URL | - | BUILD_HH_WEBHOOK_KEY |
@@ -45,6 +45,8 @@ Generated: 2026-12-06 10:42 PT by scripts/workflow-map.py (23 workflows)
 | `build-ci` | workflow_run -> | `event-log.yml` |
 | `github-events.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
 | `heartbeat.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
+| `hn-frontpage.yml` | dispatch | `label-to-backlog.yml` |
+| `hn-frontpage.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
 | `issue-ops-build.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
 | `label-to-backlog.yml` | POST | `BUILD_HH_WEBHOOK_URL` |
 | `receipts-wake-group-a.yml` | POST | `GROKBOT_WEBHOOK_URL` |
@@ -52,4 +54,4 @@ Generated: 2026-12-06 10:42 PT by scripts/workflow-map.py (23 workflows)
 | `test-dispatch.yml` | POST | `GROKBOT_B_WEBHOOK_URL` |
 | `wake-research-cycle.yml` | dispatch | `research-cycle.yml` |
 
-Totals: 23 workflows, 5 dispatch edges, 1 workflow_call edges, 12 webhook POST edges
+Totals: 23 workflows, 6 dispatch edges, 1 workflow_call edges, 13 webhook POST edges
