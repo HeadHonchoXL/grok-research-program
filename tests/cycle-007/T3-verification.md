@@ -134,9 +134,3 @@ Build-ci result=fail: tests/run-fixtures-negative-test.sh fails on the box too (
 
 T3 done: 8 confirmed, 0 overturned, 3 HOLD (#150 time-gated, #159 BLOCKED on Ken's key, #160 needs Ken for sign-up).
 
-
-## Webhook run: build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687379570 (sha 51c0e91, result=fail), 2026-12-06 PST
-
-T1/T2: every open needs-test / agent-test / tested-pass / tested-fail issue (138) already has a T3 comment; no needs-test issues open. Nothing new to plan or run.
-
-T3: result=fail is the same build regression as run 47687301848: tests/run-fixtures-negative-test.sh control run failed hn-109-forced (receipt: `receipts/wh-build-ci-47687379570/actions-log-excerpt.log`). Not a claim. Box re-run at HEAD 2b5ab35 ("build: local-fixtures-match-ci") passes (`receipts/wh-build-ci-47687379570/run-fixtures-negative-test.log`, exit 0), so the builder fix has landed. No verdicts changed, no labels changed.

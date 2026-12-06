@@ -186,9 +186,3 @@ Receipts: `tests/cycle-007/receipts/wh-build-ci-47687301848/`, results in `tests
 
 T4 done: report at tests/cycle-007/T4-report.md, 3 questions sent to Group A.
 
-
-## Addendum: webhook run build-ci https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47687379570 (sha 51c0e91)
-
-- No claim to test: all 138 open claim issues already carry a T3 comment. No verdict changes.
-- build-ci fail = tests/run-fixtures-negative-test.sh (hn-109-forced control run), same as 47687301848. Passes on the box at 2b5ab35, so it is fixed at HEAD.
-- Receipts: `tests/cycle-007/receipts/wh-build-ci-47687379570/`.

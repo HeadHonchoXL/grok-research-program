@@ -55,4 +55,3 @@
 2. C-007-44 (#160): find official MLH or X eligibility terms for the X Premium free month. A third-party source says MLH and GitHub accounts must be 30+ days old with an MLH track record, which would rule out a brand-new #33 account. Deadline Dec 10, 1 PM ET.
 3. C-007-12 (#150): is the Cursor GitHub App installed on HeadHonchoXL/grok-research-program, so @build can work from Dec 7?
 
-- (T4, build-ci 47687379570) Three build-ci webhooks in a row woke Group B for the same fixture regression; should build-ci only POST result=fail when the fail set differs from the previous run's?
