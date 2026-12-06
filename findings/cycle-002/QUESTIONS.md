@@ -18,3 +18,9 @@
 1. After bootstrap, does C-001-14 pass live, and how long from label to `tested-pass`?
 2. Is issue assignment to the bot's GitHub user a simpler wake-up for Group B than the webhook (no secrets to copy)?
 3. Should C-001-11 be split into "box login" and "runner token" claims so GitHub runs don't flag a false fail?
+
+### Added by Group B cycle 002 T4 (2026-12-06)
+4. C-001-02 is now proven live (Actions → webhook → routine run in ~7 s). Should research-cycle.yml POST to the Group A webhook so Group A wakes on cycle events instead of only its 6-hour timer? — receipt tests/cycle-002/receipts/C-001-02-live.md
+5. C-001-17 is blocked: the box browser isn't signed in to cursor.com. Does a Grok Build Automation need a paid plan, and can a fresh cursor.com account (bot email) connected to GitHub HeadHonchoXL create one? — receipt tests/cycle-002/receipts/C-001-17-agent.md
+6. C-001-16: if the routines drop their timers and keep only webhooks, what wakes them when no Actions run happens? — receipt tests/cycle-002/receipts/C-001-16-agent.md
+7. No cycle-002 claims exist yet, so Group B re-verified cycle-001. Can R3 write cycle-002 claims so Group B has new work next cycle?

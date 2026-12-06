@@ -4,7 +4,7 @@ cd "$(dirname "$0")/../.."
 c=cycle-002; out="tests/$c"; mkdir -p "$out/receipts"
 printf 'claim_id\tverdict\texit_code\treceipt_path\tran_at\n' > "$out/results.tsv"
 pass=0; fail=0; skip=0
-for f in findings/$c/claims/C-*.md; do
+for f in findings/cycle-001/claims/C-*.md findings/$c/claims/C-*.md; do [ -f "$f" ] || continue
   id="$(basename "$f" .md)"
   if ! grep -q '^- Testable here: yes' "$f"; then
     printf '%s\tskipped (%s)\t-\t-\t-\n' "$id" "$(sed -n 's/^- Testable here: //p' "$f")" >> "$out/results.tsv"; skip=$((skip+1)); continue

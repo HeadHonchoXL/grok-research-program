@@ -1,0 +1,38 @@
+# C-001-12  ran_at=2026-12-06 01:24 PST  host=grok-bot-vm-562412892
+== Bootstrapping <new-github-login>/grok-research-program (public)
++ gh auth setup-git
++ gh repo create <new-github-login>/grok-research-program --public --source . --remote origin --push --description Grok Bot recursive research program: Group A researches, Group B tests
+== Labels
++ gh label create needs-research --repo <new-github-login>/grok-research-program --color d93f0b --force
++ gh label create needs-test --repo <new-github-login>/grok-research-program --color fbca04 --force
++ gh label create tested-pass --repo <new-github-login>/grok-research-program --color 0e8a16 --force
++ gh label create tested-fail --repo <new-github-login>/grok-research-program --color b60205 --force
++ gh label create agent-test --repo <new-github-login>/grok-research-program --color 5319e7 --force
++ gh label create claim --repo <new-github-login>/grok-research-program --color 1d76db --force
++ gh label create cycle --repo <new-github-login>/grok-research-program --color 0052cc --force
+== Tracking issue for the open cycle (002)
++ gh issue create --repo <new-github-login>/grok-research-program --title Research cycle 002 --label cycle --label needs-research --body-file findings/cycle-002/README.md
+== Cycle 1 claim issues (labels fire test-dispatch.yml)
++ issue: [cycle-001] C-001-01: A Grok Bot routine's GitHub trigger does not fire on issue labels, while a Grok Build Automation does ("Issue label changed"). -> claim,needs-test
++ issue: [cycle-001] C-001-02: A Grok Bot routine can be started by an HTTP POST to its webhook URL with a bearer key, and a 200 means a run was accepted. -> claim,needs-test
++ issue: [cycle-001] C-001-03: Labels or pushes made with a workflow's GITHUB_TOKEN don't start other workflows, but workflow_dispatch always does. -> claim,needs-test
++ issue: [cycle-001] C-001-04: The program's three workflows (test-dispatch, research-cycle, daily-summary) pass actionlint and parse as YAML, and every script passes bash -n. -> claim,needs-test
++ issue: [cycle-001] C-001-05: Grok Bot scheduled routines can't run more often than every 5 minutes, and a new routine doesn't run until its first scheduled time unless you press Test. -> claim,needs-test
++ issue: [cycle-001] C-001-06: On GitHub, the Grok Build agent mention changes from @cursor to @build on Dec 7, 2026. -> claim,needs-test
++ issue: [cycle-001] C-001-07: The Claude Code GitHub Action ignores bot-made events unless the bot is listed in allowed_bots. -> claim,needs-test
++ issue: [cycle-001] C-001-08: A Grok Bot routine can wake on GitHub CI pass/fail, but only when narrowed to one pull request or one branch. -> claim,needs-test
++ issue: [cycle-001] C-001-09: The Stitch pod pattern (fixed one-job agents) is applied here: every one of the 8 role files states exactly one job, and Google's post describes the pod. -> claim,needs-test
++ issue: [cycle-001] C-001-10: The GitHub CLI (gh) is installed on the box. -> claim,needs-test
++ issue: [cycle-001] C-001-11: gh (box login or Actions token) can reach the new account's repo HeadHonchoXL/grok-research-program, so bootstrap.sh and the workflows have what they need. -> claim,needs-test
++ issue: [cycle-001] C-001-12: bootstrap.sh walks every step (setup-git, repo create + push, 7 labels, open-cycle issue, claim issues, first workflow runs) and needs nothing but gh auth. -> claim,needs-test
++ issue: [cycle-001] C-001-13: scripts/new-cycle.sh opens the next cycle and carries R4's next-questions into its QUESTIONS.md (the recursive hand-off). -> claim,needs-test
++ issue: [cycle-001] C-001-14: A needs-test label added by a real login fires test-dispatch.yml on GitHub Actions, which runs this block, comments the output, and swaps the label to tested-pass. -> claim,needs-test
++ issue: [cycle-001] C-001-15: The Bot email trigger can be narrowed to a whole sender domain (e.g. *@github.com), so the inbox watcher can wake on GitHub's verification email. -> claim,needs-test
++ issue: [cycle-001] C-001-16: Switching a timer routine that polls for something new to an event trigger (webhook/GitHub/email) cuts its runs sharply (poster reports 285 checks/day → 12 runs). -> claim,agent-test
++ issue: [cycle-001] C-001-17: A Grok Build Automation with the "Issue label changed" trigger on needs-test can act as a Group B cloud-agent runner on the new account. -> claim,agent-test
+== First workflow runs
++ gh workflow run daily-summary.yml --repo <new-github-login>/grok-research-program
++ gh workflow run research-cycle.yml --repo <new-github-login>/grok-research-program
+== Done. Watch runs with: gh run list --repo <new-github-login>/grok-research-program
+all steps present
+RESULT: PASS
