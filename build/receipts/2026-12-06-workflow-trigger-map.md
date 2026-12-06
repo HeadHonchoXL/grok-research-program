@@ -17,4 +17,8 @@ python3 scripts/workflow-dup-keys.py .  -> workflow files checked: 21, duplicate
 Key edges found: build-chain -> github-status / hn-frontpage / repo-pulse (dispatch) + build-dashboard (call); hn-frontpage -> label-to-backlog (dispatch); wake-research-cycle -> research-cycle (dispatch); 12 POST edges into BUILD_HH / GROKBOT / GROKBOT_B webhooks.
 
 ## Actions run
-Filled in below after push.
+- Push of f47134c started workflow-map on its own (push trigger on `.github/workflows/**`): https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47685591329 — **success**. Log: `Totals: 21 workflows, 5 dispatch edges, 1 workflow_call edges, 13 webhook POST edges`, then `[main ebadb6e] data: workflow map [skip ci]` (landed on main as 8de323a).
+- build-ci on the same push: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47685591209 — success (it POSTs back to the HH builder webhook).
+- Result file: https://github.com/HeadHonchoXL/grok-research-program/blob/main/data/workflow-map.md
+
+Status: tested (local + Actions).
