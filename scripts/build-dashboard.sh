@@ -56,7 +56,7 @@ done_count="$(grep -c '^- \[x\]' build/BACKLOG.md || true)"
   # group-a-wake-count-in-dashboard: receipt-push wakes of the Group A research routine from data/group-a-wakes.log
   if [ -f data/group-a-wakes.log ]; then
     cut24="$(date -d '24 hours ago' +%s)"
-    ga_total=0; ga_bad=0
+    ga_total=0; ga_bad=0; gb_total=0; gb_bad=0
     while IFS= read -r line; do
       [ -z "$line" ] && continue
       ts="$(printf '%s' "$line" | cut -d'|' -f1 | sed 's/ *$//')"
@@ -65,9 +65,17 @@ done_count="$(grep -c '^- \[x\]' build/BACKLOG.md || true)"
       ga_total=$((ga_total+1))
       code="$(printf '%s' "$line" | grep -oE '\| http=[^ |]*' | head -1 | sed 's/^| http=//')"
       [ "$code" = 200 ] || ga_bad=$((ga_bad+1))
+      # group-b-wake-count-in-dashboard: the same receipt push also fans out to Group B (http_b=)
+      code_b="$(printf '%s' "$line" | grep -oE '\| http_b=[^ |]*' | head -1 | sed 's/^| http_b=//' || true)"
+      if [ -n "$code_b" ]; then
+        gb_total=$((gb_total+1))
+        [ "$code_b" = 200 ] || gb_bad=$((gb_bad+1))
+      fi
     done < data/group-a-wakes.log
     echo "- Wakes in the last 24h: $ga_total"
     echo "- Non-200 in the last 24h: $ga_bad"
+    echo "- Group B wakes (http_b=) in the last 24h: $gb_total"
+    echo "- Group B non-200 in the last 24h: $gb_bad"
     echo "- Latest: \`$(tail -n 1 data/group-a-wakes.log)\`"
   else
     echo "- data/group-a-wakes.log not found"
