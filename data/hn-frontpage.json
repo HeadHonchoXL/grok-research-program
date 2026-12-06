@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 10:35:54 PST",
+  "fetched_at": "2026-12-06 10:37:43 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,42 +7,42 @@
       "id": 50784883,
       "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 463
+      "score": 467
     },
     {
       "rank": 2,
       "id": 50785014,
       "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 161
+      "score": 163
     },
     {
       "rank": 3,
       "id": 50785772,
       "title": "How fast can *you* break an elliptic curve?",
       "url": "https://ecdlp.live/",
-      "score": 45
+      "score": 48
     },
     {
       "rank": 4,
       "id": 50784058,
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "score": 103
+      "score": 104
     },
     {
       "rank": 5,
       "id": 50716851,
       "title": "I Randomly Started Caring About Coconut Water",
       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "score": 46
+      "score": 48
     },
     {
       "rank": 6,
       "id": 50783703,
       "title": "LLM UI Smells and How to Avoid Them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 352
+      "score": 357
     },
     {
       "rank": 7,
@@ -56,7 +56,7 @@
       "id": 50785178,
       "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
       "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-      "score": 25
+      "score": 26
     },
     {
       "rank": 9,
