@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 05:39:02 PST",
+  "fetched_at": "2026-12-07 05:39:30 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -60,17 +60,17 @@
     },
     {
       "rank": 9,
+      "id": 50794338,
+      "title": "Tesla, SpaceX Call Off Merger Talks",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "score": 48
+    },
+    {
+      "rank": 10,
       "id": 50790663,
       "title": "FreeCAD 26.3 released, moving to three releases a year",
       "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
       "score": 218
-    },
-    {
-      "rank": 10,
-      "id": 50794338,
-      "title": "Tesla, SpaceX Call Off Merger Talks",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
-      "score": 47
     }
   ]
 }
