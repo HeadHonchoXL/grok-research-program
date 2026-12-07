@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 14:15:14 PST",
+  "fetched_at": "2026-12-07 14:19:16 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50800677,
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "score": 159
+      "score": 168
     },
     {
       "rank": 2,
       "id": 50798828,
       "title": "Thank You HN: Six Years of Mathematics",
       "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 430
+      "score": 436
     },
     {
       "rank": 3,
       "id": 50799662,
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
       "url": "https://cohere.com/blog/transcribe-2",
-      "score": 146
+      "score": 152
     },
     {
       "rank": 4,
-      "id": 50797510,
-      "title": "They are vibecoding in the field",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "score": 332
-    },
-    {
-      "rank": 5,
       "id": 50800830,
       "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
       "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "score": 32
+      "score": 38
+    },
+    {
+      "rank": 5,
+      "id": 50797510,
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "score": 335
     },
     {
       "rank": 6,
       "id": 50779738,
       "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "score": 39
+      "score": 44
     },
     {
       "rank": 7,
       "id": 50744488,
       "title": "Xbox CLI",
       "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-      "score": 120
+      "score": 121
     },
     {
       "rank": 8,
-      "id": 50799396,
-      "title": "Disruption with GitHub Actions",
-      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-      "score": 75
+      "id": 50797321,
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "score": 200
     },
     {
       "rank": 9,
       "id": 50793983,
       "title": "Critical Vulnerability Chain in TeamViewer Clients",
       "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "score": 494
+      "score": 497
     },
     {
       "rank": 10,
-      "id": 50797321,
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "score": 196
+      "id": 50799396,
+      "title": "Disruption with GitHub Actions",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "score": 77
     }
   ]
 }
