@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-06 20:52:49 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 22:56:10 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -137,7 +137,7 @@ Open items:
 ## Last 10 receipts
 
 - [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
-- [2026-12-06-pulse-in-dashboard.md](receipts/2026-12-06-pulse-in-dashboard.md)
+- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
@@ -151,36 +151,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-07T04:52:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47752298286 |
-| event-log | completed | success | schedule | 2026-12-07T04:34:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47750225288 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-07T04:33:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47750110330 |
-| label-to-backlog | completed | success | workflow_dispatch | 2026-12-07T04:32:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47750055273 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-07T04:32:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47750040784 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-07T04:32:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47750038242 |
-| github-status | completed | success | workflow_dispatch | 2026-12-07T04:32:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47750035722 |
-| hn-frontpage | completed | success | schedule | 2026-12-07T04:32:41Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47750026014 |
-| build-chain | completed | success | schedule | 2026-12-07T04:32:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47750024011 |
-| close-built-look-at | completed | success | schedule | 2026-12-07T04:27:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47749352105 |
+| build-dashboard | in_progress |  | schedule | 2026-12-07T06:56:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47767729353 |
+| heartbeat | completed | success | schedule | 2026-12-07T06:46:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47766438288 |
+| event-log | completed | success | schedule | 2026-12-07T06:32:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47764598957 |
+| hn-frontpage | completed | success | schedule | 2026-12-07T06:30:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47764334964 |
+| repo-pulse | completed | success | schedule | 2026-12-07T05:53:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47759669231 |
+| event-search | completed | success | schedule | 2026-12-07T05:47:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47758956598 |
+| heartbeat | completed | success | schedule | 2026-12-07T05:06:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47753801217 |
+| github-status | completed | success | schedule | 2026-12-07T05:01:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47753312780 |
+| github-events | completed | success | schedule | 2026-12-07T04:56:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47752675666 |
+| build-dashboard | completed | success | schedule | 2026-12-07T04:52:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47752298286 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-06 20:32:52 PST
+- Snapshot fetched: 2026-12-06 21:01:55 PST
 
 ## GitHub API budget
 
-- Core: 4987/5000 left, resets 2026-12-06 20:13:43 PST
-- GraphQL: 4999/5000 left, resets 2026-12-06 20:11:58 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-06 19:30:55 PST
+- Core: 4969/5000 left, resets 2026-12-06 22:48:05 PST
+- GraphQL: 4998/5000 left, resets 2026-12-06 23:30:52 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-06 22:46:31 PST
 
 ## Pulse
 
 - Open issues: 159
-- Latest commit: `b10c29c` data: github status snapshot (github-actions[bot], 2026-12-07T04:32:52Z)
+- Latest commit: `54018df` data: event search log [skip ci] (github-actions[bot], 2026-12-07T05:48:13Z)
 - Latest tag: none
-- Last 10 runs: 5 success / 0 failure / 0 skipped / 5 other (in progress, cancelled)
-- Pulse fetched: 2026-12-06 20:32:57 PST
+- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-06 21:54:05 PST
 
 ## Group A wakes
 
@@ -198,10 +198,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) — 189 points
-- #2 [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) — 53 points
-- #3 [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the) — 44 points
-- Snapshot fetched: 2026-12-06 20:33:32 PST
+- #1 [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) — 292 points
+- #2 [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) — 282 points
+- #3 [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 850 points
+- Snapshot fetched: 2026-12-06 22:30:49 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -237,8 +237,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-06 19:30 PST | 81 min | fresh |
-| `data/github-events.json` | 2026-12-06 19:45 PST | 67 min | fresh |
-| `data/github-status.json` | 2026-12-06 20:32 PST | 19 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-06 20:33 PST | 19 min | fresh |
-| `data/repo-pulse.json` | 2026-12-06 20:32 PST | 19 min | fresh |
+| `data/gh-rate.json` | 2026-12-06 22:46 PST | 9 min | fresh |
+| `data/github-events.json` | 2026-12-06 20:56 PST | 119 min | fresh |
+| `data/github-status.json` | 2026-12-06 21:01 PST | 114 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-06 22:30 PST | 25 min | fresh |
+| `data/repo-pulse.json` | 2026-12-06 21:54 PST | 62 min | fresh |
