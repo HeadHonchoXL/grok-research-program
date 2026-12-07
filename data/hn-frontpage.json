@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 14:19:16 PST",
+  "fetched_at": "2026-12-07 14:19:45 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,28 +14,28 @@
       "id": 50798828,
       "title": "Thank You HN: Six Years of Mathematics",
       "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 436
+      "score": 437
     },
     {
       "rank": 3,
       "id": 50799662,
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
       "url": "https://cohere.com/blog/transcribe-2",
-      "score": 152
+      "score": 153
     },
     {
       "rank": 4,
       "id": 50800830,
       "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
       "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "score": 38
+      "score": 39
     },
     {
       "rank": 5,
       "id": 50797510,
       "title": "They are vibecoding in the field",
       "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "score": 335
+      "score": 336
     },
     {
       "rank": 6,
