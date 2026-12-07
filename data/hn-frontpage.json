@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-07 02:36:39 PST",
+  "fetched_at": "2026-12-07 04:13:45 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50753954,
-      "title": "Hardware design rules you should never break",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "score": 264
+      "id": 50793983,
+      "title": "RCE Exploit in TeamViewer",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "score": 66
     },
     {
       "rank": 2,
-      "id": 50784883,
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 919
+      "id": 50793627,
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "score": 57
     },
     {
       "rank": 3,
-      "id": 50790663,
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "score": 145
+      "id": 50794140,
+      "title": "The smooth 4D Poincar\u00e9 conjecture is apparently false",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "score": 12
     },
     {
       "rank": 4,
-      "id": 50790598,
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "score": 156
+      "id": 50753954,
+      "title": "Hardware design rules you should never break",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "score": 329
     },
     {
       "rank": 5,
-      "id": 50744173,
-      "title": "Chess Openings",
-      "url": "https://chess-visualization.joshuadam.com/",
-      "score": 58
+      "id": 50790663,
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "score": 180
     },
     {
       "rank": 6,
-      "id": 50760568,
-      "title": "Visited Links Are Purple",
-      "url": "https://dbushell.com/2026/11/16/visited-links/",
-      "score": 107
+      "id": 50761432,
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+      "score": 51
     },
     {
       "rank": 7,
-      "id": 50790743,
-      "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "url": "https://chetaslua.github.io/pelican-ride/",
-      "score": 488
+      "id": 50724117,
+      "title": "When your kids cut snowflakes this December, teach them prime factorization",
+      "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+      "score": 17
     },
     {
       "rank": 8,
-      "id": 50787397,
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "score": 330
+      "id": 50723401,
+      "title": "Z86_PC \u2013 Full PC Platform and FPGA SoC for Z86",
+      "url": "https://github.com/nand2mario/z86_pc",
+      "score": 6
     },
     {
       "rank": 9,
-      "id": 50790089,
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "score": 409
+      "id": 50792971,
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "score": 26
     },
     {
       "rank": 10,
-      "id": 50785014,
-      "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 540
+      "id": 50790598,
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "score": 179
     }
   ]
 }
