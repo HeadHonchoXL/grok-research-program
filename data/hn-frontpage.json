@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 17:28:26 PST",
+  "fetched_at": "2026-12-06 17:34:33 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 50784883,
       "title": "Making open-source models reliable research assistants for mathematicians",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 769
+      "score": 772
     },
     {
       "rank": 2,
       "id": 50788025,
       "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
       "url": "https://github.com/matu6968/open-mt7601u-fw",
-      "score": 85
+      "score": 89
     },
     {
       "rank": 3,
       "id": 50785014,
       "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 419
+      "score": 423
     },
     {
       "rank": 4,
@@ -35,42 +35,42 @@
       "id": 50716851,
       "title": "I randomly started caring about coconut water",
       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "score": 308
+      "score": 309
     },
     {
       "rank": 6,
       "id": 50787397,
       "title": "NSA weighing restrictions on AI-powered cryptography work",
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "score": 93
+      "score": 97
     },
     {
       "rank": 7,
       "id": 50783703,
       "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 722
+      "score": 725
     },
     {
       "rank": 8,
       "id": 50785772,
       "title": "How fast can you break an elliptic curve?",
       "url": "https://ecdlp.live/",
-      "score": 220
+      "score": 221
     },
     {
       "rank": 9,
       "id": 50787332,
       "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "score": 433
+      "score": 435
     },
     {
       "rank": 10,
-      "id": 50736518,
-      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-      "url": "https://arxiv.org/abs/2612.00568",
-      "score": 55
+      "id": 50784058,
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "score": 256
     }
   ]
 }
