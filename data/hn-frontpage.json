@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 02:36:12 PST",
+  "fetched_at": "2026-12-07 02:36:39 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -28,14 +28,14 @@
       "id": 50790598,
       "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
       "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "score": 155
+      "score": 156
     },
     {
       "rank": 5,
       "id": 50744173,
       "title": "Chess Openings",
       "url": "https://chess-visualization.joshuadam.com/",
-      "score": 57
+      "score": 58
     },
     {
       "rank": 6,
@@ -49,14 +49,14 @@
       "id": 50790743,
       "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
       "url": "https://chetaslua.github.io/pelican-ride/",
-      "score": 487
+      "score": 488
     },
     {
       "rank": 8,
       "id": 50787397,
       "title": "NSA weighing restrictions on AI-powered cryptography work",
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "score": 329
+      "score": 330
     },
     {
       "rank": 9,
