@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 20:33:00 PST",
+  "fetched_at": "2026-12-06 20:33:32 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50790089,
       "title": "Anonymous Lean proof of resolution of singularities",
       "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "score": 187
+      "score": 189
     },
     {
       "rank": 2,
