@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-06 15:24:58 PST by scripts/build-dashboard.sh
+Generated: 2026-12-06 16:25:33 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -135,51 +135,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
-- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
+- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
+- [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
+- [2026-12-06-regex-expect-negative-test.md](receipts/2026-12-06-regex-expect-negative-test.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
-- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
-- [2026-12-06-keywords-from-issue-ops.md](receipts/2026-12-06-keywords-from-issue-ops.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
+- [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-06T23:24:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47716069015 |
+| build-dashboard | in_progress |  | schedule | 2026-12-07T00:25:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47722296624 |
+| event-search | completed | success | schedule | 2026-12-07T00:20:27Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47721738714 |
+| event-log | completed | success | schedule | 2026-12-06T23:56:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47719201363 |
+| hn-frontpage | completed | success | schedule | 2026-12-06T23:55:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47719067029 |
+| heartbeat | completed | success | schedule | 2026-12-06T23:34:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47716991521 |
+| github-status | completed | success | schedule | 2026-12-06T23:30:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47716569452 |
+| repo-pulse | completed | success | schedule | 2026-12-06T23:27:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47716288690 |
+| github-events | completed | success | schedule | 2026-12-06T23:26:02Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47716182763 |
+| build-dashboard | completed | success | schedule | 2026-12-06T23:24:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47716069015 |
 | event-search | completed | success | schedule | 2026-12-06T23:20:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47715601642 |
-| event-log | completed | success | schedule | 2026-12-06T22:57:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47713254665 |
-| hn-frontpage | completed | success | schedule | 2026-12-06T22:56:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47713173942 |
-| heartbeat | completed | success | schedule | 2026-12-06T22:37:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47711205237 |
-| github-status | completed | success | schedule | 2026-12-06T22:33:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47710854626 |
-| repo-pulse | completed | success | schedule | 2026-12-06T22:29:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47710370719 |
-| github-events | completed | success | schedule | 2026-12-06T22:28:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47710318779 |
-| build-dashboard | completed | success | schedule | 2026-12-06T22:27:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47710172107 |
-| event-search | completed | success | schedule | 2026-12-06T22:24:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47709860133 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-06 14:33:53 PST
+- Snapshot fetched: 2026-12-06 15:30:16 PST
 
 ## GitHub API budget
 
-- Core: 4904/5000 left, resets 2026-12-06 14:59:37 PST
-- GraphQL: 5000/5000 left, resets 2026-12-06 15:37:18 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-06 14:37:18 PST
+- Core: 4980/5000 left, resets 2026-12-06 16:20:33 PST
+- GraphQL: 4995/5000 left, resets 2026-12-06 15:57:06 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-06 15:34:19 PST
 
 ## Pulse
 
 - Open issues: 159
-- Latest commit: `6787f68` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-06T22:28:43Z)
+- Latest commit: `167059b` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-06T23:26:09Z)
 - Latest tag: none
 - Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-06 14:29:17 PST
+- Pulse fetched: 2026-12-06 15:27:16 PST
 
 ## Group A wakes
 
@@ -197,10 +197,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 696 points
-- #2 [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/) — 41 points
-- #3 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 355 points
-- Snapshot fetched: 2026-12-06 14:57:04 PST
+- #1 [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 730 points
+- #2 [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/) — 58 points
+- #3 [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 382 points
+- Snapshot fetched: 2026-12-06 15:55:28 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -236,8 +236,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-06 14:37 PST | 47 min | fresh |
-| `data/github-events.json` | 2026-12-06 14:28 PST | 56 min | fresh |
-| `data/github-status.json` | 2026-12-06 14:33 PST | 51 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-06 14:57 PST | 27 min | fresh |
-| `data/repo-pulse.json` | 2026-12-06 14:29 PST | 55 min | fresh |
+| `data/gh-rate.json` | 2026-12-06 15:34 PST | 51 min | fresh |
+| `data/github-events.json` | 2026-12-06 15:26 PST | 59 min | fresh |
+| `data/github-status.json` | 2026-12-06 15:30 PST | 55 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-06 15:55 PST | 30 min | fresh |
+| `data/repo-pulse.json` | 2026-12-06 15:27 PST | 58 min | fresh |
