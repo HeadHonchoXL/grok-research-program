@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 02:31:43 PST",
+  "fetched_at": "2026-12-07 02:36:12 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50753954,
       "title": "Hardware design rules you should never break",
       "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "score": 258
+      "score": 264
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 50790663,
       "title": "FreeCAD 26.3 released, moving to three releases a year",
       "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "score": 144
+      "score": 145
     },
     {
       "rank": 4,
@@ -32,31 +32,31 @@
     },
     {
       "rank": 5,
-      "id": 50760568,
-      "title": "Visited Links Are Purple",
-      "url": "https://dbushell.com/2026/11/16/visited-links/",
-      "score": 105
-    },
-    {
-      "rank": 6,
       "id": 50744173,
       "title": "Chess Openings",
       "url": "https://chess-visualization.joshuadam.com/",
-      "score": 53
+      "score": 57
+    },
+    {
+      "rank": 6,
+      "id": 50760568,
+      "title": "Visited Links Are Purple",
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
+      "score": 107
     },
     {
       "rank": 7,
       "id": 50790743,
       "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
       "url": "https://chetaslua.github.io/pelican-ride/",
-      "score": 484
+      "score": 487
     },
     {
       "rank": 8,
       "id": 50787397,
       "title": "NSA weighing restrictions on AI-powered cryptography work",
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "score": 328
+      "score": 329
     },
     {
       "rank": 9,
@@ -70,7 +70,7 @@
       "id": 50785014,
       "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 539
+      "score": 540
     }
   ]
 }
