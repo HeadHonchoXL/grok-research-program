@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-07 13:37:14 PST by scripts/build-dashboard.sh
+Generated: 2026-12-07 14:20:09 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -137,51 +137,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
+- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
+- [2026-12-06-seen-again-skip-built-bump-wake.md](receipts/2026-12-06-seen-again-skip-built-bump-wake.md)
+- [2026-12-06-issue-ops-help-lint-fix.md](receipts/2026-12-06-issue-ops-help-lint-fix.md)
 - [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-07T21:37:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47924943680 |
-| event-search | completed | success | schedule | 2026-12-07T21:33:41Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47924277069 |
-| repo-pulse | completed | success | schedule | 2026-12-07T20:44:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47914961383 |
-| event-log | completed | success | schedule | 2026-12-07T20:38:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47913805692 |
-| label-to-backlog | completed | success | workflow_dispatch | 2026-12-07T20:38:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47913694793 |
-| hn-frontpage | completed | success | schedule | 2026-12-07T20:38:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47913651971 |
-| heartbeat | completed | success | schedule | 2026-12-07T20:31:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47912451748 |
-| github-status | completed | success | schedule | 2026-12-07T20:23:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47910898943 |
-| github-events | completed | success | schedule | 2026-12-07T20:13:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47908783834 |
-| build-dashboard | completed | success | schedule | 2026-12-07T20:08:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47907815682 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-07T22:19:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932832765 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-07T22:19:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932758424 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-07T22:19:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932753964 |
+| github-status | completed | success | workflow_dispatch | 2026-12-07T22:19:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932749496 |
+| build-chain | in_progress |  | schedule | 2026-12-07T22:19:02Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932731821 |
+| event-log | completed | success | schedule | 2026-12-07T22:17:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932406620 |
+| hn-frontpage | completed | success | schedule | 2026-12-07T22:15:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932007248 |
+| close-built-look-at | completed | success | schedule | 2026-12-07T22:13:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47931710624 |
+| heartbeat | completed | success | schedule | 2026-12-07T21:48:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47927123375 |
+| github-status | completed | success | schedule | 2026-12-07T21:46:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47926602962 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-07 12:23:59 PST
+- Snapshot fetched: 2026-12-07 13:46:15 PST
 
 ## GitHub API budget
 
-- Core: 4920/5000 left, resets 2026-12-07 12:41:10 PST
-- GraphQL: 4998/5000 left, resets 2026-12-07 13:24:03 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-07 12:31:56 PST
+- Core: 5000/5000 left, resets 2026-12-07 14:49:03 PST
+- GraphQL: 4999/5000 left, resets 2026-12-07 14:46:19 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-07 13:49:04 PST
 
 ## Pulse
 
 - Open issues: 159
-- Latest commit: `980e77d` backlog: label build on issue #178 (github-actions[bot], 2026-12-07T20:38:24Z)
+- Latest commit: `2674429` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-07T21:39:56Z)
 - Latest tag: none
 - Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-07 12:45:05 PST
+- Pulse fetched: 2026-12-07 13:43:56 PST
 
 ## Group A wakes
 
@@ -199,10 +199,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 112 points
-- #2 [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) — 48 points
-- #3 [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) — 235 points
-- Snapshot fetched: 2026-12-07 12:38:09 PST
+- #1 [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) — 159 points
+- #2 [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 430 points
+- #3 [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) — 146 points
+- Snapshot fetched: 2026-12-07 14:15:14 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -239,8 +239,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-07 12:31 PST | 65 min | fresh |
-| `data/github-events.json` | 2026-12-07 12:13 PST | 84 min | fresh |
-| `data/github-status.json` | 2026-12-07 12:23 PST | 73 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-07 12:38 PST | 59 min | fresh |
-| `data/repo-pulse.json` | 2026-12-07 12:45 PST | 52 min | fresh |
+| `data/gh-rate.json` | 2026-12-07 13:49 PST | 31 min | fresh |
+| `data/github-events.json` | 2026-12-07 13:39 PST | 40 min | fresh |
+| `data/github-status.json` | 2026-12-07 13:46 PST | 33 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-07 14:15 PST | 4 min | fresh |
+| `data/repo-pulse.json` | 2026-12-07 13:43 PST | 36 min | fresh |
