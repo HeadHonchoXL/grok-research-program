@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-07 10:18:03 PST",
+  "fetched_at": "2026-12-07 11:41:18 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50795676,
-      "title": "Materia-UI: A Final Fantasy VII UI component library",
-      "url": "https://www.materia-ui.com/",
-      "score": 517
-    },
-    {
-      "rank": 2,
-      "id": 50797112,
-      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-      "url": "https://arxiv.org/abs/2612.07426",
-      "score": 76
-    },
-    {
-      "rank": 3,
       "id": 50797440,
       "title": "GitHub needs collective moderation primitives",
       "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "score": 59
+      "score": 119
+    },
+    {
+      "rank": 2,
+      "id": 50797510,
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "score": 117
+    },
+    {
+      "rank": 3,
+      "id": 50797112,
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "score": 112
     },
     {
       "rank": 4,
-      "id": 50793983,
-      "title": "RCE Exploit in TeamViewer",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "score": 427
-    },
-    {
-      "rank": 5,
-      "id": 50796259,
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "score": 76
-    },
-    {
-      "rank": 6,
       "id": 50797321,
       "title": "Small acts of kindness matter more than you think (2023)",
       "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "score": 35
+      "score": 99
+    },
+    {
+      "rank": 5,
+      "id": 50793983,
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "score": 463
+    },
+    {
+      "rank": 6,
+      "id": 50796259,
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "score": 109
     },
     {
       "rank": 7,
-      "id": 50796407,
-      "title": "Bento: Take Software Apart",
-      "url": "https://takeitapart.app/",
-      "score": 89
+      "id": 50783437,
+      "title": "A Better UTF-8 Automaton",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "score": 19
     },
     {
       "rank": 8,
       "id": 50793627,
       "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
       "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "score": 383
+      "score": 412
     },
     {
       "rank": 9,
-      "id": 50797518,
-      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
-      "url": "https://www.runconverge.com/careers/product-engineer",
-      "score": 1
+      "id": 50794287,
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "score": 231
     },
     {
       "rank": 10,
-      "id": 50797510,
-      "title": "They are vibecoding in the field",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "score": 35
+      "id": 50744488,
+      "title": "Xbox CLI",
+      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+      "score": 31
     }
   ]
 }
