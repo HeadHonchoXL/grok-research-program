@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08 14:11:04 PST",
+  "fetched_at": "2026-12-08 14:11:53 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 50814491,
       "title": "After the Lead Detonation in Iowa",
       "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "score": 121
+      "score": 122
     },
     {
       "rank": 2,
       "id": 50810966,
       "title": "Nano Banana 3",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 691
+      "score": 692
     },
     {
       "rank": 3,
@@ -25,17 +25,17 @@
     },
     {
       "rank": 4,
-      "id": 50809071,
-      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 536
-    },
-    {
-      "rank": 5,
       "id": 50813672,
       "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 61
+      "score": 62
+    },
+    {
+      "rank": 5,
+      "id": 50809071,
+      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 537
     },
     {
       "rank": 6,
@@ -70,7 +70,7 @@
       "id": 50811663,
       "title": "Copilot Fusion",
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "score": 121
+      "score": 122
     }
   ]
 }
