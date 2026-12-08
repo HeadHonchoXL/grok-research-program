@@ -27,3 +27,4 @@ time_pt	keyword	hn_id	title	run_url
 2026-12-08T08:22:41-0800	agent	50779419	The bitter lesson for agent memory	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48105128379
 2026-12-08T11:14:37-0800	agent	50811663	Copilot Fusion: #1 among coding agents, at one-third the cost	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48139700538
 2026-12-08T11:19:06-0800	agent	50779419	The bitter lesson for agent memory	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48140589138
+2026-12-08T14:06:53-0800	\bLLMs?\b	50813672	Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48172740772
