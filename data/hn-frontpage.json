@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 14:19:45 PST",
+  "fetched_at": "2026-12-07 16:05:09 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50800677,
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "score": 168
+      "score": 316
     },
     {
       "rank": 2,
       "id": 50798828,
       "title": "Thank You HN: Six Years of Mathematics",
       "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 437
+      "score": 565
     },
     {
       "rank": 3,
-      "id": 50799662,
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "score": 153
-    },
-    {
-      "rank": 4,
       "id": 50800830,
       "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
       "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "score": 39
+      "score": 113
+    },
+    {
+      "rank": 4,
+      "id": 50799662,
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "score": 206
     },
     {
       "rank": 5,
       "id": 50797510,
       "title": "They are vibecoding in the field",
       "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "score": 336
+      "score": 406
     },
     {
       "rank": 6,
-      "id": 50779738,
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "score": 44
+      "id": 50797973,
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "score": 252
     },
     {
       "rank": 7,
-      "id": 50744488,
-      "title": "Xbox CLI",
-      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-      "score": 121
+      "id": 50802424,
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "score": 5
     },
     {
       "rank": 8,
       "id": 50797321,
       "title": "Small acts of kindness matter more than you think (2023)",
       "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "score": 200
+      "score": 260
     },
     {
       "rank": 9,
-      "id": 50793983,
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "score": 497
+      "id": 50779738,
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "score": 81
     },
     {
       "rank": 10,
-      "id": 50799396,
-      "title": "Disruption with GitHub Actions",
-      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-      "score": 77
+      "id": 50796504,
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "score": 120
     }
   ]
 }
