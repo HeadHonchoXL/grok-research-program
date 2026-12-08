@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 23:38:30 PST",
+  "fetched_at": "2026-12-07 23:38:57 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -56,7 +56,7 @@
       "id": 50800830,
       "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
       "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "score": 239
+      "score": 240
     },
     {
       "rank": 9,
