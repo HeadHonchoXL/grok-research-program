@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-08 08:22:39 PST",
+  "fetched_at": "2026-12-08 10:02:25 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50807594,
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "score": 574
+      "id": 50810966,
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "score": 210
     },
     {
       "rank": 2,
-      "id": 50809071,
-      "title": "Donald Knuth, Near the End",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 155
+      "id": 50807594,
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "score": 652
     },
     {
       "rank": 3,
       "id": 50809372,
       "title": "Updates to R2 Pricing in 2027",
       "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-      "score": 59
+      "score": 124
     },
     {
       "rank": 4,
       "id": 50809429,
       "title": "Australia Post hacked, data of 5M customers accessed",
       "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-      "score": 48
+      "score": 108
     },
     {
       "rank": 5,
-      "id": 50805617,
-      "title": "Ten years ago I asked HN for help",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "score": 1036
+      "id": 50809071,
+      "title": "Donald Knuth, Near the End",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 299
     },
     {
       "rank": 6,
-      "id": 50807349,
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-      "score": 187
+      "id": 50810109,
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "score": 34
     },
     {
       "rank": 7,
-      "id": 50807506,
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "url": "https://superspl.at/scene/5a0f9818",
-      "score": 86
+      "id": 50810899,
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 19
     },
     {
       "rank": 8,
-      "id": 50779353,
-      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
-      "url": "https://www.nature.com/articles/s43247-025-02904-y",
-      "score": 24
+      "id": 50805617,
+      "title": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "score": 1175
     },
     {
       "rank": 9,
-      "id": 50798828,
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 1198
+      "id": 50808749,
+      "title": "Ask HN: I'm Burned Out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "score": 173
     },
     {
       "rank": 10,
-      "id": 50800677,
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "score": 718
+      "id": 50810882,
+      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "score": 94
     }
   ]
 }
