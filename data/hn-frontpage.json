@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 20:22:53 PST",
+  "fetched_at": "2026-12-07 20:24:36 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,35 +14,35 @@
       "id": 50803268,
       "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
       "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "score": 97
+      "score": 98
     },
     {
       "rank": 3,
       "id": 50798828,
       "title": "Thank You HN: Six Years of Mathematics",
       "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 760
+      "score": 761
     },
     {
       "rank": 4,
       "id": 50803387,
       "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
       "url": "https://zhoujingyu.com/nedo/",
-      "score": 49
+      "score": 50
     },
     {
       "rank": 5,
       "id": 50803168,
       "title": "Finding a zero-day RCE in Zoom's custom video codec",
       "url": "https://mrbruh.com/zoom/",
-      "score": 43
+      "score": 44
     },
     {
       "rank": 6,
       "id": 50797973,
       "title": "Ask HN: Is learning a waste of time?",
       "url": "https://news.ycombinator.com/item?id=50797973",
-      "score": 440
+      "score": 441
     },
     {
       "rank": 7,
@@ -56,7 +56,7 @@
       "id": 50797510,
       "title": "They are vibecoding in the field",
       "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "score": 482
+      "score": 483
     },
     {
       "rank": 9,
