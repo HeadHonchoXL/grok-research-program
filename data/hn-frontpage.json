@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08 14:11:53 PST",
+  "fetched_at": "2026-12-08 15:11:41 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50814491,
       "title": "After the Lead Detonation in Iowa",
       "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "score": 122
+      "score": 193
     },
     {
       "rank": 2,
       "id": 50810966,
       "title": "Nano Banana 3",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 692
+      "score": 740
     },
     {
       "rank": 3,
       "id": 50813095,
       "title": "Vega",
       "url": "https://www.nianticspatial.com/blog/vega",
-      "score": 176
+      "score": 223
     },
     {
       "rank": 4,
       "id": 50813672,
       "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 62
+      "score": 111
     },
     {
       "rank": 5,
       "id": 50809071,
       "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 537
+      "score": 575
     },
     {
       "rank": 6,
       "id": 50810899,
       "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 212
+      "score": 251
     },
     {
       "rank": 7,
       "id": 50804628,
       "title": "The New Autodidacts",
       "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
-      "score": 49
+      "score": 76
     },
     {
       "rank": 8,
-      "id": 50773150,
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "score": 40
-    },
-    {
-      "rank": 9,
       "id": 50810573,
       "title": "Life has seven secrets but I can only remember one at a time",
       "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "score": 138
+      "score": 159
+    },
+    {
+      "rank": 9,
+      "id": 50806994,
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "score": 197
     },
     {
       "rank": 10,
-      "id": 50811663,
-      "title": "Copilot Fusion",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "score": 122
+      "id": 50773150,
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "score": 53
     }
   ]
 }
