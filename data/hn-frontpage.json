@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 22:12:23 PST",
+  "fetched_at": "2026-12-07 23:38:30 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50803268,
       "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
       "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "score": 170
+      "score": 218
     },
     {
       "rank": 2,
       "id": 50800677,
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "score": 524
+      "score": 562
     },
     {
       "rank": 3,
       "id": 50798828,
       "title": "Thank You HN: Six Years of Mathematics",
       "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 835
+      "score": 889
     },
     {
       "rank": 4,
       "id": 50803168,
       "title": "Finding a zero-day RCE in Zoom's custom video codec",
       "url": "https://mrbruh.com/zoom/",
-      "score": 119
+      "score": 155
     },
     {
       "rank": 5,
-      "id": 50803387,
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "url": "https://zhoujingyu.com/nedo/",
-      "score": 71
-    },
-    {
-      "rank": 6,
       "id": 50797973,
       "title": "Ask HN: Is learning a waste of time?",
       "url": "https://news.ycombinator.com/item?id=50797973",
-      "score": 523
+      "score": 594
+    },
+    {
+      "rank": 6,
+      "id": 50803387,
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "score": 90
     },
     {
       "rank": 7,
-      "id": 50767286,
-      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
-      "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
-      "score": 36
+      "id": 50805124,
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "score": 1
     },
     {
       "rank": 8,
       "id": 50800830,
       "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
       "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "score": 223
+      "score": 239
     },
     {
       "rank": 9,
       "id": 50797510,
       "title": "They are vibecoding in the field",
       "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "score": 507
+      "score": 528
     },
     {
       "rank": 10,
       "id": 50796504,
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": "https://news.ycombinator.com/item?id=50796504",
-      "score": 273
+      "score": 302
     }
   ]
 }
