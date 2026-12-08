@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 20:24:36 PST",
+  "fetched_at": "2026-12-07 20:25:04 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 50800677,
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "score": 468
+      "score": 469
     },
     {
       "rank": 2,
       "id": 50803268,
       "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
       "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "score": 98
+      "score": 99
     },
     {
       "rank": 3,
       "id": 50798828,
       "title": "Thank You HN: Six Years of Mathematics",
       "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 761
+      "score": 762
     },
     {
       "rank": 4,
@@ -49,7 +49,7 @@
       "id": 50800830,
       "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
       "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "score": 194
+      "score": 195
     },
     {
       "rank": 8,
