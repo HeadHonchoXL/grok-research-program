@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08 05:35:32 PST",
+  "fetched_at": "2026-12-08 05:35:56 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50807594,
       "title": "HashiCorp Has Been Breached",
       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "score": 164
+      "score": 165
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 50805617,
       "title": "Ten years ago I asked HN for help",
       "url": "https://news.ycombinator.com/item?id=50805617",
-      "score": 685
+      "score": 687
     },
     {
       "rank": 4,
