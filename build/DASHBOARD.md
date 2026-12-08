@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-07 15:36:29 PST by scripts/build-dashboard.sh
+Generated: 2026-12-07 16:32:00 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -137,43 +137,43 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
-- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
+- [2026-12-06-seen-again-skip-built-bump-wake.md](receipts/2026-12-06-seen-again-skip-built-bump-wake.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-hot-skips-built-lines.md](receipts/2026-12-06-hot-skips-built-lines.md)
-- [2026-12-06-hn-watch-score-climb.md](receipts/2026-12-06-hn-watch-score-climb.md)
+- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
+- [2026-12-06-seen-again-count-label.md](receipts/2026-12-06-seen-again-count-label.md)
+- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-07T23:36:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47945982812 |
+| build-dashboard | in_progress |  | schedule | 2026-12-08T00:31:56Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47954563499 |
+| event-search | completed | success | schedule | 2026-12-08T00:24:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47953506382 |
+| event-log | completed | success | schedule | 2026-12-08T00:06:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47950669394 |
+| hn-frontpage | completed | success | schedule | 2026-12-08T00:05:02Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47950445365 |
+| heartbeat | completed | success | schedule | 2026-12-07T23:49:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47948054117 |
+| github-status | completed | success | schedule | 2026-12-07T23:45:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47947493605 |
+| github-events | completed | success | schedule | 2026-12-07T23:38:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47946334452 |
+| build-dashboard | completed | success | schedule | 2026-12-07T23:36:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47945982812 |
 | heartbeat | completed | success | schedule | 2026-12-07T22:52:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47938688034 |
 | github-status | completed | success | schedule | 2026-12-07T22:50:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47938367301 |
-| repo-pulse | completed | success | schedule | 2026-12-07T22:47:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47937862321 |
-| github-events | completed | success | schedule | 2026-12-07T22:41:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47936737385 |
-| build-dashboard | completed | success | schedule | 2026-12-07T22:40:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47936503711 |
-| event-search | completed | success | schedule | 2026-12-07T22:38:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47936167765 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-07T22:19:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932832765 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-07T22:19:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932758424 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-07T22:19:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932753964 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-07 14:50:59 PST
+- Snapshot fetched: 2026-12-07 15:45:58 PST
 
 ## GitHub API budget
 
-- Core: 4901/5000 left, resets 2026-12-07 15:17:21 PST
-- GraphQL: 4999/5000 left, resets 2026-12-07 15:51:02 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-07 14:52:52 PST
+- Core: 4998/5000 left, resets 2026-12-07 16:36:31 PST
+- GraphQL: 4997/5000 left, resets 2026-12-07 15:51:02 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-07 15:49:38 PST
 
 ## Pulse
 
@@ -199,10 +199,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) — 168 points
-- #2 [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 437 points
-- #3 [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) — 153 points
-- Snapshot fetched: 2026-12-07 14:19:45 PST
+- #1 [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) — 316 points
+- #2 [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 565 points
+- #3 [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) — 113 points
+- Snapshot fetched: 2026-12-07 16:05:09 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -239,8 +239,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-07 14:52 PST | 43 min | fresh |
-| `data/github-events.json` | 2026-12-07 14:41 PST | 54 min | fresh |
-| `data/github-status.json` | 2026-12-07 14:50 PST | 45 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-07 14:19 PST | 76 min | fresh |
-| `data/repo-pulse.json` | 2026-12-07 14:48 PST | 48 min | fresh |
+| `data/gh-rate.json` | 2026-12-07 15:49 PST | 42 min | fresh |
+| `data/github-events.json` | 2026-12-07 15:38 PST | 53 min | fresh |
+| `data/github-status.json` | 2026-12-07 15:45 PST | 46 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-07 16:05 PST | 26 min | fresh |
+| `data/repo-pulse.json` | 2026-12-07 14:48 PST | 103 min | fresh |
