@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08 03:10:44 PST",
+  "fetched_at": "2026-12-08 04:17:49 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50805617,
       "title": "Ten years ago I asked HN for help",
       "url": "https://news.ycombinator.com/item?id=50805617",
-      "score": 352
+      "score": 514
     },
     {
       "rank": 2,
-      "id": 50798828,
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 1078
+      "id": 50806994,
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "score": 13
     },
     {
       "rank": 3,
-      "id": 50800677,
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "score": 637
+      "id": 50798828,
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "score": 1102
     },
     {
       "rank": 4,
-      "id": 50803268,
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "score": 262
-    },
-    {
-      "rank": 5,
-      "id": 50797973,
-      "title": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "score": 742
-    },
-    {
-      "rank": 6,
       "id": 50805459,
       "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
       "url": "https://carol-lyh.github.io/Jeveration/",
-      "score": 38
+      "score": 72
+    },
+    {
+      "rank": 5,
+      "id": 50800677,
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "score": 656
+    },
+    {
+      "rank": 6,
+      "id": 50783076,
+      "title": "Nokia Composer in 512 Bytes",
+      "url": "https://zserge.com/posts/nokia/",
+      "score": 20
     },
     {
       "rank": 7,
-      "id": 50803168,
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "url": "https://mrbruh.com/zoom/",
-      "score": 220
+      "id": 50807128,
+      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "url": "https://questdb.com/careers/core-database-engineer/",
+      "score": 1
     },
     {
       "rank": 8,
-      "id": 50802204,
-      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "score": 338
+      "id": 50797973,
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "score": 775
     },
     {
       "rank": 9,
-      "id": 50800830,
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "score": 288
+      "id": 50803268,
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "score": 274
     },
     {
       "rank": 10,
-      "id": 50796504,
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "score": 378
+      "id": 50803168,
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "score": 239
     }
   ]
 }
