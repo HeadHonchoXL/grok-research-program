@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08 02:23:43 PST",
+  "fetched_at": "2026-12-08 02:24:12 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 50805617,
       "title": "Ten years ago I asked HN for help",
       "url": "https://news.ycombinator.com/item?id=50805617",
-      "score": 227
+      "score": 231
     },
     {
       "rank": 2,
       "id": 50798828,
       "title": "Thank You HN: Six Years of Mathematics",
       "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 1052
+      "score": 1053
     },
     {
       "rank": 3,
@@ -70,7 +70,7 @@
       "id": 50802204,
       "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
       "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "score": 291
+      "score": 293
     }
   ]
 }
