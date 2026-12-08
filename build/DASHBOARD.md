@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-07 17:35:45 PST by scripts/build-dashboard.sh
+Generated: 2026-12-07 17:59:53 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -137,8 +137,8 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
-- [2026-12-06-pulse-in-dashboard.md](receipts/2026-12-06-pulse-in-dashboard.md)
+- [2026-12-06-status-sticky-comment.md](receipts/2026-12-06-status-sticky-comment.md)
+- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
@@ -152,22 +152,22 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
+| build-dashboard | in_progress |  | schedule | 2026-12-08T01:59:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47967160943 |
+| event-search | completed | success | schedule | 2026-12-08T01:56:27Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47966725220 |
 | hn-frontpage | completed | success | workflow_dispatch | 2026-12-08T01:35:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963790000 |
 | repo-pulse | completed | success | workflow_dispatch | 2026-12-08T01:34:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963727949 |
 | hn-frontpage | completed | success | workflow_dispatch | 2026-12-08T01:34:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963724266 |
 | github-status | completed | success | workflow_dispatch | 2026-12-08T01:34:41Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963720387 |
-| build-chain | in_progress |  | schedule | 2026-12-08T01:34:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963689633 |
+| build-chain | completed | success | schedule | 2026-12-08T01:34:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963689633 |
 | event-log | completed | success | schedule | 2026-12-08T01:31:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963313442 |
 | hn-frontpage | completed | success | schedule | 2026-12-08T01:29:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47962933252 |
 | close-built-look-at | completed | success | schedule | 2026-12-08T01:28:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47962868155 |
-| heartbeat | completed | success | schedule | 2026-12-08T00:52:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47957682263 |
-| research-cycle | completed | success | schedule | 2026-12-08T00:48:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47957071827 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-07 16:46:07 PST
+- Snapshot fetched: 2026-12-07 17:34:46 PST
 
 ## GitHub API budget
 
@@ -178,10 +178,10 @@ Open items:
 ## Pulse
 
 - Open issues: 159
-- Latest commit: `d063e82` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-08T00:34:52Z)
+- Latest commit: `0cf60b1` data: hn frontpage snapshot (github-actions[bot], 2026-12-08T01:34:48Z)
 - Latest tag: none
-- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-07 16:38:04 PST
+- Last 10 runs: 6 success / 0 failure / 0 skipped / 4 other (in progress, cancelled)
+- Pulse fetched: 2026-12-07 17:34:52 PST
 
 ## Group A wakes
 
@@ -199,10 +199,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) — 364 points
-- #2 [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 642 points
-- #3 [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) — 144 points
-- Snapshot fetched: 2026-12-07 17:29:13 PST
+- #1 [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) — 369 points
+- #2 [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 645 points
+- #3 [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) — 148 points
+- Snapshot fetched: 2026-12-07 17:35:17 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -210,7 +210,7 @@ Open items:
 |---|---|---|
 | `github actions` | 1 | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 15 | 2026-12-07T14:19:47-0800 |
+| `agent` | 16 | 2026-12-07T17:35:19-0800 |
 | `\bMCP\b` | 0 (dead) | never |
 | `\bLLMs?\b` | 2 | never |
 | `\bcron\b` | 0 (dead) | never |
@@ -221,13 +221,13 @@ Open items:
 
 ### Last chain
 
-- Finished: 2026-12-07 14:19:34 PST
-- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932731821
+- Finished: 2026-12-07 17:35:07 PST
+- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963689633
 - Overall: success
-- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932749496)
-- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932753964)
-- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932758424)
-- `fixture-dispatch`: PASS (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47932832765)
+- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963720387)
+- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963724266)
+- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963727949)
+- `fixture-dispatch`: PASS (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47963790000)
 
 ### Last worktree sweep
 
@@ -239,8 +239,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-07 16:52 PST | 43 min | fresh |
-| `data/github-events.json` | 2026-12-07 16:34 PST | 60 min | fresh |
-| `data/github-status.json` | 2026-12-07 16:46 PST | 49 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-07 17:29 PST | 6 min | fresh |
-| `data/repo-pulse.json` | 2026-12-07 16:38 PST | 57 min | fresh |
+| `data/gh-rate.json` | 2026-12-07 16:52 PST | 67 min | fresh |
+| `data/github-events.json` | 2026-12-07 16:34 PST | 85 min | fresh |
+| `data/github-status.json` | 2026-12-07 17:34 PST | 25 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-07 17:35 PST | 24 min | fresh |
+| `data/repo-pulse.json` | 2026-12-07 17:34 PST | 25 min | fresh |
