@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08 11:18:36 PST",
+  "fetched_at": "2026-12-08 11:19:04 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -28,14 +28,14 @@
       "id": 50809071,
       "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 381
+      "score": 382
     },
     {
       "rank": 5,
       "id": 50810899,
       "title": "State of AI 2026 by OpenRouter",
       "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 106
+      "score": 107
     },
     {
       "rank": 6,
