@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-08 05:36:27 PST by scripts/build-dashboard.sh
+Generated: 2026-12-08 05:58:09 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -138,9 +138,9 @@ Open items:
 
 ## Last 10 receipts
 
+- [2026-12-06-sweep-in-heartbeat-wake.md](receipts/2026-12-06-sweep-in-heartbeat-wake.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
-- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
-- [2026-12-06-look-at-the-bitter-lesson.md](receipts/2026-12-06-look-at-the-bitter-lesson.md)
+- [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
@@ -153,22 +153,22 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
+| build-dashboard | in_progress |  | schedule | 2026-12-08T13:58:02Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48075916587 |
 | hn-frontpage | completed | success | workflow_dispatch | 2026-12-08T13:35:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48071875636 |
 | repo-pulse | completed | success | workflow_dispatch | 2026-12-08T13:35:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48071791540 |
 | hn-frontpage | completed | success | workflow_dispatch | 2026-12-08T13:35:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48071785871 |
 | github-status | completed | success | workflow_dispatch | 2026-12-08T13:35:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48071779443 |
-| build-chain | in_progress |  | schedule | 2026-12-08T13:35:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48071754276 |
+| build-chain | completed | success | schedule | 2026-12-08T13:35:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48071754276 |
 | close-built-look-at | completed | success | schedule | 2026-12-08T13:29:41Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48070739991 |
 | heartbeat | completed | success | schedule | 2026-12-08T13:02:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48065826145 |
 | research-cycle | completed | success | schedule | 2026-12-08T12:58:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48065130251 |
 | github-status | completed | success | schedule | 2026-12-08T12:56:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48064783507 |
-| repo-pulse | completed | success | schedule | 2026-12-08T12:50:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48063844485 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-08 04:56:23 PST
+- Snapshot fetched: 2026-12-08 05:35:24 PST
 
 ## GitHub API budget
 
@@ -179,10 +179,10 @@ Open items:
 ## Pulse
 
 - Open issues: 159
-- Latest commit: `39cb31b` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-08T12:46:46Z)
+- Latest commit: `5c0e0ec` data: github status snapshot (github-actions[bot], 2026-12-08T13:35:24Z)
 - Latest tag: none
-- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-08 04:50:57 PST
+- Last 10 runs: 6 success / 0 failure / 0 skipped / 4 other (in progress, cancelled)
+- Pulse fetched: 2026-12-08 05:35:31 PST
 
 ## Group A wakes
 
@@ -200,10 +200,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) — 514 points
-- #2 [Local LLM Development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) — 13 points
-- #3 [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 1102 points
-- Snapshot fetched: 2026-12-08 04:17:49 PST
+- #1 [HashiCorp Has Been Breached](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) — 165 points
+- #2 ['War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down](https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en) — 58 points
+- #3 [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) — 687 points
+- Snapshot fetched: 2026-12-08 05:35:56 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -211,7 +211,7 @@ Open items:
 |---|---|---|
 | `github actions` | 1 | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 19 | 2026-12-08T02:24:14-0800 |
+| `agent` | 20 | 2026-12-08T05:35:57-0800 |
 | `\bMCP\b` | 0 (dead) | never |
 | `\bLLMs?\b` | 3 | never |
 | `\bcron\b` | 0 (dead) | never |
@@ -222,13 +222,13 @@ Open items:
 
 ### Last chain
 
-- Finished: 2026-12-08 02:24:01 PST
-- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48039200521
+- Finished: 2026-12-08 05:35:46 PST
+- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48071754276
 - Overall: success
-- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48039219192)
-- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48039223688)
-- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48039229073)
-- `fixture-dispatch`: PASS (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48039304058)
+- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48071779443)
+- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48071785871)
+- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48071791540)
+- `fixture-dispatch`: PASS (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48071875636)
 
 ### Last worktree sweep
 
@@ -240,8 +240,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-08 05:02 PST | 33 min | fresh |
-| `data/github-events.json` | 2026-12-08 04:46 PST | 49 min | fresh |
-| `data/github-status.json` | 2026-12-08 04:56 PST | 40 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-08 04:17 PST | 78 min | fresh |
-| `data/repo-pulse.json` | 2026-12-08 04:50 PST | 45 min | fresh |
+| `data/gh-rate.json` | 2026-12-08 05:02 PST | 55 min | fresh |
+| `data/github-events.json` | 2026-12-08 04:46 PST | 71 min | fresh |
+| `data/github-status.json` | 2026-12-08 05:35 PST | 22 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-08 05:35 PST | 22 min | fresh |
+| `data/repo-pulse.json` | 2026-12-08 05:35 PST | 22 min | fresh |
