@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08 17:37:05 PST",
+  "fetched_at": "2026-12-08 17:37:54 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -60,17 +60,17 @@
     },
     {
       "rank": 9,
-      "id": 50816784,
-      "title": "GameStop exits its entire Bitcoin position at below purchase price",
-      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-      "score": 84
-    },
-    {
-      "rank": 10,
       "id": 50773150,
       "title": "Why did big pharmaceutical companies abandon antibiotics?",
       "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
       "score": 86
+    },
+    {
+      "rank": 10,
+      "id": 50816784,
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "score": 84
     }
   ]
 }
