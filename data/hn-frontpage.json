@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-09 09:43:29 PST",
+  "fetched_at": "2026-12-09 11:17:34 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
       "id": 50823377,
-      "title": "Theta. The first foundation model of neural networks",
+      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
       "url": "https://weightspacelabs.ai/theta/",
-      "score": 237
+      "score": 344
     },
     {
       "rank": 2,
-      "id": 50822944,
-      "title": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "score": 548
+      "id": 50826306,
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "score": 81
     },
     {
       "rank": 3,
-      "id": 50818064,
-      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
-      "score": 650
+      "id": 50825254,
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "score": 109
     },
     {
       "rank": 4,
-      "id": 50818663,
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "score": 393
+      "id": 50826406,
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "score": 28
     },
     {
       "rank": 5,
-      "id": 50774622,
-      "title": "Understanding the VP \u2260 VNP Proof",
-      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-      "score": 43
-    },
-    {
-      "rank": 6,
       "id": 50825328,
       "title": "Anthropic tries to block Claude from being used to crack security systems",
       "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "score": 32
+      "score": 127
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": 50822639,
       "title": "SwiftCrossUI",
       "url": "https://swiftcrossui.dev",
-      "score": 39
+      "score": 80
+    },
+    {
+      "rank": 7,
+      "id": 50818064,
+      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "score": 683
     },
     {
       "rank": 8,
-      "id": 50810966,
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 1243
+      "id": 50818663,
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "score": 426
     },
     {
       "rank": 9,
-      "id": 50780575,
-      "title": "The 10 Levels of Shader Math",
-      "url": "https://fragcoord.xyz/t/tf1bv2g5",
-      "score": 273
+      "id": 50774622,
+      "title": "Understanding the VP \u2260 VNP Proof",
+      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+      "score": 71
     },
     {
       "rank": 10,
-      "id": 50823972,
-      "title": "Hetzner threatened to lock out BetterStack",
-      "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
-      "score": 150
+      "id": 50810966,
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "score": 1261
     }
   ]
 }
