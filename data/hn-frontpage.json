@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09 00:08:16 PST",
+  "fetched_at": "2026-12-09 02:04:22 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50818064,
       "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
       "url": "https://github.com/google/anneal",
-      "score": 237
+      "score": 319
     },
     {
       "rank": 2,
-      "id": 50819142,
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "score": 35
+      "id": 50818663,
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "score": 114
     },
     {
       "rank": 3,
       "id": 50810966,
       "title": "Nano Banana 3",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 1012
+      "score": 1071
     },
     {
       "rank": 4,
-      "id": 50818663,
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "score": 54
+      "id": 50819142,
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "score": 55
     },
     {
       "rank": 5,
-      "id": 50813672,
-      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 324
+      "id": 50780575,
+      "title": "The 10 Levels of Shader Math",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "score": 52
     },
     {
       "rank": 6,
-      "id": 50771154,
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "score": 113
-    },
-    {
-      "rank": 7,
       "id": 50809071,
       "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 839
+      "score": 880
+    },
+    {
+      "rank": 7,
+      "id": 50813672,
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "score": 346
     },
     {
       "rank": 8,
-      "id": 50813095,
-      "title": "Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "score": 388
+      "id": 50771154,
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "score": 137
     },
     {
       "rank": 9,
-      "id": 50818260,
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "url": "https://daemonless.io/",
-      "score": 42
+      "id": 50813095,
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "score": 410
     },
     {
       "rank": 10,
       "id": 50810899,
       "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 433
+      "score": 469
     }
   ]
 }
