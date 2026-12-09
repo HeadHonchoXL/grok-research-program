@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09 11:17:34 PST",
+  "fetched_at": "2026-12-09 11:22:46 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,49 +7,49 @@
       "id": 50823377,
       "title": "Theta \u2013 A foundation model trained on neural network weights directly",
       "url": "https://weightspacelabs.ai/theta/",
-      "score": 344
+      "score": 348
     },
     {
       "rank": 2,
       "id": 50826306,
       "title": "The internet needs new locks. Don't let NSA pick them",
       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "score": 81
+      "score": 87
     },
     {
       "rank": 3,
       "id": 50825254,
       "title": "HashiCorp has identified unauthorized access to HCP Terraform",
       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "score": 109
+      "score": 115
     },
     {
       "rank": 4,
       "id": 50826406,
       "title": "Proofs for Free",
       "url": "https://elm-lang.org/news/proofs-for-free",
-      "score": 28
+      "score": 31
     },
     {
       "rank": 5,
       "id": 50825328,
       "title": "Anthropic tries to block Claude from being used to crack security systems",
       "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "score": 127
+      "score": 132
     },
     {
       "rank": 6,
       "id": 50822639,
       "title": "SwiftCrossUI",
       "url": "https://swiftcrossui.dev",
-      "score": 80
+      "score": 81
     },
     {
       "rank": 7,
       "id": 50818064,
       "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
       "url": "https://github.com/google/anneal",
-      "score": 683
+      "score": 684
     },
     {
       "rank": 8,
@@ -63,14 +63,14 @@
       "id": 50774622,
       "title": "Understanding the VP \u2260 VNP Proof",
       "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-      "score": 71
+      "score": 72
     },
     {
       "rank": 10,
-      "id": 50810966,
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 1261
+      "id": 50826852,
+      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+      "score": 32
     }
   ]
 }
