@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-09 11:23:39 PST by scripts/build-dashboard.sh
+Generated: 2026-12-09 11:49:22 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -141,7 +141,7 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
+- [2026-12-06-sweep-stale-deleted-file.md](receipts/2026-12-06-sweep-stale-deleted-file.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
@@ -156,22 +156,22 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
+| build-dashboard | in_progress |  | schedule | 2026-12-09T19:49:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48390389552 |
 | hn-frontpage | completed | success | workflow_dispatch | 2026-12-09T19:23:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48385236431 |
 | repo-pulse | completed | success | workflow_dispatch | 2026-12-09T19:22:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48385148855 |
 | hn-frontpage | completed | success | workflow_dispatch | 2026-12-09T19:22:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48385144043 |
 | github-status | completed | success | workflow_dispatch | 2026-12-09T19:22:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48385138394 |
-| build-chain | in_progress |  | schedule | 2026-12-09T19:22:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48385106838 |
+| build-chain | completed | success | schedule | 2026-12-09T19:22:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48385106838 |
 | event-log | completed | success | schedule | 2026-12-09T19:19:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48384559980 |
 | hn-frontpage | completed | success | schedule | 2026-12-09T19:17:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48384110063 |
 | close-built-look-at | completed | success | schedule | 2026-12-09T19:14:35Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48383524486 |
 | research-cycle | completed | success | schedule | 2026-12-09T18:49:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48378431796 |
-| repo-pulse | completed | success | schedule | 2026-12-09T18:43:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48377382426 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-09 10:09:04 PST
+- Snapshot fetched: 2026-12-09 11:22:45 PST
 
 ## GitHub API budget
 
@@ -182,10 +182,10 @@ Open items:
 ## Pulse
 
 - Open issues: 159
-- Latest commit: `2593b1b` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-09T18:43:21Z)
+- Latest commit: `fb37456` data: github status snapshot (github-actions[bot], 2026-12-09T19:22:45Z)
 - Latest tag: none
-- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-09 10:44:07 PST
+- Last 10 runs: 6 success / 0 failure / 0 skipped / 4 other (in progress, cancelled)
+- Pulse fetched: 2026-12-09 11:22:50 PST
 
 ## Group A wakes
 
@@ -203,10 +203,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) — 344 points
-- #2 [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) — 81 points
-- #3 [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844) — 109 points
-- Snapshot fetched: 2026-12-09 11:17:34 PST
+- #1 [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) — 349 points
+- #2 [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) — 87 points
+- #3 [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844) — 115 points
+- Snapshot fetched: 2026-12-09 11:23:13 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -214,7 +214,7 @@ Open items:
 |---|---|---|
 | `github actions` | 1 | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 30 | 2026-12-09T08:57:04-0800 |
+| `agent` | 31 | 2026-12-09T11:23:15-0800 |
 | `\bMCP\b` | 0 (dead) | never |
 | `\bLLMs?\b` | 6 | never |
 | `\bcron\b` | 0 (dead) | never |
@@ -225,13 +225,13 @@ Open items:
 
 ### Last chain
 
-- Finished: 2026-12-09 08:56:27 PST
-- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48355246470
-- Overall: push-race
-- `github-status.yml`: push-race (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48355272990)
-- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48355279321)
-- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48355286581)
-- `fixture-dispatch`: PASS (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48355459715)
+- Finished: 2026-12-09 11:23:03 PST
+- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48385106838
+- Overall: success
+- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48385138394)
+- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48385144043)
+- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48385148855)
+- `fixture-dispatch`: PASS (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48385236431)
 
 ### Last worktree sweep
 
@@ -243,8 +243,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-09 10:37 PST | 46 min | fresh |
-| `data/github-events.json` | 2026-12-09 10:43 PST | 40 min | fresh |
-| `data/github-status.json` | 2026-12-09 10:09 PST | 74 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-09 11:17 PST | 6 min | fresh |
-| `data/repo-pulse.json` | 2026-12-09 10:44 PST | 39 min | fresh |
+| `data/gh-rate.json` | 2026-12-09 10:37 PST | 71 min | fresh |
+| `data/github-events.json` | 2026-12-09 10:43 PST | 66 min | fresh |
+| `data/github-status.json` | 2026-12-09 11:22 PST | 26 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-09 11:23 PST | 26 min | fresh |
+| `data/repo-pulse.json` | 2026-12-09 11:22 PST | 26 min | fresh |
