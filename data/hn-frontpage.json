@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09 11:22:46 PST",
+  "fetched_at": "2026-12-09 11:23:13 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50823377,
       "title": "Theta \u2013 A foundation model trained on neural network weights directly",
       "url": "https://weightspacelabs.ai/theta/",
-      "score": 348
+      "score": 349
     },
     {
       "rank": 2,
