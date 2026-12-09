@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09 08:56:11 PST",
+  "fetched_at": "2026-12-09 08:57:02 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 50823377,
       "title": "Theta. The first foundation model of neural networks",
       "url": "https://weightspacelabs.ai/theta/",
-      "score": 162
+      "score": 164
     },
     {
       "rank": 2,
       "id": 50822944,
       "title": "Why are we taking AI executives seriously?",
       "url": "https://news.ycombinator.com/item?id=50822944",
-      "score": 399
+      "score": 400
     },
     {
       "rank": 3,
@@ -25,24 +25,24 @@
     },
     {
       "rank": 4,
-      "id": 50823972,
-      "title": "Hetzner threatened to lock out BetterStack",
-      "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
-      "score": 91
+      "id": 50774622,
+      "title": "Understanding the VP \u2260 VNP Proof",
+      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+      "score": 31
     },
     {
       "rank": 5,
       "id": 50818663,
       "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
       "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "score": 364
+      "score": 365
     },
     {
       "rank": 6,
-      "id": 50774622,
-      "title": "Understanding the VP \u2260 VNP Proof",
-      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-      "score": 30
+      "id": 50823972,
+      "title": "Hetzner threatened to lock out BetterStack",
+      "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+      "score": 93
     },
     {
       "rank": 7,
@@ -56,14 +56,14 @@
       "id": 50780575,
       "title": "The 10 Levels of Shader Math",
       "url": "https://fragcoord.xyz/t/tf1bv2g5",
-      "score": 255
+      "score": 256
     },
     {
       "rank": 9,
       "id": 50824941,
       "title": "AI's water use is colossal \u2013 scientists are now revealing just how big",
       "url": "https://www.nature.com/articles/d41586-026-04017-8",
-      "score": 20
+      "score": 22
     },
     {
       "rank": 10,
