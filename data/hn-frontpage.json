@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08 21:48:43 PST",
+  "fetched_at": "2026-12-09 00:00:13 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50818064,
       "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
       "url": "https://github.com/google/anneal",
-      "score": 143
+      "score": 233
     },
     {
       "rank": 2,
-      "id": 50810966,
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 951
+      "id": 50819142,
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "score": 30
     },
     {
       "rank": 3,
-      "id": 50771154,
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "score": 68
+      "id": 50810966,
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "score": 1010
     },
     {
       "rank": 4,
-      "id": 50813672,
-      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 284
+      "id": 50818663,
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "score": 53
     },
     {
       "rank": 5,
-      "id": 50809071,
-      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 778
+      "id": 50813672,
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "score": 323
     },
     {
       "rank": 6,
-      "id": 50813095,
-      "title": "Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "score": 354
+      "id": 50771154,
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "score": 112
     },
     {
       "rank": 7,
-      "id": 50782476,
-      "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
-      "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
-      "score": 33
+      "id": 50809071,
+      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 835
     },
     {
       "rank": 8,
-      "id": 50810899,
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 392
+      "id": 50813095,
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "score": 386
     },
     {
       "rank": 9,
-      "id": 50773150,
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "score": 138
+      "id": 50818260,
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "url": "https://daemonless.io/",
+      "score": 39
     },
     {
       "rank": 10,
-      "id": 50806994,
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "score": 310
+      "id": 50810899,
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 432
     }
   ]
 }
