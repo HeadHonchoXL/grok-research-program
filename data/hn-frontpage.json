@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09 00:07:15 PST",
+  "fetched_at": "2026-12-09 00:08:16 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,7 +14,7 @@
       "id": 50819142,
       "title": "The Intel 8087 chip: logarithm algorithms",
       "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "score": 34
+      "score": 35
     },
     {
       "rank": 3,
@@ -35,7 +35,7 @@
       "id": 50813672,
       "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 323
+      "score": 324
     },
     {
       "rank": 6,
@@ -49,7 +49,7 @@
       "id": 50809071,
       "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 838
+      "score": 839
     },
     {
       "rank": 8,
