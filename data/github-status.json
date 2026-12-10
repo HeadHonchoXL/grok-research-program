@@ -1,16 +1,16 @@
 {
-  "fetched_at": "2026-12-10 10:59:59 PST",
+  "fetched_at": "2026-12-10 11:45:31 PST",
   "source": "https://www.githubstatus.com/api/v2/summary.json",
   "status": {
-    "indicator": "minor",
-    "description": "Partially Degraded Service"
+    "indicator": "none",
+    "description": "All Systems Operational"
   },
   "page": {
     "id": "kctbh9vrtdwd",
     "name": "GitHub",
     "url": "https://www.githubstatus.com",
     "time_zone": "Etc/UTC",
-    "updated_at": "2026-12-10T18:35:42.520Z"
+    "updated_at": "2026-12-10T19:08:55.373Z"
   },
   "components": [
     {
@@ -151,9 +151,9 @@
     {
       "id": "pjmpxvq2cmr2",
       "name": "Copilot",
-      "status": "degraded_performance",
+      "status": "operational",
       "created_at": "2022-06-21T16:04:33.017Z",
-      "updated_at": "2026-12-10T18:01:50.899Z",
+      "updated_at": "2026-12-10T19:00:32.123Z",
       "position": 10,
       "description": null,
       "showcase": true,
@@ -194,100 +194,6 @@
       "only_show_if_degraded": false
     }
   ],
-  "incidents": [
-    {
-      "id": "t1q0vzcsl87y",
-      "name": "Incident with Copilot",
-      "status": "investigating",
-      "created_at": "2026-12-10T18:01:50.840Z",
-      "updated_at": "2026-12-10T18:35:42.501Z",
-      "monitoring_at": null,
-      "resolved_at": null,
-      "impact": "minor",
-      "shortlink": "https://stspg.io/1c77lncpsvrs",
-      "started_at": "2026-12-10T18:01:50.831Z",
-      "page_id": "kctbh9vrtdwd",
-      "incident_updates": [
-        {
-          "id": "h2tpxww8sxqj",
-          "status": "investigating",
-          "body": "Server-side changes for GitHub Copilot are complete, and service metrics are showing signs of recovery. If you\u2019re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
-          "incident_id": "t1q0vzcsl87y",
-          "created_at": "2026-12-10T18:35:42.497Z",
-          "updated_at": "2026-12-10T18:35:42.497Z",
-          "display_at": "2026-12-10T18:35:42.497Z",
-          "affected_components": [
-            {
-              "code": "pjmpxvq2cmr2",
-              "name": "Copilot",
-              "old_status": "degraded_performance",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "wq51cfykhy86",
-          "status": "investigating",
-          "body": "Copilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes.",
-          "incident_id": "t1q0vzcsl87y",
-          "created_at": "2026-12-10T18:08:02.954Z",
-          "updated_at": "2026-12-10T18:08:02.954Z",
-          "display_at": "2026-12-10T18:08:02.954Z",
-          "affected_components": [
-            {
-              "code": "pjmpxvq2cmr2",
-              "name": "Copilot",
-              "old_status": "degraded_performance",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "cm2zvtvhjvf8",
-          "status": "investigating",
-          "body": "We are investigating reports of degraded performance for Copilot",
-          "incident_id": "t1q0vzcsl87y",
-          "created_at": "2026-12-10T18:01:50.944Z",
-          "updated_at": "2026-12-10T18:01:50.944Z",
-          "display_at": "2026-12-10T18:01:50.944Z",
-          "affected_components": [
-            {
-              "code": "pjmpxvq2cmr2",
-              "name": "Copilot",
-              "old_status": "operational",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        }
-      ],
-      "components": [
-        {
-          "id": "pjmpxvq2cmr2",
-          "name": "Copilot",
-          "status": "degraded_performance",
-          "created_at": "2022-06-21T16:04:33.017Z",
-          "updated_at": "2026-12-10T18:01:50.899Z",
-          "position": 10,
-          "description": null,
-          "showcase": true,
-          "start_date": "2022-06-21",
-          "group_id": null,
-          "page_id": "kctbh9vrtdwd",
-          "group": false,
-          "only_show_if_degraded": false
-        }
-      ],
-      "reminder_intervals": null
-    }
-  ],
+  "incidents": [],
   "scheduled_maintenances": []
 }
