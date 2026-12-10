@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09 21:01:00 PST",
+  "fetched_at": "2026-12-09 21:01:58 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -70,7 +70,7 @@
       "id": 50833479,
       "title": "US draft law that could restrict publication of open weights AI models [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "score": 39
+      "score": 40
     }
   ]
 }
