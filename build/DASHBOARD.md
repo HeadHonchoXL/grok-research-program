@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-09 16:45:17 PST by scripts/build-dashboard.sh
+Generated: 2026-12-09 18:00:06 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -141,11 +141,11 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
+- [2026-12-06-sweep-stale-deleted-file.md](receipts/2026-12-06-sweep-stale-deleted-file.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
-- [2026-12-06-orphan-receipt-auto-salvage.md](receipts/2026-12-06-orphan-receipt-auto-salvage.md)
+- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
+- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
@@ -156,36 +156,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-10T00:45:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48442512010 |
-| event-search | completed | success | schedule | 2026-12-10T00:40:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48441892899 |
-| heartbeat | completed | success | schedule | 2026-12-09T23:58:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48435455691 |
-| github-status | completed | success | schedule | 2026-12-09T23:50:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48434204486 |
-| repo-pulse | completed | success | schedule | 2026-12-09T23:43:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48433184452 |
-| github-events | completed | success | schedule | 2026-12-09T23:43:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48433104110 |
-| event-log | completed | success | schedule | 2026-12-09T23:21:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48429595536 |
-| hn-frontpage | completed | success | schedule | 2026-12-09T23:19:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48429329375 |
-| heartbeat | completed | success | schedule | 2026-12-09T22:58:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48425841608 |
-| github-status | completed | success | schedule | 2026-12-09T22:55:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48425257751 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T01:59:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452866185 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-10T01:59:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452803321 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T01:59:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452798144 |
+| github-status | completed | success | workflow_dispatch | 2026-12-10T01:58:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452795087 |
+| build-chain | in_progress |  | schedule | 2026-12-10T01:58:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452766110 |
+| event-log | completed | success | schedule | 2026-12-10T01:55:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452402344 |
+| hn-frontpage | completed | success | schedule | 2026-12-10T01:53:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452056707 |
+| close-built-look-at | completed | success | schedule | 2026-12-10T01:51:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48451797541 |
+| heartbeat | completed | success | schedule | 2026-12-10T01:28:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48448708811 |
+| research-cycle | completed | success | schedule | 2026-12-10T01:09:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48445950069 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-09 15:50:21 PST
+- Snapshot fetched: 2026-12-09 17:04:19 PST
 
 ## GitHub API budget
 
-- Core: 5000/5000 left, resets 2026-12-09 16:58:36 PST
-- GraphQL: 4998/5000 left, resets 2026-12-09 16:50:24 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-09 15:58:36 PST
+- Core: 4978/5000 left, resets 2026-12-09 17:41:07 PST
+- GraphQL: 4995/5000 left, resets 2026-12-09 18:04:22 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-09 17:28:51 PST
 
 ## Pulse
 
 - Open issues: 159
-- Latest commit: `c71f87b` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-09T23:43:13Z)
+- Latest commit: `e6189f8` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-10T00:51:35Z)
 - Latest tag: none
 - Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-09 15:43:45 PST
+- Pulse fetched: 2026-12-09 16:55:43 PST
 
 ## Group A wakes
 
@@ -203,10 +203,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) — 586 points
-- #2 [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) — 115 points
-- #3 [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) — 143 points
-- Snapshot fetched: 2026-12-09 15:19:32 PST
+- #1 [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) — 742 points
+- #2 [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — 53 points
+- #3 [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) — 214 points
+- Snapshot fetched: 2026-12-09 17:53:26 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -243,8 +243,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-09 15:58 PST | 46 min | fresh |
-| `data/github-events.json` | 2026-12-09 15:43 PST | 62 min | fresh |
-| `data/github-status.json` | 2026-12-09 15:50 PST | 54 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-09 15:19 PST | 85 min | fresh |
-| `data/repo-pulse.json` | 2026-12-09 15:43 PST | 61 min | fresh |
+| `data/gh-rate.json` | 2026-12-09 17:28 PST | 31 min | fresh |
+| `data/github-events.json` | 2026-12-09 16:51 PST | 68 min | fresh |
+| `data/github-status.json` | 2026-12-09 17:04 PST | 55 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-09 17:53 PST | 6 min | fresh |
+| `data/repo-pulse.json` | 2026-12-09 16:55 PST | 64 min | fresh |
