@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10 00:09:38 PST",
+  "fetched_at": "2026-12-10 00:17:40 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,63 +7,63 @@
       "id": 50833569,
       "title": "Run iOS 27 as an App on Android",
       "url": "https://github.com/tiann/iDroid",
-      "score": 178
+      "score": 184
     },
     {
       "rank": 2,
       "id": 50826306,
       "title": "The internet needs new locks. Don't let NSA pick them",
       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "score": 998
+      "score": 1005
     },
     {
       "rank": 3,
-      "id": 50807851,
-      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-      "score": 112
+      "id": 50817238,
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "score": 36
     },
     {
       "rank": 4,
-      "id": 50832741,
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "score": 194
+      "id": 50807851,
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "score": 119
     },
     {
       "rank": 5,
+      "id": 50832741,
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "score": 196
+    },
+    {
+      "rank": 6,
       "id": 50831882,
       "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
       "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
       "score": 155
     },
     {
-      "rank": 6,
-      "id": 50817238,
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "score": 30
-    },
-    {
       "rank": 7,
       "id": 50804005,
       "title": "Toaster \u2013 turns whatever's playing into live Strudel code",
       "url": "https://toaster.locust.lol",
-      "score": 66
+      "score": 69
     },
     {
       "rank": 8,
       "id": 50829167,
       "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
       "url": "https://olo-desktop.com/",
-      "score": 375
+      "score": 378
     },
     {
       "rank": 9,
       "id": 50833479,
       "title": "US draft law that could restrict publication of open weights AI models [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "score": 272
+      "score": 278
     },
     {
       "rank": 10,
