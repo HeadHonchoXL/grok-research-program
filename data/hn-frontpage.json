@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09 21:01:58 PST",
+  "fetched_at": "2026-12-09 21:55:13 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50832741,
       "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
       "url": "https://github.com/facebookresearch/universal-brain",
-      "score": 86
+      "score": 135
     },
     {
       "rank": 2,
       "id": 50826306,
       "title": "The internet needs new locks. Don't let NSA pick them",
       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "score": 878
+      "score": 910
     },
     {
       "rank": 3,
-      "id": 50831882,
-      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-      "score": 105
+      "id": 50833569,
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 22
     },
     {
       "rank": 4,
-      "id": 50831338,
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-      "score": 123
+      "id": 50831882,
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "score": 118
     },
     {
       "rank": 5,
-      "id": 50829167,
-      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-      "url": "https://olo-desktop.com/",
-      "score": 299
-    },
-    {
-      "rank": 6,
-      "id": 50828804,
-      "title": ".NET Framework flaw lets unauthenticated attackers run code",
-      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-      "score": 155
-    },
-    {
-      "rank": 7,
-      "id": 50828982,
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-      "score": 485
-    },
-    {
-      "rank": 8,
-      "id": 50823377,
-      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
-      "score": 513
-    },
-    {
-      "rank": 9,
       "id": 50807851,
       "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
       "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-      "score": 24
+      "score": 49
     },
     {
-      "rank": 10,
+      "rank": 6,
+      "id": 50829167,
+      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "score": 328
+    },
+    {
+      "rank": 7,
+      "id": 50831338,
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "score": 132
+    },
+    {
+      "rank": 8,
+      "id": 50804005,
+      "title": "Toaster \u2013 turns whatever's playing into live Strudel code",
+      "url": "https://toaster.locust.lol",
+      "score": 25
+    },
+    {
+      "rank": 9,
       "id": 50833479,
       "title": "US draft law that could restrict publication of open weights AI models [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "score": 40
+      "score": 103
+    },
+    {
+      "rank": 10,
+      "id": 50833907,
+      "title": "Show HN: Ultra-wideband pt. 1 \u2013 how it works",
+      "url": "https://awill.co/uwb-pt1",
+      "score": 4
     }
   ]
 }
