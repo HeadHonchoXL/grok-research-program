@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-10 10:36:41 PST",
+  "fetched_at": "2026-12-10 11:45:33 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50841026,
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "score": 141
+      "id": 50842707,
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "score": 86
     },
     {
       "rank": 2,
-      "id": 50836606,
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
-      "score": 687
+      "id": 50841026,
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "score": 240
     },
     {
       "rank": 3,
-      "id": 50837516,
-      "title": "Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "score": 443
+      "id": 50836606,
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "score": 756
     },
     {
       "rank": 4,
-      "id": 50842022,
-      "title": "Private equity is making pet care worse, vets and owners say",
-      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
-      "score": 25
+      "id": 50837516,
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "score": 500
     },
     {
       "rank": 5,
       "id": 50838361,
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "score": 187
+      "score": 211
     },
     {
       "rank": 6,
-      "id": 50837118,
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "score": 2486
-    },
-    {
-      "rank": 7,
       "id": 50836021,
       "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "score": 843
+      "score": 921
+    },
+    {
+      "rank": 7,
+      "id": 50837118,
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "score": 2611
     },
     {
       "rank": 8,
       "id": 50798046,
       "title": "Raspberry Pi 5 sees suspend to RAM support",
       "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
-      "score": 173
+      "score": 205
     },
     {
       "rank": 9,
-      "id": 50821619,
-      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
-      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
-      "score": 141
+      "id": 50842243,
+      "title": "CSS Wrapped 2026",
+      "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "score": 20
     },
     {
       "rank": 10,
-      "id": 50840177,
-      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "url": "https://news.ycombinator.com/item?id=50840177",
-      "score": 70
+      "id": 50821619,
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "score": 178
     }
   ]
 }
