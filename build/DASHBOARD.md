@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-09 19:22:12 PST by scripts/build-dashboard.sh
+Generated: 2026-12-09 21:02:22 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -141,37 +141,37 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
-- [2026-12-06-ship-build-runs-fixtures.md](receipts/2026-12-06-ship-build-runs-fixtures.md)
+- [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
+- [2026-12-06-run-all-own-log-names.md](receipts/2026-12-06-run-all-own-log-names.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
-- [2026-12-06-seen-again-wake-handler.md](receipts/2026-12-06-seen-again-wake-handler.md)
-- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
+- [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-10T03:22:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48463808422 |
-| event-search | completed | success | schedule | 2026-12-10T03:19:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48463495458 |
-| heartbeat | completed | success | schedule | 2026-12-10T03:18:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48463392113 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T01:59:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452866185 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-10T01:59:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452803321 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T01:59:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452798144 |
-| github-status | completed | success | workflow_dispatch | 2026-12-10T01:58:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452795087 |
-| build-chain | completed | success | schedule | 2026-12-10T01:58:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452766110 |
-| event-log | completed | success | schedule | 2026-12-10T01:55:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452402344 |
-| hn-frontpage | completed | success | schedule | 2026-12-10T01:53:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48452056707 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T05:01:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48476396728 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-10T05:01:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48476329101 |
+| label-to-backlog | completed | success | workflow_dispatch | 2026-12-10T05:01:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48476307893 |
+| repo-pulse | completed | failure | workflow_dispatch | 2026-12-10T05:00:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48476268535 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T05:00:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48476264483 |
+| github-status | completed | success | workflow_dispatch | 2026-12-10T05:00:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48476260251 |
+| build-chain | in_progress |  | schedule | 2026-12-10T05:00:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48476241983 |
+| close-built-look-at | completed | success | schedule | 2026-12-10T04:57:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48475868431 |
+| event-log | completed | success | schedule | 2026-12-10T03:53:56Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48467845183 |
+| hn-frontpage | completed | success | schedule | 2026-12-10T03:52:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48467644915 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-09 17:59:05 PST
+- Snapshot fetched: 2026-12-09 19:29:36 PST
 
 ## GitHub API budget
 
@@ -182,10 +182,10 @@ Open items:
 ## Pulse
 
 - Open issues: 159
-- Latest commit: `b768f45` data: github status snapshot (github-actions[bot], 2026-12-10T01:59:05Z)
+- Latest commit: `ed2adb9` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-10T03:23:46Z)
 - Latest tag: none
-- Last 10 runs: 6 success / 0 failure / 0 skipped / 4 other (in progress, cancelled)
-- Pulse fetched: 2026-12-09 17:59:11 PST
+- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-09 19:25:26 PST
 
 ## Group A wakes
 
@@ -203,10 +203,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) — 749 points
-- #2 [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — 55 points
-- #3 [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) — 217 points
-- Snapshot fetched: 2026-12-09 17:59:41 PST
+- #1 [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) — 840 points
+- #2 [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290) — 77 points
+- #3 [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain) — 31 points
+- Snapshot fetched: 2026-12-09 19:52:26 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -243,8 +243,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-09 19:19 PST | 3 min | fresh |
-| `data/github-events.json` | 2026-12-09 16:51 PST | 150 min | **STALE** |
-| `data/github-status.json` | 2026-12-09 17:59 PST | 83 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-09 17:59 PST | 82 min | fresh |
-| `data/repo-pulse.json` | 2026-12-09 17:59 PST | 83 min | fresh |
+| `data/gh-rate.json` | 2026-12-09 19:19 PST | 103 min | fresh |
+| `data/github-events.json` | 2026-12-09 19:23 PST | 98 min | fresh |
+| `data/github-status.json` | 2026-12-09 19:29 PST | 92 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-09 19:52 PST | 69 min | fresh |
+| `data/repo-pulse.json` | 2026-12-09 19:25 PST | 96 min | fresh |
