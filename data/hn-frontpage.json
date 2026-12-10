@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10 02:55:35 PST",
+  "fetched_at": "2026-12-10 02:56:03 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50836021,
       "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "score": 119
+      "score": 120
     },
     {
       "rank": 2,
@@ -63,7 +63,7 @@
       "id": 50831882,
       "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
       "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-      "score": 183
+      "score": 184
     },
     {
       "rank": 10,
