@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-10 09:11:56 PST by scripts/build-dashboard.sh
+Generated: 2026-12-10 10:55:48 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -142,7 +142,7 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
@@ -150,43 +150,43 @@ Open items:
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
+- [2026-12-06-ship-build-runs-fixtures.md](receipts/2026-12-06-ship-build-runs-fixtures.md)
 - [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | queued |  | schedule | 2026-12-10T17:11:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48601387001 |
-| heartbeat | completed | success | schedule | 2026-12-10T16:59:56Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48599706053 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T16:52:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48598223720 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-10T16:52:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48598130753 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T16:52:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48598123928 |
-| github-status | completed | success | workflow_dispatch | 2026-12-10T16:52:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48598118665 |
-| build-chain | completed | success | schedule | 2026-12-10T16:52:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48598095431 |
-| event-log | completed | success | schedule | 2026-12-10T16:50:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48597716009 |
-| hn-frontpage | completed | success | schedule | 2026-12-10T16:48:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48597413563 |
-| close-built-look-at | completed | success | schedule | 2026-12-10T16:47:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48597108860 |
+| build-dashboard | in_progress |  | schedule | 2026-12-10T18:55:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48622024318 |
+| event-log | completed | success | schedule | 2026-12-10T18:38:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48618524154 |
+| hn-frontpage | completed | success | schedule | 2026-12-10T18:36:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48618197402 |
+| heartbeat | completed | success | schedule | 2026-12-10T18:27:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48616385350 |
+| repo-pulse | completed | success | schedule | 2026-12-10T18:13:19Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48613595844 |
+| github-events | completed | success | schedule | 2026-12-10T18:11:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48613174669 |
+| event-search | completed | success | schedule | 2026-12-10T18:03:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48611710874 |
+| daily-green-check | completed | success | schedule | 2026-12-10T17:52:35Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48609437633 |
+| workflow-map | completed | success | schedule | 2026-12-10T17:50:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48609049107 |
+| github-status | completed | success | schedule | 2026-12-10T17:18:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48602208962 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-10 08:52:13 PST
+- Snapshot fetched: 2026-12-10 09:18:21 PST
 
 ## GitHub API budget
 
-- Core: 4895/5000 left, resets 2026-12-10 09:14:19 PST
-- GraphQL: 4984/5000 left, resets 2026-12-10 09:30:24 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-10 09:00:03 PST
+- Core: 4907/5000 left, resets 2026-12-10 10:52:43 PST
+- GraphQL: 4997/5000 left, resets 2026-12-10 10:53:09 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-10 10:27:26 PST
 
 ## Pulse
 
 - Open issues: 159
-- Latest commit: `5f56179` data: github status snapshot (github-actions[bot], 2026-12-10T16:52:13Z)
+- Latest commit: `73bed0e` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-10T18:11:19Z)
 - Latest tag: none
-- Last 10 runs: 6 success / 0 failure / 0 skipped / 4 other (in progress, cancelled)
-- Pulse fetched: 2026-12-10 08:52:18 PST
+- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-10 10:13:28 PST
 
 ## Group A wakes
 
@@ -204,10 +204,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/) — 1994 points
-- #2 [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/) — 569 points
-- #3 [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) — 338 points
-- Snapshot fetched: 2026-12-10 08:52:44 PST
+- #1 [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) — 141 points
+- #2 [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/) — 687 points
+- #3 [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) — 443 points
+- Snapshot fetched: 2026-12-10 10:36:41 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -244,8 +244,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-10 09:00 PST | 11 min | fresh |
-| `data/github-events.json` | 2026-12-10 06:40 PST | 151 min | **STALE** |
-| `data/github-status.json` | 2026-12-10 08:52 PST | 19 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-10 08:52 PST | 19 min | fresh |
-| `data/repo-pulse.json` | 2026-12-10 08:52 PST | 19 min | fresh |
+| `data/gh-rate.json` | 2026-12-10 10:27 PST | 28 min | fresh |
+| `data/github-events.json` | 2026-12-10 10:11 PST | 44 min | fresh |
+| `data/github-status.json` | 2026-12-10 09:18 PST | 97 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-10 10:36 PST | 19 min | fresh |
+| `data/repo-pulse.json` | 2026-12-10 10:13 PST | 42 min | fresh |
