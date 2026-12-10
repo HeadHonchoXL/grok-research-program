@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10 11:45:33 PST",
+  "fetched_at": "2026-12-10 11:46:22 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 50842707,
       "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
       "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "score": 86
+      "score": 88
     },
     {
       "rank": 2,
       "id": 50841026,
       "title": "Gemini Transcribe 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "score": 240
+      "score": 241
     },
     {
       "rank": 3,
@@ -49,7 +49,7 @@
       "id": 50837118,
       "title": "GitHub Sponsors took a $1k fee on a $1k donation",
       "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "score": 2611
+      "score": 2612
     },
     {
       "rank": 8,
