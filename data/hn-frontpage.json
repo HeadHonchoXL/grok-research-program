@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10 07:00:14 PST",
+  "fetched_at": "2026-12-10 08:48:51 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50837118,
       "title": "GitHub Sponsors took a $1k fee on a $1k donation",
       "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "score": 1247
+      "score": 1966
     },
     {
       "rank": 2,
       "id": 50836606,
       "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
       "url": "https://maccus.fr/en/theta-danish-social-network/",
-      "score": 409
+      "score": 561
     },
     {
       "rank": 3,
       "id": 50837516,
       "title": "Qwen-SVG",
       "url": "https://github.com/QwenLM/Qwen-SVG",
-      "score": 178
+      "score": 330
     },
     {
       "rank": 4,
-      "id": 50836021,
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "score": 593
-    },
-    {
-      "rank": 5,
       "id": 50838361,
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "score": 36
+      "score": 130
+    },
+    {
+      "rank": 5,
+      "id": 50836021,
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "score": 735
     },
     {
       "rank": 6,
       "id": 50798046,
       "title": "Raspberry Pi 5 sees suspend to RAM support",
       "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
-      "score": 89
+      "score": 141
     },
     {
       "rank": 7,
-      "id": 50837498,
-      "title": "Programming Vehicles in Games",
-      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-      "score": 61
+      "id": 50821619,
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "score": 101
     },
     {
       "rank": 8,
-      "id": 50835942,
-      "title": "Apple tests locking iPhone apps over missed device payments",
-      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-      "score": 145
+      "id": 50831660,
+      "title": "The x86-64 levels do not match the hardware",
+      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+      "score": 31
     },
     {
       "rank": 9,
       "id": 50833569,
       "title": "Run iOS 27 as an App on Android",
       "url": "https://github.com/tiann/iDroid",
-      "score": 399
+      "score": 430
     },
     {
       "rank": 10,
-      "id": 50821619,
-      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
-      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
-      "score": 30
+      "id": 50837498,
+      "title": "Programming Vehicles in Games",
+      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "score": 102
     }
   ]
 }
