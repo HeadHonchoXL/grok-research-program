@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-10 02:15:11 PST",
+  "fetched_at": "2026-12-10 02:55:35 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50833569,
-      "title": "Run iOS 27 as an App on Android",
-      "url": "https://github.com/tiann/iDroid",
-      "score": 272
+      "id": 50836021,
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "score": 119
     },
     {
       "rank": 2,
-      "id": 50835828,
-      "title": "I'm funding my open source CMS with $300K",
-      "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc",
-      "score": 18
+      "id": 50833569,
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 296
     },
     {
       "rank": 3,
-      "id": 50826306,
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "score": 1088
+      "id": 50835942,
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "score": 14
     },
     {
       "rank": 4,
-      "id": 50817238,
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "score": 75
+      "id": 50826306,
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "score": 1106
     },
     {
       "rank": 5,
-      "id": 50807851,
-      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-      "score": 169
+      "id": 50817238,
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "score": 89
     },
     {
       "rank": 6,
       "id": 50832741,
       "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
       "url": "https://github.com/facebookresearch/universal-brain",
-      "score": 227
+      "score": 240
     },
     {
       "rank": 7,
-      "id": 50831882,
-      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-      "score": 178
+      "id": 50807851,
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "score": 181
     },
     {
       "rank": 8,
-      "id": 50804005,
-      "title": "Toaster \u2013 Turns whatever\u2019s playing into live Strudel code",
-      "url": "https://toaster.locust.lol",
-      "score": 95
+      "id": 50835309,
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "score": 23
     },
     {
       "rank": 9,
-      "id": 50829167,
-      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-      "url": "https://olo-desktop.com/",
-      "score": 441
+      "id": 50831882,
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "score": 183
     },
     {
       "rank": 10,
-      "id": 50793339,
-      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
-      "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
-      "score": 18
+      "id": 50835779,
+      "title": "Stolen ebike recovery, the FLIT way",
+      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "score": 17
     }
   ]
 }
