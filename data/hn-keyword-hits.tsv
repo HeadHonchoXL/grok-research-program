@@ -49,3 +49,5 @@ time_pt	keyword	hn_id	title	run_url
 2026-12-10T06:05:58-0800	agent	50779419	The bitter lesson for agent memory	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48563708544
 2026-12-10T08:52:46-0800	agent	50779419	The bitter lesson for agent memory	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48598223720
 2026-12-10T11:46:24-0800	agent	50779419	The bitter lesson for agent memory	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48632059579
+2026-12-10T14:27:01-0800	agent	50844617	Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48662442661
+2026-12-10T14:27:02-0800	\bmodels\b	50843120	Grafana introduces open-weight models for Observability	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48662442661
