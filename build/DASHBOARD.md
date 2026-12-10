@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-10 01:44:21 PST by scripts/build-dashboard.sh
+Generated: 2026-12-10 02:56:36 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -142,7 +142,7 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-sweep-in-heartbeat-wake.md](receipts/2026-12-06-sweep-in-heartbeat-wake.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
@@ -150,29 +150,29 @@ Open items:
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
-- [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
+- [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
+- [2026-12-06-regex-expect-negative-test.md](receipts/2026-12-06-regex-expect-negative-test.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-10T09:44:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48517630404 |
-| event-search | completed | success | schedule | 2026-12-10T09:41:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48517154860 |
-| heartbeat | completed | success | schedule | 2026-12-10T09:37:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48516431089 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T08:18:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48503354849 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-10T08:18:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48503299266 |
-| repo-pulse | completed | failure | workflow_dispatch | 2026-12-10T08:17:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48503225937 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T08:17:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48503221806 |
-| github-status | completed | success | workflow_dispatch | 2026-12-10T08:17:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48503217242 |
-| build-chain | completed | success | schedule | 2026-12-10T08:17:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48503196519 |
-| event-log | completed | success | schedule | 2026-12-10T08:13:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48502555690 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T10:55:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48530130458 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-10T10:55:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48530060847 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-10T10:55:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48530056258 |
+| github-status | completed | success | workflow_dispatch | 2026-12-10T10:55:27Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48530052176 |
+| build-chain | in_progress |  | schedule | 2026-12-10T10:55:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48530032164 |
+| close-built-look-at | completed | success | schedule | 2026-12-10T10:52:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48529547597 |
+| event-log | completed | success | schedule | 2026-12-10T10:18:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48523597263 |
+| hn-frontpage | completed | success | schedule | 2026-12-10T10:15:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48523022328 |
+| github-status | completed | success | schedule | 2026-12-10T09:51:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48518951764 |
+| repo-pulse | completed | success | schedule | 2026-12-10T09:47:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48518248411 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-10 00:17:35 PST
+- Snapshot fetched: 2026-12-10 01:51:55 PST
 
 ## GitHub API budget
 
@@ -183,10 +183,10 @@ Open items:
 ## Pulse
 
 - Open issues: 159
-- Latest commit: `85a3e42` data: hn frontpage snapshot (github-actions[bot], 2026-12-10T08:17:40Z)
+- Latest commit: `8692efe` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-10T09:46:06Z)
 - Latest tag: none
-- Last 10 runs: 7 success / 1 failure / 0 skipped / 2 other (in progress, cancelled)
-- Pulse fetched: 2026-12-10 00:18:09 PST
+- Last 10 runs: 8 success / 1 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-10 01:47:56 PST
 
 ## Group A wakes
 
@@ -204,10 +204,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid) — 184 points
-- #2 [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) — 1005 points
-- #3 [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/) — 36 points
-- Snapshot fetched: 2026-12-10 00:18:30 PST
+- #1 [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid) — 272 points
+- #2 [I'm funding my open source CMS with $300K](https://hatamoto.dev/post/funding-hatamoto-300k-no-vc) — 18 points
+- #3 [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) — 1088 points
+- Snapshot fetched: 2026-12-10 02:15:11 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -244,8 +244,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-10 01:37 PST | 6 min | fresh |
-| `data/github-events.json` | 2026-12-09 23:22 PST | 141 min | **STALE** |
-| `data/github-status.json` | 2026-12-10 00:17 PST | 86 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-10 00:18 PST | 85 min | fresh |
-| `data/repo-pulse.json` | 2026-12-10 00:18 PST | 86 min | fresh |
+| `data/gh-rate.json` | 2026-12-10 01:37 PST | 79 min | fresh |
+| `data/github-events.json` | 2026-12-10 01:46 PST | 70 min | fresh |
+| `data/github-status.json` | 2026-12-10 01:51 PST | 64 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-10 02:15 PST | 41 min | fresh |
+| `data/repo-pulse.json` | 2026-12-10 01:47 PST | 68 min | fresh |
