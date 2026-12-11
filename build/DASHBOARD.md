@@ -1,10 +1,10 @@
 # Build dashboard
 
-Generated: 2026-12-11 11:44:06 PST by scripts/build-dashboard.sh
+Generated: 2026-12-11 12:04:23 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
-- Open items: 135
+- Open items: 136
 - Done items: 98
 
 Open items:
@@ -144,40 +144,41 @@ Open items:
 - look-at-openface-a-permanent
 - look-at-anthropic-ceo-dario
 - look-at-i-asked-my
+- look-at-we-may-not
 
 ## Last 10 receipts
 
-- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
+- [2026-12-06-seen-again-skip-built-bump-wake.md](receipts/2026-12-06-seen-again-skip-built-bump-wake.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
-- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
-- [2026-12-06-look-at-the-bitter-lesson.md](receipts/2026-12-06-look-at-the-bitter-lesson.md)
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
-- [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
+- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
+- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
+- [2026-12-06-seen-again-count-label.md](receipts/2026-12-06-seen-again-count-label.md)
+- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
+| build-dashboard | in_progress |  | schedule | 2026-12-11T20:04:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48864890951 |
+| event-search | completed | success | schedule | 2026-12-11T19:59:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48864023743 |
 | hn-frontpage | completed | success | workflow_dispatch | 2026-12-11T19:43:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861240967 |
 | repo-pulse | completed | success | workflow_dispatch | 2026-12-11T19:43:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861180051 |
 | label-to-backlog | completed | success | workflow_dispatch | 2026-12-11T19:42:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861117986 |
 | repo-pulse | completed | failure | workflow_dispatch | 2026-12-11T19:42:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861075563 |
 | hn-frontpage | completed | success | workflow_dispatch | 2026-12-11T19:42:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861071820 |
 | github-status | completed | success | workflow_dispatch | 2026-12-11T19:42:35Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861068270 |
-| build-chain | in_progress |  | schedule | 2026-12-11T19:42:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861049580 |
+| build-chain | completed | success | schedule | 2026-12-11T19:42:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861049580 |
 | close-built-look-at | completed | success | schedule | 2026-12-11T19:35:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48859754567 |
-| heartbeat | completed | success | schedule | 2026-12-11T19:09:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48855138338 |
-| research-cycle | completed | success | schedule | 2026-12-11T18:58:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48853217687 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-11 10:57:37 PST
+- Snapshot fetched: 2026-12-11 11:42:47 PST
 
 ## GitHub API budget
 
@@ -188,10 +189,10 @@ Open items:
 ## Pulse
 
 - Open issues: 160
-- Latest commit: `ee54d80` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-11T18:07:00Z)
+- Latest commit: `63b9406` backlog: label build on issue #190 (github-actions[bot], 2026-12-11T19:43:00Z)
 - Latest tag: none
-- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-11 10:09:14 PST
+- Last 10 runs: 7 success / 1 failure / 0 skipped / 2 other (in progress, cancelled)
+- Pulse fetched: 2026-12-11 11:43:22 PST
 
 ## Group A wakes
 
@@ -209,10 +210,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone) — 103 points
-- #2 [OpenFace – A permanent archive for open-source AI models](https://openface.co/) — 610 points
-- #3 [Secret Squares: Why Do Quadratic Forms Rule Physics?](https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/) — 19 points
-- Snapshot fetched: 2026-12-11 10:31:59 PST
+- #1 [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) — 339 points
+- #2 [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone) — 262 points
+- #3 [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) — 54 points
+- Snapshot fetched: 2026-12-11 11:43:42 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -220,9 +221,9 @@ Open items:
 |---|---|---|
 | `github actions` | 1 | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 47 | 2026-12-11T10:32:01-0800 |
+| `agent` | 48 | 2026-12-11T11:43:44-0800 |
 | `\bMCP\b` | 0 (dead) | never |
-| `\bLLMs?\b` | 8 | never |
+| `\bLLMs?\b` | 9 | never |
 | `\bcron\b` | 0 (dead) | never |
 | `\bCI\b` | 1 | never |
 | `\bautomation\b` | 0 (dead) | never |
@@ -231,13 +232,13 @@ Open items:
 
 ### Last chain
 
-- Finished: 2026-12-11 08:47:04 PST
-- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48828762556
-- Overall: success
-- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48828779627)
-- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48828783738)
-- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48828788927)
-- `fixture-dispatch`: PASS (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48828869865)
+- Finished: 2026-12-11 11:43:10 PST
+- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861049580
+- Overall: push-race
+- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861068270)
+- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861071820)
+- `repo-pulse.yml`: push-race (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861075563)
+- `fixture-dispatch`: PASS (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861240967)
 
 ### Last worktree sweep
 
@@ -249,8 +250,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-11 11:09 PST | 34 min | fresh |
-| `data/github-events.json` | 2026-12-11 10:07 PST | 97 min | fresh |
-| `data/github-status.json` | 2026-12-11 10:57 PST | 46 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-11 10:31 PST | 72 min | fresh |
-| `data/repo-pulse.json` | 2026-12-11 10:09 PST | 94 min | fresh |
+| `data/gh-rate.json` | 2026-12-11 11:09 PST | 54 min | fresh |
+| `data/github-events.json` | 2026-12-11 10:07 PST | 117 min | fresh |
+| `data/github-status.json` | 2026-12-11 11:42 PST | 21 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-11 11:43 PST | 20 min | fresh |
+| `data/repo-pulse.json` | 2026-12-11 11:43 PST | 21 min | fresh |
