@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-11 08:47:14 PST",
+  "fetched_at": "2026-12-11 10:31:59 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50854703,
-      "title": "Stop the STOP CSAM Act",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "score": 311
+      "id": 50856029,
+      "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+      "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+      "score": 103
     },
     {
       "rank": 2,
       "id": 50850418,
-      "title": "OpenFace \u2013 a permanent archive for open-source AI models",
+      "title": "OpenFace \u2013 A permanent archive for open-source AI models",
       "url": "https://openface.co/",
-      "score": 375
+      "score": 610
     },
     {
       "rank": 3,
-      "id": 50848787,
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "score": 879
+      "id": 50856305,
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "score": 19
     },
     {
       "rank": 4,
-      "id": 50853931,
-      "title": "Radius",
-      "url": "https://earendil.com/posts/radius/",
-      "score": 129
+      "id": 50855832,
+      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "score": 43
     },
     {
       "rank": 5,
-      "id": 50836838,
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "score": 330
+      "id": 50848787,
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 969
     },
     {
       "rank": 6,
-      "id": 50854831,
-      "title": "Ask HN: Technical Books for Learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "score": 32
+      "id": 50836838,
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "score": 377
     },
     {
       "rank": 7,
-      "id": 50850084,
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "score": 313
-    },
-    {
-      "rank": 8,
-      "id": 50851912,
-      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "score": 341
-    },
-    {
-      "rank": 9,
       "id": 50852427,
       "title": "A Statement from Cryptography Researchers",
       "url": "https://cryptography-letter.ai",
-      "score": 71
+      "score": 162
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "id": 50850084,
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "score": 367
+    },
+    {
+      "rank": 9,
       "id": 50854826,
       "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
       "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
-      "score": 8
+      "score": 26
+    },
+    {
+      "rank": 10,
+      "id": 50854703,
+      "title": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "score": 552
     }
   ]
 }
