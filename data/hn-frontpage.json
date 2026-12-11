@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10 20:54:29 PST",
+  "fetched_at": "2026-12-10 20:55:16 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,7 +14,7 @@
       "id": 50847451,
       "title": "Pretraining Data Can Play a Large Role in Misalignment",
       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "score": 90
+      "score": 91
     },
     {
       "rank": 3,
@@ -35,7 +35,7 @@
       "id": 50847856,
       "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "score": 205
+      "score": 208
     },
     {
       "rank": 6,
