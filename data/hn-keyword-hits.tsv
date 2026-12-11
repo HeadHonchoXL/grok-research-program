@@ -65,3 +65,4 @@ time_pt	keyword	hn_id	title	run_url
 2026-12-11T08:47:16-0800	agent	50779419	The bitter lesson for agent memory	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48828869865
 2026-12-11T10:32:01-0800	agent	50855832	I asked my agent for a Kubernetes cluster. It built me Buubernetes	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48848283161
 2026-12-11T10:32:01-0800	\bmodels\b	50850418	OpenFace – A permanent archive for open-source AI models	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48848283161
+2026-12-11T11:42:47-0800	\bLLMs?\b	50855968	We May Not Need Backpropagation to Fine-Tune LLMs Anymore	https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861071820
