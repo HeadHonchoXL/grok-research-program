@@ -1,10 +1,10 @@
 # Build dashboard
 
-Generated: 2026-12-11 04:02:43 PST by scripts/build-dashboard.sh
+Generated: 2026-12-11 05:58:44 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
-- Open items: 132
+- Open items: 133
 - Done items: 98
 
 Open items:
@@ -141,10 +141,11 @@ Open items:
 - look-at-us-draft-law
 - look-at-multifactor-yc-f25
 - look-at-us-govt-and
+- look-at-openface-a-permanent
 
 ## Last 10 receipts
 
-- [2026-12-06-status-sticky-comment.md](receipts/2026-12-06-status-sticky-comment.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
@@ -152,43 +153,43 @@ Open items:
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
-- [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
+- [2026-12-06-hot-skips-built-lines.md](receipts/2026-12-06-hot-skips-built-lines.md)
+- [2026-12-06-issue-ops-build-comment.md](receipts/2026-12-06-issue-ops-build-comment.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-11T12:02:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48778654741 |
-| event-search | completed | success | schedule | 2026-12-11T11:59:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48778092971 |
-| github-status | completed | success | schedule | 2026-12-11T11:20:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48772157952 |
-| heartbeat | completed | success | schedule | 2026-12-11T11:05:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48769743007 |
-| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-11T10:55:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48768196822 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-11T10:55:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48768161877 |
-| repo-pulse | completed | failure | workflow_dispatch | 2026-12-11T10:54:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48768079623 |
-| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-11T10:54:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48768076585 |
-| github-status | completed | failure | workflow_dispatch | 2026-12-11T10:54:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48768073277 |
-| build-chain | completed | failure | schedule | 2026-12-11T10:54:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48768037474 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-11T13:58:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797341725 |
+| label-to-backlog | completed | success | workflow_dispatch | 2026-12-11T13:58:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797306301 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-11T13:57:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797268250 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-11T13:57:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797263888 |
+| github-status | completed | success | workflow_dispatch | 2026-12-11T13:57:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797260177 |
+| build-chain | in_progress |  | schedule | 2026-12-11T13:57:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797242109 |
+| close-built-look-at | completed | success | schedule | 2026-12-11T13:51:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48796189736 |
+| research-cycle | completed | success | schedule | 2026-12-11T13:10:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48789459169 |
+| github-status | completed | success | schedule | 2026-12-11T13:07:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48788855919 |
+| heartbeat | completed | success | schedule | 2026-12-11T12:54:19Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48786770980 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-11 03:20:39 PST
+- Snapshot fetched: 2026-12-11 05:07:15 PST
 
 ## GitHub API budget
 
-- Core: 4888/5000 left, resets 2026-12-11 03:17:24 PST
-- GraphQL: 4991/5000 left, resets 2026-12-11 03:50:30 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-11 03:05:31 PST
+- Core: 4992/5000 left, resets 2026-12-11 04:59:22 PST
+- GraphQL: 4993/5000 left, resets 2026-12-11 05:37:02 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-11 04:54:24 PST
 
 ## Pulse
 
 - Open issues: 160
-- Latest commit: `f1650b4` data: hn frontpage snapshot (github-actions[bot], 2026-12-11T10:54:27Z)
+- Latest commit: `d61ce9a` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-11T12:04:58Z)
 - Latest tag: none
-- Last 10 runs: 5 success / 3 failure / 0 skipped / 2 other (in progress, cancelled)
-- Pulse fetched: 2026-12-11 02:55:08 PST
+- Last 10 runs: 6 success / 3 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-11 04:06:56 PST
 
 ## Group A wakes
 
@@ -206,10 +207,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/) — 41 points
-- #2 [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) — 486 points
-- #3 [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/) — 101 points
-- Snapshot fetched: 2026-12-11 02:55:23 PST
+- #1 [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) — 592 points
+- #2 [Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/) — 104 points
+- #3 [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/) — 165 points
+- Snapshot fetched: 2026-12-11 04:36:59 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -224,7 +225,7 @@ Open items:
 | `\bCI\b` | 1 | never |
 | `\bautomation\b` | 0 (dead) | never |
 | `\bmath\b` | 1 | never |
-| `\bmodels\b` | 5 | never |
+| `\bmodels\b` | 6 | never |
 
 ### Last chain
 
@@ -246,8 +247,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-11 03:05 PST | 57 min | fresh |
-| `data/github-events.json` | 2026-12-11 02:21 PST | 101 min | fresh |
-| `data/github-status.json` | 2026-12-11 03:20 PST | 42 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-11 02:55 PST | 67 min | fresh |
-| `data/repo-pulse.json` | 2026-12-11 02:55 PST | 67 min | fresh |
+| `data/gh-rate.json` | 2026-12-11 04:54 PST | 64 min | fresh |
+| `data/github-events.json` | 2026-12-11 04:04 PST | 113 min | fresh |
+| `data/github-status.json` | 2026-12-11 05:07 PST | 51 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-11 04:36 PST | 81 min | fresh |
+| `data/repo-pulse.json` | 2026-12-11 04:06 PST | 111 min | fresh |
