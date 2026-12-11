@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11 14:22:03 PST",
+  "fetched_at": "2026-12-11 14:22:55 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50857431,
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "score": 804
+      "score": 805
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 50857365,
       "title": "Jank is being renamed to ClojureNative",
       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "score": 197
+      "score": 198
     },
     {
       "rank": 4,
@@ -49,7 +49,7 @@
       "id": 50850418,
       "title": "OpenFace \u2013 A permanent archive for open-source AI models",
       "url": "https://openface.co/",
-      "score": 806
+      "score": 807
     },
     {
       "rank": 8,
@@ -63,7 +63,7 @@
       "id": 50858627,
       "title": "IBM banning communications about HashiCorp incident",
       "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-      "score": 159
+      "score": 160
     },
     {
       "rank": 10,
