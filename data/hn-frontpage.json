@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11 08:46:47 PST",
+  "fetched_at": "2026-12-11 08:47:14 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50854703,
       "title": "Stop the STOP CSAM Act",
       "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "score": 305
+      "score": 311
     },
     {
       "rank": 2,
@@ -18,17 +18,17 @@
     },
     {
       "rank": 3,
+      "id": 50848787,
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 879
+    },
+    {
+      "rank": 4,
       "id": 50853931,
       "title": "Radius",
       "url": "https://earendil.com/posts/radius/",
       "score": 129
-    },
-    {
-      "rank": 4,
-      "id": 50848787,
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "score": 877
     },
     {
       "rank": 5,
@@ -49,14 +49,14 @@
       "id": 50850084,
       "title": "Compromising Global Passport, Visa and Immigration Systems",
       "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "score": 312
+      "score": 313
     },
     {
       "rank": 8,
       "id": 50851912,
       "title": "Whoops We All Relied on Microsoft and Got Burned Again",
       "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "score": 340
+      "score": 341
     },
     {
       "rank": 9,
