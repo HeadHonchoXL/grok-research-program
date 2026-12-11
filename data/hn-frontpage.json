@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11 05:57:52 PST",
+  "fetched_at": "2026-12-11 05:58:18 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 50851912,
       "title": "Whoops We All Relied on Microsoft and Got Burned Again",
       "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "score": 136
+      "score": 137
     },
     {
       "rank": 2,
       "id": 50852005,
       "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "score": 364
+      "score": 367
     },
     {
       "rank": 3,
@@ -28,7 +28,7 @@
       "id": 50836838,
       "title": "DeepSeek weighs $250B IPO, filing by February",
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "score": 219
+      "score": 221
     },
     {
       "rank": 5,
