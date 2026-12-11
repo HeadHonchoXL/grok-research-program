@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11 00:06:59 PST",
+  "fetched_at": "2026-12-11 00:07:19 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50848787,
       "title": "Is your son an open source AI hacker?",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "score": 280
+      "score": 281
     },
     {
       "rank": 2,
@@ -35,7 +35,7 @@
       "id": 50842081,
       "title": "Evangelion UI",
       "url": "https://www.ff.bio/ui/evangelion",
-      "score": 630
+      "score": 631
     },
     {
       "rank": 6,
