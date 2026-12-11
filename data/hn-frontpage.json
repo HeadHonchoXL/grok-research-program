@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10 16:18:34 PST",
+  "fetched_at": "2026-12-10 17:58:27 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50843712,
       "title": "GitLab pushes a prompt injection to every instance",
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "score": 338
+      "score": 400
     },
     {
       "rank": 2,
-      "id": 50844197,
-      "title": "Bring back netbooks please",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "score": 128
-    },
-    {
-      "rank": 3,
-      "id": 50841026,
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "score": 396
-    },
-    {
-      "rank": 4,
-      "id": 50843521,
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "score": 269
-    },
-    {
-      "rank": 5,
       "id": 50823234,
       "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
       "url": "https://thanosapollo.org/posts/romacs-intro/",
-      "score": 48
+      "score": 114
+    },
+    {
+      "rank": 3,
+      "id": 50844197,
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "score": 186
+    },
+    {
+      "rank": 4,
+      "id": 50841026,
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "score": 417
+    },
+    {
+      "rank": 5,
+      "id": 50843521,
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "score": 333
     },
     {
       "rank": 6,
       "id": 50842081,
       "title": "Evangelion UI",
       "url": "https://www.ff.bio/ui/evangelion",
-      "score": 195
+      "score": 294
     },
     {
       "rank": 7,
-      "id": 50843876,
-      "title": "Visualizing code helps a lot",
-      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-      "score": 122
+      "id": 50846306,
+      "title": "Breaking HDCP 2.x \u2013 Part 1: Keys in the Firmware",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "score": 53
     },
     {
       "rank": 8,
-      "id": 50843120,
-      "title": "Grafana introduces open-weight models for Observability",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "score": 138
+      "id": 50846892,
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "score": 22
     },
     {
       "rank": 9,
-      "id": 50837516,
-      "title": "Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "score": 626
+      "id": 50843876,
+      "title": "Visualizing code helps a lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "score": 145
     },
     {
       "rank": 10,
-      "id": 50843623,
-      "title": "MyTcl Is a Tcl/Tk IDE",
-      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
-      "score": 81
+      "id": 50837516,
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "score": 657
     }
   ]
 }
