@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11 02:54:27 PST",
+  "fetched_at": "2026-12-11 02:55:23 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -21,28 +21,28 @@
       "id": 50836838,
       "title": "DeepSeek weighs $250B IPO, filing by February",
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "score": 100
+      "score": 101
     },
     {
       "rank": 4,
       "id": 50843712,
       "title": "GitLab pushes a prompt injection to every instance",
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "score": 646
+      "score": 647
     },
     {
       "rank": 5,
       "id": 50842081,
       "title": "Evangelion UI",
       "url": "https://www.ff.bio/ui/evangelion",
-      "score": 760
+      "score": 761
     },
     {
       "rank": 6,
       "id": 50847550,
       "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "score": 226
+      "score": 227
     },
     {
       "rank": 7,
