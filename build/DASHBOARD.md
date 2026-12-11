@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-11 12:04:23 PST by scripts/build-dashboard.sh
+Generated: 2026-12-11 13:44:00 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -148,51 +148,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
-- [2026-12-06-seen-again-skip-built-bump-wake.md](receipts/2026-12-06-seen-again-skip-built-bump-wake.md)
+- [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
+- [2026-12-06-orphan-receipt-auto-salvage.md](receipts/2026-12-06-orphan-receipt-auto-salvage.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
-- [2026-12-06-seen-again-count-label.md](receipts/2026-12-06-seen-again-count-label.md)
-- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
+- [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-11T20:04:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48864890951 |
+| build-dashboard | in_progress |  | schedule | 2026-12-11T21:43:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48882128067 |
+| event-search | completed | success | schedule | 2026-12-11T21:40:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48881494686 |
+| heartbeat | completed | success | schedule | 2026-12-11T20:44:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48871912449 |
+| event-log | completed | success | schedule | 2026-12-11T20:37:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48870702641 |
+| hn-frontpage | completed | success | schedule | 2026-12-11T20:35:53Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48870474737 |
+| github-status | completed | success | schedule | 2026-12-11T20:17:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48867220835 |
+| repo-pulse | completed | success | schedule | 2026-12-11T20:07:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48865499504 |
+| github-events | completed | success | schedule | 2026-12-11T20:06:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48865267486 |
+| build-dashboard | completed | success | schedule | 2026-12-11T20:04:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48864890951 |
 | event-search | completed | success | schedule | 2026-12-11T19:59:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48864023743 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-11T19:43:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861240967 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-11T19:43:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861180051 |
-| label-to-backlog | completed | success | workflow_dispatch | 2026-12-11T19:42:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861117986 |
-| repo-pulse | completed | failure | workflow_dispatch | 2026-12-11T19:42:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861075563 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-11T19:42:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861071820 |
-| github-status | completed | success | workflow_dispatch | 2026-12-11T19:42:35Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861068270 |
-| build-chain | completed | success | schedule | 2026-12-11T19:42:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48861049580 |
-| close-built-look-at | completed | success | schedule | 2026-12-11T19:35:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48859754567 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-11 11:42:47 PST
+- Snapshot fetched: 2026-12-11 12:17:31 PST
 
 ## GitHub API budget
 
-- Core: 5000/5000 left, resets 2026-12-11 12:09:38 PST
-- GraphQL: 4997/5000 left, resets 2026-12-11 11:57:40 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-11 11:09:38 PST
+- Core: 5000/5000 left, resets 2026-12-11 13:44:15 PST
+- GraphQL: 4998/5000 left, resets 2026-12-11 13:17:34 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-11 12:44:15 PST
 
 ## Pulse
 
 - Open issues: 160
-- Latest commit: `63b9406` backlog: label build on issue #190 (github-actions[bot], 2026-12-11T19:43:00Z)
+- Latest commit: `24b0163` data: build dashboard (github-actions[bot], 2026-12-11T20:04:25Z)
 - Latest tag: none
-- Last 10 runs: 7 success / 1 failure / 0 skipped / 2 other (in progress, cancelled)
-- Pulse fetched: 2026-12-11 11:43:22 PST
+- Last 10 runs: 8 success / 1 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-11 12:07:49 PST
 
 ## Group A wakes
 
@@ -210,10 +210,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) — 339 points
-- #2 [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone) — 262 points
-- #3 [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) — 54 points
-- Snapshot fetched: 2026-12-11 11:43:42 PST
+- #1 [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) — 532 points
+- #2 [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone) — 327 points
+- #3 [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/) — 158 points
+- Snapshot fetched: 2026-12-11 12:35:59 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -250,8 +250,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-11 11:09 PST | 54 min | fresh |
-| `data/github-events.json` | 2026-12-11 10:07 PST | 117 min | fresh |
-| `data/github-status.json` | 2026-12-11 11:42 PST | 21 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-11 11:43 PST | 20 min | fresh |
-| `data/repo-pulse.json` | 2026-12-11 11:43 PST | 21 min | fresh |
+| `data/gh-rate.json` | 2026-12-11 12:44 PST | 59 min | fresh |
+| `data/github-events.json` | 2026-12-11 10:07 PST | 217 min | **STALE** |
+| `data/github-status.json` | 2026-12-11 12:17 PST | 86 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-11 12:35 PST | 68 min | fresh |
+| `data/repo-pulse.json` | 2026-12-11 12:07 PST | 96 min | fresh |
