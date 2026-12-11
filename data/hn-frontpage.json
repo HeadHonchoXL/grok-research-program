@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10 20:50:09 PST",
+  "fetched_at": "2026-12-10 20:54:29 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50843712,
       "title": "GitLab pushes a prompt injection to every instance",
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "score": 506
+      "score": 507
     },
     {
       "rank": 2,
@@ -21,56 +21,56 @@
       "id": 50844197,
       "title": "Bring back netbooks please",
       "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "score": 270
+      "score": 271
     },
     {
       "rank": 4,
       "id": 50842081,
       "title": "Evangelion UI",
       "url": "https://www.ff.bio/ui/evangelion",
-      "score": 436
+      "score": 443
     },
     {
       "rank": 5,
       "id": 50847856,
       "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "score": 192
+      "score": 205
     },
     {
       "rank": 6,
       "id": 50843521,
       "title": "Attention really is all you need",
       "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "score": 430
+      "score": 431
     },
     {
       "rank": 7,
       "id": 50841026,
       "title": "Gemini Transcribe 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "score": 454
+      "score": 455
     },
     {
       "rank": 8,
+      "id": 50821077,
+      "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
+      "url": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
+      "score": 21
+    },
+    {
+      "rank": 9,
       "id": 50846306,
       "title": "Breaking HDCP 2.x \u2013 Part 1: Keys in the Firmware",
       "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
       "score": 109
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": 50823234,
       "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
       "url": "https://thanosapollo.org/posts/romacs-intro/",
       "score": 169
-    },
-    {
-      "rank": 10,
-      "id": 50821077,
-      "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
-      "url": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
-      "score": 20
     }
   ]
 }
