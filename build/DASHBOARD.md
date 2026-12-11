@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-11 06:27:43 PST by scripts/build-dashboard.sh
+Generated: 2026-12-11 08:09:20 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -146,51 +146,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
+- [2026-12-06-status-sticky-comment.md](receipts/2026-12-06-status-sticky-comment.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
-- [2026-12-06-receipts-wake-group-a.md](receipts/2026-12-06-receipts-wake-group-a.md)
+- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
 - [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-11T14:27:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48802561029 |
+| build-dashboard | in_progress |  | schedule | 2026-12-11T16:09:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48821681540 |
+| event-search | completed | success | schedule | 2026-12-11T16:02:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48820414255 |
+| github-status | completed | success | schedule | 2026-12-11T15:21:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48812593725 |
+| event-log | completed | success | schedule | 2026-12-11T14:56:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48807905882 |
+| hn-frontpage | completed | success | schedule | 2026-12-11T14:56:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48807829384 |
+| heartbeat | completed | success | schedule | 2026-12-11T14:41:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48805150213 |
+| repo-pulse | completed | success | schedule | 2026-12-11T14:31:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48803296783 |
+| github-events | completed | success | schedule | 2026-12-11T14:30:02Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48802982149 |
+| build-dashboard | completed | success | schedule | 2026-12-11T14:27:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48802561029 |
 | event-search | completed | success | schedule | 2026-12-11T14:20:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48801298785 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-11T13:58:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797341725 |
-| label-to-backlog | completed | success | workflow_dispatch | 2026-12-11T13:58:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797306301 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-11T13:57:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797268250 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-11T13:57:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797263888 |
-| github-status | completed | success | workflow_dispatch | 2026-12-11T13:57:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797260177 |
-| build-chain | completed | success | schedule | 2026-12-11T13:57:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48797242109 |
-| close-built-look-at | completed | success | schedule | 2026-12-11T13:51:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48796189736 |
-| research-cycle | completed | success | schedule | 2026-12-11T13:10:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48789459169 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-11 05:57:49 PST
+- Snapshot fetched: 2026-12-11 07:21:36 PST
 
 ## GitHub API budget
 
-- Core: 4992/5000 left, resets 2026-12-11 04:59:22 PST
-- GraphQL: 4993/5000 left, resets 2026-12-11 05:37:02 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-11 04:54:24 PST
+- Core: 4935/5000 left, resets 2026-12-11 06:57:43 PST
+- GraphQL: 4981/5000 left, resets 2026-12-11 06:51:28 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-11 06:41:59 PST
 
 ## Pulse
 
 - Open issues: 160
-- Latest commit: `db9d9c4` data: github status snapshot (github-actions[bot], 2026-12-11T13:57:49Z)
+- Latest commit: `0b66ab0` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-11T14:30:11Z)
 - Latest tag: none
-- Last 10 runs: 6 success / 0 failure / 0 skipped / 4 other (in progress, cancelled)
-- Pulse fetched: 2026-12-11 05:57:55 PST
+- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-11 06:31:51 PST
 
 ## Group A wakes
 
@@ -208,10 +208,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) — 137 points
-- #2 [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — 367 points
-- #3 [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) — 685 points
-- Snapshot fetched: 2026-12-11 05:58:18 PST
+- #1 [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — 819 points
+- #2 [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) — 746 points
+- #3 [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/) — 262 points
+- Snapshot fetched: 2026-12-11 06:56:32 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -221,7 +221,7 @@ Open items:
 | `webhook` | 0 (dead) | never |
 | `agent` | 45 | 2026-12-11T05:58:20-0800 |
 | `\bMCP\b` | 0 (dead) | never |
-| `\bLLMs?\b` | 7 | never |
+| `\bLLMs?\b` | 8 | never |
 | `\bcron\b` | 0 (dead) | never |
 | `\bCI\b` | 1 | never |
 | `\bautomation\b` | 0 (dead) | never |
@@ -248,8 +248,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-11 04:54 PST | 93 min | fresh |
-| `data/github-events.json` | 2026-12-11 04:04 PST | 142 min | **STALE** |
-| `data/github-status.json` | 2026-12-11 05:57 PST | 29 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-11 05:58 PST | 29 min | fresh |
-| `data/repo-pulse.json` | 2026-12-11 05:57 PST | 29 min | fresh |
+| `data/gh-rate.json` | 2026-12-11 06:41 PST | 87 min | fresh |
+| `data/github-events.json` | 2026-12-11 06:30 PST | 99 min | fresh |
+| `data/github-status.json` | 2026-12-11 07:21 PST | 47 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-11 06:56 PST | 72 min | fresh |
+| `data/repo-pulse.json` | 2026-12-11 06:31 PST | 97 min | fresh |
