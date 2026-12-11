@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11 14:17:32 PST",
+  "fetched_at": "2026-12-11 14:22:03 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,63 +7,63 @@
       "id": 50857431,
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "score": 791
+      "score": 804
     },
     {
       "rank": 2,
       "id": 50856761,
       "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
       "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "score": 339
+      "score": 346
     },
     {
       "rank": 3,
       "id": 50857365,
       "title": "Jank is being renamed to ClojureNative",
       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "score": 192
+      "score": 197
     },
     {
       "rank": 4,
       "id": 50859578,
       "title": "Portable Markdown \u2013 A PDF Alternative",
       "url": "https://portablemarkdown.com",
-      "score": 28
+      "score": 30
     },
     {
       "rank": 5,
-      "id": 50855968,
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "score": 143
-    },
-    {
-      "rank": 6,
-      "id": 50850418,
-      "title": "OpenFace \u2013 A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "score": 800
-    },
-    {
-      "rank": 7,
       "id": 50856699,
       "title": "Crush v1.0.0",
       "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "score": 134
+      "score": 135
+    },
+    {
+      "rank": 6,
+      "id": 50855968,
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "score": 145
+    },
+    {
+      "rank": 7,
+      "id": 50850418,
+      "title": "OpenFace \u2013 A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "score": 806
     },
     {
       "rank": 8,
       "id": 50856392,
       "title": "Lean is cool, but have you heard of Dafny?",
       "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-      "score": 106
+      "score": 109
     },
     {
       "rank": 9,
       "id": 50858627,
       "title": "IBM banning communications about HashiCorp incident",
       "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-      "score": 148
+      "score": 159
     },
     {
       "rank": 10,
