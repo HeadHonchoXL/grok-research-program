@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12 08:24:14 PST",
+  "fetched_at": "2026-12-12 09:18:33 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50864336,
       "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
       "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "score": 261
+      "score": 328
     },
     {
       "rank": 2,
       "id": 50863065,
       "title": "Search smuggling: AI rigs its research to prove its point",
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "score": 463
+      "score": 509
     },
     {
       "rank": 3,
-      "id": 50857431,
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "score": 1621
-    },
-    {
-      "rank": 4,
-      "id": 50864434,
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "score": 102
-    },
-    {
-      "rank": 5,
-      "id": 50853798,
-      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
-      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
-      "score": 55
-    },
-    {
-      "rank": 6,
       "id": 50866006,
       "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
       "url": "https://github.com/dadanobel/ptolemy",
-      "score": 14
+      "score": 36
+    },
+    {
+      "rank": 4,
+      "id": 50867211,
+      "title": "A critical Home Assistant bug",
+      "url": "https://lwn.net/Articles/1113166/",
+      "score": 5
+    },
+    {
+      "rank": 5,
+      "id": 50857431,
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1643
+    },
+    {
+      "rank": 6,
+      "id": 50864434,
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "score": 121
     },
     {
       "rank": 7,
       "id": 50862859,
       "title": "Notes on the TRACE Act",
       "url": "https://neilmacintyre.com/posts/trace-act/",
-      "score": 237
+      "score": 266
     },
     {
       "rank": 8,
       "id": 50866224,
       "title": "Where We Live, and Where We Don't",
       "url": "https://wherewelive.bogachev.fr/",
-      "score": 25
+      "score": 50
     },
     {
       "rank": 9,
-      "id": 50861500,
-      "title": "How Diplomats See the World",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "score": 445
+      "id": 50866496,
+      "title": "Southern Ocean nears ominous shell-dissolving threshold",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "score": 9
     },
     {
       "rank": 10,
-      "id": 50838363,
-      "title": "Show HN: I built a retro game console for my kids",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "score": 333
+      "id": 50853798,
+      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "score": 66
     }
   ]
 }
