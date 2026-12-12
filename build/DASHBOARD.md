@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-12 11:56:09 PST by scripts/build-dashboard.sh
+Generated: 2026-12-12 13:44:10 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -148,8 +148,8 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-seen-again-skip-built-bump-wake.md](receipts/2026-12-06-seen-again-skip-built-bump-wake.md)
-- [2026-12-06-issue-ops-help-lint-fix.md](receipts/2026-12-06-issue-ops-help-lint-fix.md)
+- [2026-12-06-sweep-stale-deleted-file.md](receipts/2026-12-06-sweep-stale-deleted-file.md)
+- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
@@ -163,36 +163,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-12T19:55:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49019121209 |
-| event-search | completed | success | schedule | 2026-12-12T19:50:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49018628552 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-12T19:30:35Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49016533652 |
-| github-status | completed | success | workflow_dispatch | 2026-12-12T19:30:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49016489632 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-12T19:29:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49016442747 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-12T19:29:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49016440166 |
-| github-status | completed | failure | workflow_dispatch | 2026-12-12T19:29:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49016437825 |
-| build-chain | completed | success | schedule | 2026-12-12T19:29:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49016426609 |
-| event-log | completed | success | schedule | 2026-12-12T19:27:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49016245296 |
-| hn-frontpage | completed | success | schedule | 2026-12-12T19:26:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49016079108 |
+| build-dashboard | in_progress |  | schedule | 2026-12-12T21:44:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49030061994 |
+| event-search | completed | success | schedule | 2026-12-12T21:41:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49029837725 |
+| heartbeat | completed | success | schedule | 2026-12-12T21:37:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49029450979 |
+| event-log | completed | success | schedule | 2026-12-12T21:21:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49027786328 |
+| hn-frontpage | completed | success | schedule | 2026-12-12T21:19:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49027558561 |
+| heartbeat | completed | success | schedule | 2026-12-12T20:17:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49021300736 |
+| github-status | completed | success | schedule | 2026-12-12T20:09:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49020464195 |
+| repo-pulse | completed | success | schedule | 2026-12-12T20:00:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49019530654 |
+| github-events | completed | success | schedule | 2026-12-12T19:58:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49019407241 |
+| build-dashboard | completed | success | schedule | 2026-12-12T19:55:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49019121209 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-12 11:30:18 PST
+- Snapshot fetched: 2026-12-12 12:09:14 PST
 
 ## GitHub API budget
 
-- Core: 4993/5000 left, resets 2026-12-12 11:29:43 PST
-- GraphQL: 4995/5000 left, resets 2026-12-12 11:49:34 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-12 10:57:04 PST
+- Core: 4999/5000 left, resets 2026-12-12 14:21:42 PST
+- GraphQL: 4998/5000 left, resets 2026-12-12 14:19:19 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-12 13:37:54 PST
 
 ## Pulse
 
 - Open issues: 160
-- Latest commit: `d5f6b4f` data: hn frontpage snapshot (github-actions[bot], 2026-12-12T19:29:52Z)
+- Latest commit: `f9b9ab8` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-12T19:59:05Z)
 - Latest tag: none
-- Last 10 runs: 7 success / 1 failure / 0 skipped / 2 other (in progress, cancelled)
-- Pulse fetched: 2026-12-12 11:30:01 PST
+- Last 10 runs: 8 success / 1 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-12 12:00:20 PST
 
 ## Group A wakes
 
@@ -210,10 +210,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) — 211 points
-- #2 [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) — 114 points
-- #3 [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) — 71 points
-- Snapshot fetched: 2026-12-12 11:30:47 PST
+- #1 [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) — 354 points
+- #2 [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) — 179 points
+- #3 [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) — 174 points
+- Snapshot fetched: 2026-12-12 13:19:16 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -250,8 +250,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-12 10:57 PST | 59 min | fresh |
-| `data/github-events.json` | 2026-12-12 10:38 PST | 77 min | fresh |
-| `data/github-status.json` | 2026-12-12 11:30 PST | 25 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-12 11:30 PST | 25 min | fresh |
-| `data/repo-pulse.json` | 2026-12-12 11:30 PST | 26 min | fresh |
+| `data/gh-rate.json` | 2026-12-12 13:37 PST | 6 min | fresh |
+| `data/github-events.json` | 2026-12-12 11:59 PST | 105 min | fresh |
+| `data/github-status.json` | 2026-12-12 12:09 PST | 94 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-12 13:19 PST | 24 min | fresh |
+| `data/repo-pulse.json` | 2026-12-12 12:00 PST | 103 min | fresh |
