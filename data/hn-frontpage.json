@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-12 09:18:33 PST",
+  "fetched_at": "2026-12-12 11:26:10 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50864336,
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "score": 328
+      "id": 50867875,
+      "title": "OpenAI proves the abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "score": 207
     },
     {
       "rank": 2,
-      "id": 50863065,
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "score": 509
+      "id": 50867196,
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "score": 113
     },
     {
       "rank": 3,
-      "id": 50866006,
-      "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-      "url": "https://github.com/dadanobel/ptolemy",
-      "score": 36
+      "id": 50867581,
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "score": 69
     },
     {
       "rank": 4,
-      "id": 50867211,
-      "title": "A critical Home Assistant bug",
-      "url": "https://lwn.net/Articles/1113166/",
-      "score": 5
+      "id": 50864336,
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "score": 420
     },
     {
       "rank": 5,
-      "id": 50857431,
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "score": 1643
-    },
-    {
-      "rank": 6,
-      "id": 50864434,
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "score": 121
-    },
-    {
-      "rank": 7,
-      "id": 50862859,
-      "title": "Notes on the TRACE Act",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "score": 266
-    },
-    {
-      "rank": 8,
-      "id": 50866224,
-      "title": "Where We Live, and Where We Don't",
-      "url": "https://wherewelive.bogachev.fr/",
+      "id": 50867684,
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
       "score": 50
     },
     {
+      "rank": 6,
+      "id": 50863065,
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "score": 586
+    },
+    {
+      "rank": 7,
+      "id": 50857431,
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1697
+    },
+    {
+      "rank": 8,
+      "id": 50866006,
+      "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "score": 61
+    },
+    {
       "rank": 9,
-      "id": 50866496,
-      "title": "Southern Ocean nears ominous shell-dissolving threshold",
-      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-      "score": 9
+      "id": 50866224,
+      "title": "Where We Live, and Where We Don't",
+      "url": "https://wherewelive.bogachev.fr/",
+      "score": 98
     },
     {
       "rank": 10,
-      "id": 50853798,
-      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
-      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
-      "score": 66
+      "id": 50864434,
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "score": 152
     }
   ]
 }
