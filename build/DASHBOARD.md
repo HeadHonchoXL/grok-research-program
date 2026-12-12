@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-12 08:41:45 PST by scripts/build-dashboard.sh
+Generated: 2026-12-12 09:41:54 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -148,14 +148,14 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
+- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
-- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
-- [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
-- [2026-12-06-regex-expect-negative-test.md](receipts/2026-12-06-regex-expect-negative-test.md)
+- [2026-12-06-salvage-test-in-ship-gate.md](receipts/2026-12-06-salvage-test-in-ship-gate.md)
+- [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
+- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
+- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
 - [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
 - [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
 
@@ -163,36 +163,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-12T16:41:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48999107995 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-12T16:24:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48997284866 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-12T16:23:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48997242069 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-12T16:23:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48997239495 |
-| github-status | completed | success | workflow_dispatch | 2026-12-12T16:23:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48997236647 |
-| build-chain | completed | success | schedule | 2026-12-12T16:23:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48997225995 |
-| close-built-look-at | completed | success | schedule | 2026-12-12T16:19:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48996815654 |
-| daily-summary | completed | success | schedule | 2026-12-12T15:51:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48993902033 |
-| github-status | completed | success | schedule | 2026-12-12T15:48:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48993627828 |
-| repo-pulse | completed | success | schedule | 2026-12-12T15:42:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48993084241 |
+| build-dashboard | in_progress |  | schedule | 2026-12-12T17:41:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49005336538 |
+| event-search | completed | success | schedule | 2026-12-12T17:34:35Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49004588792 |
+| daily-green-check | completed | success | schedule | 2026-12-12T17:24:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49003578885 |
+| workflow-map | completed | success | schedule | 2026-12-12T17:20:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49003100243 |
+| event-log | completed | success | schedule | 2026-12-12T17:20:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49003099786 |
+| hn-frontpage | completed | success | schedule | 2026-12-12T17:18:27Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49002910145 |
+| heartbeat | completed | success | schedule | 2026-12-12T16:56:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49000646023 |
+| github-status | completed | success | schedule | 2026-12-12T16:52:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49000246899 |
+| repo-pulse | completed | success | schedule | 2026-12-12T16:47:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48999703870 |
+| github-events | completed | success | schedule | 2026-12-12T16:43:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/48999244183 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-12 08:23:42 PST
+- Snapshot fetched: 2026-12-12 08:52:51 PST
 
 ## GitHub API budget
 
-- Core: 4999/5000 left, resets 2026-12-12 08:18:57 PST
-- GraphQL: 4999/5000 left, resets 2026-12-12 08:16:29 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-12 07:34:17 PST
+- Core: 4938/5000 left, resets 2026-12-12 09:23:36 PST
+- GraphQL: 4992/5000 left, resets 2026-12-12 09:19:47 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-12 08:56:51 PST
 
 ## Pulse
 
 - Open issues: 160
-- Latest commit: `de350f3` data: hn frontpage snapshot (github-actions[bot], 2026-12-12T16:23:46Z)
+- Latest commit: `2efbe8c` data: build dashboard (github-actions[bot], 2026-12-12T16:41:47Z)
 - Latest tag: none
-- Last 10 runs: 8 success / 0 failure / 0 skipped / 2 other (in progress, cancelled)
-- Pulse fetched: 2026-12-12 08:23:55 PST
+- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-12 08:47:43 PST
 
 ## Group A wakes
 
@@ -210,10 +210,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups) — 261 points
-- #2 [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) — 463 points
-- #3 [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) — 1621 points
-- Snapshot fetched: 2026-12-12 08:24:14 PST
+- #1 [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups) — 328 points
+- #2 [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) — 509 points
+- #3 [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy) — 36 points
+- Snapshot fetched: 2026-12-12 09:18:33 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -250,8 +250,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-12 07:34 PST | 67 min | fresh |
-| `data/github-events.json` | 2026-12-12 06:02 PST | 159 min | **STALE** |
-| `data/github-status.json` | 2026-12-12 08:23 PST | 18 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-12 08:24 PST | 17 min | fresh |
-| `data/repo-pulse.json` | 2026-12-12 08:23 PST | 17 min | fresh |
+| `data/gh-rate.json` | 2026-12-12 08:56 PST | 45 min | fresh |
+| `data/github-events.json` | 2026-12-12 06:02 PST | 219 min | **STALE** |
+| `data/github-status.json` | 2026-12-12 08:52 PST | 49 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-12 09:18 PST | 23 min | fresh |
+| `data/repo-pulse.json` | 2026-12-12 08:47 PST | 54 min | fresh |
