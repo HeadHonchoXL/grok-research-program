@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12 02:35:01 PST",
+  "fetched_at": "2026-12-12 03:18:46 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50857431,
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "score": 1455
+      "score": 1482
     },
     {
       "rank": 2,
       "id": 50863065,
       "title": "Search smuggling: AI rigs its research to prove its point",
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "score": 112
+      "score": 149
     },
     {
       "rank": 3,
       "id": 50862859,
       "title": "Notes on the TRACE Act",
       "url": "https://neilmacintyre.com/posts/trace-act/",
-      "score": 128
+      "score": 141
     },
     {
       "rank": 4,
-      "id": 50860580,
-      "title": "Cosmopolitan v5.0",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "score": 297
+      "id": 50864368,
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "score": 10
     },
     {
       "rank": 5,
-      "id": 50838363,
-      "title": "Show HN: I built a retro game console for my kids",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "score": 258
+      "id": 50860580,
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "score": 307
     },
     {
       "rank": 6,
       "id": 50861500,
       "title": "How Diplomats See the World",
       "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "score": 255
+      "score": 281
     },
     {
       "rank": 7,
-      "id": 50859578,
-      "title": "Portable Markdown \u2013 A PDF Alternative",
-      "url": "https://portablemarkdown.com",
-      "score": 414
+      "id": 50838363,
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "score": 268
     },
     {
       "rank": 8,
-      "id": 50859662,
-      "title": "Detecting unreported random number generation in scientific papers",
-      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "score": 331
+      "id": 50859578,
+      "title": "Portable Markdown \u2013 A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "score": 424
     },
     {
       "rank": 9,
-      "id": 50829379,
-      "title": "Managing Ubuntu Desktops \"As Code\"",
-      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-      "score": 36
+      "id": 50859662,
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "score": 341
     },
     {
       "rank": 10,
-      "id": 50825488,
-      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
-      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
-      "score": 118
+      "id": 50829379,
+      "title": "Managing Ubuntu Desktops \"As Code\"",
+      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+      "score": 40
     }
   ]
 }
