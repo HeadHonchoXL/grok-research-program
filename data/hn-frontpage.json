@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12 05:30:47 PST",
+  "fetched_at": "2026-12-12 05:37:52 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,63 +7,63 @@
       "id": 50863065,
       "title": "Search smuggling: AI rigs its research to prove its point",
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "score": 275
+      "score": 286
     },
     {
       "rank": 2,
       "id": 50857431,
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "score": 1538
+      "score": 1540
     },
     {
       "rank": 3,
       "id": 50864336,
       "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
       "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "score": 51
+      "score": 56
     },
     {
       "rank": 4,
       "id": 50864434,
       "title": "Show HN: Building a Peer to Peer \"Internet\"",
       "url": "https://github.com/plainprince/pwb",
-      "score": 35
+      "score": 38
     },
     {
       "rank": 5,
       "id": 50862859,
       "title": "Notes on the TRACE Act",
       "url": "https://neilmacintyre.com/posts/trace-act/",
-      "score": 181
+      "score": 184
     },
     {
       "rank": 6,
       "id": 50853798,
       "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
       "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
-      "score": 5
+      "score": 10
     },
     {
       "rank": 7,
       "id": 50861500,
       "title": "How Diplomats See the World",
       "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "score": 351
+      "score": 360
     },
     {
       "rank": 8,
+      "id": 50838363,
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "score": 303
+    },
+    {
+      "rank": 9,
       "id": 50860580,
       "title": "Cosmopolitan v5.0",
       "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
       "score": 332
-    },
-    {
-      "rank": 9,
-      "id": 50838363,
-      "title": "Show HN: I built a retro game console for my kids",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "score": 301
     },
     {
       "rank": 10,
