@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12 11:29:52 PST",
+  "fetched_at": "2026-12-12 11:30:47 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50867875,
       "title": "OpenAI proves the abc conjecture [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "score": 210
+      "score": 211
     },
     {
       "rank": 2,
@@ -35,14 +35,14 @@
       "id": 50867684,
       "title": "QEMU is wasting your time",
       "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-      "score": 51
+      "score": 52
     },
     {
       "rank": 6,
       "id": 50863065,
       "title": "Search smuggling: AI rigs its research to prove its point",
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "score": 587
+      "score": 588
     },
     {
       "rank": 7,
@@ -63,7 +63,7 @@
       "id": 50866224,
       "title": "Where We Live, and Where We Don't",
       "url": "https://wherewelive.bogachev.fr/",
-      "score": 98
+      "score": 99
     },
     {
       "rank": 10,
