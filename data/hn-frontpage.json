@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11 17:55:37 PST",
+  "fetched_at": "2026-12-11 17:56:01 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -49,7 +49,7 @@
       "id": 50861594,
       "title": "Biology \u00b7 Left to Solve",
       "url": "https://lefttosolve.com/biology",
-      "score": 10
+      "score": 12
     },
     {
       "rank": 8,
