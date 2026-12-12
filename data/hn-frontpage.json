@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12 08:23:46 PST",
+  "fetched_at": "2026-12-12 08:24:14 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50864336,
       "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
       "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "score": 260
+      "score": 261
     },
     {
       "rank": 2,
@@ -28,7 +28,7 @@
       "id": 50864434,
       "title": "Show HN: Building a Peer to Peer \"Internet\"",
       "url": "https://github.com/plainprince/pwb",
-      "score": 101
+      "score": 102
     },
     {
       "rank": 5,
