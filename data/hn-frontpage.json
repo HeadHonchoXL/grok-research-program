@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11 20:45:55 PST",
+  "fetched_at": "2026-12-11 20:46:38 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -39,17 +39,17 @@
     },
     {
       "rank": 6,
-      "id": 50861500,
-      "title": "How Diplomats See the World",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "score": 61
-    },
-    {
-      "rank": 7,
       "id": 50857365,
       "title": "Jank is being renamed to ClojureNative",
       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "score": 325
+    },
+    {
+      "rank": 7,
+      "id": 50861500,
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "score": 61
     },
     {
       "rank": 8,
