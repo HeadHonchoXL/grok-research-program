@@ -1,0 +1,52 @@
+name: backlog-spec
+# backlog-spec-check: report unchecked build/BACKLOG.md items with blanks (no repo file named, no "Prove it" step),
+# commit data/backlog-spec.md, and label each blank Look at: issue "needs-spec" so it gets spelled out before building.
+on:
+  push:
+    branches: [main]
+    paths:
+      - build/BACKLOG.md
+      - scripts/backlog-spec-check.py
+      - .github/workflows/backlog-spec.yml
+  schedule:
+    - cron: "20 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  spec:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check backlog items for blanks
+        run: |
+          python3 scripts/backlog-spec-check.py build/BACKLOG.md --md data/backlog-spec.md --issues /tmp/blank-issues.txt | tee /tmp/spec.out
+          { echo "### backlog-spec"; echo; tail -1 /tmp/spec.out; echo; grep '^BLANK' /tmp/spec.out | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Label blank Look at issues needs-spec
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create needs-spec --color FBCA04 --description "Backlog item has blanks: no repo file or no Prove-it step" 2>/dev/null || true
+          while read -r n; do
+            [ -n "$n" ] || continue
+            state="$(gh issue view "$n" --json state --jq .state 2>/dev/null || echo MISSING)"
+            if [ "$state" = OPEN ]; then
+              gh issue edit "$n" --add-label needs-spec && echo "labeled #$n needs-spec"
+            else
+              echo "skip #$n ($state)"
+            fi
+          done < /tmp/blank-issues.txt
+
+      - name: Commit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/backlog-spec.md
+          git commit -m "data: backlog spec check [skip ci]" || echo "nothing new to commit"
+          git pull --rebase
+          git push
