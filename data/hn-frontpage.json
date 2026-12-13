@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13 02:38:58 PST",
+  "fetched_at": "2026-12-13 02:41:40 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,35 +7,35 @@
       "id": 50873078,
       "title": "Memory safe C and C++, checked at compile time",
       "url": "https://safe-c-project.github.io/",
-      "score": 155
+      "score": 157
     },
     {
       "rank": 2,
       "id": 50872798,
       "title": "Ask HN: What are you optimistic about?",
       "url": "https://news.ycombinator.com/item?id=50872798",
-      "score": 119
+      "score": 120
     },
     {
       "rank": 3,
       "id": 50870018,
       "title": "I found re-used images in Alzheimer's papers",
       "url": "https://science.caseyhandmer.com/alzheimers/",
-      "score": 538
+      "score": 540
     },
     {
       "rank": 4,
       "id": 50870672,
       "title": "The extended Riemann hypothesis",
       "url": "https://math.mit.edu/~drew/erh/",
-      "score": 376
+      "score": 377
     },
     {
       "rank": 5,
       "id": 50874344,
       "title": "Ace Music V1 Flash: Local open weight text to song",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "score": 14
+      "score": 15
     },
     {
       "rank": 6,
@@ -49,21 +49,21 @@
       "id": 50872883,
       "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
       "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "score": 100
+      "score": 101
     },
     {
       "rank": 8,
-      "id": 50873458,
-      "title": "Oxford Handbooks",
-      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-      "score": 35
-    },
-    {
-      "rank": 9,
       "id": 50871407,
       "title": "Installing PWA just became way easier",
       "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
       "score": 198
+    },
+    {
+      "rank": 9,
+      "id": 50873458,
+      "title": "Oxford Handbooks",
+      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "score": 36
     },
     {
       "rank": 10,
