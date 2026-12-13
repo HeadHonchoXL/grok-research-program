@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13 05:42:14 PST",
+  "fetched_at": "2026-12-13 05:44:26 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 50874752,
       "title": "Disappearing White Christmas",
       "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "score": 86
+      "score": 89
     },
     {
       "rank": 2,
       "id": 50875995,
       "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
       "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "score": 61
+      "score": 66
     },
     {
       "rank": 3,
       "id": 50872798,
       "title": "Ask HN: What are you optimistic about?",
       "url": "https://news.ycombinator.com/item?id=50872798",
-      "score": 282
+      "score": 283
     },
     {
       "rank": 4,
@@ -42,7 +42,7 @@
       "id": 50870018,
       "title": "I found re-used images in Alzheimer's papers",
       "url": "https://science.caseyhandmer.com/alzheimers/",
-      "score": 587
+      "score": 588
     },
     {
       "rank": 7,
@@ -56,21 +56,21 @@
       "id": 50814615,
       "title": "A patching playbook built from 500 merged fixes",
       "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
-      "score": 22
+      "score": 23
     },
     {
       "rank": 9,
+      "id": 50805616,
+      "title": "The CertiRocq Verified Compiler",
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "score": 32
+    },
+    {
+      "rank": 10,
       "id": 50859485,
       "title": "Periodic Table of Endangered Elements",
       "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
       "score": 13
-    },
-    {
-      "rank": 10,
-      "id": 50805616,
-      "title": "The CertiRocq Verified Compiler",
-      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
-      "score": 31
     }
   ]
 }
