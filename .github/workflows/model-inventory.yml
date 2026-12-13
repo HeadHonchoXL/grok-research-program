@@ -1,0 +1,55 @@
+name: model-inventory
+# model-inventory: snapshot the public OpenRouter model list every 6h, diff it against the last snapshot
+# (added, removed, and price/context changed under the same id = swap signal), commit data/model-inventory.*,
+# and POST the diff to the HH builder webhook when anything changed. From the LLM honeypot story (#176).
+on:
+  schedule:
+    - cron: "35 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      force_wake:
+        description: "POST to the HH builder webhook even with no changes"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Snapshot and diff the model list
+        id: inv
+        run: |
+          python3 scripts/model-inventory.py --changes /tmp/model-changes.json | tee /tmp/inv.out
+          { echo "### model-inventory"; echo; tail -1 /tmp/inv.out; echo; grep -E '^(ADDED|REMOVED|CHANGED)' /tmp/inv.out | head -50 | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
+          n="$(jq '(.added|length)+(.removed|length)+(.changed|length)' /tmp/model-changes.json)"
+          echo "changes=$n" >> "$GITHUB_OUTPUT"
+          echo "summary=$(tail -1 /tmp/inv.out)" >> "$GITHUB_OUTPUT"
+
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/model-inventory.json data/model-inventory.md
+          git commit -m "data: model inventory [skip ci]" || echo "nothing new to commit"
+          git pull --rebase
+          git push
+
+      - name: Wake HH builder on changes
+        if: steps.inv.outputs.changes != '0' || inputs.force_wake == 'true'
+        env:
+          BUILD_HH_WEBHOOK_URL: ${{ secrets.BUILD_HH_WEBHOOK_URL }}
+          BUILD_HH_WEBHOOK_KEY: ${{ secrets.BUILD_HH_WEBHOOK_KEY }}
+          SUMMARY: ${{ steps.inv.outputs.summary }}
+        run: |
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          BODY="$(jq -c --arg event model-inventory --arg summary "$SUMMARY" --arg run_url "$RUN_URL" \
+            '{event:$event, summary:$summary, run_url:$run_url, added:(.added[:25]), removed:(.removed[:25]), changed:(.changed[:25])}' /tmp/model-changes.json)"
+          echo "webhook body:"; printf '%s\n' "$BODY" | jq .
+          code="$(curl -sS -o /tmp/webhook-out -w "%{http_code}" -X POST "$BUILD_HH_WEBHOOK_URL" \
+            -H "Authorization: Bearer $BUILD_HH_WEBHOOK_KEY" -H "Content-Type: application/json" -d "$BODY")" || code=000
+          echo "webhook HTTP status: $code"
