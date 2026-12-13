@@ -1,12 +1,11 @@
 # Backlog spec check
 
-Updated 2026-12-13 10:44 PT. 139 unchecked items, 100 spelled out, 39 with blanks.
+Updated 2026-12-13 10:45 PT. 140 unchecked items, 102 spelled out, 38 with blanks.
 
 An item has blanks when it names no repo file to touch (files) or no "Prove it with ..." step (proof). Fill those in before building, so the builder never guesses (see build/receipts/2026-12-13-look-at-local-llm-development.md).
 
 | item | missing | issue |
 |---|---|---|
-| look-at-learnings-from-running | proof | #176 |
 | drop-shipped-no-receipt-name | files |  |
 | would-close-forced-input | files |  |
 | receipt-wake-group-b-too | proof |  |
