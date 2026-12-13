@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-12 15:39:54 PST by scripts/build-dashboard.sh
+Generated: 2026-12-12 16:46:51 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -148,51 +148,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
-- [2026-12-06-seen-again-bump-in-workflow.md](receipts/2026-12-06-seen-again-bump-in-workflow.md)
+- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
+- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
-- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
-- [2026-12-06-salvage-test-in-ship-gate.md](receipts/2026-12-06-salvage-test-in-ship-gate.md)
-- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
+- [2026-12-06-seen-again-wake-handler.md](receipts/2026-12-06-seen-again-wake-handler.md)
+- [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-12T23:39:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49041371900 |
+| build-dashboard | in_progress |  | schedule | 2026-12-13T00:46:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49047491915 |
+| event-search | completed | success | schedule | 2026-12-13T00:39:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49046827963 |
+| event-log | completed | success | schedule | 2026-12-13T00:19:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49045020111 |
+| hn-frontpage | completed | success | schedule | 2026-12-13T00:17:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49044850902 |
+| heartbeat | completed | success | schedule | 2026-12-12T23:54:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49042693566 |
+| github-status | completed | success | schedule | 2026-12-12T23:51:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49042436740 |
+| github-events | completed | success | schedule | 2026-12-12T23:43:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49041724067 |
+| repo-pulse | completed | success | schedule | 2026-12-12T23:42:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49041627619 |
+| build-dashboard | completed | success | schedule | 2026-12-12T23:39:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49041371900 |
 | event-search | completed | success | schedule | 2026-12-12T23:30:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49040485039 |
-| event-log | completed | success | schedule | 2026-12-12T23:12:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49038743037 |
-| hn-frontpage | completed | success | schedule | 2026-12-12T23:10:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49038533564 |
-| heartbeat | completed | success | schedule | 2026-12-12T22:53:41Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49036943196 |
-| github-status | completed | success | schedule | 2026-12-12T22:50:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49036602487 |
-| github-events | completed | success | schedule | 2026-12-12T22:43:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49035924418 |
-| build-dashboard | completed | success | schedule | 2026-12-12T22:42:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49035837034 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-12T22:29:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49034534175 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-12T22:28:35Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49034495414 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-12 14:50:15 PST
+- Snapshot fetched: 2026-12-12 15:51:28 PST
 
 ## GitHub API budget
 
-- Core: 4943/5000 left, resets 2026-12-12 15:28:32 PST
-- GraphQL: 4989/5000 left, resets 2026-12-12 15:24:29 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-12 14:53:53 PST
+- Core: 4994/5000 left, resets 2026-12-12 16:30:27 PST
+- GraphQL: 4999/5000 left, resets 2026-12-12 16:51:31 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-12 15:54:23 PST
 
 ## Pulse
 
 - Open issues: 160
-- Latest commit: `3bbef4b` data: github status snapshot (github-actions[bot], 2026-12-12T22:28:38Z)
+- Latest commit: `33ff91f` data: build dashboard (github-actions[bot], 2026-12-12T23:39:57Z)
 - Latest tag: none
-- Last 10 runs: 6 success / 0 failure / 0 skipped / 4 other (in progress, cancelled)
-- Pulse fetched: 2026-12-12 14:28:43 PST
+- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-12 15:42:38 PST
 
 ## Group A wakes
 
@@ -210,10 +210,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) — 142 points
-- #2 [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) — 427 points
-- #3 [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/) — 47 points
-- Snapshot fetched: 2026-12-12 15:10:15 PST
+- #1 [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) — 210 points
+- #2 [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) — 59 points
+- #3 [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) — 458 points
+- Snapshot fetched: 2026-12-12 16:17:54 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -250,8 +250,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-12 14:53 PST | 46 min | fresh |
-| `data/github-events.json` | 2026-12-12 14:43 PST | 56 min | fresh |
-| `data/github-status.json` | 2026-12-12 14:50 PST | 49 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-12 15:10 PST | 29 min | fresh |
-| `data/repo-pulse.json` | 2026-12-12 14:28 PST | 71 min | fresh |
+| `data/gh-rate.json` | 2026-12-12 15:54 PST | 52 min | fresh |
+| `data/github-events.json` | 2026-12-12 15:43 PST | 63 min | fresh |
+| `data/github-status.json` | 2026-12-12 15:51 PST | 55 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-12 16:17 PST | 28 min | fresh |
+| `data/repo-pulse.json` | 2026-12-12 15:42 PST | 64 min | fresh |
