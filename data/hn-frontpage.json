@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-13 05:44:26 PST",
+  "fetched_at": "2026-12-13 07:21:42 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50874752,
-      "title": "Disappearing White Christmas",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "score": 89
+      "id": 50875702,
+      "title": "Apple's password reset is offline with error 503",
+      "url": "https://iforgot.apple.com/",
+      "score": 96
     },
     {
       "rank": 2,
-      "id": 50875995,
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "score": 66
+      "id": 50876802,
+      "title": "First Steps on a New Server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "score": 72
     },
     {
       "rank": 3,
-      "id": 50872798,
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "score": 283
+      "id": 50876644,
+      "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "score": 28
     },
     {
       "rank": 4,
       "id": 50875205,
       "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
       "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "score": 39
+      "score": 76
     },
     {
       "rank": 5,
-      "id": 50873078,
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
-      "score": 226
+      "id": 50872798,
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "score": 339
     },
     {
       "rank": 6,
-      "id": 50870018,
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "score": 588
+      "id": 50809004,
+      "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+      "url": "https://garo-lang.interjectedfuture.com/",
+      "score": 27
     },
     {
       "rank": 7,
-      "id": 50870672,
-      "title": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "score": 407
+      "id": 50876647,
+      "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
+      "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
+      "score": 6
     },
     {
       "rank": 8,
-      "id": 50814615,
-      "title": "A patching playbook built from 500 merged fixes",
-      "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
-      "score": 23
+      "id": 50874752,
+      "title": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "score": 167
     },
     {
       "rank": 9,
-      "id": 50805616,
-      "title": "The CertiRocq Verified Compiler",
-      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
-      "score": 32
+      "id": 50873078,
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "score": 253
     },
     {
       "rank": 10,
-      "id": 50859485,
-      "title": "Periodic Table of Endangered Elements",
-      "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
-      "score": 13
+      "id": 50870018,
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "score": 611
     }
   ]
 }
