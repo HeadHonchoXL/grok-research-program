@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13 00:17:14 PST",
+  "fetched_at": "2026-12-13 01:08:21 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50873078,
       "title": "Memory safe C and C++, checked at compile time",
       "url": "https://safe-c-project.github.io/",
-      "score": 90
+      "score": 111
     },
     {
       "rank": 2,
       "id": 50870018,
       "title": "I found re-used images in Alzheimer's papers",
       "url": "https://science.caseyhandmer.com/alzheimers/",
-      "score": 489
+      "score": 507
     },
     {
       "rank": 3,
       "id": 50870672,
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "title": "The extended Riemann hypothesis",
       "url": "https://math.mit.edu/~drew/erh/",
-      "score": 341
+      "score": 360
     },
     {
       "rank": 4,
-      "id": 50872883,
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "score": 66
+      "id": 50872798,
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "score": 57
     },
     {
       "rank": 5,
-      "id": 50867875,
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "score": 544
+      "id": 50872883,
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "score": 83
     },
     {
       "rank": 6,
-      "id": 50871717,
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-      "score": 72
+      "id": 50873458,
+      "title": "Oxford Handbooks",
+      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "score": 22
     },
     {
       "rank": 7,
-      "id": 50871407,
-      "title": "Installing PWA just became way easier",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-      "score": 168
+      "id": 50867875,
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "score": 553
     },
     {
       "rank": 8,
-      "id": 50869171,
-      "title": "Cat Petting Simulator",
-      "url": "https://pet-the-cat.pages.dev/",
-      "score": 264
+      "id": 50871407,
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "score": 183
     },
     {
       "rank": 9,
-      "id": 50867196,
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "score": 332
+      "id": 50869171,
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "score": 283
     },
     {
       "rank": 10,
-      "id": 50872481,
-      "title": "SSH-only operating system for the Macintosh SE",
-      "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
-      "score": 38
+      "id": 50871717,
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "score": 76
     }
   ]
 }
