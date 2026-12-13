@@ -2,6 +2,37 @@
 
 Newest first. Written by `scripts/sweep-log.sh` (runs `scripts/unshipped-builds.sh --drop-shipped`) at the start of builder wakes.
 
+## 2026-12-13 10:43 PST — wake: build-ci (mode --drop-shipped)
+
+```
+unshipped: 50 of 52 builder folders
+sweep: shipping folders with unpushed commits, clean tracked tree, age >= 20m
+sweep: shipped 0, refused 0, skipped 0
+sweep: no-drop ask-webhook-answer-in-body (fully shipped but 760 non-data tracked file(s) changed)
+sweep: no-drop chain-child-push-race-flag (fully shipped but 646 non-data tracked file(s) changed)
+sweep: no-drop ci-tests-dir-runner (fully shipped but 596 non-data tracked file(s) changed)
+sweep: no-drop dashboard-gh-403-tolerant (fully shipped but 1076 non-data tracked file(s) changed)
+sweep: no-drop drop-shipped-in-builder-header (fully shipped but 1061 non-data tracked file(s) changed)
+sweep: no-drop fixture-dispatch-unbuilt-case (fully shipped but 647 non-data tracked file(s) changed)
+sweep: no-drop fixture-expect-absent (fully shipped but 607 non-data tracked file(s) changed)
+sweep: no-drop gh-rate-limit-backoff-note (fully shipped but 1074 non-data tracked file(s) changed)
+sweep: no-drop hn-snapshot-commit-conflict (fully shipped but 645 non-data tracked file(s) changed)
+sweep: no-drop hot-skips-built-lines (fully shipped but 601 non-data tracked file(s) changed)
+sweep: no-drop keyword-hit-stats (fully shipped but 910 non-data tracked file(s) changed)
+sweep: no-drop regex-expect-negative-test (fully shipped but 842 non-data tracked file(s) changed)
+sweep: no-drop run-all-own-log-names (fully shipped but 1072 non-data tracked file(s) changed)
+sweep: no-drop salvage-checkoff-proof (fully shipped but 1059 non-data tracked file(s) changed)
+sweep: no-drop salvage-test-in-ship-gate (fully shipped but 1070 non-data tracked file(s) changed)
+sweep: no-drop seen-again-skip-built-bump-wake (fully shipped but 610 non-data tracked file(s) changed)
+sweep: no-drop ship-build-runs-fixtures (fully shipped but 881 non-data tracked file(s) changed)
+sweep: no-drop ship-runs-validate-first (fully shipped but 874 non-data tracked file(s) changed)
+sweep: no-drop sweep-skip-reason-detail (fully shipped but 907 non-data tracked file(s) changed)
+sweep: no-drop sweep-stale-deleted-file (fully shipped but 914 non-data tracked file(s) changed)
+sweep: no-drop unpushed-worktree-sweep (fully shipped but 610 non-data tracked file(s) changed)
+sweep: no-drop validate-in-run-all (fully shipped but 655 non-data tracked file(s) changed)
+sweep: dropped 0, drop-candidates 0
+```
+
 ## 2026-12-13 10:40 PST — wake: schedule 2026-12-13T18:39Z (mode --drop-shipped)
 
 ```
