@@ -1,9 +1,10 @@
 # Workflow trigger map
 
-Generated: 2026-12-13 09:22 PT by scripts/workflow-map.py (24 workflows)
+Generated: 2026-12-13 10:41 PT by scripts/workflow-map.py (25 workflows)
 
 | Workflow | Triggers | Schedules | POSTs to (secret URL) | Dispatches / calls | Other secrets |
 |---|---|---|---|---|---|
+| `backlog-spec.yml` | push[3 paths], schedule, workflow_dispatch | `20 */6 * * *` | - | - | - |
 | `build-chain.yml` | schedule, workflow_dispatch | `15 */3 * * *` | BUILD_HH_WEBHOOK_URL | github-status.yml, hn-frontpage.yml, repo-pulse.yml, build-dashboard.yml (call) | BUILD_HH_WEBHOOK_KEY |
 | `build-ci.yml` | push, workflow_dispatch | - | BUILD_HH_WEBHOOK_URL, GROKBOT_B_WEBHOOK_URL | hn-frontpage.yml | BUILD_HH_WEBHOOK_KEY, GROKBOT_B_WEBHOOK_KEY |
 | `build-dashboard.yml` | schedule, push[3 paths], workflow_dispatch, workflow_call | `45 * * * *` | - | - | - |
@@ -58,4 +59,4 @@ Generated: 2026-12-13 09:22 PT by scripts/workflow-map.py (24 workflows)
 | `test-dispatch.yml` | POST | `GROKBOT_B_WEBHOOK_URL` |
 | `wake-research-cycle.yml` | dispatch | `research-cycle.yml` |
 
-Totals: 24 workflows, 6 dispatch edges, 1 workflow_call edges, 16 webhook POST edges
+Totals: 25 workflows, 6 dispatch edges, 1 workflow_call edges, 16 webhook POST edges
