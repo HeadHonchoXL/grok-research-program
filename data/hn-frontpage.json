@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-13 04:13:09 PST",
+  "fetched_at": "2026-12-13 05:41:45 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50872798,
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "score": 206
-    },
-    {
-      "rank": 2,
-      "id": 50873078,
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
-      "score": 196
-    },
-    {
-      "rank": 3,
-      "id": 50870018,
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "score": 562
-    },
-    {
-      "rank": 4,
-      "id": 50870672,
-      "title": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "score": 387
-    },
-    {
-      "rank": 5,
       "id": 50874752,
       "title": "Disappearing White Christmas",
       "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "score": 16
+      "score": 85
+    },
+    {
+      "rank": 2,
+      "id": 50875995,
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "score": 61
+    },
+    {
+      "rank": 3,
+      "id": 50872798,
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "score": 281
+    },
+    {
+      "rank": 4,
+      "id": 50875205,
+      "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "score": 39
+    },
+    {
+      "rank": 5,
+      "id": 50873078,
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "score": 226
     },
     {
       "rank": 6,
-      "id": 50805616,
-      "title": "The CertiRocq Verified Compiler",
-      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
-      "score": 22
+      "id": 50870018,
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "score": 587
     },
     {
       "rank": 7,
-      "id": 50867875,
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "score": 572
+      "id": 50870672,
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "score": 407
     },
     {
       "rank": 8,
-      "id": 50872883,
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "score": 113
+      "id": 50859485,
+      "title": "Periodic Table of Endangered Elements",
+      "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
+      "score": 13
     },
     {
       "rank": 9,
-      "id": 50871407,
-      "title": "Installing PWA just became way easier",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-      "score": 219
+      "id": 50805616,
+      "title": "The CertiRocq Verified Compiler",
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "score": 31
     },
     {
       "rank": 10,
-      "id": 50869171,
-      "title": "Cat Petting Simulator",
-      "url": "https://pet-the-cat.pages.dev/",
-      "score": 335
+      "id": 50867875,
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "score": 580
     }
   ]
 }
