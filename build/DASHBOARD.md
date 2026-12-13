@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-13 06:02:20 PST by scripts/build-dashboard.sh
+Generated: 2026-12-13 07:44:00 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -148,8 +148,8 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
-- [2026-12-06-salvage-checkoff-proof.md](receipts/2026-12-06-salvage-checkoff-proof.md)
+- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
+- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
@@ -163,36 +163,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-13T14:02:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49118888246 |
-| event-log | completed | success | schedule | 2026-12-13T13:45:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49117199748 |
-| hn-frontpage | completed | success | schedule | 2026-12-13T13:44:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49117072806 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-13T13:42:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49116859622 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-13T13:41:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49116818357 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-13T13:41:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49116816022 |
-| github-status | completed | success | workflow_dispatch | 2026-12-13T13:41:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49116813655 |
-| build-chain | completed | success | schedule | 2026-12-13T13:41:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49116802557 |
-| close-built-look-at | completed | success | schedule | 2026-12-13T13:35:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49116192343 |
-| research-cycle | completed | success | schedule | 2026-12-13T12:54:56Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49112118255 |
+| build-dashboard | in_progress |  | schedule | 2026-12-13T15:43:53Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49129514213 |
+| heartbeat | completed | success | schedule | 2026-12-13T15:38:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49128952099 |
+| event-log | completed | success | schedule | 2026-12-13T15:23:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49127401900 |
+| hn-frontpage | completed | success | schedule | 2026-12-13T15:21:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49127178157 |
+| repo-pulse | completed | success | schedule | 2026-12-13T14:53:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49124167678 |
+| event-search | completed | success | schedule | 2026-12-13T14:46:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49123540379 |
+| heartbeat | completed | success | schedule | 2026-12-13T14:20:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49120774486 |
+| github-status | completed | success | schedule | 2026-12-13T14:16:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49120400981 |
+| github-events | completed | success | schedule | 2026-12-13T14:04:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49119160967 |
+| build-dashboard | completed | success | schedule | 2026-12-13T14:02:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49118888246 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-13 05:41:43 PST
+- Snapshot fetched: 2026-12-13 06:16:56 PST
 
 ## GitHub API budget
 
-- Core: 4997/5000 left, resets 2026-12-13 04:52:17 PST
-- GraphQL: 4999/5000 left, resets 2026-12-13 05:13:12 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-13 04:31:03 PST
+- Core: 4995/5000 left, resets 2026-12-13 07:47:11 PST
+- GraphQL: 4997/5000 left, resets 2026-12-13 08:21:45 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-13 07:38:39 PST
 
 ## Pulse
 
 - Open issues: 160
-- Latest commit: `b757b1f` data: github status snapshot (github-actions[bot], 2026-12-13T13:41:43Z)
+- Latest commit: `c7bb1c0` data: event search log [skip ci] (github-actions[bot], 2026-12-13T14:47:11Z)
 - Latest tag: none
-- Last 10 runs: 6 success / 0 failure / 0 skipped / 4 other (in progress, cancelled)
-- Pulse fetched: 2026-12-13 05:41:47 PST
+- Last 10 runs: 9 success / 0 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-13 06:53:09 PST
 
 ## Group A wakes
 
@@ -210,10 +210,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/) — 89 points
-- #2 [As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/) — 66 points
-- #3 [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) — 283 points
-- Snapshot fetched: 2026-12-13 05:44:26 PST
+- #1 [Apple's password reset is offline with error 503](https://iforgot.apple.com/) — 96 points
+- #2 [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/) — 72 points
+- #3 [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/) — 28 points
+- Snapshot fetched: 2026-12-13 07:21:42 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -250,8 +250,8 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-13 04:31 PST | 91 min | fresh |
-| `data/github-events.json` | 2026-12-13 03:53 PST | 128 min | **STALE** |
-| `data/github-status.json` | 2026-12-13 05:41 PST | 20 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-13 05:44 PST | 17 min | fresh |
-| `data/repo-pulse.json` | 2026-12-13 05:41 PST | 20 min | fresh |
+| `data/gh-rate.json` | 2026-12-13 07:38 PST | 5 min | fresh |
+| `data/github-events.json` | 2026-12-13 06:05 PST | 98 min | fresh |
+| `data/github-status.json` | 2026-12-13 06:16 PST | 87 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-13 07:21 PST | 22 min | fresh |
+| `data/repo-pulse.json` | 2026-12-13 06:53 PST | 50 min | fresh |
