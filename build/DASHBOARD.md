@@ -1,10 +1,10 @@
 # Build dashboard
 
-Generated: 2026-12-13 10:45:54 PST by scripts/build-dashboard.sh
+Generated: 2026-12-13 11:30:05 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
-- Open items: 140
+- Open items: 141
 - Done items: 100
 
 Open items:
@@ -149,11 +149,12 @@ Open items:
 - look-at-spec-fill
 - spec-check-in-ship-gate
 - look-at-closed-issue-sync
+- look-at-ai-hulud-a
 
 ## Last 10 receipts
 
-- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
-- [2026-12-06-salvage-test-in-ship-gate.md](receipts/2026-12-06-salvage-test-in-ship-gate.md)
+- [2026-12-06-sweep-skip-reason-detail.md](receipts/2026-12-06-sweep-skip-reason-detail.md)
+- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
@@ -167,28 +168,28 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| backlog-spec | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862376 |
-| receipts-wake-group-a | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862362 |
-| build-ci | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862349 |
-| close-built-look-at | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862339 |
-| sticky-build-issue | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862326 |
-| build-dashboard | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862253 |
-| issue-ops-build | completed | skipped | issue_comment | 2026-12-13T18:45:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148852914 |
-| event-ask | completed | skipped | issue_comment | 2026-12-13T18:45:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148852882 |
-| issue-ops-keyword | completed | skipped | issue_comment | 2026-12-13T18:45:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148852864 |
-| model-inventory | completed | success | workflow_dispatch | 2026-12-13T18:45:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148799535 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-13T19:29:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49153523142 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-13T19:29:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49153479072 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-13T19:29:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49153476532 |
+| github-status | completed | success | workflow_dispatch | 2026-12-13T19:29:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49153474136 |
+| build-chain | in_progress |  | schedule | 2026-12-13T19:28:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49153463218 |
+| event-log | completed | success | schedule | 2026-12-13T19:27:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49153318683 |
+| label-to-backlog | completed | failure | workflow_dispatch | 2026-12-13T19:25:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49153061703 |
+| hn-frontpage | completed | failure | schedule | 2026-12-13T19:24:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49153027020 |
+| close-built-look-at | completed | success | schedule | 2026-12-13T19:22:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49152735654 |
+| heartbeat | completed | failure | schedule | 2026-12-13T18:58:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49150207508 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-13 09:53:05 PST
+- Snapshot fetched: 2026-12-13 10:53:00 PST
 
 ## GitHub API budget
 
-- Core: 4923/5000 left, resets 2026-12-13 10:22:41 PST
-- GraphQL: 4999/5000 left, resets 2026-12-13 10:53:08 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-13 09:57:02 PST
+- Core: 4967/5000 left, resets 2026-12-13 11:27:05 PST
+- GraphQL: 5000/5000 left, resets 2026-12-13 11:58:58 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-13 10:58:58 PST
 
 ## Pulse
 
@@ -200,11 +201,11 @@ Open items:
 
 ## Group A wakes
 
-- Wakes in the last 24h: 0
+- Wakes in the last 24h: 1
 - Non-200 in the last 24h: 0
-- Group B wakes (http_b=) in the last 24h: 0
+- Group B wakes (http_b=) in the last 24h: 1
 - Group B non-200 in the last 24h: 0
-- Latest: `2026-12-06 11:10:08 PST | sha=cff61f7 | files=build/receipts/2026-12-06-dashboard-gh-403-tolerant.md | http=400 | http_b=400 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689735308`
+- Latest: `2026-12-13 10:45:54 PST | sha=4899304 | files=build/receipts/2026-12-13-look-at-learnings-from-running.md | http=200 | http_b=200 | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862362`
 
 ## Workflow map
 
@@ -214,10 +215,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Apple's password reset is offline with error 503](https://iforgot.apple.com/) — 219 points
-- #2 [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/) — 134 points
-- #3 [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/) — 161 points
-- Snapshot fetched: 2026-12-13 09:20:36 PST
+- #1 [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud) — 38 points
+- #2 [Apple's password reset is offline with error 503](https://iforgot.apple.com/) — 313 points
+- #3 [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) — 13 points
+- Snapshot fetched: 2026-12-13 11:25:01 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -225,7 +226,7 @@ Open items:
 |---|---|---|
 | `github actions` | 1 | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 63 | 2026-12-13T08:21:35-0800 |
+| `agent` | 59 | 2026-12-13T08:21:35-0800 |
 | `\bMCP\b` | 0 (dead) | never |
 | `\bLLMs?\b` | 9 | never |
 | `\bcron\b` | 0 (dead) | never |
@@ -246,7 +247,7 @@ Open items:
 
 ### Last worktree sweep
 
-- 2026-12-13 10:43 PST — wake: build-ci (mode --drop-shipped)
+- 2026-12-13 10:46 PST — wake: model-inventory (mode --drop-shipped)
 - unshipped: 50 of 52 builder folders
 - sweep: shipped 0, refused 0, skipped 0
 - sweep: dropped 0, drop-candidates 0
@@ -255,9 +256,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-13 09:57 PST | 48 min | fresh |
-| `data/github-events.json` | 2026-12-13 10:38 PST | 7 min | fresh |
-| `data/github-status.json` | 2026-12-13 09:53 PST | 52 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-13 09:20 PST | 85 min | fresh |
-| `data/model-inventory.json` | 2026-12-13 10:45 PST | 0 min | fresh |
-| `data/repo-pulse.json` | 2026-12-13 09:46 PST | 59 min | fresh |
+| `data/gh-rate.json` | 2026-12-13 10:58 PST | 31 min | fresh |
+| `data/github-events.json` | 2026-12-13 10:38 PST | 51 min | fresh |
+| `data/github-status.json` | 2026-12-13 10:53 PST | 37 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-13 11:25 PST | 5 min | fresh |
+| `data/model-inventory.json` | 2026-12-13 10:45 PST | 44 min | fresh |
+| `data/repo-pulse.json` | 2026-12-13 09:46 PST | 103 min | fresh |
