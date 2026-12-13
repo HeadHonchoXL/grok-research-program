@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13 00:16:29 PST",
+  "fetched_at": "2026-12-13 00:17:14 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50873078,
       "title": "Memory safe C and C++, checked at compile time",
       "url": "https://safe-c-project.github.io/",
-      "score": 89
+      "score": 90
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 50870672,
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
       "url": "https://math.mit.edu/~drew/erh/",
-      "score": 340
+      "score": 341
     },
     {
       "rank": 4,
