@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12 17:58:29 PST",
+  "fetched_at": "2026-12-12 17:58:55 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50870018,
       "title": "I found re-used images in Alzheimer's papers",
       "url": "https://science.caseyhandmer.com/alzheimers/",
-      "score": 297
+      "score": 298
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 50867875,
       "title": "The abc conjecture [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "score": 484
+      "score": 485
     },
     {
       "rank": 4,
@@ -49,7 +49,7 @@
       "id": 50867581,
       "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "score": 274
+      "score": 275
     },
     {
       "rank": 8,
@@ -67,10 +67,10 @@
     },
     {
       "rank": 10,
-      "id": 50870327,
-      "title": "BMDS \u2013 Bare Metal Do Stuff",
-      "url": "https://github.com/jthwho/bmds",
-      "score": 36
+      "id": 50867211,
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "score": 163
     }
   ]
 }
