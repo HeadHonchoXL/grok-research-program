@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13 08:21:06 PST",
+  "fetched_at": "2026-12-13 08:21:34 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -32,17 +32,17 @@
     },
     {
       "rank": 5,
-      "id": 50872798,
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "score": 378
-    },
-    {
-      "rank": 6,
       "id": 50874752,
       "title": "Disappearing White Christmas",
       "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "score": 204
+      "score": 205
+    },
+    {
+      "rank": 6,
+      "id": 50872798,
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "score": 379
     },
     {
       "rank": 7,
