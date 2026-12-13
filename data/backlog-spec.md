@@ -1,0 +1,47 @@
+# Backlog spec check
+
+Updated 2026-12-13 10:41 PT. 138 unchecked items, 99 spelled out, 39 with blanks.
+
+An item has blanks when it names no repo file to touch (files) or no "Prove it with ..." step (proof). Fill those in before building, so the builder never guesses (see build/receipts/2026-12-13-look-at-local-llm-development.md).
+
+| item | missing | issue |
+|---|---|---|
+| look-at-learnings-from-running | proof | #176 |
+| drop-shipped-no-receipt-name | files |  |
+| would-close-forced-input | files |  |
+| receipt-wake-group-b-too | proof |  |
+| issue-ops-help | files |  |
+| issue-ops-claim | files |  |
+| green-check-wakes-builder | files |  |
+| green-check-auto-close | files |  |
+| ci-fail-auto-issue | files |  |
+| ci-fail-issue | files |  |
+| sticky-issue-webhook | files |  |
+| sticky-issue-edit-body | files |  |
+| label-to-backlog-filter-runs | files |  |
+| build-ci-red-claims-to-backlog | files |  |
+| chain-webhook-fans-group-a | proof, files |  |
+| dashboard-ages-for-logs | files |  |
+| issue-ops-fail-ack | files |  |
+| issue-ops-ack-fail-reply | files |  |
+| dup-key-fail-names-file | files |  |
+| hot-label-on-hn-watch | files |  |
+| seen-again-respects-built | files |  |
+| fixture-dispatch-in-webhook | files |  |
+| fail-reason-in-webhook | files |  |
+| worktree-remove-only-own | files |  |
+| fixture-dispatch-parallel-children | files |  |
+| group-b-non200-wakes-builder | files |  |
+| look-at-sovereign-agents-the | proof | #177 |
+| look-at-disruption-with-github | proof | #178 |
+| look-at-copilot-fusion-1 | proof | #180 |
+| look-at-un-cri-de | proof | #181 |
+| look-at-the-10-levels | proof | #182 |
+| look-at-us-draft-law | proof | #183 |
+| look-at-multifactor-yc-f25 | proof | #184 |
+| look-at-us-govt-and | proof | #186 |
+| look-at-openface-a-permanent | proof | #187 |
+| look-at-anthropic-ceo-dario | proof | #188 |
+| look-at-i-asked-my | proof | #189 |
+| look-at-we-may-not | proof | #190 |
+| look-at-deterministic-bittorrent-infohashes | proof | #191 |
