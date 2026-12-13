@@ -1,15 +1,16 @@
 # Build dashboard
 
-Generated: 2026-12-13 10:44:28 PST by scripts/build-dashboard.sh
+Generated: 2026-12-13 10:45:54 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
-- Open items: 139
-- Done items: 99
+- Open items: 140
+- Done items: 100
 
 Open items:
 
-- look-at-learnings-from-running
+- model-swap-issue
+- model-inventory-in-dashboard
 - nested-env-scrub-in-run-all
 - ship-gate-one-line-summary
 - builder-waits-on-gh-rate
@@ -151,8 +152,9 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-sweep-stale-deleted-file.md](receipts/2026-12-06-sweep-stale-deleted-file.md)
-- [2026-12-06-salvage-checkoff-proof.md](receipts/2026-12-06-salvage-checkoff-proof.md)
+- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
+- [2026-12-06-salvage-test-in-ship-gate.md](receipts/2026-12-06-salvage-test-in-ship-gate.md)
+- [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
@@ -160,22 +162,21 @@ Open items:
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-ci | in_progress |  | push | 2026-12-13T18:44:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148703195 |
-| sticky-build-issue | in_progress |  | push | 2026-12-13T18:44:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148703102 |
-| receipts-wake-group-a | in_progress |  | push | 2026-12-13T18:44:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148703093 |
-| backlog-spec | in_progress |  | push | 2026-12-13T18:44:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148703088 |
-| close-built-look-at | in_progress |  | push | 2026-12-13T18:44:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148703068 |
-| build-dashboard | in_progress |  | push | 2026-12-13T18:44:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148703060 |
-| event-log | completed | success | workflow_run | 2026-12-13T18:42:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148502953 |
-| backlog-spec | completed | success | push | 2026-12-13T18:41:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148367294 |
-| sticky-build-issue | completed | success | push | 2026-12-13T18:41:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148367261 |
-| build-dashboard | completed | failure | push | 2026-12-13T18:41:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148367252 |
+| backlog-spec | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862376 |
+| receipts-wake-group-a | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862362 |
+| build-ci | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862349 |
+| close-built-look-at | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862339 |
+| sticky-build-issue | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862326 |
+| build-dashboard | in_progress |  | push | 2026-12-13T18:45:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862253 |
+| issue-ops-build | completed | skipped | issue_comment | 2026-12-13T18:45:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148852914 |
+| event-ask | completed | skipped | issue_comment | 2026-12-13T18:45:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148852882 |
+| issue-ops-keyword | completed | skipped | issue_comment | 2026-12-13T18:45:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148852864 |
+| model-inventory | completed | success | workflow_dispatch | 2026-12-13T18:45:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148799535 |
 
 ## GitHub status
 
@@ -254,8 +255,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-13 09:57 PST | 47 min | fresh |
-| `data/github-events.json` | 2026-12-13 10:38 PST | 6 min | fresh |
-| `data/github-status.json` | 2026-12-13 09:53 PST | 51 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-13 09:20 PST | 83 min | fresh |
-| `data/repo-pulse.json` | 2026-12-13 09:46 PST | 58 min | fresh |
+| `data/gh-rate.json` | 2026-12-13 09:57 PST | 48 min | fresh |
+| `data/github-events.json` | 2026-12-13 10:38 PST | 7 min | fresh |
+| `data/github-status.json` | 2026-12-13 09:53 PST | 52 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-13 09:20 PST | 85 min | fresh |
+| `data/model-inventory.json` | 2026-12-13 10:45 PST | 0 min | fresh |
+| `data/repo-pulse.json` | 2026-12-13 09:46 PST | 59 min | fresh |
