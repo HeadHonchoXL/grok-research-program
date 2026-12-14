@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-13 18:24 PT",
+ "fetched": "2026-12-14 01:07 PT",
  "count": 466,
  "models": [
   {
@@ -560,7 +560,7 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000089",
+   "prompt": "0.00000087725",
    "completion": "0.0000015069"
   },
   {
@@ -576,8 +576,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "created": 1789021285,
    "context_length": 1048576,
-   "prompt": "0.0000000498",
-   "completion": "0.0000001992"
+   "prompt": "0.00000005",
+   "completion": "0.00000048"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -984,8 +984,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.0000000675",
-   "completion": "0.0000002025"
+   "prompt": "0.00000009",
+   "completion": "0.00000027"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1544,7 +1544,7 @@
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "created": 1792778188,
    "context_length": 1048576,
-   "prompt": "0.00000023",
+   "prompt": "0.00000021",
    "completion": "0.0000081"
   },
   {
@@ -2792,8 +2792,8 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "created": 1777260255,
    "context_length": 262144,
-   "prompt": "0.000000117",
-   "completion": "0.000000878"
+   "prompt": "0.00000012",
+   "completion": "0.0000009"
   },
   {
    "id": "qwen/qwen3.6-flash",
@@ -2832,8 +2832,8 @@
    "name": "Qwen: Qwen3.7 Plus",
    "created": 1780491783,
    "context_length": 1000000,
-   "prompt": "0.0000002208",
-   "completion": "0.0000008808"
+   "prompt": "0.00000032",
+   "completion": "0.00000128"
   },
   {
    "id": "qwen/qwen3.7-plus:batch",
@@ -3424,8 +3424,8 @@
    "name": "Z.ai: GLM 5.1",
    "created": 1775578025,
    "context_length": 204800,
-   "prompt": "0.0000009394",
-   "completion": "0.0000029524"
+   "prompt": "0.0000014",
+   "completion": "0.0000044"
   },
   {
    "id": "z-ai/glm-5.1:tee",
@@ -3576,8 +3576,8 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000054912",
-   "completion": "0.00000164736"
+   "prompt": "0.00000055",
+   "completion": "0.000002"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
@@ -3640,7 +3640,7 @@
    "name": "MoonshotAI: Kimi Pro Latest",
    "created": 1796047803,
    "context_length": 1048576,
-   "prompt": "0.00000023",
+   "prompt": "0.00000021",
    "completion": "0.0000081"
   },
   {
