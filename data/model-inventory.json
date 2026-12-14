@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-14 06:31 PT",
+ "fetched": "2026-12-14 11:54 PT",
  "count": 469,
  "models": [
   {
@@ -560,8 +560,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000077585",
-   "completion": "0.0000015863"
+   "prompt": "0.000000762212",
+   "completion": "0.0000015625"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -992,8 +992,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.00000009",
-   "completion": "0.00000027"
+   "prompt": "0.0000000765",
+   "completion": "0.0000002295"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1344,8 +1344,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -1544,8 +1544,8 @@
    "name": "MoonshotAI: Kimi K3",
    "created": 1784215858,
    "context_length": 1048576,
-   "prompt": "0.0000015",
-   "completion": "0.0000075"
+   "prompt": "0.000000192",
+   "completion": "0.0000159"
   },
   {
    "id": "moonshotai/kimi-k3.1-pro",
@@ -1664,8 +1664,8 @@
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "created": 1786452751,
    "context_length": 1048576,
-   "prompt": "0.00000002",
-   "completion": "0.00000009"
+   "prompt": "0.00000003",
+   "completion": "0.00000015"
   },
   {
    "id": "nvidia/nemotron-3.5-lightning:free",
@@ -2752,8 +2752,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.000000085",
-   "completion": "0.000000125"
+   "prompt": "0.000000079",
+   "completion": "0.000000116"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -2800,8 +2800,8 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "created": 1777260255,
    "context_length": 262144,
-   "prompt": "0.00000012",
-   "completion": "0.0000009"
+   "prompt": "0.000000117",
+   "completion": "0.000000878"
   },
   {
    "id": "qwen/qwen3.6-flash",
@@ -2864,8 +2864,8 @@
    "name": "Qwen: Qwen3.8 27B",
    "created": 1786722910,
    "context_length": 1024000,
-   "prompt": "0.00000045",
-   "completion": "0.000003"
+   "prompt": "0.000000035",
+   "completion": "0.0000015"
   },
   {
    "id": "qwen/qwen3.8-27b:batch",
@@ -3464,8 +3464,8 @@
    "name": "Z.ai: GLM 5.3 Flash",
    "created": 1787752741,
    "context_length": 1048576,
-   "prompt": "0.000000074",
-   "completion": "0.00000024"
+   "prompt": "0.000000042",
+   "completion": "0.000000184"
   },
   {
    "id": "z-ai/glm-5.3-flash:batch",
@@ -3576,8 +3576,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
@@ -3592,16 +3592,16 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000054912",
-   "completion": "0.00000164736"
+   "prompt": "0.00000055",
+   "completion": "0.000002"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
    "name": "DeepSeek: DeepSeek V4 Flash Latest",
    "created": 1785606009,
    "context_length": 1048576,
-   "prompt": "0.0000000458",
-   "completion": "0.00000027"
+   "prompt": "0.00000006",
+   "completion": "0.00000018"
   },
   {
    "id": "~google/gemini-carbon-latest",
@@ -3728,8 +3728,8 @@
    "name": "Z.ai: GLM Flash Latest",
    "created": 1787817633,
    "context_length": 1048576,
-   "prompt": "0.0000000356",
-   "completion": "0.0000000815"
+   "prompt": "0.000000042",
+   "completion": "0.000000184"
   },
   {
    "id": "~z-ai/glm-flash-latest:tee",
@@ -3744,8 +3744,8 @@
    "name": "Z.ai: GLM Latest",
    "created": 1787151053,
    "context_length": 1048576,
-   "prompt": "0.0000012",
-   "completion": "0.000004"
+   "prompt": "0.0000014",
+   "completion": "0.0000044"
   },
   {
    "id": "~z-ai/glm-latest:free",
