@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-14 01:07 PT",
- "count": 466,
+ "fetched": "2026-12-14 06:31 PT",
+ "count": 469,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -560,8 +560,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000087725",
-   "completion": "0.0000015069"
+   "prompt": "0.00000077585",
+   "completion": "0.0000015863"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -584,8 +584,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "created": 1792225624,
    "context_length": 1048576,
-   "prompt": "0.0000003",
-   "completion": "0.0000012"
+   "prompt": "0.000000026",
+   "completion": "0.00000026"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -602,6 +602,14 @@
    "context_length": 1048576,
    "prompt": "0.0000003",
    "completion": "0.0000012"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "created": 1797250980,
+   "context_length": 1048576,
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -2064,8 +2072,8 @@
    "name": "OpenAI: GPT-5.6 Sol",
    "created": 1783590850,
    "context_length": 1050000,
-   "prompt": "0.0000055",
-   "completion": "0.000033"
+   "prompt": "0.000005",
+   "completion": "0.00003"
   },
   {
    "id": "openai/gpt-5.6-sol-pro",
@@ -3508,6 +3516,14 @@
    "completion": "0.000001249"
   },
   {
+   "id": "z-ai/glm-5.3:free",
+   "name": "Z.ai: GLM 5.3 (free)",
+   "created": 1787086655,
+   "context_length": 1048576,
+   "prompt": "0",
+   "completion": "0"
+  },
+  {
    "id": "z-ai/glm-5.4",
    "name": "Z.ai: GLM 5.4",
    "created": 1796186836,
@@ -3560,8 +3576,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.000000026",
-   "completion": "0.00000026"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
@@ -3576,8 +3592,8 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000055",
-   "completion": "0.000002"
+   "prompt": "0.00000054912",
+   "completion": "0.00000164736"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
@@ -3730,6 +3746,14 @@
    "context_length": 1048576,
    "prompt": "0.0000012",
    "completion": "0.000004"
+  },
+  {
+   "id": "~z-ai/glm-latest:free",
+   "name": "Z.ai: GLM Latest (free)",
+   "created": 1787151053,
+   "context_length": 1048576,
+   "prompt": "0",
+   "completion": "0"
   }
  ]
 }
