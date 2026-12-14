@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13 17:58:35 PST",
+  "fetched_at": "2026-12-13 17:59:22 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 50883369,
       "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-      "score": 69
+      "score": 70
     },
     {
       "rank": 2,
       "id": 50882876,
       "title": "Why I Am Leaving Canonical",
       "url": "https://vurt.org/articles/leaving-canonical/",
-      "score": 133
+      "score": 134
     },
     {
       "rank": 3,
@@ -42,7 +42,7 @@
       "id": 50851402,
       "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
       "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "score": 89
+      "score": 90
     },
     {
       "rank": 7,
@@ -56,7 +56,7 @@
       "id": 50839932,
       "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
       "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "score": 236
+      "score": 237
     },
     {
       "rank": 9,
