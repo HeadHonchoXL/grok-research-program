@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 03:09:35 PST",
+  "fetched_at": "2026-12-14 03:10:06 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -42,7 +42,7 @@
       "id": 50839932,
       "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
       "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "score": 371
+      "score": 372
     },
     {
       "rank": 7,
@@ -63,7 +63,7 @@
       "id": 50876802,
       "title": "First steps on a new server",
       "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "score": 551
+      "score": 552
     },
     {
       "rank": 10,
