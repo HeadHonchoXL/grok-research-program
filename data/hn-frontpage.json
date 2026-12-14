@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 14:27:14 PST",
+  "fetched_at": "2026-12-14 14:28:01 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50895017,
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive/",
-      "score": 747
+      "score": 749
     },
     {
       "rank": 2,
@@ -28,7 +28,7 @@
       "id": 50894248,
       "title": "No home",
       "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "score": 220
+      "score": 221
     },
     {
       "rank": 5,
@@ -42,14 +42,14 @@
       "id": 50893962,
       "title": "I cut GTA Online loading times by 70% (2021)",
       "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "score": 196
+      "score": 197
     },
     {
       "rank": 7,
       "id": 50893491,
       "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
       "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "score": 172
+      "score": 173
     },
     {
       "rank": 8,
