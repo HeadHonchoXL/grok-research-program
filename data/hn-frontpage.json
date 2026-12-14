@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13 17:57:46 PST",
+  "fetched_at": "2026-12-13 17:58:35 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 50883369,
       "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-      "score": 68
+      "score": 69
     },
     {
       "rank": 2,
       "id": 50882876,
       "title": "Why I Am Leaving Canonical",
       "url": "https://vurt.org/articles/leaving-canonical/",
-      "score": 132
+      "score": 133
     },
     {
       "rank": 3,
@@ -63,7 +63,7 @@
       "id": 50879762,
       "title": "Google Fi adds Verizon as a second 5G network",
       "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-      "score": 183
+      "score": 185
     },
     {
       "rank": 10,
