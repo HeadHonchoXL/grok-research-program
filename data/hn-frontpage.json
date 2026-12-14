@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 08:50:49 PST",
+  "fetched_at": "2026-12-14 08:53:38 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,56 +7,56 @@
       "id": 50889013,
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 1058
+      "score": 1070
     },
     {
       "rank": 2,
       "id": 50888574,
       "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
       "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "score": 1209
+      "score": 1214
     },
     {
       "rank": 3,
       "id": 50891222,
       "title": "Service Degradation on Microsoft 365",
       "url": "https://status.cloud.microsoft/#2026-12-14",
-      "score": 75
+      "score": 79
     },
     {
       "rank": 4,
       "id": 50889233,
       "title": "HashiCorp HCP Terraform is still down after the weekend",
       "url": "https://status.hashicorp.com",
-      "score": 231
+      "score": 235
     },
     {
       "rank": 5,
       "id": 50892425,
       "title": "Why birth rates are falling",
       "url": "https://www.publicnotice.co/p/birth-rates-trump-katie-miller",
-      "score": 16
+      "score": 21
     },
     {
       "rank": 6,
       "id": 50891230,
       "title": "Algorithmic Wage Experiments Destabilize Nursing",
       "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-      "score": 83
+      "score": 85
     },
     {
       "rank": 7,
       "id": 50888073,
       "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "score": 303
+      "score": 304
     },
     {
       "rank": 8,
       "id": 50890140,
       "title": "GPUI Kit 1.0",
       "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-      "score": 58
+      "score": 59
     },
     {
       "rank": 9,
