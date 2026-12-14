@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 11:40:50 PST",
+  "fetched_at": "2026-12-14 11:41:49 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 50895017,
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive/",
-      "score": 191
+      "score": 199
     },
     {
       "rank": 2,
       "id": 50889013,
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 1471
+      "score": 1472
     },
     {
       "rank": 3,
       "id": 50894458,
       "title": "Permission received from Arm to keep running this site",
       "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "score": 335
+      "score": 337
     },
     {
       "rank": 4,
@@ -42,14 +42,14 @@
       "id": 50894248,
       "title": "No home",
       "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "score": 73
+      "score": 75
     },
     {
       "rank": 7,
       "id": 50893962,
       "title": "I cut GTA Online loading times by 70% (2021)",
       "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "score": 78
+      "score": 79
     },
     {
       "rank": 8,
@@ -70,7 +70,7 @@
       "id": 50894740,
       "title": "Simulating iOS and Android",
       "url": "https://peachsim.com/why",
-      "score": 22
+      "score": 25
     }
   ]
 }
