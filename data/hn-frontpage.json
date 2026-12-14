@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 06:08:50 PST",
+  "fetched_at": "2026-12-14 06:09:17 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 50889013,
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 450
+      "score": 451
     },
     {
       "rank": 2,
       "id": 50888574,
       "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
       "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "score": 619
+      "score": 620
     },
     {
       "rank": 3,
       "id": 50888073,
       "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "score": 160
+      "score": 161
     },
     {
       "rank": 4,
@@ -35,7 +35,7 @@
       "id": 50888384,
       "title": "Advent of NT4",
       "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-      "score": 58
+      "score": 60
     },
     {
       "rank": 6,
