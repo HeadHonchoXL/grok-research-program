@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 00:44:38 PST",
+  "fetched_at": "2026-12-14 03:04:36 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50882876,
       "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
       "url": "https://vurt.org/articles/leaving-canonical/",
-      "score": 359
+      "score": 458
     },
     {
       "rank": 2,
       "id": 50880229,
       "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
       "url": "https://gravitylinux.org/blog/m4-release/",
-      "score": 509
+      "score": 571
     },
     {
       "rank": 3,
-      "id": 50843049,
-      "title": "Cryptography for normies \u2013 A brief primer on keys, tactics, and threats",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "score": 15
+      "id": 50853562,
+      "title": "Loading the Dice in SQLite",
+      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+      "score": 16
     },
     {
       "rank": 4,
       "id": 50880426,
       "title": "Ask HN: What are you working on? (December 2026)",
       "url": "https://news.ycombinator.com/item?id=50880426",
-      "score": 263
+      "score": 297
     },
     {
       "rank": 5,
-      "id": 50853857,
-      "title": "An Interactive HDD Simulator",
-      "url": "https://bitrotlab.com/hdd-simulator/",
-      "score": 37
+      "id": 50854572,
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "score": 103
     },
     {
       "rank": 6,
       "id": 50839932,
       "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
       "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "score": 341
+      "score": 370
     },
     {
       "rank": 7,
-      "id": 50851402,
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "score": 163
-    },
-    {
-      "rank": 8,
-      "id": 50854572,
-      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-      "url": "https://lasergrid.app/?from=rd-hn2",
-      "score": 69
-    },
-    {
-      "rank": 9,
       "id": 50788156,
       "title": "Slatedb, Etcd in Rust",
       "url": "https://github.com/slatedb/slatedb",
-      "score": 50
+      "score": 71
+    },
+    {
+      "rank": 8,
+      "id": 50851402,
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "score": 183
+    },
+    {
+      "rank": 9,
+      "id": 50876802,
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "score": 551
     },
     {
       "rank": 10,
-      "id": 50883499,
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "url": "https://colo.to/vtv.html",
-      "score": 79
+      "id": 50876124,
+      "title": "Ask HN: Best podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "score": 358
     }
   ]
 }
