@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 20:55:13 PST",
+  "fetched_at": "2026-12-14 20:55:45 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -28,7 +28,7 @@
       "id": 50854178,
       "title": "How to get P-384 certificates from Let's Encrypt",
       "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-      "score": 41
+      "score": 42
     },
     {
       "rank": 5,
