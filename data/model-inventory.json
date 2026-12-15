@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-15 06:23 PT",
- "count": 469,
+ "fetched": "2026-12-15 11:57 PT",
+ "count": 470,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -560,8 +560,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.000000888188",
-   "completion": "0.0000015075"
+   "prompt": "0.00000073529",
+   "completion": "0.0000015157"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -1000,8 +1000,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.00000009",
-   "completion": "0.00000027"
+   "prompt": "0.0000000765",
+   "completion": "0.0000002295"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1344,8 +1344,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -2752,8 +2752,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.000000085",
-   "completion": "0.000000125"
+   "prompt": "0.000000077",
+   "completion": "0.000000114"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -3065,6 +3065,14 @@
    "created": 1791893360,
    "context_length": 1000000,
    "prompt": "0.00000004",
+   "completion": "0"
+  },
+  {
+   "id": "scaledown/toolcall-fast:free",
+   "name": "ScaleDown: Toolcall Fast (free)",
+   "created": 1797356898,
+   "context_length": 100000,
+   "prompt": "0",
    "completion": "0"
   },
   {
@@ -3432,8 +3440,8 @@
    "name": "Z.ai: GLM 5.1",
    "created": 1775578025,
    "context_length": 204800,
-   "prompt": "0.0000014",
-   "completion": "0.0000044"
+   "prompt": "0.0000009394",
+   "completion": "0.0000029524"
   },
   {
    "id": "z-ai/glm-5.1:tee",
@@ -3464,8 +3472,8 @@
    "name": "Z.ai: GLM 5.3 Flash",
    "created": 1787752741,
    "context_length": 1048576,
-   "prompt": "0.000000042",
-   "completion": "0.000000184"
+   "prompt": "0.000000074",
+   "completion": "0.00000024"
   },
   {
    "id": "z-ai/glm-5.3-flash:batch",
@@ -3728,8 +3736,8 @@
    "name": "Z.ai: GLM Flash Latest",
    "created": 1787817633,
    "context_length": 1048576,
-   "prompt": "0.000000042",
-   "completion": "0.000000184"
+   "prompt": "0.000000074",
+   "completion": "0.00000024"
   },
   {
    "id": "~z-ai/glm-flash-latest:tee",
