@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 08:49:44 PST",
+  "fetched_at": "2026-12-15 08:53:55 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,42 +7,42 @@
       "id": 50906571,
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 274
+      "score": 292
     },
     {
       "rank": 2,
       "id": 50903585,
       "title": "Principles of Loop Engineering",
       "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "score": 352
+      "score": 357
     },
     {
       "rank": 3,
-      "id": 50905922,
-      "title": "Perplexity: The Browser in the Agent API",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-      "score": 44
-    },
-    {
-      "rank": 4,
       "id": 50906896,
       "title": "Amazon is stealing your voice",
       "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
-      "score": 19
+      "score": 26
+    },
+    {
+      "rank": 4,
+      "id": 50905922,
+      "title": "Perplexity: The Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "score": 45
     },
     {
       "rank": 5,
-      "id": 50906074,
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "score": 94
-    },
-    {
-      "rank": 6,
       "id": 50905672,
       "title": "This Weight Does Not Spark Joy",
       "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
       "score": 36
+    },
+    {
+      "rank": 6,
+      "id": 50906074,
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "score": 95
     },
     {
       "rank": 7,
@@ -63,7 +63,7 @@
       "id": 50899404,
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "score": 817
+      "score": 820
     },
     {
       "rank": 10,
