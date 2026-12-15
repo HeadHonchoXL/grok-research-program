@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 14:28:01 PST",
+  "fetched_at": "2026-12-14 16:22:36 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50895017,
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive/",
-      "score": 749
+      "score": 948
     },
     {
       "rank": 2,
       "id": 50889013,
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 1704
+      "score": 1822
     },
     {
       "rank": 3,
-      "id": 50896804,
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "score": 83
-    },
-    {
-      "rank": 4,
-      "id": 50894248,
-      "title": "No home",
-      "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "score": 221
-    },
-    {
-      "rank": 5,
-      "id": 50893169,
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "score": 319
-    },
-    {
-      "rank": 6,
-      "id": 50893962,
-      "title": "I cut GTA Online loading times by 70% (2021)",
-      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "score": 197
-    },
-    {
-      "rank": 7,
-      "id": 50893491,
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "score": 173
-    },
-    {
-      "rank": 8,
       "id": 50895419,
       "title": "Technical Review at Oxide",
       "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "score": 38
+      "score": 135
     },
     {
-      "rank": 9,
-      "id": 50894458,
-      "title": "Permission received from Arm to keep running this site",
-      "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "score": 573
-    },
-    {
-      "rank": 10,
+      "rank": 4,
       "id": 50897197,
       "title": "Unauthorized access to the information system of France's Ministry of Finance",
       "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "score": 26
+      "score": 93
+    },
+    {
+      "rank": 5,
+      "id": 50866993,
+      "title": "Why the Vulnerability Flood Is 40 Years of Willful Technical Debt",
+      "url": "https://ieeexplore.ieee.org/document/11839121",
+      "score": 37
+    },
+    {
+      "rank": 6,
+      "id": 50896804,
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "score": 143
+    },
+    {
+      "rank": 7,
+      "id": 50894248,
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "score": 286
+    },
+    {
+      "rank": 8,
+      "id": 50893169,
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "score": 377
+    },
+    {
+      "rank": 9,
+      "id": 50893962,
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "score": 239
+    },
+    {
+      "rank": 10,
+      "id": 50893491,
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "score": 201
     }
   ]
 }
