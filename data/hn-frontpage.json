@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 14:33:38 PST",
+  "fetched_at": "2026-12-15 14:34:01 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50906571,
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1496
+      "score": 1497
     },
     {
       "rank": 2,
