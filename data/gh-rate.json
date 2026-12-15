@@ -1,24 +1,24 @@
 {
-  "fetched_at": "2026-12-15 13:41:12 PST",
+  "fetched_at": "2026-12-15 15:02:18 PST",
   "source": "actions GITHUB_TOKEN",
   "core": {
     "limit": 5000,
-    "used": 1,
-    "remaining": 4999,
-    "reset": 1797371655,
-    "reset_pt": "2026-12-15 13:54:15 PST"
+    "used": 12,
+    "remaining": 4988,
+    "reset": 1797377608,
+    "reset_pt": "2026-12-15 15:33:28 PST"
   },
   "graphql": {
     "limit": 5000,
     "used": 0,
     "remaining": 5000,
-    "reset": 1797374471,
-    "reset_pt": "2026-12-15 14:41:11 PST"
+    "reset": 1797379338,
+    "reset_pt": "2026-12-15 16:02:18 PST"
   },
   "search": {
     "limit": 30,
     "used": 0,
     "remaining": 30,
-    "reset": 1797370931
+    "reset": 1797375798
   }
 }
