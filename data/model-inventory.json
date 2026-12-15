@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-15 00:38 PT",
- "count": 470,
+ "fetched": "2026-12-15 06:23 PT",
+ "count": 469,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -608,8 +608,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.000000018",
-   "completion": "0.0000002"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1082,14 +1082,6 @@
    "context_length": 262144,
    "prompt": "0.000000021",
    "completion": "0.000000063"
-  },
-  {
-   "id": "inclusionai/ling-3.0-flash-vl",
-   "name": "inclusionAI: Ling 3.0 Flash VL",
-   "created": 1789056114,
-   "context_length": 131072,
-   "prompt": "0.00000006",
-   "completion": "0.00000018"
   },
   {
    "id": "inclusionai/ling-3.1-flash",
@@ -1656,8 +1648,8 @@
    "name": "NVIDIA: Nemotron 3 Ultra",
    "created": 1780551208,
    "context_length": 262144,
-   "prompt": "0.0000003",
-   "completion": "0.0000012"
+   "prompt": "0.0000005",
+   "completion": "0.0000022"
   },
   {
    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -2808,8 +2800,8 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "created": 1777260255,
    "context_length": 262144,
-   "prompt": "0.00000012",
-   "completion": "0.0000009"
+   "prompt": "0.000000111",
+   "completion": "0.000000835"
   },
   {
    "id": "qwen/qwen3.6-flash",
@@ -3408,8 +3400,8 @@
    "name": "Z.ai: GLM 4.7",
    "created": 1766378014,
    "context_length": 202752,
-   "prompt": "0.0000006",
-   "completion": "0.0000022"
+   "prompt": "0.0000004",
+   "completion": "0.00000175"
   },
   {
    "id": "z-ai/glm-4.7-flash",
@@ -3584,8 +3576,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.000000018",
-   "completion": "0.0000002"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",

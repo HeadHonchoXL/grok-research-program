@@ -1,26 +1,22 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-15 00:38 PT
+Fetched: 2026-12-15 06:23 PT
 
-model-inventory: 470 models, +1 -0 ~9
+model-inventory: 469 models, +0 -1 ~5
 
 ## Added
 
-- deepseek/deepseek-v4.1-flash-1214:batch (DeepSeek: DeepSeek V4.1 Flash 1214 (batch), ctx 1048576, prompt 0.00000005, completion 0.0000002)
+- none
 
 ## Removed
 
-- none
+- inclusionai/ling-3.0-flash-vl
 
 ## Changed under the same id (swap signal)
 
-- deepseek/deepseek-v4-pro: prompt 0.00000069811 -> 0.000000888188, completion 0.0000015013 -> 0.0000015075
-- deepseek/deepseek-v4.1-flash-1214: prompt 0.0000001 -> 0.000000018, completion 0.0000004 -> 0.0000002
-- google/gemma-4-26b-a4b-it: prompt 0.0000000765 -> 0.00000009, completion 0.0000002295 -> 0.00000027
-- inclusionai/ling-3.1-flash: prompt 0.0000003 -> 0.000000075, completion 0.0000009 -> 0.000000225
-- moonshotai/kimi-k3: prompt 0.0000015 -> 0.000000192, completion 0.0000075 -> 0.0000159
-- qwen/qwen3.5-9b: prompt 0.00000008 -> 0.000000085, completion 0.000000117 -> 0.000000125
-- qwen/qwen3.6-35b-a3b: prompt 0.000000117 -> 0.00000012, completion 0.000000878 -> 0.0000009
-- ~deepseek/deepseek-flash-latest: prompt 0.0000001 -> 0.000000018, completion 0.0000004 -> 0.0000002
-- ~moonshotai/kimi-latest: prompt 0.0000015 -> 0.000000192, completion 0.0000075 -> 0.0000159
+- deepseek/deepseek-v4.1-flash-1214: prompt 0.000000018 -> 0.00000015, completion 0.0000002 -> 0.0000006
+- nvidia/nemotron-3-ultra-550b-a55b: prompt 0.0000003 -> 0.0000005, completion 0.0000012 -> 0.0000022
+- qwen/qwen3.6-35b-a3b: prompt 0.00000012 -> 0.000000111, completion 0.0000009 -> 0.000000835
+- z-ai/glm-4.7: prompt 0.0000006 -> 0.0000004, completion 0.0000022 -> 0.00000175
+- ~deepseek/deepseek-flash-latest: prompt 0.000000018 -> 0.00000015, completion 0.0000002 -> 0.0000006
