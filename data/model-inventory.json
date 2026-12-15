@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-14 11:54 PT",
+ "fetched": "2026-12-14 18:14 PT",
  "count": 469,
  "models": [
   {
@@ -560,8 +560,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.000000762212",
-   "completion": "0.0000015625"
+   "prompt": "0.00000069811",
+   "completion": "0.0000015013"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -584,8 +584,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "created": 1792225624,
    "context_length": 1048576,
-   "prompt": "0.000000026",
-   "completion": "0.00000026"
+   "prompt": "0.000000036",
+   "completion": "0.0000005"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -608,8 +608,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.0000001",
+   "completion": "0.0000004"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -1344,8 +1344,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -1544,8 +1544,8 @@
    "name": "MoonshotAI: Kimi K3",
    "created": 1784215858,
    "context_length": 1048576,
-   "prompt": "0.000000192",
-   "completion": "0.0000159"
+   "prompt": "0.0000015",
+   "completion": "0.0000075"
   },
   {
    "id": "moonshotai/kimi-k3.1-pro",
@@ -2752,8 +2752,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.000000079",
-   "completion": "0.000000116"
+   "prompt": "0.00000008",
+   "completion": "0.000000117"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -2968,7 +2968,7 @@
    "name": "Reflection: Beam 1.0 501B A23B",
    "created": 1792160499,
    "context_length": 1048576,
-   "prompt": "0.00000025",
+   "prompt": "0.0000003",
    "completion": "0.000001"
   },
   {
@@ -3576,8 +3576,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.0000001",
+   "completion": "0.0000004"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
@@ -3648,8 +3648,8 @@
    "name": "MoonshotAI: Kimi Latest",
    "created": 1777318428,
    "context_length": 1048576,
-   "prompt": "0.000000192",
-   "completion": "0.0000159"
+   "prompt": "0.0000015",
+   "completion": "0.0000075"
   },
   {
    "id": "~moonshotai/kimi-pro-latest",
