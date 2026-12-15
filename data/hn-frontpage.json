@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 08:53:55 PST",
+  "fetched_at": "2026-12-15 08:54:18 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50906571,
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 292
+      "score": 296
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 50906896,
       "title": "Amazon is stealing your voice",
       "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
-      "score": 26
+      "score": 28
     },
     {
       "rank": 4,
@@ -35,14 +35,14 @@
       "id": 50905672,
       "title": "This Weight Does Not Spark Joy",
       "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-      "score": 36
+      "score": 37
     },
     {
       "rank": 6,
       "id": 50906074,
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074",
-      "score": 95
+      "score": 96
     },
     {
       "rank": 7,
