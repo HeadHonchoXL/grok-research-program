@@ -1,10 +1,10 @@
 # Build dashboard
 
-Generated: 2026-12-15 07:17:36 PST by scripts/build-dashboard.sh
+Generated: 2026-12-15 08:54:39 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
-- Open items: 144
+- Open items: 145
 - Done items: 100
 
 Open items:
@@ -153,11 +153,12 @@ Open items:
 - look-at-ai-agent-cracks
 - look-at-launch-hn-agentjam
 - look-at-agent-orange-associated
+- look-at-perplexity-the-browser
 
 ## Last 10 receipts
 
-- [2026-12-06-sticky-build-issue.md](receipts/2026-12-06-sticky-build-issue.md)
-- [2026-12-06-look-at-dedupe.md](receipts/2026-12-06-look-at-dedupe.md)
+- [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
+- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
@@ -171,36 +172,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-15T15:17:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49573853334 |
-| event-search | completed | success | schedule | 2026-12-15T15:14:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49573206703 |
-| event-log | completed | success | schedule | 2026-12-15T14:59:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49569934412 |
-| hn-frontpage | completed | failure | schedule | 2026-12-15T14:59:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49569820870 |
-| model-inventory | completed | success | schedule | 2026-12-15T14:23:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49562165894 |
-| heartbeat | completed | failure | schedule | 2026-12-15T14:16:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49560773930 |
-| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-15T13:58:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49557036969 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-15T13:58:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49556971698 |
-| backlog-spec | completed | success | schedule | 2026-12-15T13:57:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49556958865 |
-| repo-pulse | completed | failure | workflow_dispatch | 2026-12-15T13:57:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49556847259 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-15T16:54:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49595317337 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-15T16:53:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49595233842 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-15T16:53:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49595228995 |
+| github-status | completed | success | workflow_dispatch | 2026-12-15T16:53:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49595223094 |
+| build-chain | in_progress |  | schedule | 2026-12-15T16:53:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49595178592 |
+| event-log | completed | success | schedule | 2026-12-15T16:51:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49594698034 |
+| label-to-backlog | completed | failure | workflow_dispatch | 2026-12-15T16:49:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49594357367 |
+| hn-frontpage | completed | failure | schedule | 2026-12-15T16:49:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49594302033 |
+| close-built-look-at | completed | success | schedule | 2026-12-15T16:47:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49593889866 |
+| daily-summary | completed | success | schedule | 2026-12-15T16:26:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49589257610 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-15 05:57:30 PST
+- Snapshot fetched: 2026-12-15 07:25:07 PST
 
 ## GitHub API budget
 
-- Core: 4987/5000 left, resets 2026-12-15 06:57:20 PST
-- GraphQL: 4989/5000 left, resets 2026-12-15 06:57:35 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-15 06:16:44 PST
+- Core: 4998/5000 left, resets 2026-12-15 08:21:19 PST
+- GraphQL: 5000/5000 left, resets 2026-12-15 08:59:34 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-15 07:59:34 PST
 
 ## Pulse
 
 - Open issues: 162
-- Latest commit: `00d4e86` data: hn frontpage snapshot (github-actions[bot], 2026-12-15T13:57:35Z)
+- Latest commit: `f2fd234` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-15T15:19:29Z)
 - Latest tag: none
-- Last 10 runs: 5 success / 2 failure / 0 skipped / 3 other (in progress, cancelled)
-- Pulse fetched: 2026-12-15 05:58:09 PST
+- Last 10 runs: 6 success / 3 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-15 07:21:20 PST
 
 ## Group A wakes
 
@@ -218,10 +219,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/) — 228 points
-- #2 [Polish Diacritics: How To?](https://www.twardoch.com/download/polishhowto/index.html) — 41 points
-- #3 [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — 768 points
-- Snapshot fetched: 2026-12-15 06:59:23 PST
+- #1 [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — 274 points
+- #2 [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/) — 352 points
+- #3 [Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api) — 44 points
+- Snapshot fetched: 2026-12-15 08:49:44 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -229,11 +230,11 @@ Open items:
 |---|---|---|
 | `github actions` | 0 (dead) | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 43 | 2026-12-13T08:21:35-0800 |
+| `agent` | 42 | 2026-12-13T08:21:35-0800 |
 | `\bMCP\b` | 0 (dead) | never |
 | `\bLLMs?\b` | 6 | never |
 | `\bcron\b` | 0 (dead) | never |
-| `\bCI\b` | 1 | never |
+| `\bCI\b` | 0 (dead) | never |
 | `\bautomation\b` | 0 (dead) | never |
 | `\bmath\b` | 1 | never |
 | `\bmodels\b` | 9 | never |
@@ -259,9 +260,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-15 06:16 PST | 60 min | fresh |
-| `data/github-events.json` | 2026-12-15 03:19 PST | 238 min | **STALE** |
-| `data/github-status.json` | 2026-12-15 05:57 PST | 80 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-15 06:59 PST | 18 min | fresh |
-| `data/model-inventory.json` | 2026-12-15 06:23 PST | 54 min | fresh |
-| `data/repo-pulse.json` | 2026-12-15 05:58 PST | 79 min | fresh |
+| `data/gh-rate.json` | 2026-12-15 07:59 PST | 55 min | fresh |
+| `data/github-events.json` | 2026-12-15 07:19 PST | 95 min | fresh |
+| `data/github-status.json` | 2026-12-15 07:25 PST | 89 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-15 08:49 PST | 4 min | fresh |
+| `data/model-inventory.json` | 2026-12-15 06:23 PST | 151 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-15 07:21 PST | 93 min | fresh |
