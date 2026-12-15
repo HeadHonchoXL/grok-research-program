@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-15 03:15:58 PST by scripts/build-dashboard.sh
+Generated: 2026-12-15 05:04:27 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -156,13 +156,13 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
-- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
+- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
+- [2026-12-06-salvage-checkoff-proof.md](receipts/2026-12-06-salvage-checkoff-proof.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
-- [2026-12-06-seen-again-count-label.md](receipts/2026-12-06-seen-again-count-label.md)
+- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
+- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
@@ -171,36 +171,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-15T11:15:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49527368855 |
+| build-dashboard | in_progress |  | schedule | 2026-12-15T13:04:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49546587389 |
+| event-search | completed | success | schedule | 2026-12-15T13:01:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49546142560 |
+| event-log | completed | success | schedule | 2026-12-15T12:45:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49543138567 |
+| hn-frontpage | completed | failure | schedule | 2026-12-15T12:43:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49542635189 |
+| heartbeat | completed | failure | schedule | 2026-12-15T12:18:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49538273261 |
+| github-status | completed | success | schedule | 2026-12-15T11:25:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49529039533 |
+| repo-pulse | completed | success | schedule | 2026-12-15T11:20:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49528260480 |
+| github-events | completed | success | schedule | 2026-12-15T11:18:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49527913645 |
+| build-dashboard | completed | success | schedule | 2026-12-15T11:15:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49527368855 |
 | event-search | completed | success | schedule | 2026-12-15T11:10:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49526424153 |
-| event-log | completed | success | schedule | 2026-12-15T10:59:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49524349797 |
-| hn-frontpage | completed | success | schedule | 2026-12-15T10:58:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49524200748 |
-| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-15T10:57:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49524150805 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-15T10:57:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49524075537 |
-| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-15T10:57:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49524070807 |
-| github-status | completed | success | workflow_dispatch | 2026-12-15T10:57:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49524066328 |
-| build-chain | completed | failure | schedule | 2026-12-15T10:57:19Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49524050197 |
-| close-built-look-at | completed | success | schedule | 2026-12-15T10:55:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49523642825 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-15 02:57:35 PST
+- Snapshot fetched: 2026-12-15 03:25:31 PST
 
 ## GitHub API budget
 
-- Core: 5000/5000 left, resets 2026-12-15 03:33:19 PST
-- GraphQL: 5000/5000 left, resets 2026-12-15 03:33:19 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-15 02:33:19 PST
+- Core: 5000/5000 left, resets 2026-12-15 05:18:51 PST
+- GraphQL: 5000/5000 left, resets 2026-12-15 05:18:51 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-15 04:18:51 PST
 
 ## Pulse
 
 - Open issues: 162
-- Latest commit: `a7f9665` data: github status snapshot (github-actions[bot], 2026-12-15T10:57:35Z)
+- Latest commit: `e42dfa1` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-15T11:19:03Z)
 - Latest tag: none
-- Last 10 runs: 6 success / 2 failure / 0 skipped / 2 other (in progress, cancelled)
-- Pulse fetched: 2026-12-15 02:57:44 PST
+- Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-15 03:21:03 PST
 
 ## Group A wakes
 
@@ -218,10 +218,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — 645 points
-- #2 [Skydive](https://openai.com/index/meet-skydive/) — 1442 points
-- #3 [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) — 2185 points
-- Snapshot fetched: 2026-12-15 02:58:22 PST
+- #1 [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/) — 66 points
+- #2 [The rich sexual recession is getting worse](https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse) — 26 points
+- #3 [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — 700 points
+- Snapshot fetched: 2026-12-15 04:43:10 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -231,7 +231,7 @@ Open items:
 | `webhook` | 0 (dead) | never |
 | `agent` | 44 | 2026-12-13T08:21:35-0800 |
 | `\bMCP\b` | 0 (dead) | never |
-| `\bLLMs?\b` | 7 | never |
+| `\bLLMs?\b` | 6 | never |
 | `\bcron\b` | 0 (dead) | never |
 | `\bCI\b` | 1 | never |
 | `\bautomation\b` | 0 (dead) | never |
@@ -259,9 +259,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-15 02:33 PST | 42 min | fresh |
-| `data/github-events.json` | 2026-12-15 01:42 PST | 93 min | fresh |
-| `data/github-status.json` | 2026-12-15 02:57 PST | 18 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-15 02:58 PST | 17 min | fresh |
-| `data/model-inventory.json` | 2026-12-15 00:38 PST | 157 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-15 02:57 PST | 18 min | fresh |
+| `data/gh-rate.json` | 2026-12-15 04:18 PST | 45 min | fresh |
+| `data/github-events.json` | 2026-12-15 03:19 PST | 105 min | fresh |
+| `data/github-status.json` | 2026-12-15 03:25 PST | 98 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-15 04:43 PST | 21 min | fresh |
+| `data/model-inventory.json` | 2026-12-15 00:38 PST | 265 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-15 03:21 PST | 103 min | fresh |
