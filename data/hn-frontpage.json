@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 01:13:16 PST",
+  "fetched_at": "2026-12-15 02:57:33 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50899404,
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "score": 580
+      "score": 644
     },
     {
       "rank": 2,
       "id": 50895017,
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive/",
-      "score": 1388
+      "score": 1441
     },
     {
       "rank": 3,
       "id": 50889013,
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 2137
+      "score": 2185
     },
     {
       "rank": 4,
-      "id": 50872804,
-      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-      "score": 52
-    },
-    {
-      "rank": 5,
       "id": 50854178,
       "title": "How to get P-384 certificates from Let's Encrypt",
       "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-      "score": 133
+      "score": 157
+    },
+    {
+      "rank": 5,
+      "id": 50872804,
+      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+      "score": 70
     },
     {
       "rank": 6,
-      "id": 50902382,
-      "title": "Beal's Conjecture Solved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-      "score": 13
-    },
-    {
-      "rank": 7,
       "id": 50895419,
       "title": "Technical Review at Oxide",
       "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "score": 361
+      "score": 380
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": 50865952,
       "title": "Mecari \u2013 Japanese pronunciation and pitch accent predictor",
       "url": "https://google.github.io/mecari/",
-      "score": 25
+      "score": 48
+    },
+    {
+      "rank": 8,
+      "id": 50902382,
+      "title": "Beal's Conjecture Solved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "score": 70
     },
     {
       "rank": 9,
       "id": 50896804,
       "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
       "url": "https://github.com/ds-kimi/keytremor",
-      "score": 316
+      "score": 346
     },
     {
       "rank": 10,
-      "id": 50899866,
-      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-      "url": "https://taggart-tech.com/edge/",
-      "score": 97
+      "id": 50897197,
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "score": 238
     }
   ]
 }
