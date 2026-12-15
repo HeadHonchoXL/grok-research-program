@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 20:55:45 PST",
+  "fetched_at": "2026-12-14 22:50:16 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50899404,
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "score": 315
+      "score": 445
     },
     {
       "rank": 2,
       "id": 50895017,
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive/",
-      "score": 1216
+      "score": 1301
     },
     {
       "rank": 3,
       "id": 50889013,
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 1983
+      "score": 2050
     },
     {
       "rank": 4,
       "id": 50854178,
       "title": "How to get P-384 certificates from Let's Encrypt",
       "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-      "score": 42
+      "score": 89
     },
     {
       "rank": 5,
-      "id": 50895419,
-      "title": "Technical Review at Oxide",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "score": 270
+      "id": 50872804,
+      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+      "score": 23
     },
     {
       "rank": 6,
-      "id": 50899849,
-      "title": "Haiku Activity and Contract Report, November 2026",
-      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-      "score": 47
+      "id": 50895419,
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "score": 322
     },
     {
       "rank": 7,
       "id": 50896804,
       "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
       "url": "https://github.com/ds-kimi/keytremor",
-      "score": 237
+      "score": 278
     },
     {
       "rank": 8,
-      "id": 50897197,
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "score": 165
-    },
-    {
-      "rank": 9,
-      "id": 50893169,
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "score": 469
-    },
-    {
-      "rank": 10,
       "id": 50899866,
       "title": "Kill Your Darlings: Your Network Edge Needs to Go",
       "url": "https://taggart-tech.com/edge/",
-      "score": 44
+      "score": 68
+    },
+    {
+      "rank": 9,
+      "id": 50897197,
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "score": 187
+    },
+    {
+      "rank": 10,
+      "id": 50893169,
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "score": 495
     }
   ]
 }
