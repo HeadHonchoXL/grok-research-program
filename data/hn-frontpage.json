@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-15 06:59:23 PST",
+  "fetched_at": "2026-12-15 08:49:44 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50903585,
-      "title": "Principles of Loop Engineering",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "score": 228
+      "id": 50906571,
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 274
     },
     {
       "rank": 2,
-      "id": 50887502,
-      "title": "Polish Diacritics: How To?",
-      "url": "https://www.twardoch.com/download/polishhowto/index.html",
-      "score": 41
+      "id": 50903585,
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "score": 352
     },
     {
       "rank": 3,
-      "id": 50899404,
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "score": 768
+      "id": 50905922,
+      "title": "Perplexity: The Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "score": 44
     },
     {
       "rank": 4,
-      "id": 50870037,
-      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-      "score": 68
+      "id": 50906896,
+      "title": "Amazon is stealing your voice",
+      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+      "score": 19
     },
     {
       "rank": 5,
-      "id": 50895017,
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive/",
-      "score": 1552
+      "id": 50906074,
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "score": 94
     },
     {
       "rank": 6,
-      "id": 50889013,
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 2268
+      "id": 50905672,
+      "title": "This Weight Does Not Spark Joy",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "score": 36
     },
     {
       "rank": 7,
-      "id": 50903429,
-      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
-      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
-      "score": 48
+      "id": 50872035,
+      "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "score": 32
     },
     {
       "rank": 8,
-      "id": 50854178,
-      "title": "How to get P-384 certificates from Let's Encrypt",
-      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-      "score": 210
+      "id": 50887502,
+      "title": "Polish Diacritics: How To?",
+      "url": "https://www.twardoch.com/download/polishhowto/index.html",
+      "score": 91
     },
     {
       "rank": 9,
-      "id": 50866753,
-      "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
-      "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
-      "score": 4
+      "id": 50899404,
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "score": 817
     },
     {
       "rank": 10,
-      "id": 50895419,
-      "title": "Technical Review at Oxide",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "score": 449
+      "id": 50870037,
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "score": 106
     }
   ]
 }
