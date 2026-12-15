@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-15 12:51:43 PST by scripts/build-dashboard.sh
+Generated: 2026-12-15 14:34:25 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -158,51 +158,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-sweep-in-heartbeat-wake.md](receipts/2026-12-06-sweep-in-heartbeat-wake.md)
+- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
-- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
+- [2026-12-06-hot-skips-built-lines.md](receipts/2026-12-06-hot-skips-built-lines.md)
+- [2026-12-06-issue-ops-ack.md](receipts/2026-12-06-issue-ops-ack.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-15T20:51:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49644483721 |
-| event-search | completed | success | schedule | 2026-12-15T20:46:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49643524440 |
-| event-log | completed | success | schedule | 2026-12-15T20:33:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49640862785 |
-| hn-frontpage | completed | failure | schedule | 2026-12-15T20:31:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49640493444 |
-| heartbeat | completed | failure | schedule | 2026-12-15T20:09:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49636076781 |
-| model-inventory | completed | success | schedule | 2026-12-15T19:57:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49633499884 |
-| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-15T19:43:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49630768477 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-15T19:43:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49630679986 |
-| repo-pulse | completed | failure | workflow_dispatch | 2026-12-15T19:42:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49630566847 |
-| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-15T19:42:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49630561976 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-15T22:33:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49664452484 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-15T22:33:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49664385735 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-15T22:33:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49664381184 |
+| github-status | completed | success | workflow_dispatch | 2026-12-15T22:33:27Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49664376695 |
+| build-chain | in_progress |  | schedule | 2026-12-15T22:33:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49664337391 |
+| event-log | completed | success | schedule | 2026-12-15T22:30:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49663788354 |
+| hn-frontpage | completed | failure | schedule | 2026-12-15T22:27:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49663343213 |
+| close-built-look-at | completed | success | schedule | 2026-12-15T22:25:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49662970307 |
+| github-status | completed | success | schedule | 2026-12-15T21:57:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49657478046 |
+| heartbeat | completed | failure | schedule | 2026-12-15T21:41:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49654305036 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-15 11:42:55 PST
+- Snapshot fetched: 2026-12-15 13:57:29 PST
 
 ## GitHub API budget
 
-- Core: 4982/5000 left, resets 2026-12-15 12:42:49 PST
-- GraphQL: 5000/5000 left, resets 2026-12-15 13:09:59 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-15 12:09:59 PST
+- Core: 4999/5000 left, resets 2026-12-15 13:54:15 PST
+- GraphQL: 5000/5000 left, resets 2026-12-15 14:41:11 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-15 13:41:12 PST
 
 ## Pulse
 
 - Open issues: 162
-- Latest commit: `0bc8270` data: hn frontpage snapshot (github-actions[bot], 2026-12-15T19:42:59Z)
+- Latest commit: `f7e4351` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-15T20:53:15Z)
 - Latest tag: none
-- Last 10 runs: 6 success / 2 failure / 0 skipped / 2 other (in progress, cancelled)
-- Pulse fetched: 2026-12-15 11:43:34 PST
+- Last 10 runs: 6 success / 3 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-15 12:54:15 PST
 
 ## Group A wakes
 
@@ -220,10 +220,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — 1199 points
-- #2 [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — 187 points
-- #3 [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc) — 91 points
-- Snapshot fetched: 2026-12-15 12:31:43 PST
+- #1 [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — 1482 points
+- #2 [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy) — 128 points
+- #3 [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — 384 points
+- Snapshot fetched: 2026-12-15 14:28:01 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -231,9 +231,9 @@ Open items:
 |---|---|---|
 | `github actions` | 0 (dead) | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 40 | 2026-12-13T08:21:35-0800 |
+| `agent` | 39 | 2026-12-13T08:21:35-0800 |
 | `\bMCP\b` | 0 (dead) | never |
-| `\bLLMs?\b` | 6 | never |
+| `\bLLMs?\b` | 5 | never |
 | `\bcron\b` | 0 (dead) | never |
 | `\bCI\b` | 0 (dead) | never |
 | `\bautomation\b` | 0 (dead) | never |
@@ -261,9 +261,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-15 12:09 PST | 41 min | fresh |
-| `data/github-events.json` | 2026-12-15 09:04 PST | 226 min | **STALE** |
-| `data/github-status.json` | 2026-12-15 11:42 PST | 68 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-15 12:31 PST | 20 min | fresh |
-| `data/model-inventory.json` | 2026-12-15 11:57 PST | 54 min | fresh |
-| `data/repo-pulse.json` | 2026-12-15 11:43 PST | 68 min | fresh |
+| `data/gh-rate.json` | 2026-12-15 13:41 PST | 53 min | fresh |
+| `data/github-events.json` | 2026-12-15 12:53 PST | 101 min | fresh |
+| `data/github-status.json` | 2026-12-15 13:57 PST | 36 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-15 14:28 PST | 6 min | fresh |
+| `data/model-inventory.json` | 2026-12-15 11:57 PST | 157 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-15 12:54 PST | 100 min | fresh |
