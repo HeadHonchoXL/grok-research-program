@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 08:51:53 PST",
+  "fetched_at": "2026-12-16 09:45:03 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50921547,
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 149
+      "score": 280
     },
     {
       "rank": 2,
-      "id": 50920167,
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "score": 165
-    },
-    {
-      "rank": 3,
-      "id": 50920909,
-      "title": "Opensky \u2013 The best open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "score": 106
-    },
-    {
-      "rank": 4,
       "id": 50921788,
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
-      "score": 20
+      "score": 131
+    },
+    {
+      "rank": 3,
+      "id": 50920167,
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "score": 213
+    },
+    {
+      "rank": 4,
+      "id": 50920909,
+      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 158
     },
     {
       "rank": 5,
-      "id": 50919789,
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "url": "https://arxiv.org/abs/2612.23815",
-      "score": 121
-    },
-    {
-      "rank": 6,
       "id": 50921426,
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "score": 125
+      "score": 228
+    },
+    {
+      "rank": 6,
+      "id": 50919789,
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "score": 135
     },
     {
       "rank": 7,
-      "id": 50918356,
-      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "url": "https://blog.ui.com/article/introducing-unifi-remote",
-      "score": 174
+      "id": 50922351,
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "url": "https://www.workatastartup.com/jobs/130698",
+      "score": 1
     },
     {
       "rank": 8,
-      "id": 50917360,
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
-      "score": 342
+      "id": 50918356,
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "score": 197
     },
     {
       "rank": 9,
-      "id": 50919046,
-      "title": "OpenAI: Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-      "score": 46
+      "id": 50921804,
+      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "score": 24
     },
     {
       "rank": 10,
-      "id": 50912948,
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 924
+      "id": 50917360,
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "score": 360
     }
   ]
 }
