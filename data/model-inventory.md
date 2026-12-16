@@ -1,13 +1,15 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-15 11:57 PT
+Fetched: 2026-12-15 17:41 PT
 
-model-inventory: 470 models, +1 -0 ~7
+model-inventory: 473 models, +3 -0 ~12
 
 ## Added
 
-- scaledown/toolcall-fast:free (ScaleDown: Toolcall Fast (free), ctx 100000, prompt 0, completion 0)
+- google/lyria-4 (Google: Lyria 4, ctx 1048576, prompt 0, completion 0)
+- juice/juice-1 (MagicPath: Juice 1, ctx 32000, prompt 0.000004, completion 0.000022)
+- qwen/qwen3.8-flash-next (Qwen: Qwen3.8 Flash Next, ctx 262144, prompt 0.00000015, completion 0.0000005)
 
 ## Removed
 
@@ -15,10 +17,15 @@ model-inventory: 470 models, +1 -0 ~7
 
 ## Changed under the same id (swap signal)
 
-- deepseek/deepseek-v4-pro: prompt 0.000000888188 -> 0.00000073529, completion 0.0000015075 -> 0.0000015157
-- google/gemma-4-26b-a4b-it: prompt 0.00000009 -> 0.0000000765, completion 0.00000027 -> 0.0000002295
-- minimax/minimax-m3.1-flash: prompt 0.00000015 -> 0.000000075, completion 0.0000006 -> 0.0000003
-- qwen/qwen3.5-9b: prompt 0.000000085 -> 0.000000077, completion 0.000000125 -> 0.000000114
-- z-ai/glm-5.1: prompt 0.0000014 -> 0.0000009394, completion 0.0000044 -> 0.0000029524
-- z-ai/glm-5.3-flash: prompt 0.000000042 -> 0.000000074, completion 0.000000184 -> 0.00000024
-- ~z-ai/glm-flash-latest: prompt 0.000000042 -> 0.000000074, completion 0.000000184 -> 0.00000024
+- deepseek/deepseek-chat: prompt 0.00000032 -> 0.0000002574, completion 0.00000089 -> 0.0000010287
+- deepseek/deepseek-v4-pro: prompt 0.00000073529 -> 0.0000005815, completion 0.0000015157 -> 0.0000015239
+- deepseek/deepseek-v4-pro-0813: prompt 0.00000055 -> 0.00000132, completion 0.000002 -> 0.00000396
+- deepseek/deepseek-v4.1-flash-1214: prompt 0.00000015 -> 0.0000003, completion 0.0000006 -> 0.0000012
+- minimax/minimax-m3.1-flash: prompt 0.000000075 -> 0.00000015, completion 0.0000003 -> 0.0000006
+- qwen/qwen3.5-35b-a3b: prompt 0.00000014 -> 0.00000015
+- qwen/qwen3.5-9b: prompt 0.000000077 -> 0.000000085, completion 0.000000114 -> 0.000000125
+- qwen/qwen3.6-35b-a3b: prompt 0.000000111 -> 0.000000117, completion 0.000000835 -> 0.000000878
+- thinkingmachines/inkling-2-small: prompt 0.0000003 -> 0.00000015, completion 0.000001 -> 0.0000005
+- upstage/solar-mini-4-5: prompt 0.00000001 -> 0.00000003, completion 0.00000004 -> 0.00000012
+- ~deepseek/deepseek-flash-latest: prompt 0.00000015 -> 0.0000003, completion 0.0000006 -> 0.0000012
+- ~deepseek/deepseek-pro-latest: prompt 0.00000055 -> 0.00000132, completion 0.000002 -> 0.00000396

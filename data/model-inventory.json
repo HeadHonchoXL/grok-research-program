@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-15 11:57 PT",
- "count": 470,
+ "fetched": "2026-12-15 17:41 PT",
+ "count": 473,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -472,8 +472,8 @@
    "name": "DeepSeek: DeepSeek V3",
    "created": 1735241320,
    "context_length": 163840,
-   "prompt": "0.00000032",
-   "completion": "0.00000089"
+   "prompt": "0.0000002574",
+   "completion": "0.0000010287"
   },
   {
    "id": "deepseek/deepseek-chat-v3-0324",
@@ -560,16 +560,16 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000073529",
-   "completion": "0.0000015157"
+   "prompt": "0.0000005815",
+   "completion": "0.0000015239"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "created": 1786549364,
    "context_length": 1048576,
-   "prompt": "0.00000055",
-   "completion": "0.000002"
+   "prompt": "0.00000132",
+   "completion": "0.00000396"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash",
@@ -608,8 +608,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.0000003",
+   "completion": "0.0000012"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1060,6 +1060,14 @@
    "completion": "0"
   },
   {
+   "id": "google/lyria-4",
+   "name": "Google: Lyria 4",
+   "created": 1797376078,
+   "context_length": 1048576,
+   "prompt": "0",
+   "completion": "0"
+  },
+  {
    "id": "gryphe/mythomax-l2-13b",
    "name": "MythoMax 13B",
    "created": 1688256000,
@@ -1130,6 +1138,14 @@
    "context_length": 128000,
    "prompt": "0.00000003",
    "completion": "0.00000015"
+  },
+  {
+   "id": "juice/juice-1",
+   "name": "MagicPath: Juice 1",
+   "created": 1797368414,
+   "context_length": 32000,
+   "prompt": "0.000004",
+   "completion": "0.000022"
   },
   {
    "id": "kt/midm-k-3.0-pro",
@@ -1344,8 +1360,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -2736,7 +2752,7 @@
    "name": "Qwen: Qwen3.5-35B-A3B",
    "created": 1772053822,
    "context_length": 262144,
-   "prompt": "0.00000014",
+   "prompt": "0.00000015",
    "completion": "0.000001"
   },
   {
@@ -2752,8 +2768,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.000000077",
-   "completion": "0.000000114"
+   "prompt": "0.000000085",
+   "completion": "0.000000125"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -2800,8 +2816,8 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "created": 1777260255,
    "context_length": 262144,
-   "prompt": "0.000000111",
-   "completion": "0.000000835"
+   "prompt": "0.000000117",
+   "completion": "0.000000878"
   },
   {
    "id": "qwen/qwen3.6-flash",
@@ -2890,6 +2906,14 @@
    "context_length": 1000000,
    "prompt": "0.00000015",
    "completion": "0.00000047"
+  },
+  {
+   "id": "qwen/qwen3.8-flash-next",
+   "name": "Qwen: Qwen3.8 Flash Next",
+   "created": 1797366751,
+   "context_length": 262144,
+   "prompt": "0.00000015",
+   "completion": "0.0000005"
   },
   {
    "id": "qwen/qwen3.8-max-0902",
@@ -3192,8 +3216,8 @@
    "name": "Thinking Machines: Inkling 2 Small",
    "created": 1794261847,
    "context_length": 1048576,
-   "prompt": "0.0000003",
-   "completion": "0.000001"
+   "prompt": "0.00000015",
+   "completion": "0.0000005"
   },
   {
    "id": "thinkingmachines/inkling-small",
@@ -3232,8 +3256,8 @@
    "name": "Upstage: Solar Mini 4.5",
    "created": 1795562304,
    "context_length": 524288,
-   "prompt": "0.00000001",
-   "completion": "0.00000004"
+   "prompt": "0.00000003",
+   "completion": "0.00000012"
   },
   {
    "id": "upstage/solar-pro-4-contributor",
@@ -3584,8 +3608,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.0000003",
+   "completion": "0.0000012"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
@@ -3600,8 +3624,8 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000055",
-   "completion": "0.000002"
+   "prompt": "0.00000132",
+   "completion": "0.00000396"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
