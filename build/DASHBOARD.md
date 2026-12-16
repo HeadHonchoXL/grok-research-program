@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-16 04:22:50 PST by scripts/build-dashboard.sh
+Generated: 2026-12-16 05:12:29 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -160,8 +160,8 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
-- [2026-12-06-salvage-test-in-ship-gate.md](receipts/2026-12-06-salvage-test-in-ship-gate.md)
+- [2026-12-06-sweep-stale-deleted-file.md](receipts/2026-12-06-sweep-stale-deleted-file.md)
+- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
@@ -175,36 +175,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-16T12:22:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49795594591 |
-| event-search | completed | success | schedule | 2026-12-16T12:17:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49794622701 |
-| event-log | completed | success | schedule | 2026-12-16T11:56:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49790814217 |
-| hn-frontpage | completed | failure | schedule | 2026-12-16T11:54:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49790612601 |
-| heartbeat | completed | failure | schedule | 2026-12-16T11:35:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49787192749 |
-| github-status | completed | success | schedule | 2026-12-16T11:32:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49786736751 |
-| repo-pulse | completed | success | schedule | 2026-12-16T11:28:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49786039078 |
-| github-events | completed | success | schedule | 2026-12-16T11:27:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49785772660 |
-| build-dashboard | completed | success | schedule | 2026-12-16T11:26:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49785597970 |
-| event-search | completed | success | schedule | 2026-12-16T11:22:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49784978191 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-16T13:11:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804658990 |
+| backlog-spec | completed | success | schedule | 2026-12-16T13:11:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804620275 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-16T13:11:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804587457 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-16T13:11:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804583034 |
+| github-status | completed | success | workflow_dispatch | 2026-12-16T13:11:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804577921 |
+| build-chain | in_progress |  | schedule | 2026-12-16T13:11:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804559014 |
+| event-log | completed | success | schedule | 2026-12-16T13:08:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804116283 |
+| hn-frontpage | completed | failure | schedule | 2026-12-16T13:06:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49803575742 |
+| close-built-look-at | completed | success | schedule | 2026-12-16T13:03:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49803032012 |
+| heartbeat | completed | failure | schedule | 2026-12-16T12:39:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49798610499 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-16 03:32:39 PST
+- Snapshot fetched: 2026-12-16 04:33:43 PST
 
 ## GitHub API budget
 
-- Core: 4998/5000 left, resets 2026-12-16 04:26:11 PST
-- GraphQL: 4994/5000 left, resets 2026-12-16 03:37:01 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-16 03:35:23 PST
+- Core: 4998/5000 left, resets 2026-12-16 05:26:25 PST
+- GraphQL: 4996/5000 left, resets 2026-12-16 04:55:07 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-16 04:39:25 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `6993fcb` data: build dashboard (github-actions[bot], 2026-12-16T11:26:11Z)
+- Latest commit: `2e24f28` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-16T12:24:27Z)
 - Latest tag: none
 - Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-16 03:28:53 PST
+- Pulse fetched: 2026-12-16 04:26:26 PST
 
 ## Group A wakes
 
@@ -222,10 +222,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) — 107 points
-- #2 [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) — 65 points
-- #3 [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) — 750 points
-- Snapshot fetched: 2026-12-16 03:55:04 PST
+- #1 [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) — 294 points
+- #2 [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) — 138 points
+- #3 [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) — 790 points
+- Snapshot fetched: 2026-12-16 05:06:15 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -263,9 +263,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-16 03:35 PST | 47 min | fresh |
-| `data/github-events.json` | 2026-12-16 02:30 PST | 112 min | fresh |
-| `data/github-status.json` | 2026-12-16 03:32 PST | 50 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-16 03:55 PST | 27 min | fresh |
-| `data/model-inventory.json` | 2026-12-15 23:37 PST | 285 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-16 03:28 PST | 53 min | fresh |
+| `data/gh-rate.json` | 2026-12-16 04:39 PST | 33 min | fresh |
+| `data/github-events.json` | 2026-12-16 04:24 PST | 48 min | fresh |
+| `data/github-status.json` | 2026-12-16 04:33 PST | 38 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-16 05:06 PST | 6 min | fresh |
+| `data/model-inventory.json` | 2026-12-15 23:37 PST | 335 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-16 04:26 PST | 46 min | fresh |
