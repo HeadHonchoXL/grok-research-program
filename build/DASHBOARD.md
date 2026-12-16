@@ -1,10 +1,10 @@
 # Build dashboard
 
-Generated: 2026-12-15 17:27:55 PST by scripts/build-dashboard.sh
+Generated: 2026-12-15 17:45:28 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
-- Open items: 146
+- Open items: 147
 - Done items: 100
 
 Open items:
@@ -155,16 +155,17 @@ Open items:
 - look-at-agent-orange-associated
 - look-at-perplexity-the-browser
 - look-at-go-contributions-in
+- look-at-can-ai-models
 
 ## Last 10 receipts
 
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
-- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
+- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
+- [2026-12-06-seen-again-bump-in-workflow.md](receipts/2026-12-06-seen-again-bump-in-workflow.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-sticky-build-issue.md](receipts/2026-12-06-sticky-build-issue.md)
-- [2026-12-06-pulse-in-dashboard.md](receipts/2026-12-06-pulse-in-dashboard.md)
+- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
+- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
@@ -173,22 +174,22 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
+| build-dashboard | in_progress |  | schedule | 2026-12-16T01:45:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49695519340 |
+| model-inventory | completed | success | schedule | 2026-12-16T01:41:41Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49694986214 |
 | hn-frontpage | completed | failure | workflow_dispatch | 2026-12-16T01:27:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692886472 |
 | label-to-backlog | completed | failure | workflow_dispatch | 2026-12-16T01:27:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692864685 |
 | label-to-backlog | completed | failure | workflow_dispatch | 2026-12-16T01:27:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692857160 |
 | repo-pulse | completed | success | workflow_dispatch | 2026-12-16T01:26:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692825855 |
 | hn-frontpage | completed | failure | workflow_dispatch | 2026-12-16T01:26:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692822766 |
 | github-status | completed | success | workflow_dispatch | 2026-12-16T01:26:56Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692819629 |
-| build-chain | in_progress |  | schedule | 2026-12-16T01:26:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692806156 |
+| build-chain | completed | failure | schedule | 2026-12-16T01:26:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692806156 |
 | backlog-spec | completed | success | schedule | 2026-12-16T01:26:27Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692749467 |
-| close-built-look-at | completed | success | schedule | 2026-12-16T01:23:19Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692282951 |
-| research-cycle | completed | success | schedule | 2026-12-16T00:51:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49687386253 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-15 16:49:43 PST
+- Snapshot fetched: 2026-12-15 17:27:02 PST
 
 ## GitHub API budget
 
@@ -199,10 +200,10 @@ Open items:
 ## Pulse
 
 - Open issues: 162
-- Latest commit: `64bb2c4` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-16T00:41:44Z)
+- Latest commit: `164ee4b` data: github status snapshot (github-actions[bot], 2026-12-16T01:27:02Z)
 - Latest tag: none
-- Last 10 runs: 6 success / 3 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-15 16:43:51 PST
+- Last 10 runs: 6 success / 0 failure / 0 skipped / 4 other (in progress, cancelled)
+- Pulse fetched: 2026-12-15 17:27:08 PST
 
 ## Group A wakes
 
@@ -220,10 +221,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — 1687 points
-- #2 [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy) — 277 points
-- #3 [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — 517 points
-- Snapshot fetched: 2026-12-15 16:23:12 PST
+- #1 [An Open Letter and Public Petition to the United States Congress](https://openintelligence.foundation/protect-open-models/) — 153 points
+- #2 [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) — 94 points
+- #3 [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — 1776 points
+- Snapshot fetched: 2026-12-15 17:27:30 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -231,9 +232,9 @@ Open items:
 |---|---|---|
 | `github actions` | 0 (dead) | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 39 | 2026-12-13T08:21:35-0800 |
+| `agent` | 38 | 2026-12-13T08:21:35-0800 |
 | `\bMCP\b` | 0 (dead) | never |
-| `\bLLMs?\b` | 4 | never |
+| `\bLLMs?\b` | 3 | never |
 | `\bcron\b` | 0 (dead) | never |
 | `\bCI\b` | 0 (dead) | never |
 | `\bautomation\b` | 0 (dead) | never |
@@ -242,13 +243,13 @@ Open items:
 
 ### Last chain
 
-- Finished: 2026-12-15 14:33:50 PST
-- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49664337391
+- Finished: 2026-12-15 17:27:20 PST
+- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692806156
 - Overall: failure
-- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49664376695)
-- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49664381184)
-- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49664385735)
-- `fixture-dispatch`: FAIL (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49664452484)
+- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692819629)
+- `hn-frontpage.yml`: failure (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692822766)
+- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692825855)
+- `fixture-dispatch`: FAIL (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49692886472)
 
 ### Last worktree sweep
 
@@ -261,9 +262,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-15 16:32 PST | 55 min | fresh |
-| `data/github-events.json` | 2026-12-15 16:41 PST | 46 min | fresh |
-| `data/github-status.json` | 2026-12-15 16:49 PST | 38 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-15 16:23 PST | 64 min | fresh |
-| `data/model-inventory.json` | 2026-12-15 11:57 PST | 330 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-15 16:43 PST | 44 min | fresh |
+| `data/gh-rate.json` | 2026-12-15 16:32 PST | 72 min | fresh |
+| `data/github-events.json` | 2026-12-15 16:41 PST | 63 min | fresh |
+| `data/github-status.json` | 2026-12-15 17:27 PST | 18 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-15 17:27 PST | 18 min | fresh |
+| `data/model-inventory.json` | 2026-12-15 17:41 PST | 3 min | fresh |
+| `data/repo-pulse.json` | 2026-12-15 17:27 PST | 18 min | fresh |
