@@ -1,27 +1,27 @@
 {
-  "fetched_at": "2026-12-15 17:27:05 PST",
+  "fetched_at": "2026-12-15 17:27:30 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
       "id": 50913048,
-      "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
+      "title": "An Open Letter and Public Petition to the United States Congress",
       "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 152
+      "score": 153
     },
     {
       "rank": 2,
       "id": 50912948,
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 93
+      "score": 94
     },
     {
       "rank": 3,
       "id": 50906571,
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1775
+      "score": 1776
     },
     {
       "rank": 4,
@@ -49,7 +49,7 @@
       "id": 50912733,
       "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
       "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "score": 23
+      "score": 24
     },
     {
       "rank": 8,
