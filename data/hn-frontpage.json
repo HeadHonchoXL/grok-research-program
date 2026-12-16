@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 10:57:59 PST",
+  "fetched_at": "2026-12-16 10:58:49 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50921547,
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 425
+      "score": 426
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 50920167,
       "title": "Micron and Apple expand partnership with American-made memory",
       "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "score": 274
+      "score": 275
     },
     {
       "rank": 4,
@@ -49,7 +49,7 @@
       "id": 50919789,
       "title": "Decoupling the Unix Dynamic Linker from the C Library",
       "url": "https://arxiv.org/abs/2612.23815",
-      "score": 164
+      "score": 165
     },
     {
       "rank": 8,
