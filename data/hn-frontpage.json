@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 23:14:27 PST",
+  "fetched_at": "2026-12-15 23:14:52 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -21,7 +21,7 @@
       "id": 50915069,
       "title": "I don't want to brag but I solved cell phones in the classroom",
       "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "score": 106
+      "score": 107
     },
     {
       "rank": 4,
@@ -35,7 +35,7 @@
       "id": 50909348,
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 771
+      "score": 772
     },
     {
       "rank": 6,
@@ -49,7 +49,7 @@
       "id": 50911482,
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 357
+      "score": 358
     },
     {
       "rank": 8,
