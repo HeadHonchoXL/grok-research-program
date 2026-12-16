@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 08:26:28 PST",
+  "fetched_at": "2026-12-16 09:11:55 PST",
   "source": "actions GITHUB_TOKEN",
   "core": {
     "limit": 5000,
@@ -10,15 +10,15 @@
   },
   "graphql": {
     "limit": 5000,
-    "used": 8,
-    "remaining": 4992,
-    "reset": 1797439766,
-    "reset_pt": "2026-12-16 08:49:26 PST"
+    "used": 3,
+    "remaining": 4997,
+    "reset": 1797443516,
+    "reset_pt": "2026-12-16 09:51:56 PST"
   },
   "search": {
     "limit": 30,
     "used": 0,
     "remaining": 30,
-    "reset": 1797438448
+    "reset": 1797441174
   }
 }
