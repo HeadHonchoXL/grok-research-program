@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 19:55:54 PST",
+  "fetched_at": "2026-12-15 19:56:21 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -21,14 +21,14 @@
       "id": 50914441,
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 24
+      "score": 25
     },
     {
       "rank": 4,
       "id": 50909348,
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 656
+      "score": 657
     },
     {
       "rank": 5,
@@ -49,7 +49,7 @@
       "id": 50913048,
       "title": "We call upon Congress to protect open source and open-weight A.I.",
       "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 443
+      "score": 444
     },
     {
       "rank": 8,
