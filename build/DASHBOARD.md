@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-15 23:15:17 PST by scripts/build-dashboard.sh
+Generated: 2026-12-15 23:41:24 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -160,8 +160,8 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-sweep-stale-deleted-file.md](receipts/2026-12-06-sweep-stale-deleted-file.md)
-- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
+- [2026-12-06-sticky-build-issue.md](receipts/2026-12-06-sticky-build-issue.md)
+- [2026-12-06-look-at-seen-again-comment.md](receipts/2026-12-06-look-at-seen-again-comment.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
@@ -175,22 +175,22 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
+| build-dashboard | in_progress |  | schedule | 2026-12-16T07:41:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49745997248 |
+| event-search | completed | success | schedule | 2026-12-16T07:38:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49745611122 |
+| model-inventory | completed | success | schedule | 2026-12-16T07:36:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49745362962 |
 | hn-frontpage | completed | failure | workflow_dispatch | 2026-12-16T07:14:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741955407 |
 | repo-pulse | completed | success | workflow_dispatch | 2026-12-16T07:14:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741892018 |
 | hn-frontpage | completed | failure | workflow_dispatch | 2026-12-16T07:14:19Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741888700 |
 | github-status | completed | success | workflow_dispatch | 2026-12-16T07:14:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741885408 |
-| build-chain | in_progress |  | schedule | 2026-12-16T07:14:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741867168 |
+| build-chain | completed | failure | schedule | 2026-12-16T07:14:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741867168 |
 | backlog-spec | completed | success | schedule | 2026-12-16T07:14:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741866987 |
 | event-log | completed | success | schedule | 2026-12-16T07:11:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741529737 |
-| hn-frontpage | completed | failure | schedule | 2026-12-16T07:08:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49740969523 |
-| close-built-look-at | completed | success | schedule | 2026-12-16T07:05:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49740591373 |
-| heartbeat | completed | failure | schedule | 2026-12-16T06:38:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49736647573 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-15 22:32:25 PST
+- Snapshot fetched: 2026-12-15 23:14:25 PST
 
 ## GitHub API budget
 
@@ -201,10 +201,10 @@ Open items:
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `4b724f2` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-16T06:21:52Z)
+- Latest commit: `a08fbf9` data: github status snapshot (github-actions[bot], 2026-12-16T07:14:25Z)
 - Latest tag: none
-- Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-15 22:24:49 PST
+- Last 10 runs: 4 success / 2 failure / 0 skipped / 4 other (in progress, cancelled)
+- Pulse fetched: 2026-12-15 23:14:29 PST
 
 ## Group A wakes
 
@@ -222,10 +222,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) — 515 points
-- #2 [I don't want to brag but I solved cell phones in the classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) — 102 points
-- #3 [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — 2050 points
-- Snapshot fetched: 2026-12-15 23:08:23 PST
+- #1 [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) — 523 points
+- #2 [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — 2060 points
+- #3 [I don't want to brag but I solved cell phones in the classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) — 107 points
+- Snapshot fetched: 2026-12-15 23:14:52 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -244,13 +244,13 @@ Open items:
 
 ### Last chain
 
-- Finished: 2026-12-15 19:56:10 PST
-- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49714015452
+- Finished: 2026-12-15 23:14:42 PST
+- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741867168
 - Overall: failure
-- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49714028761)
-- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49714032105)
-- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49714035191)
-- `fixture-dispatch`: FAIL (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49714087245)
+- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741885408)
+- `hn-frontpage.yml`: failure (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741888700)
+- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741892018)
+- `fixture-dispatch`: FAIL (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49741955407)
 
 ### Last worktree sweep
 
@@ -263,9 +263,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-15 22:38 PST | 36 min | fresh |
-| `data/github-events.json` | 2026-12-15 22:21 PST | 53 min | fresh |
-| `data/github-status.json` | 2026-12-15 22:32 PST | 42 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-15 23:08 PST | 6 min | fresh |
-| `data/model-inventory.json` | 2026-12-15 17:41 PST | 333 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-15 22:24 PST | 50 min | fresh |
+| `data/gh-rate.json` | 2026-12-15 22:38 PST | 62 min | fresh |
+| `data/github-events.json` | 2026-12-15 22:21 PST | 79 min | fresh |
+| `data/github-status.json` | 2026-12-15 23:14 PST | 27 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-15 23:14 PST | 26 min | fresh |
+| `data/model-inventory.json` | 2026-12-15 23:37 PST | 4 min | fresh |
+| `data/repo-pulse.json` | 2026-12-15 23:14 PST | 26 min | fresh |
