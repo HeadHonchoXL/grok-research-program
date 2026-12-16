@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 05:11:32 PST",
+  "fetched_at": "2026-12-16 05:12:01 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50917761,
       "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "score": 311
+      "score": 314
     },
     {
       "rank": 2,
@@ -35,7 +35,7 @@
       "id": 50918608,
       "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
       "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-      "score": 75
+      "score": 77
     },
     {
       "rank": 6,
@@ -49,7 +49,7 @@
       "id": 50914441,
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 290
+      "score": 291
     },
     {
       "rank": 8,
