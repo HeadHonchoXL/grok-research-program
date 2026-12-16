@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 19:52:43 PST",
+  "fetched_at": "2026-12-15 19:55:54 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,56 +7,56 @@
       "id": 50912948,
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 289
+      "score": 295
     },
     {
       "rank": 2,
       "id": 50906571,
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1879
+      "score": 1883
     },
     {
       "rank": 3,
-      "id": 50909348,
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 654
+      "id": 50914441,
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "score": 24
     },
     {
       "rank": 4,
+      "id": 50909348,
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "score": 656
+    },
+    {
+      "rank": 5,
       "id": 50910525,
       "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
       "url": "https://www.health100.com/phr_privacy_policy",
       "score": 347
     },
     {
-      "rank": 5,
-      "id": 50914441,
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 22
-    },
-    {
       "rank": 6,
-      "id": 50913048,
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 437
-    },
-    {
-      "rank": 7,
       "id": 50911482,
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 257
+      "score": 260
+    },
+    {
+      "rank": 7,
+      "id": 50913048,
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "score": 443
     },
     {
       "rank": 8,
       "id": 50913660,
       "title": "Way faster lossless compression with LLMs",
       "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "score": 35
+      "score": 36
     },
     {
       "rank": 9,
@@ -70,7 +70,7 @@
       "id": 50911359,
       "title": "AI was cheap until we couldn't work without it",
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "score": 117
+      "score": 118
     }
   ]
 }
