@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-15 23:37 PT",
+ "fetched": "2026-12-16 05:31 PT",
  "count": 473,
  "models": [
   {
@@ -560,16 +560,16 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.000000559502",
-   "completion": "0.0000015027"
+   "prompt": "0.000000888188",
+   "completion": "0.0000015082"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "created": 1786549364,
    "context_length": 1048576,
-   "prompt": "0.00000132",
-   "completion": "0.00000396"
+   "prompt": "0.00000066",
+   "completion": "0.00000198"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash",
@@ -608,8 +608,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.0000003",
-   "completion": "0.0000012"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1244,12 +1244,12 @@
    "completion": "0.0000005"
   },
   {
-   "id": "meta/muse-ember-1.1:free",
-   "name": "Meta: Muse Ember 1.1 (free)",
+   "id": "meta/muse-ember-1.1",
+   "name": "Meta: Muse Ember 1.1",
    "created": 1796741635,
    "context_length": 1048576,
-   "prompt": "0",
-   "completion": "0"
+   "prompt": "0.00000007",
+   "completion": "0.00000035"
   },
   {
    "id": "meta/muse-glimmer-30b",
@@ -2752,8 +2752,8 @@
    "name": "Qwen: Qwen3.5-35B-A3B",
    "created": 1772053822,
    "context_length": 262144,
-   "prompt": "0.00000015",
-   "completion": "0.000001"
+   "prompt": "0.000000065",
+   "completion": "0.00000075"
   },
   {
    "id": "qwen/qwen3.5-397b-a17b",
@@ -2768,8 +2768,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.000000074",
-   "completion": "0.000000108"
+   "prompt": "0.000000085",
+   "completion": "0.000000125"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -3608,8 +3608,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.0000003",
-   "completion": "0.0000012"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
@@ -3624,8 +3624,8 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000132",
-   "completion": "0.00000396"
+   "prompt": "0.00000066",
+   "completion": "0.00000198"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
