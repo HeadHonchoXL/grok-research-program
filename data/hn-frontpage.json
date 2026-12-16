@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 20:53:38 PST",
+  "fetched_at": "2026-12-15 21:51:41 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50912948,
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 359
+      "score": 431
     },
     {
       "rank": 2,
       "id": 50906571,
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1928
+      "score": 1981
     },
     {
       "rank": 3,
-      "id": 50914441,
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 54
-    },
-    {
-      "rank": 4,
       "id": 50909348,
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 690
+      "score": 730
+    },
+    {
+      "rank": 4,
+      "id": 50914441,
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "score": 90
     },
     {
       "rank": 5,
       "id": 50910525,
       "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
       "url": "https://www.health100.com/phr_privacy_policy",
-      "score": 352
+      "score": 356
     },
     {
       "rank": 6,
-      "id": 50911482,
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 287
-    },
-    {
-      "rank": 7,
       "id": 50913660,
       "title": "Way faster lossless compression with LLMs",
       "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "score": 64
+      "score": 84
+    },
+    {
+      "rank": 7,
+      "id": 50911482,
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "score": 318
     },
     {
       "rank": 8,
-      "id": 50913048,
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 511
+      "id": 50900295,
+      "title": "The 'magical' Shell history: Atuin",
+      "url": "https://swissmakers.ch/en/shell-history-atuin/",
+      "score": 19
     },
     {
       "rank": 9,
-      "id": 50912733,
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "score": 72
+      "id": 50913048,
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "score": 601
     },
     {
       "rank": 10,
-      "id": 50905666,
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "score": 368
+      "id": 50914988,
+      "title": "Show HN: Undertone \u2013 Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "score": 9
     }
   ]
 }
