@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 13:27:01 PST",
+  "fetched_at": "2026-12-16 13:53:41 PST",
   "source": "https://www.githubstatus.com/api/v2/summary.json",
   "status": {
     "indicator": "none",
@@ -10,7 +10,7 @@
     "name": "GitHub",
     "url": "https://www.githubstatus.com",
     "time_zone": "Etc/UTC",
-    "updated_at": "2026-12-16T21:21:40.404Z"
+    "updated_at": "2026-12-16T21:48:33.924Z"
   },
   "components": [
     {
@@ -194,50 +194,6 @@
       "only_show_if_degraded": false
     }
   ],
-  "incidents": [
-    {
-      "id": "d3qyz0m9fr1n",
-      "name": "Disruption with some GitHub services due to Docker outage",
-      "status": "investigating",
-      "created_at": "2026-12-16T21:05:45.256Z",
-      "updated_at": "2026-12-16T21:10:50.813Z",
-      "monitoring_at": null,
-      "resolved_at": null,
-      "impact": "minor",
-      "shortlink": "https://stspg.io/hg6l0hwynzn8",
-      "started_at": "2026-12-16T21:05:45.246Z",
-      "page_id": "kctbh9vrtdwd",
-      "incident_updates": [
-        {
-          "id": "20q9xm4kcyw6",
-          "status": "investigating",
-          "body": "We are investigating reports of users encountering errors doing Docker downloads using Actions Runners.",
-          "incident_id": "d3qyz0m9fr1n",
-          "created_at": "2026-12-16T21:10:50.809Z",
-          "updated_at": "2026-12-16T21:10:50.809Z",
-          "display_at": "2026-12-16T21:10:50.809Z",
-          "affected_components": null,
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "wk6cyyc71rtx",
-          "status": "investigating",
-          "body": "We are investigating reports of impacted performance for some GitHub services.",
-          "incident_id": "d3qyz0m9fr1n",
-          "created_at": "2026-12-16T21:05:45.316Z",
-          "updated_at": "2026-12-16T21:05:45.316Z",
-          "display_at": "2026-12-16T21:05:45.316Z",
-          "affected_components": null,
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        }
-      ],
-      "components": [],
-      "reminder_intervals": null
-    }
-  ],
+  "incidents": [],
   "scheduled_maintenances": []
 }
