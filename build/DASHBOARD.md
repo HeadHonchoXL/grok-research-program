@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-16 05:12:29 PST by scripts/build-dashboard.sh
+Generated: 2026-12-16 05:37:29 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -160,7 +160,7 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-sweep-stale-deleted-file.md](receipts/2026-12-06-sweep-stale-deleted-file.md)
+- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
 - [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
@@ -175,22 +175,22 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
+| build-dashboard | in_progress |  | schedule | 2026-12-16T13:37:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49809613181 |
+| event-search | completed | success | schedule | 2026-12-16T13:33:35Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49808872338 |
+| model-inventory | completed | success | schedule | 2026-12-16T13:31:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49808427321 |
 | hn-frontpage | completed | failure | workflow_dispatch | 2026-12-16T13:11:48Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804658990 |
 | backlog-spec | completed | success | schedule | 2026-12-16T13:11:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804620275 |
 | repo-pulse | completed | success | workflow_dispatch | 2026-12-16T13:11:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804587457 |
 | hn-frontpage | completed | success | workflow_dispatch | 2026-12-16T13:11:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804583034 |
 | github-status | completed | success | workflow_dispatch | 2026-12-16T13:11:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804577921 |
-| build-chain | in_progress |  | schedule | 2026-12-16T13:11:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804559014 |
+| build-chain | completed | failure | schedule | 2026-12-16T13:11:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804559014 |
 | event-log | completed | success | schedule | 2026-12-16T13:08:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804116283 |
-| hn-frontpage | completed | failure | schedule | 2026-12-16T13:06:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49803575742 |
-| close-built-look-at | completed | success | schedule | 2026-12-16T13:03:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49803032012 |
-| heartbeat | completed | failure | schedule | 2026-12-16T12:39:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49798610499 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-16 04:33:43 PST
+- Snapshot fetched: 2026-12-16 05:11:30 PST
 
 ## GitHub API budget
 
@@ -201,10 +201,10 @@ Open items:
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `2e24f28` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-16T12:24:27Z)
+- Latest commit: `a3d5b25` data: github status snapshot (github-actions[bot], 2026-12-16T13:11:30Z)
 - Latest tag: none
-- Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-16 04:26:26 PST
+- Last 10 runs: 4 success / 2 failure / 0 skipped / 4 other (in progress, cancelled)
+- Pulse fetched: 2026-12-16 05:11:34 PST
 
 ## Group A wakes
 
@@ -222,10 +222,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) — 294 points
-- #2 [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) — 138 points
-- #3 [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) — 790 points
-- Snapshot fetched: 2026-12-16 05:06:15 PST
+- #1 [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) — 314 points
+- #2 [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) — 144 points
+- #3 [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) — 791 points
+- Snapshot fetched: 2026-12-16 05:12:01 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -244,13 +244,13 @@ Open items:
 
 ### Last chain
 
-- Finished: 2026-12-16 02:04:24 PST
-- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49770631835
+- Finished: 2026-12-16 05:11:46 PST
+- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804559014
 - Overall: failure
-- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49770677037)
-- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49770682262)
-- `repo-pulse.yml`: push-race (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49770687919)
-- `fixture-dispatch`: FAIL (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49770827416)
+- `github-status.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804577921)
+- `hn-frontpage.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804583034)
+- `repo-pulse.yml`: success (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804587457)
+- `fixture-dispatch`: FAIL (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49804658990)
 
 ### Last worktree sweep
 
@@ -263,9 +263,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-16 04:39 PST | 33 min | fresh |
-| `data/github-events.json` | 2026-12-16 04:24 PST | 48 min | fresh |
-| `data/github-status.json` | 2026-12-16 04:33 PST | 38 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-16 05:06 PST | 6 min | fresh |
-| `data/model-inventory.json` | 2026-12-15 23:37 PST | 335 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-16 04:26 PST | 46 min | fresh |
+| `data/gh-rate.json` | 2026-12-16 04:39 PST | 58 min | fresh |
+| `data/github-events.json` | 2026-12-16 04:24 PST | 73 min | fresh |
+| `data/github-status.json` | 2026-12-16 05:11 PST | 26 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-16 05:12 PST | 25 min | fresh |
+| `data/model-inventory.json` | 2026-12-16 05:31 PST | 5 min | fresh |
+| `data/repo-pulse.json` | 2026-12-16 05:11 PST | 25 min | fresh |
