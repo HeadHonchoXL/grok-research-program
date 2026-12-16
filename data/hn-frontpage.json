@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 02:04:12 PST",
+  "fetched_at": "2026-12-16 02:04:54 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,14 +14,14 @@
       "id": 50906571,
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 2187
+      "score": 2188
     },
     {
       "rank": 3,
       "id": 50914441,
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 222
+      "score": 223
     },
     {
       "rank": 4,
@@ -70,7 +70,7 @@
       "id": 50916849,
       "title": "North Korea behind 83% of global crypto theft in 2026, report says",
       "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-      "score": 32
+      "score": 33
     }
   ]
 }
