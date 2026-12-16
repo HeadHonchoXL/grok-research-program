@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-16 05:31 PT",
+ "fetched": "2026-12-16 11:14 PT",
  "count": 473,
  "models": [
   {
@@ -560,8 +560,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.000000888188",
-   "completion": "0.0000015082"
+   "prompt": "0.00000076571",
+   "completion": "0.0000015793"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -608,8 +608,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000035",
+   "completion": "0.00000022"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1000,8 +1000,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.00000009",
-   "completion": "0.00000027"
+   "prompt": "0.0000000765",
+   "completion": "0.0000002295"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1144,8 +1144,8 @@
    "name": "MagicPath: Juice 1",
    "created": 1797368414,
    "context_length": 32000,
-   "prompt": "0.000004",
-   "completion": "0.000022"
+   "prompt": "0.0000032",
+   "completion": "0.0000176"
   },
   {
    "id": "kt/midm-k-3.0-pro",
@@ -1360,8 +1360,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -2696,7 +2696,7 @@
    "name": "Qwen: Qwen3 Next 80B A3B Instruct",
    "created": 1757612213,
    "context_length": 262144,
-   "prompt": "0.00000009",
+   "prompt": "0.0000001",
    "completion": "0.0000011"
   },
   {
@@ -2704,8 +2704,8 @@
    "name": "Qwen: Qwen3 VL 235B A22B Instruct",
    "created": 1758668687,
    "context_length": 262144,
-   "prompt": "0.0000002",
-   "completion": "0.00000088"
+   "prompt": "0.00000021",
+   "completion": "0.0000019"
   },
   {
    "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -3464,8 +3464,8 @@
    "name": "Z.ai: GLM 5.1",
    "created": 1775578025,
    "context_length": 204800,
-   "prompt": "0.0000014",
-   "completion": "0.0000044"
+   "prompt": "0.0000009394",
+   "completion": "0.0000029524"
   },
   {
    "id": "z-ai/glm-5.1:tee",
@@ -3608,8 +3608,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000035",
+   "completion": "0.00000022"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
