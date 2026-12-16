@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15 23:08:23 PST",
+  "fetched_at": "2026-12-15 23:14:27 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,35 +7,35 @@
       "id": 50912948,
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 515
+      "score": 523
     },
     {
       "rank": 2,
-      "id": 50915069,
-      "title": "I don't want to brag but I solved cell phones in the classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "score": 102
-    },
-    {
-      "rank": 3,
       "id": 50906571,
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 2050
+      "score": 2060
+    },
+    {
+      "rank": 3,
+      "id": 50915069,
+      "title": "I don't want to brag but I solved cell phones in the classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "score": 106
     },
     {
       "rank": 4,
       "id": 50914441,
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 136
+      "score": 138
     },
     {
       "rank": 5,
       "id": 50909348,
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 767
+      "score": 771
     },
     {
       "rank": 6,
@@ -46,31 +46,31 @@
     },
     {
       "rank": 7,
+      "id": 50911482,
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "score": 357
+    },
+    {
+      "rank": 8,
       "id": 50913660,
       "title": "Way faster lossless compression with LLMs",
       "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "score": 106
     },
     {
-      "rank": 8,
-      "id": 50911482,
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 355
-    },
-    {
       "rank": 9,
       "id": 50900295,
       "title": "The 'magical' Shell history: Atuin",
       "url": "https://swissmakers.ch/en/shell-history-atuin/",
-      "score": 34
+      "score": 36
     },
     {
       "rank": 10,
-      "id": 50913048,
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 663
+      "id": 50914594,
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "score": 46
     }
   ]
 }
