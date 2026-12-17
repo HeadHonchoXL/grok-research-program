@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 05:01:41 PST",
+  "fetched_at": "2026-12-17 05:07:40 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50927980,
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": "https://news.ycombinator.com/item?id=50927980",
-      "score": 1856
+      "score": 1864
     },
     {
       "rank": 2,
       "id": 50924202,
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
-      "score": 3438
+      "score": 3442
     },
     {
       "rank": 3,
       "id": 50933107,
       "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
       "url": "https://news.ycombinator.com/item?id=50933107",
-      "score": 255
+      "score": 267
     },
     {
       "rank": 4,
       "id": 50925154,
       "title": "Own Your Phone",
       "url": "https://www.ownyourphone.org/",
-      "score": 1386
+      "score": 1392
     },
     {
       "rank": 5,
       "id": 50877720,
       "title": "2027 is prime year",
       "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-      "score": 167
+      "score": 170
     },
     {
       "rank": 6,
       "id": 50926931,
       "title": "Windscribe Is Leaving Canada",
       "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "score": 549
+      "score": 551
     },
     {
       "rank": 7,
       "id": 50928210,
       "title": "Linux privilege escalation on every kernel from v4.20",
       "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "score": 493
+      "score": 496
     },
     {
       "rank": 8,
       "id": 50866380,
       "title": "Typography of Neon Genesis Evangelion (2019)",
       "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-      "score": 118
+      "score": 121
     },
     {
       "rank": 9,
       "id": 50900902,
       "title": "FreeBSD 15.2",
       "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-      "score": 151
+      "score": 153
     },
     {
       "rank": 10,
-      "id": 50934336,
-      "title": "Do you notice any change in the quality of software around you?",
-      "url": "https://news.ycombinator.com/item?id=50934336",
-      "score": 18
+      "id": 50928992,
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "score": 226
     }
   ]
 }
