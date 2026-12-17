@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-16 11:14 PT",
+ "fetched": "2026-12-16 17:32 PT",
  "count": 473,
  "models": [
   {
@@ -560,16 +560,16 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000076571",
-   "completion": "0.0000015793"
+   "prompt": "0.00000060347",
+   "completion": "0.0000015086"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "created": 1786549364,
    "context_length": 1048576,
-   "prompt": "0.00000066",
-   "completion": "0.00000198"
+   "prompt": "0.00000132",
+   "completion": "0.00000396"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash",
@@ -608,8 +608,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.000000035",
-   "completion": "0.00000022"
+   "prompt": "0.000000034",
+   "completion": "0.00000046"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -617,7 +617,7 @@
    "created": 1797250980,
    "context_length": 1048576,
    "prompt": "0.00000005",
-   "completion": "0.0000002"
+   "completion": "0.00000015"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -1360,8 +1360,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -2760,8 +2760,8 @@
    "name": "Qwen: Qwen3.5 397B A17B",
    "created": 1771223018,
    "context_length": 262144,
-   "prompt": "0.0000006",
-   "completion": "0.0000036"
+   "prompt": "0.00000045",
+   "completion": "0.000003"
   },
   {
    "id": "qwen/qwen3.5-9b",
@@ -2992,7 +2992,7 @@
    "name": "Reflection: Beam 1.0 501B A23B",
    "created": 1792160499,
    "context_length": 1048576,
-   "prompt": "0.0000003",
+   "prompt": "0.00000026",
    "completion": "0.000001"
   },
   {
@@ -3608,8 +3608,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.000000035",
-   "completion": "0.00000022"
+   "prompt": "0.000000034",
+   "completion": "0.00000046"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
@@ -3624,8 +3624,8 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000066",
-   "completion": "0.00000198"
+   "prompt": "0.00000132",
+   "completion": "0.00000396"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
