@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 10:58:44 PST",
+  "fetched_at": "2026-12-17 10:59:41 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,42 +7,42 @@
       "id": 50936183,
       "title": "Bill C-22's passage is a generational mistake",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "score": 850
+      "score": 853
     },
     {
       "rank": 2,
       "id": 50940325,
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 67
+      "score": 71
     },
     {
       "rank": 3,
       "id": 50936753,
       "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "score": 552
+      "score": 553
     },
     {
       "rank": 4,
       "id": 50938868,
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
-      "score": 182
+      "score": 183
     },
     {
       "rank": 5,
       "id": 50939388,
       "title": "Technical analysis of the November\u00a02026 security incident",
       "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-      "score": 103
+      "score": 104
     },
     {
       "rank": 6,
       "id": 50927980,
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": "https://news.ycombinator.com/item?id=50927980",
-      "score": 2382
+      "score": 2383
     },
     {
       "rank": 7,
