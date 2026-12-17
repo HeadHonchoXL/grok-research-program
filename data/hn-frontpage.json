@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 02:52:56 PST",
+  "fetched_at": "2026-12-17 03:49:38 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50927980,
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": "https://news.ycombinator.com/item?id=50927980",
-      "score": 1641
+      "score": 1717
     },
     {
       "rank": 2,
       "id": 50924202,
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
-      "score": 3284
+      "score": 3356
     },
     {
       "rank": 3,
-      "id": 50925154,
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "score": 1287
+      "id": 50933107,
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "score": 148
     },
     {
       "rank": 4,
-      "id": 50932572,
-      "title": "Our buildings have grown uglier",
-      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
-      "score": 67
+      "id": 50925154,
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "score": 1335
     },
     {
       "rank": 5,
       "id": 50877720,
       "title": "2027 is prime year",
       "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-      "score": 108
+      "score": 130
     },
     {
       "rank": 6,
-      "id": 50933107,
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "score": 57
-    },
-    {
-      "rank": 7,
       "id": 50928210,
       "title": "Linux privilege escalation on every kernel from v4.20",
       "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "score": 446
+      "score": 461
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": 50926931,
       "title": "Windscribe Is Leaving Canada",
       "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "score": 467
+      "score": 500
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": 50933620,
       "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
       "url": "https://news.ycombinator.com/item?id=50933620",
-      "score": 16
+      "score": 57
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": 50866380,
       "title": "Typography of Neon Genesis Evangelion (2019)",
       "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-      "score": 84
+      "score": 92
+    },
+    {
+      "rank": 10,
+      "id": 50900902,
+      "title": "FreeBSD 15.2",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "score": 121
     }
   ]
 }
