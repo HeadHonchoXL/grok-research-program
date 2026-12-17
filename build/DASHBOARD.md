@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-16 19:20:34 PST by scripts/build-dashboard.sh
+Generated: 2026-12-16 19:55:18 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -175,36 +175,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-17T03:20:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49966795462 |
-| event-search | completed | success | schedule | 2026-12-17T03:16:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49966238353 |
-| event-log | completed | success | schedule | 2026-12-17T02:55:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49963275580 |
-| hn-frontpage | completed | failure | schedule | 2026-12-17T02:54:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49963171029 |
-| heartbeat | completed | failure | schedule | 2026-12-17T02:36:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49960678620 |
-| github-status | completed | success | schedule | 2026-12-17T02:32:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49960082317 |
-| repo-pulse | completed | success | schedule | 2026-12-17T02:26:53Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49959350639 |
-| github-events | completed | success | schedule | 2026-12-17T02:23:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49958834187 |
-| build-dashboard | completed | success | schedule | 2026-12-17T02:21:05Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49958529167 |
-| event-search | completed | success | schedule | 2026-12-17T02:19:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49958223909 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-17T03:54:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49971441996 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-17T03:54:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49971371453 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-17T03:54:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49971368957 |
+| github-status | completed | success | workflow_dispatch | 2026-12-17T03:54:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49971366041 |
+| build-chain | in_progress |  | schedule | 2026-12-17T03:54:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49971355423 |
+| event-log | completed | success | schedule | 2026-12-17T03:52:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49971189215 |
+| hn-frontpage | completed | failure | schedule | 2026-12-17T03:50:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49970923732 |
+| close-built-look-at | completed | success | schedule | 2026-12-17T03:49:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49970782978 |
+| heartbeat | completed | failure | schedule | 2026-12-17T03:30:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49968126881 |
+| github-status | completed | success | schedule | 2026-12-17T03:27:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49967802779 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-16 18:32:09 PST
+- Snapshot fetched: 2026-12-16 19:27:50 PST
 
 ## GitHub API budget
 
-- Core: 4996/5000 left, resets 2026-12-16 19:27:00 PST
-- GraphQL: 4992/5000 left, resets 2026-12-16 18:42:45 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-16 18:36:22 PST
+- Core: 5000/5000 left, resets 2026-12-16 20:30:14 PST
+- GraphQL: 4997/5000 left, resets 2026-12-16 19:54:38 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-16 19:30:14 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `0afe815` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-17T02:23:25Z)
+- Latest commit: `6df07db` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-17T03:21:48Z)
 - Latest tag: none
 - Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-16 18:27:01 PST
+- Pulse fetched: 2026-12-16 19:23:19 PST
 
 ## Group A wakes
 
@@ -222,10 +222,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — 458 points
-- #2 [The end of Anna's Archive](https://annas-archive.gl/) — 2462 points
-- #3 [Own Your Phone](https://www.ownyourphone.org/) — 746 points
-- Snapshot fetched: 2026-12-16 18:54:36 PST
+- #1 [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — 622 points
+- #2 [The end of Anna's Archive](https://annas-archive.gl/) — 2550 points
+- #3 [Own Your Phone](https://www.ownyourphone.org/) — 802 points
+- Snapshot fetched: 2026-12-16 19:50:57 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -263,9 +263,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-16 18:36 PST | 44 min | fresh |
-| `data/github-events.json` | 2026-12-16 18:23 PST | 57 min | fresh |
-| `data/github-status.json` | 2026-12-16 18:32 PST | 48 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-16 18:54 PST | 25 min | fresh |
-| `data/model-inventory.json` | 2026-12-16 17:32 PST | 107 min | fresh |
-| `data/repo-pulse.json` | 2026-12-16 18:27 PST | 53 min | fresh |
+| `data/gh-rate.json` | 2026-12-16 19:30 PST | 25 min | fresh |
+| `data/github-events.json` | 2026-12-16 19:21 PST | 33 min | fresh |
+| `data/github-status.json` | 2026-12-16 19:27 PST | 27 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-16 19:50 PST | 4 min | fresh |
+| `data/model-inventory.json` | 2026-12-16 17:32 PST | 142 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-16 19:23 PST | 32 min | fresh |
