@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 19:54:24 PST",
+  "fetched_at": "2026-12-16 19:54:54 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,28 +7,28 @@
       "id": 50927980,
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": "https://news.ycombinator.com/item?id=50927980",
-      "score": 635
+      "score": 637
     },
     {
       "rank": 2,
       "id": 50924202,
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
-      "score": 2560
+      "score": 2561
     },
     {
       "rank": 3,
       "id": 50925154,
       "title": "Own Your Phone",
       "url": "https://www.ownyourphone.org/",
-      "score": 807
+      "score": 808
     },
     {
       "rank": 4,
       "id": 50928210,
       "title": "Linux privilege escalation on every kernel from v4.20",
       "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "score": 185
+      "score": 186
     },
     {
       "rank": 5,
