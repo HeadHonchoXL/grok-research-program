@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 13:51:02 PST",
+  "fetched_at": "2026-12-17 13:51:31 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50940325,
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 591
+      "score": 592
     },
     {
       "rank": 2,
@@ -21,14 +21,14 @@
       "id": 50942394,
       "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "score": 93
+      "score": 94
     },
     {
       "rank": 4,
       "id": 50928360,
       "title": "Google Search now forcing login after 30 results",
       "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "score": 179
+      "score": 180
     },
     {
       "rank": 5,
@@ -42,7 +42,7 @@
       "id": 50943084,
       "title": "AI companies said the quiet part out loud",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "score": 18
+      "score": 20
     },
     {
       "rank": 7,
