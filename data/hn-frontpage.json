@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 13:51:31 PST",
+  "fetched_at": "2026-12-17 14:44:16 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50940325,
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 592
+      "score": 708
     },
     {
       "rank": 2,
-      "id": 50936183,
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "score": 1076
+      "id": 50942394,
+      "title": "Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "score": 169
     },
     {
       "rank": 3,
-      "id": 50942394,
-      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "score": 94
+      "id": 50936183,
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "score": 1129
     },
     {
       "rank": 4,
       "id": 50928360,
       "title": "Google Search now forcing login after 30 results",
       "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "score": 180
+      "score": 249
     },
     {
       "rank": 5,
       "id": 50936753,
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "score": 713
+      "score": 737
     },
     {
       "rank": 6,
-      "id": 50943084,
-      "title": "AI companies said the quiet part out loud",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "score": 20
+      "id": 50939439,
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "score": 226
     },
     {
       "rank": 7,
       "id": 50938868,
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
-      "score": 380
+      "score": 405
     },
     {
       "rank": 8,
+      "id": 50943084,
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "score": 92
+    },
+    {
+      "rank": 9,
       "id": 50942629,
       "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
       "url": "https://www.workatastartup.com/jobs/131519",
       "score": 1
     },
     {
-      "rank": 9,
-      "id": 50939439,
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "score": 188
-    },
-    {
       "rank": 10,
-      "id": 50927911,
-      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-      "score": 64
+      "id": 50924121,
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "score": 1415
     }
   ]
 }
