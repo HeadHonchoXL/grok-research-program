@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 05:08:11 PST",
+  "fetched_at": "2026-12-17 06:06:04 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50927980,
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": "https://news.ycombinator.com/item?id=50927980",
-      "score": 1864
+      "score": 2005
     },
     {
       "rank": 2,
       "id": 50924202,
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
-      "score": 3442
+      "score": 3527
     },
     {
       "rank": 3,
-      "id": 50933107,
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "score": 267
+      "id": 50935665,
+      "title": "Thailand to charge $13 entry fee",
+      "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+      "score": 11
     },
     {
       "rank": 4,
-      "id": 50925154,
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "score": 1392
+      "id": 50933107,
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "score": 356
     },
     {
       "rank": 5,
-      "id": 50877720,
-      "title": "2027 is prime year",
-      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-      "score": 170
+      "id": 50925154,
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "score": 1457
     },
     {
       "rank": 6,
-      "id": 50926931,
-      "title": "Windscribe Is Leaving Canada",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "score": 551
+      "id": 50877720,
+      "title": "2027 is prime year",
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "score": 204
     },
     {
       "rank": 7,
-      "id": 50928210,
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "score": 496
+      "id": 50926931,
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "score": 601
     },
     {
       "rank": 8,
-      "id": 50866380,
-      "title": "Typography of Neon Genesis Evangelion (2019)",
-      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-      "score": 121
+      "id": 50928210,
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "score": 523
     },
     {
       "rank": 9,
-      "id": 50900902,
-      "title": "FreeBSD 15.2",
-      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-      "score": 153
+      "id": 50866380,
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "score": 136
     },
     {
       "rank": 10,
-      "id": 50928992,
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "score": 226
+      "id": 50900902,
+      "title": "FreeBSD 15.2",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "score": 176
     }
   ]
 }
