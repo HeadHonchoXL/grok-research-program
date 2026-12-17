@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-17 05:35 PT",
- "count": 472,
+ "fetched": "2026-12-17 11:19 PT",
+ "count": 473,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -560,8 +560,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.000000888188",
-   "completion": "0.0000015082"
+   "prompt": "0.00000084347",
+   "completion": "0.0000015381"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -584,8 +584,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "created": 1792225624,
    "context_length": 1048576,
-   "prompt": "0.000000045",
-   "completion": "0.00000025"
+   "prompt": "0.0000001",
+   "completion": "0.0000004"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -1000,8 +1000,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.00000009",
-   "completion": "0.00000027"
+   "prompt": "0.0000000765",
+   "completion": "0.0000002295"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1360,8 +1360,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -1375,7 +1375,7 @@
    "id": "minimax/minimax-m4",
    "name": "MiniMax: MiniMax M4",
    "created": 1796311489,
-   "context_length": 1000000,
+   "context_length": 1048576,
    "prompt": "0.0000008",
    "completion": "0.0000031"
   },
@@ -1426,6 +1426,22 @@
    "context_length": 262144,
    "prompt": "0.000000075",
    "completion": "0.000000075"
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "name": "Mistral: Mistral 5 Flash",
+   "created": 1797522689,
+   "context_length": 1048576,
+   "prompt": "0.000000105",
+   "completion": "0.0000003"
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "name": "Mistral: Mistral 5 Nano",
+   "created": 1797522689,
+   "context_length": 1048576,
+   "prompt": "0.0000000525",
+   "completion": "0.00000015"
   },
   {
    "id": "mistralai/mistral-large-2512",
@@ -1594,14 +1610,6 @@
    "context_length": 262144,
    "prompt": "0.0000008",
    "completion": "0.0000012"
-  },
-  {
-   "id": "morph/morph-v3-fast:batch",
-   "name": "Morph: Morph V3 Fast (batch)",
-   "created": 1751910002,
-   "context_length": 81920,
-   "prompt": "0.0000004",
-   "completion": "0.0000006"
   },
   {
    "id": "morph/morph-v3-large",
@@ -2768,8 +2776,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.000000076",
-   "completion": "0.000000112"
+   "prompt": "0.000000085",
+   "completion": "0.000000125"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -2816,8 +2824,8 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "created": 1777260255,
    "context_length": 262144,
-   "prompt": "0.00000012",
-   "completion": "0.0000009"
+   "prompt": "0.000000117",
+   "completion": "0.000000878"
   },
   {
    "id": "qwen/qwen3.6-flash",
@@ -2968,8 +2976,8 @@
    "name": "RadixArk: DaisyRose 27B",
    "created": 1795222188,
    "context_length": 262144,
-   "prompt": "0.00000015",
-   "completion": "0.000001875"
+   "prompt": "0.0000002",
+   "completion": "0.0000025"
   },
   {
    "id": "recursive/flint-v1.1:free",
