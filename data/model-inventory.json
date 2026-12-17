@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-16 17:32 PT",
- "count": 473,
+ "fetched": "2026-12-16 23:37 PT",
+ "count": 472,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -560,8 +560,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000060347",
-   "completion": "0.0000015086"
+   "prompt": "0.000000888188",
+   "completion": "0.0000015082"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -1000,8 +1000,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.0000000765",
-   "completion": "0.0000002295"
+   "prompt": "0.00000009",
+   "completion": "0.00000027"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1568,7 +1568,7 @@
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "created": 1792778188,
    "context_length": 1048576,
-   "prompt": "0.00000021",
+   "prompt": "0.000000207",
    "completion": "0.0000081"
   },
   {
@@ -1664,8 +1664,8 @@
    "name": "NVIDIA: Nemotron 3 Ultra",
    "created": 1780551208,
    "context_length": 262144,
-   "prompt": "0.0000005",
-   "completion": "0.0000022"
+   "prompt": "0.0000003",
+   "completion": "0.0000012"
   },
   {
    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -2908,14 +2908,6 @@
    "completion": "0.00000047"
   },
   {
-   "id": "qwen/qwen3.8-flash-next",
-   "name": "Qwen: Qwen3.8 Flash Next",
-   "created": 1797366751,
-   "context_length": 262144,
-   "prompt": "0.00000015",
-   "completion": "0.0000005"
-  },
-  {
    "id": "qwen/qwen3.8-max-0902",
    "name": "Qwen: Qwen3.8 Max (0902)",
    "created": 1788469704,
@@ -2952,8 +2944,8 @@
    "name": "Qwen: Qwen4 35B A3B",
    "created": 1796350868,
    "context_length": 1048576,
-   "prompt": "0.000000024",
-   "completion": "0.000000144"
+   "prompt": "0.00000002",
+   "completion": "0.00000015"
   },
   {
    "id": "qwen/qwen4-35b-a3b:tee",
@@ -3464,8 +3456,8 @@
    "name": "Z.ai: GLM 5.1",
    "created": 1775578025,
    "context_length": 204800,
-   "prompt": "0.0000009394",
-   "completion": "0.0000029524"
+   "prompt": "0.0000014",
+   "completion": "0.0000044"
   },
   {
    "id": "z-ai/glm-5.1:tee",
@@ -3688,7 +3680,7 @@
    "name": "MoonshotAI: Kimi Pro Latest",
    "created": 1796047803,
    "context_length": 1048576,
-   "prompt": "0.00000021",
+   "prompt": "0.000000207",
    "completion": "0.0000081"
   },
   {
