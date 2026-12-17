@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-17 01:27:22 PST by scripts/build-dashboard.sh
+Generated: 2026-12-17 01:59:48 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -160,51 +160,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
+- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
 - [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
-- [2026-12-06-seen-again-bump-in-workflow.md](receipts/2026-12-06-seen-again-bump-in-workflow.md)
+- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
+- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
+- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-17T09:27:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50020599519 |
-| event-search | completed | success | schedule | 2026-12-17T09:22:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50019804553 |
-| event-log | completed | success | schedule | 2026-12-17T09:00:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50015779434 |
-| hn-frontpage | completed | failure | schedule | 2026-12-17T08:59:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50015621925 |
-| heartbeat | completed | failure | schedule | 2026-12-17T08:40:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50012390286 |
-| github-status | completed | success | schedule | 2026-12-17T08:37:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50011919388 |
-| repo-pulse | completed | success | schedule | 2026-12-17T08:35:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50011516761 |
-| github-events | completed | success | schedule | 2026-12-17T08:31:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50010862374 |
-| build-dashboard | completed | success | schedule | 2026-12-17T08:29:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50010529801 |
-| event-log | completed | success | schedule | 2026-12-17T08:11:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50007594958 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-17T09:59:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50026343281 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-17T09:58:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50026277591 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-17T09:58:53Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50026273023 |
+| github-status | completed | success | workflow_dispatch | 2026-12-17T09:58:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50026268942 |
+| build-chain | in_progress |  | schedule | 2026-12-17T09:58:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50026251962 |
+| event-log | completed | success | schedule | 2026-12-17T09:57:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50026080374 |
+| hn-frontpage | completed | failure | schedule | 2026-12-17T09:56:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50025892989 |
+| close-built-look-at | completed | success | schedule | 2026-12-17T09:55:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50025664259 |
+| heartbeat | completed | failure | schedule | 2026-12-17T09:37:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50022444813 |
+| github-status | completed | success | schedule | 2026-12-17T09:33:35Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50021730516 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-17 00:37:27 PST
+- Snapshot fetched: 2026-12-17 01:33:41 PST
 
 ## GitHub API budget
 
-- Core: 4996/5000 left, resets 2026-12-17 01:35:06 PST
-- GraphQL: 4994/5000 left, resets 2026-12-17 00:46:30 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-17 00:40:26 PST
+- Core: 5000/5000 left, resets 2026-12-17 02:37:39 PST
+- GraphQL: 4996/5000 left, resets 2026-12-17 01:59:36 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-17 01:37:39 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `b2d2fba` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-17T08:31:17Z)
+- Latest commit: `7dc9ab1` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-17T09:28:17Z)
 - Latest tag: none
 - Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-17 00:35:07 PST
+- Pulse fetched: 2026-12-17 01:29:29 PST
 
 ## Group A wakes
 
@@ -222,10 +222,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — 1442 points
-- #2 [The end of Anna's Archive](https://annas-archive.gl/) — 3083 points
-- #3 [Own Your Phone](https://www.ownyourphone.org/) — 1168 points
-- Snapshot fetched: 2026-12-17 00:59:33 PST
+- #1 [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — 1555 points
+- #2 [The end of Anna's Archive](https://annas-archive.gl/) — 3193 points
+- #3 [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture) — 47 points
+- Snapshot fetched: 2026-12-17 01:56:47 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -263,9 +263,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-17 00:40 PST | 46 min | fresh |
-| `data/github-events.json` | 2026-12-17 00:31 PST | 56 min | fresh |
-| `data/github-status.json` | 2026-12-17 00:37 PST | 49 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-17 00:59 PST | 27 min | fresh |
-| `data/model-inventory.json` | 2026-12-16 23:37 PST | 109 min | fresh |
-| `data/repo-pulse.json` | 2026-12-17 00:35 PST | 52 min | fresh |
+| `data/gh-rate.json` | 2026-12-17 01:37 PST | 22 min | fresh |
+| `data/github-events.json` | 2026-12-17 01:28 PST | 31 min | fresh |
+| `data/github-status.json` | 2026-12-17 01:33 PST | 26 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-17 01:56 PST | 3 min | fresh |
+| `data/model-inventory.json` | 2026-12-16 23:37 PST | 142 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-17 01:29 PST | 30 min | fresh |
