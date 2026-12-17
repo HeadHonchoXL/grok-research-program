@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 07:53:31 PST",
+  "fetched_at": "2026-12-17 08:53:15 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50936183,
       "title": "Bill C-22's passage is a generational mistake",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "score": 353
+      "score": 537
     },
     {
       "rank": 2,
       "id": 50936753,
       "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "score": 107
+      "score": 281
     },
     {
       "rank": 3,
-      "id": 50936130,
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "score": 92
+      "id": 50937919,
+      "title": "Mistral 5 Flash and Nano",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "score": 80
     },
     {
       "rank": 4,
-      "id": 50927980,
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "score": 2239
+      "id": 50937717,
+      "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+      "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+      "score": 83
     },
     {
       "rank": 5,
-      "id": 50936177,
-      "title": "Gmail is still locking accounts out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "score": 167
+      "id": 50936130,
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "score": 130
     },
     {
       "rank": 6,
-      "id": 50924202,
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "score": 3638
+      "id": 50936177,
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "score": 300
     },
     {
       "rank": 7,
-      "id": 50933107,
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "score": 480
+      "id": 50927980,
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "score": 2290
     },
     {
       "rank": 8,
-      "id": 50925154,
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "score": 1558
+      "id": 50938426,
+      "title": "**INCORRECT** <s>Cloudflare warrant cannary last updated 2024</s>",
+      "url": "https://www.cloudflare.com/transparency/rss.xml",
+      "score": 20
     },
     {
       "rank": 9,
-      "id": 50936494,
-      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
-      "score": 47
+      "id": 50937027,
+      "title": "USB Lidar",
+      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "score": 50
     },
     {
       "rank": 10,
-      "id": 50877720,
-      "title": "2027 is prime year",
-      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-      "score": 255
+      "id": 50924202,
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 3709
     }
   ]
 }
