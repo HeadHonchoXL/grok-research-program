@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-17 07:22:12 PST by scripts/build-dashboard.sh
+Generated: 2026-12-17 07:53:59 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -162,36 +162,36 @@ Open items:
 ## Last 10 receipts
 
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
+- [2026-12-06-seen-again-skip-built-bump-wake.md](receipts/2026-12-06-seen-again-skip-built-bump-wake.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
-- [2026-12-06-sticky-build-issue.md](receipts/2026-12-06-sticky-build-issue.md)
-- [2026-12-06-local-fixtures-match-ci.md](receipts/2026-12-06-local-fixtures-match-ci.md)
+- [2026-12-06-seen-again-count-label.md](receipts/2026-12-06-seen-again-count-label.md)
+- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-17T15:22:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50087335799 |
-| event-search | completed | success | schedule | 2026-12-17T15:18:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50086634553 |
-| heartbeat | completed | failure | schedule | 2026-12-17T15:11:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50085144286 |
-| event-log | completed | success | schedule | 2026-12-17T14:57:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50081967006 |
-| hn-frontpage | completed | failure | schedule | 2026-12-17T14:56:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50081776109 |
-| github-status | completed | success | schedule | 2026-12-17T14:36:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50077669959 |
-| repo-pulse | completed | success | schedule | 2026-12-17T14:31:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50076591832 |
-| github-events | completed | success | schedule | 2026-12-17T14:28:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50076006686 |
-| build-dashboard | completed | success | schedule | 2026-12-17T14:26:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50075594405 |
-| heartbeat | completed | failure | schedule | 2026-12-17T14:21:02Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50074415733 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-17T15:53:19Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50094095478 |
+| github-status | completed | success | workflow_dispatch | 2026-12-17T15:52:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50094014097 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-17T15:52:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50093930807 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-17T15:52:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50093926431 |
+| github-status | completed | failure | workflow_dispatch | 2026-12-17T15:52:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50093921717 |
+| build-chain | in_progress |  | schedule | 2026-12-17T15:52:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50093898519 |
+| event-log | completed | success | schedule | 2026-12-17T15:50:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50093588689 |
+| hn-frontpage | completed | failure | schedule | 2026-12-17T15:49:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50093373074 |
+| close-built-look-at | completed | success | schedule | 2026-12-17T15:49:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50093221486 |
+| daily-summary | completed | success | schedule | 2026-12-17T15:29:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50088961640 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-17 06:36:40 PST
+- Snapshot fetched: 2026-12-17 07:28:45 PST
 
 ## GitHub API budget
 
@@ -202,10 +202,10 @@ Open items:
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `760f000` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-17T14:28:51Z)
+- Latest commit: `db8b94e` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-17T15:23:52Z)
 - Latest tag: none
 - Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-17 06:31:38 PST
+- Pulse fetched: 2026-12-17 07:24:56 PST
 
 ## Group A wakes
 
@@ -223,10 +223,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) — 99 points
-- #2 [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — 2127 points
-- #3 [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) — 35 points
-- Snapshot fetched: 2026-12-17 06:56:32 PST
+- #1 [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) — 335 points
+- #2 [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0) — 96 points
+- #3 [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) — 90 points
+- Snapshot fetched: 2026-12-17 07:50:06 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -264,9 +264,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-17 07:12 PST | 10 min | fresh |
-| `data/github-events.json` | 2026-12-17 06:28 PST | 53 min | fresh |
-| `data/github-status.json` | 2026-12-17 06:36 PST | 45 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-17 06:56 PST | 25 min | fresh |
-| `data/model-inventory.json` | 2026-12-17 05:35 PST | 106 min | fresh |
-| `data/repo-pulse.json` | 2026-12-17 06:31 PST | 50 min | fresh |
+| `data/gh-rate.json` | 2026-12-17 07:12 PST | 41 min | fresh |
+| `data/github-events.json` | 2026-12-17 07:23 PST | 30 min | fresh |
+| `data/github-status.json` | 2026-12-17 07:28 PST | 25 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-17 07:50 PST | 3 min | fresh |
+| `data/model-inventory.json` | 2026-12-17 05:35 PST | 138 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-17 07:24 PST | 29 min | fresh |
