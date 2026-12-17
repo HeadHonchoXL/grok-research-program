@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-16 23:37 PT",
+ "fetched": "2026-12-17 05:35 PT",
  "count": 472,
  "models": [
   {
@@ -512,8 +512,8 @@
    "name": "DeepSeek: DeepSeek V3.2",
    "created": 1764594642,
    "context_length": 163840,
-   "prompt": "0.00000028",
-   "completion": "0.00000042"
+   "prompt": "0.00000026",
+   "completion": "0.00000038"
   },
   {
    "id": "deepseek/deepseek-v3.2-exp",
@@ -568,8 +568,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "created": 1786549364,
    "context_length": 1048576,
-   "prompt": "0.00000132",
-   "completion": "0.00000396"
+   "prompt": "0.00000066",
+   "completion": "0.00000198"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash",
@@ -2768,8 +2768,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.000000085",
-   "completion": "0.000000125"
+   "prompt": "0.000000076",
+   "completion": "0.000000112"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -2880,8 +2880,8 @@
    "name": "Qwen: Qwen3.8 27B",
    "created": 1786722910,
    "context_length": 1024000,
-   "prompt": "0.000000035",
-   "completion": "0.0000015"
+   "prompt": "0.00000004",
+   "completion": "0.00000135"
   },
   {
    "id": "qwen/qwen3.8-27b:batch",
@@ -2984,8 +2984,8 @@
    "name": "Reflection: Beam 1.0 501B A23B",
    "created": 1792160499,
    "context_length": 1048576,
-   "prompt": "0.00000026",
-   "completion": "0.000001"
+   "prompt": "0.000000125",
+   "completion": "0.0000004"
   },
   {
    "id": "rekaai/reka-edge",
@@ -3616,8 +3616,8 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000132",
-   "completion": "0.00000396"
+   "prompt": "0.00000066",
+   "completion": "0.00000198"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
