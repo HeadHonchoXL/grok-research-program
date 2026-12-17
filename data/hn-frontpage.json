@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 21:52:17 PST",
+  "fetched_at": "2026-12-16 23:10:16 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50927980,
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": "https://news.ycombinator.com/item?id=50927980",
-      "score": 957
+      "score": 1178
     },
     {
       "rank": 2,
       "id": 50924202,
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
-      "score": 2739
+      "score": 2865
     },
     {
       "rank": 3,
       "id": 50925154,
       "title": "Own Your Phone",
       "url": "https://www.ownyourphone.org/",
-      "score": 919
+      "score": 1010
     },
     {
       "rank": 4,
-      "id": 50930674,
-      "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "score": 56
-    },
-    {
-      "rank": 5,
       "id": 50928210,
       "title": "Linux privilege escalation on every kernel from v4.20",
       "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "score": 259
+      "score": 312
+    },
+    {
+      "rank": 5,
+      "id": 50930674,
+      "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "score": 206
     },
     {
       "rank": 6,
       "id": 50926931,
       "title": "Windscribe Is Leaving Canada",
       "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "score": 254
+      "score": 329
     },
     {
       "rank": 7,
-      "id": 50928992,
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "score": 112
+      "id": 50900902,
+      "title": "FreeBSD 15.2 Release",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "score": 38
     },
     {
       "rank": 8,
-      "id": 50924548,
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "score": 397
+      "id": 50928992,
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "score": 136
     },
     {
       "rank": 9,
-      "id": 50890124,
-      "title": "Pixel Art for an Incompetent Artist",
-      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-      "score": 63
+      "id": 50924548,
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "score": 418
     },
     {
       "rank": 10,
       "id": 50927560,
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
-      "score": 216
+      "score": 251
     }
   ]
 }
