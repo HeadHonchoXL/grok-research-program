@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 23:10:16 PST",
+  "fetched_at": "2026-12-16 23:16:00 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50927980,
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": "https://news.ycombinator.com/item?id=50927980",
-      "score": 1178
+      "score": 1187
     },
     {
       "rank": 2,
       "id": 50924202,
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
-      "score": 2865
+      "score": 2876
     },
     {
       "rank": 3,
       "id": 50925154,
       "title": "Own Your Phone",
       "url": "https://www.ownyourphone.org/",
-      "score": 1010
+      "score": 1015
     },
     {
       "rank": 4,
       "id": 50928210,
       "title": "Linux privilege escalation on every kernel from v4.20",
       "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "score": 312
+      "score": 314
     },
     {
       "rank": 5,
-      "id": 50930674,
-      "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "score": 206
-    },
-    {
-      "rank": 6,
       "id": 50926931,
       "title": "Windscribe Is Leaving Canada",
       "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "score": 329
+      "score": 331
+    },
+    {
+      "rank": 6,
+      "id": 50930674,
+      "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "score": 210
     },
     {
       "rank": 7,
       "id": 50900902,
       "title": "FreeBSD 15.2 Release",
       "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-      "score": 38
+      "score": 39
     },
     {
       "rank": 8,
       "id": 50928992,
       "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
       "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "score": 136
+      "score": 138
     },
     {
       "rank": 9,
       "id": 50924548,
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "score": 418
+      "score": 419
     },
     {
       "rank": 10,
       "id": 50927560,
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
-      "score": 251
+      "score": 253
     }
   ]
 }
