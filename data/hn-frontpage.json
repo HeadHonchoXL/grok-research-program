@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 23:16:00 PST",
+  "fetched_at": "2026-12-16 23:16:16 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50927980,
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": "https://news.ycombinator.com/item?id=50927980",
-      "score": 1187
+      "score": 1188
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 50925154,
       "title": "Own Your Phone",
       "url": "https://www.ownyourphone.org/",
-      "score": 1015
+      "score": 1017
     },
     {
       "rank": 4,
@@ -35,7 +35,7 @@
       "id": 50926931,
       "title": "Windscribe Is Leaving Canada",
       "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "score": 331
+      "score": 332
     },
     {
       "rank": 6,
