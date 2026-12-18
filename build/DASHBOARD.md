@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-18 04:15:58 PST by scripts/build-dashboard.sh
+Generated: 2026-12-18 05:10:26 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -161,37 +161,37 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
-- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
+- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
+- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
-- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
-- [2026-12-06-repo-pulse.md](receipts/2026-12-06-repo-pulse.md)
+- [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
+- [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
-- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
+- [2026-12-06-ship-build-runs-fixtures.md](receipts/2026-12-06-ship-build-runs-fixtures.md)
+- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-18T12:15:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50293277776 |
-| event-search | completed | success | schedule | 2026-12-18T12:11:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50292563707 |
-| heartbeat | completed | failure | schedule | 2026-12-18T12:06:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50291837304 |
-| event-log | completed | success | schedule | 2026-12-18T11:51:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50289423957 |
-| hn-frontpage | completed | failure | schedule | 2026-12-18T11:49:53Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50289213297 |
-| heartbeat | completed | failure | schedule | 2026-12-18T11:27:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50285751324 |
-| github-status | completed | success | schedule | 2026-12-18T11:25:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50285320256 |
-| repo-pulse | completed | success | schedule | 2026-12-18T11:19:53Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50284504273 |
-| github-events | completed | success | schedule | 2026-12-18T11:18:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50284250274 |
-| build-dashboard | completed | success | schedule | 2026-12-18T11:16:41Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50283998933 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-18T13:09:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50301927115 |
+| github-status | completed | success | workflow_dispatch | 2026-12-18T13:08:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50301866651 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-18T13:08:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50301799931 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-18T13:08:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50301796104 |
+| github-status | completed | failure | workflow_dispatch | 2026-12-18T13:08:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50301792189 |
+| backlog-spec | completed | success | schedule | 2026-12-18T13:08:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50301769283 |
+| build-chain | in_progress |  | schedule | 2026-12-18T13:08:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50301759736 |
+| event-log | completed | success | schedule | 2026-12-18T13:05:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50301335098 |
+| hn-frontpage | completed | failure | schedule | 2026-12-18T13:03:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50300871657 |
+| close-built-look-at | completed | success | schedule | 2026-12-18T13:00:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50300399646 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-18 03:25:10 PST
+- Snapshot fetched: 2026-12-18 04:27:50 PST
 
 ## GitHub API budget
 
@@ -202,10 +202,10 @@ Open items:
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `c199321` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-18T11:18:24Z)
+- Latest commit: `1ce359d` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-18T12:17:26Z)
 - Latest tag: none
-- Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-18 03:20:04 PST
+- Last 10 runs: 6 success / 3 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-18 04:20:29 PST
 
 ## Group A wakes
 
@@ -223,10 +223,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) — 23 points
-- #2 [The Hacker News community in your city](https://meet.hn) — 476 points
-- #3 [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) — 305 points
-- Snapshot fetched: 2026-12-18 03:50:06 PST
+- #1 [Show HN: Everything Is Shit Now](https://enshittification.peng.ly/) — 73 points
+- #2 [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) — 172 points
+- #3 [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) — 167 points
+- Snapshot fetched: 2026-12-18 05:03:12 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -241,7 +241,7 @@ Open items:
 | `\bCI\b` | 0 (dead) | never |
 | `\bautomation\b` | 0 (dead) | never |
 | `\bmath\b` | 0 (dead) | never |
-| `\bmodels\b` | 4 | never |
+| `\bmodels\b` | 3 | never |
 
 ### Last chain
 
@@ -264,9 +264,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-18 04:06 PST | 9 min | fresh |
-| `data/github-events.json` | 2026-12-18 03:18 PST | 57 min | fresh |
-| `data/github-status.json` | 2026-12-18 03:25 PST | 50 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-18 03:50 PST | 25 min | fresh |
-| `data/model-inventory.json` | 2026-12-17 23:41 PST | 274 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-18 03:20 PST | 55 min | fresh |
+| `data/gh-rate.json` | 2026-12-18 04:06 PST | 63 min | fresh |
+| `data/github-events.json` | 2026-12-18 04:17 PST | 53 min | fresh |
+| `data/github-status.json` | 2026-12-18 04:27 PST | 42 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-18 05:03 PST | 7 min | fresh |
+| `data/model-inventory.json` | 2026-12-17 23:41 PST | 329 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-18 04:20 PST | 50 min | fresh |
