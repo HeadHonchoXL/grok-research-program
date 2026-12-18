@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18 13:49:18 PST",
+  "fetched_at": "2026-12-18 14:43:33 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50955002,
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor/",
-      "score": 625
+      "score": 722
     },
     {
       "rank": 2,
-      "id": 50957204,
-      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "score": 49
+      "id": 50957517,
+      "title": "Muse Glimmer 30B",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "score": 109
     },
     {
       "rank": 3,
-      "id": 50957123,
-      "title": "New versions of CockroachDB are going to be closed source",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "score": 54
+      "id": 50957204,
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "score": 98
     },
     {
       "rank": 4,
-      "id": 50956530,
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "score": 88
+      "id": 50957123,
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "score": 116
     },
     {
       "rank": 5,
-      "id": 50954980,
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "url": "https://github.com/emberian/swarmholler",
-      "score": 131
+      "id": 50956530,
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "score": 135
     },
     {
       "rank": 6,
-      "id": 50953208,
-      "title": "GPT\u2011Live\u20111.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "score": 343
+      "id": 50957839,
+      "title": "Immich v4.0 Release",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "score": 20
     },
     {
       "rank": 7,
-      "id": 50953587,
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 495
+      "id": 50954980,
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "score": 161
     },
     {
       "rank": 8,
-      "id": 50955223,
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "score": 236
+      "id": 50953208,
+      "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "score": 359
     },
     {
       "rank": 9,
-      "id": 50952346,
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "score": 131
+      "id": 50953587,
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "score": 530
     },
     {
       "rank": 10,
-      "id": 50951802,
-      "title": "The Future of Libjpeg-Turbo",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "score": 205
+      "id": 50957790,
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "score": 33
     }
   ]
 }
