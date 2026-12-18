@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-18 11:24:43 PST by scripts/build-dashboard.sh
+Generated: 2026-12-18 12:15:38 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -162,13 +162,13 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-sweep-in-heartbeat-wake.md](receipts/2026-12-06-sweep-in-heartbeat-wake.md)
+- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
-- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
+- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
+- [2026-12-06-salvage-test-in-ship-gate.md](receipts/2026-12-06-salvage-test-in-ship-gate.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
@@ -177,36 +177,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-18T19:24:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50370985682 |
+| build-dashboard | in_progress |  | schedule | 2026-12-18T20:15:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50379720067 |
+| event-search | completed | success | schedule | 2026-12-18T20:11:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50379065448 |
+| event-log | completed | success | schedule | 2026-12-18T19:52:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50376014881 |
+| hn-frontpage | completed | failure | schedule | 2026-12-18T19:51:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50375820895 |
+| heartbeat | completed | failure | schedule | 2026-12-18T19:35:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50372993515 |
+| github-status | completed | success | schedule | 2026-12-18T19:32:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50372347221 |
+| repo-pulse | completed | success | schedule | 2026-12-18T19:28:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50371606171 |
+| github-events | completed | success | schedule | 2026-12-18T19:27:01Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50371428382 |
+| build-dashboard | completed | success | schedule | 2026-12-18T19:24:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50370985682 |
 | event-search | completed | success | schedule | 2026-12-18T19:21:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50370486373 |
-| model-inventory | completed | success | schedule | 2026-12-18T19:20:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50370234117 |
-| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-18T19:01:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366731411 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-18T19:00:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366578655 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-18T19:00:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366572226 |
-| github-status | completed | success | workflow_dispatch | 2026-12-18T19:00:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366565924 |
-| backlog-spec | completed | success | schedule | 2026-12-18T18:59:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366465594 |
-| build-chain | completed | failure | schedule | 2026-12-18T18:59:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366461558 |
-| event-log | completed | success | schedule | 2026-12-18T18:58:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366202260 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-18 11:00:51 PST
+- Snapshot fetched: 2026-12-18 11:32:19 PST
 
 ## GitHub API budget
 
-- Core: 4996/5000 left, resets 2026-12-18 11:09:48 PST
-- GraphQL: 4996/5000 left, resets 2026-12-18 10:43:59 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-18 10:33:55 PST
+- Core: 4998/5000 left, resets 2026-12-18 12:28:13 PST
+- GraphQL: 4983/5000 left, resets 2026-12-18 11:56:11 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-18 11:35:51 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `4e9a71e` data: backlog spec check [skip ci] (github-actions[bot], 2026-12-18T19:00:22Z)
+- Latest commit: `c4e1f28` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-18T19:27:10Z)
 - Latest tag: none
-- Last 10 runs: 4 success / 2 failure / 0 skipped / 4 other (in progress, cancelled)
-- Pulse fetched: 2026-12-18 11:00:42 PST
+- Last 10 runs: 8 success / 1 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-18 11:28:15 PST
 
 ## Group A wakes
 
@@ -224,10 +224,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — 213 points
-- #2 [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/) — 915 points
-- #3 [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) — 249 points
-- Snapshot fetched: 2026-12-18 11:01:24 PST
+- #1 [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — 370 points
+- #2 [M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive) — 75 points
+- #3 [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) — 289 points
+- Snapshot fetched: 2026-12-18 11:52:00 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -235,9 +235,9 @@ Open items:
 |---|---|---|
 | `github actions` | 0 (dead) | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 16 | 2026-12-13T08:21:35-0800 |
+| `agent` | 15 | 2026-12-13T08:21:35-0800 |
 | `\bMCP\b` | 0 (dead) | never |
-| `\bLLMs?\b` | 1 | never |
+| `\bLLMs?\b` | 0 (dead) | never |
 | `\bcron\b` | 0 (dead) | never |
 | `\bCI\b` | 0 (dead) | never |
 | `\bautomation\b` | 0 (dead) | never |
@@ -265,9 +265,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-18 10:33 PST | 50 min | fresh |
-| `data/github-events.json` | 2026-12-18 10:11 PST | 72 min | fresh |
-| `data/github-status.json` | 2026-12-18 11:00 PST | 23 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-18 11:01 PST | 23 min | fresh |
-| `data/model-inventory.json` | 2026-12-18 11:20 PST | 4 min | fresh |
-| `data/repo-pulse.json` | 2026-12-18 11:00 PST | 24 min | fresh |
+| `data/gh-rate.json` | 2026-12-18 11:35 PST | 39 min | fresh |
+| `data/github-events.json` | 2026-12-18 11:27 PST | 48 min | fresh |
+| `data/github-status.json` | 2026-12-18 11:32 PST | 43 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-18 11:52 PST | 23 min | fresh |
+| `data/model-inventory.json` | 2026-12-18 11:20 PST | 55 min | fresh |
+| `data/repo-pulse.json` | 2026-12-18 11:28 PST | 47 min | fresh |
