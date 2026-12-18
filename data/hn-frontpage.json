@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 17:07:49 PST",
+  "fetched_at": "2026-12-17 17:13:45 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50940325,
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 922
+      "score": 933
     },
     {
       "rank": 2,
       "id": 50936183,
       "title": "Bill C-22's passage is a generational mistake",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "score": 1241
+      "score": 1245
     },
     {
       "rank": 3,
       "id": 50942394,
       "title": "Keycloak authentication bypass/account takeover vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "score": 257
+      "score": 262
     },
     {
       "rank": 4,
       "id": 50945279,
       "title": "Mathocalypse Tracker",
       "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "score": 21
+      "score": 25
     },
     {
       "rank": 5,
       "id": 50936753,
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "score": 798
+      "score": 800
     },
     {
       "rank": 6,
       "id": 50939439,
       "title": "1Password autofill leaked name, email and partial card numbers",
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "score": 307
+      "score": 311
     },
     {
       "rank": 7,
       "id": 50942178,
       "title": "Magnolia, a free post-quantum CA operated in Europe",
       "url": "https://blog.magnolia-ca.eu/hello/",
-      "score": 149
+      "score": 153
     },
     {
       "rank": 8,
       "id": 50938868,
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
-      "score": 475
+      "score": 477
     },
     {
       "rank": 9,
       "id": 50924121,
       "title": "Internet Friends",
       "url": "https://xkcd.com/3338/",
-      "score": 1798
+      "score": 1809
     },
     {
       "rank": 10,
       "id": 50944081,
       "title": "Show HN: Kitten Red \u2013 compression ratios close to zlib -9, LZ4-like decode speed",
       "url": "https://github.com/FedNazar/KittenRed",
-      "score": 35
+      "score": 36
     }
   ]
 }
