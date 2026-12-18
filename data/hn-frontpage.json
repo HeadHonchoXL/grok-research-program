@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18 13:48:33 PST",
+  "fetched_at": "2026-12-18 13:49:18 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,7 +14,7 @@
       "id": 50957204,
       "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "score": 48
+      "score": 49
     },
     {
       "rank": 3,
@@ -35,7 +35,7 @@
       "id": 50954980,
       "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
       "url": "https://github.com/emberian/swarmholler",
-      "score": 130
+      "score": 131
     },
     {
       "rank": 6,
