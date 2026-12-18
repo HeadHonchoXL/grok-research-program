@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-18 10:09:47 PST by scripts/build-dashboard.sh
+Generated: 2026-12-18 11:02:00 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -177,36 +177,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-18T18:09:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50357301010 |
-| event-search | completed | success | schedule | 2026-12-18T18:01:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50355858178 |
-| heartbeat | completed | failure | schedule | 2026-12-18T17:55:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50354786332 |
-| event-log | completed | success | schedule | 2026-12-18T17:44:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50352694228 |
-| hn-frontpage | completed | failure | schedule | 2026-12-18T17:43:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50352571411 |
-| github-status | completed | success | schedule | 2026-12-18T17:23:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50348760583 |
-| repo-pulse | completed | success | schedule | 2026-12-18T17:18:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50347837469 |
-| github-events | completed | success | schedule | 2026-12-18T17:16:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50347405629 |
-| build-dashboard | completed | success | schedule | 2026-12-18T17:15:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50347161317 |
-| event-search | completed | success | schedule | 2026-12-18T17:10:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50346292314 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-18T19:01:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366731411 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-18T19:00:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366578655 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-18T19:00:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366572226 |
+| github-status | completed | success | workflow_dispatch | 2026-12-18T19:00:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366565924 |
+| backlog-spec | completed | success | schedule | 2026-12-18T18:59:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366465594 |
+| build-chain | in_progress |  | schedule | 2026-12-18T18:59:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366461558 |
+| event-log | completed | success | schedule | 2026-12-18T18:58:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50366202260 |
+| hn-frontpage | completed | failure | schedule | 2026-12-18T18:56:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50365943561 |
+| close-built-look-at | completed | success | schedule | 2026-12-18T18:56:02Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50365804470 |
+| heartbeat | completed | failure | schedule | 2026-12-18T18:33:27Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50361728748 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-18 09:23:32 PST
+- Snapshot fetched: 2026-12-18 10:26:13 PST
 
 ## GitHub API budget
 
-- Core: 5000/5000 left, resets 2026-12-18 10:56:06 PST
-- GraphQL: 4999/5000 left, resets 2026-12-18 10:43:59 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-18 09:56:06 PST
+- Core: 4996/5000 left, resets 2026-12-18 11:09:48 PST
+- GraphQL: 4996/5000 left, resets 2026-12-18 10:43:59 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-18 10:33:55 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `811abf0` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-18T17:16:25Z)
+- Latest commit: `adb2651` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-18T18:11:53Z)
 - Latest tag: none
 - Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-18 09:18:45 PST
+- Pulse fetched: 2026-12-18 10:14:32 PST
 
 ## Group A wakes
 
@@ -224,10 +224,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/) — 713 points
-- #2 [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) — 178 points
-- #3 [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) — 213 points
-- Snapshot fetched: 2026-12-18 09:43:56 PST
+- #1 [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — 193 points
+- #2 [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/) — 901 points
+- #3 [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) — 245 points
+- Snapshot fetched: 2026-12-18 10:57:15 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -235,14 +235,14 @@ Open items:
 |---|---|---|
 | `github actions` | 0 (dead) | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 17 | 2026-12-13T08:21:35-0800 |
+| `agent` | 16 | 2026-12-13T08:21:35-0800 |
 | `\bMCP\b` | 0 (dead) | never |
 | `\bLLMs?\b` | 1 | never |
 | `\bcron\b` | 0 (dead) | never |
 | `\bCI\b` | 0 (dead) | never |
 | `\bautomation\b` | 0 (dead) | never |
 | `\bmath\b` | 0 (dead) | never |
-| `\bmodels\b` | 2 | never |
+| `\bmodels\b` | 1 | never |
 
 ### Last chain
 
@@ -265,9 +265,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-18 09:56 PST | 13 min | fresh |
-| `data/github-events.json` | 2026-12-18 09:16 PST | 53 min | fresh |
-| `data/github-status.json` | 2026-12-18 09:23 PST | 46 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-18 09:43 PST | 25 min | fresh |
-| `data/model-inventory.json` | 2026-12-18 05:29 PST | 280 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-18 09:18 PST | 51 min | fresh |
+| `data/gh-rate.json` | 2026-12-18 10:33 PST | 28 min | fresh |
+| `data/github-events.json` | 2026-12-18 10:11 PST | 50 min | fresh |
+| `data/github-status.json` | 2026-12-18 10:26 PST | 35 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-18 10:57 PST | 4 min | fresh |
+| `data/model-inventory.json` | 2026-12-18 05:29 PST | 332 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-18 10:14 PST | 47 min | fresh |
