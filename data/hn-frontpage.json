@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18 11:01:24 PST",
+  "fetched_at": "2026-12-18 11:52:00 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50955002,
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor/",
-      "score": 213
+      "score": 370
     },
     {
       "rank": 2,
-      "id": 50951237,
-      "title": "Long Live Anna's Archive",
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "score": 915
+      "id": 50955630,
+      "title": "M 7.1 \u2013 East of Hokkaido, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "score": 75
     },
     {
       "rank": 3,
       "id": 50953208,
       "title": "GPT\u2011Live\u20111.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "score": 249
+      "score": 289
     },
     {
       "rank": 4,
-      "id": 50953587,
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 328
+      "id": 50956133,
+      "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
+      "score": 31
     },
     {
       "rank": 5,
       "id": 50951711,
       "title": "Contabo got pwned. How bad is it? They'd like to know too",
       "url": "https://chalmovsky.com/posts/contabo",
-      "score": 235
+      "score": 266
     },
     {
       "rank": 6,
-      "id": 50952346,
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "score": 72
+      "id": 50953587,
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "score": 391
     },
     {
       "rank": 7,
       "id": 50953345,
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
-      "score": 295
+      "score": 366
     },
     {
       "rank": 8,
-      "id": 50951802,
-      "title": "The Future of Libjpeg-Turbo",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "score": 127
+      "id": 50954980,
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "score": 29
     },
     {
       "rank": 9,
-      "id": 50948647,
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "score": 382
+      "id": 50952346,
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "score": 91
     },
     {
       "rank": 10,
-      "id": 50947153,
-      "title": "The Hacker News community in your city",
-      "url": "https://meet.hn",
-      "score": 739
+      "id": 50955223,
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "score": 91
     }
   ]
 }
