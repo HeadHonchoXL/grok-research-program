@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18 05:08:42 PST",
+  "fetched_at": "2026-12-18 05:09:49 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50950460,
       "title": "Show HN: Everything Is Shit Now",
       "url": "https://enshittification.peng.ly/",
-      "score": 96
+      "score": 100
     },
     {
       "rank": 2,
@@ -28,7 +28,7 @@
       "id": 50947153,
       "title": "The Hacker News community in your city",
       "url": "https://meet.hn",
-      "score": 539
+      "score": 540
     },
     {
       "rank": 5,
@@ -46,17 +46,17 @@
     },
     {
       "rank": 7,
-      "id": 50950255,
-      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-      "score": 1
-    },
-    {
-      "rank": 8,
       "id": 50936183,
       "title": "Bill C-22's passage is a generational mistake",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "score": 1545
+    },
+    {
+      "rank": 8,
+      "id": 50950255,
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "score": 1
     },
     {
       "rank": 9,
