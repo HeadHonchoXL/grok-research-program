@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 17:14:21 PST",
+  "fetched_at": "2026-12-17 17:59:25 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50940325,
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 933
+      "score": 968
     },
     {
       "rank": 2,
       "id": 50936183,
       "title": "Bill C-22's passage is a generational mistake",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "score": 1246
+      "score": 1275
     },
     {
       "rank": 3,
-      "id": 50942394,
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "score": 262
-    },
-    {
-      "rank": 4,
       "id": 50945279,
       "title": "Mathocalypse Tracker",
       "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "score": 26
+      "score": 49
+    },
+    {
+      "rank": 4,
+      "id": 50942394,
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "score": 277
     },
     {
       "rank": 5,
       "id": 50936753,
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "score": 800
+      "score": 810
     },
     {
       "rank": 6,
-      "id": 50939439,
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "score": 312
+      "id": 50945268,
+      "title": "\u03a01: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
+      "score": 25
     },
     {
       "rank": 7,
-      "id": 50942178,
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "score": 153
+      "id": 50939439,
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "score": 331
     },
     {
       "rank": 8,
-      "id": 50938868,
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "score": 477
+      "id": 50942178,
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "score": 169
     },
     {
       "rank": 9,
       "id": 50924121,
       "title": "Internet Friends",
       "url": "https://xkcd.com/3338/",
-      "score": 1811
+      "score": 1907
     },
     {
       "rank": 10,
-      "id": 50944081,
-      "title": "Show HN: Kitten Red \u2013 compression ratios close to zlib -9, LZ4-like decode speed",
-      "url": "https://github.com/FedNazar/KittenRed",
-      "score": 36
+      "id": 50938868,
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "score": 493
     }
   ]
 }
