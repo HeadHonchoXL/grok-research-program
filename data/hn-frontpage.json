@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 17:13:45 PST",
+  "fetched_at": "2026-12-17 17:14:21 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,7 +14,7 @@
       "id": 50936183,
       "title": "Bill C-22's passage is a generational mistake",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "score": 1245
+      "score": 1246
     },
     {
       "rank": 3,
@@ -28,7 +28,7 @@
       "id": 50945279,
       "title": "Mathocalypse Tracker",
       "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "score": 25
+      "score": 26
     },
     {
       "rank": 5,
@@ -42,7 +42,7 @@
       "id": 50939439,
       "title": "1Password autofill leaked name, email and partial card numbers",
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "score": 311
+      "score": 312
     },
     {
       "rank": 7,
@@ -63,7 +63,7 @@
       "id": 50924121,
       "title": "Internet Friends",
       "url": "https://xkcd.com/3338/",
-      "score": 1809
+      "score": 1811
     },
     {
       "rank": 10,
