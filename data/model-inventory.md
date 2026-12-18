@@ -1,27 +1,29 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-18 05:29 PT
+Fetched: 2026-12-18 11:20 PT
 
-model-inventory: 472 models, +0 -0 ~10
+model-inventory: 475 models, +4 -1 ~9
 
 ## Added
 
-- none
+- google/gemini-helium (Google: Gemini Helium, ctx 1048576, prompt 0.0000015, completion 0.0000075)
+- google/gemini-helium:batch (Google: Gemini Helium (batch), ctx 1048576, prompt 0.00000075, completion 0.00000375)
+- nex-agi/nex-ic (Nex AGI: Nex-IC, ctx 262144, prompt 0.0000006, completion 0.0000024)
+- ~google/gemini-helium-latest (Google: Gemini Helium Latest, ctx 1048576, prompt 0.0000015, completion 0.0000075)
 
 ## Removed
 
-- none
+- ~google/gemini-hydrogen-latest
 
 ## Changed under the same id (swap signal)
 
-- deepseek/deepseek-v4-pro-0813: prompt 0.00000132 -> 0.00000066, completion 0.00000396 -> 0.00000198
-- deepseek/deepseek-v4.1-flash-1214: completion 0.00000046 -> 0.00000055
-- google/gemma-4-31b-it: prompt 0.0000002 -> 0.0000001, completion 0.0000004 -> 0.00000034
-- qwen/qwen3.5-9b: prompt 0.000000085 -> 0.000000075, completion 0.000000125 -> 0.000000111
-- qwen/qwen3.6-27b: prompt 0.00000032 -> 0.00000045
-- qwen/qwen3.6-35b-a3b: prompt 0.00000012 -> 0.000000117, completion 0.0000009 -> 0.000000878
-- z-ai/glm-5.3-flash: prompt 0.000000074 -> 0.000000042, completion 0.00000024 -> 0.000000184
-- ~deepseek/deepseek-flash-latest: completion 0.00000046 -> 0.00000055
-- ~deepseek/deepseek-pro-latest: prompt 0.00000132 -> 0.00000066, completion 0.00000396 -> 0.00000198
-- ~z-ai/glm-flash-latest: prompt 0.000000074 -> 0.000000042, completion 0.00000024 -> 0.000000184
+- deepseek/deepseek-chat: prompt 0.00000032 -> 0.0000002574, completion 0.00000089 -> 0.0000010287
+- deepseek/deepseek-v4-pro: prompt 0.000000888188 -> 0.000000881228
+- deepseek/deepseek-v4.1-flash-1214: prompt 0.000000034 -> 0.00000015, completion 0.00000055 -> 0.0000006
+- google/gemma-4-31b-it: prompt 0.0000001 -> 0.0000002, completion 0.00000034 -> 0.0000004
+- meta/muse-glimmer-30b: prompt 0.00000013 -> 0.0000003, completion 0.0000009 -> 0.0000012
+- minimax/minimax-m3.1-flash: prompt 0.00000015 -> 0.000000075, completion 0.0000006 -> 0.0000003
+- nvidia/nemotron-3.5-lightning: context_length 1048576 -> 262144, prompt 0.00000003 -> 0.00000002, completion 0.00000015 -> 0.000000096
+- qwen/qwen3.5-9b: prompt 0.000000075 -> 0.000000061, completion 0.000000111 -> 0.00000009
+- ~deepseek/deepseek-flash-latest: prompt 0.000000034 -> 0.00000015, completion 0.00000055 -> 0.0000006
