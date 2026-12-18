@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-17 15:08:14 PST by scripts/build-dashboard.sh
+Generated: 2026-12-17 16:04:33 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -161,8 +161,8 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-sticky-build-issue.md](receipts/2026-12-06-sticky-build-issue.md)
-- [2026-12-06-local-fixtures-match-ci.md](receipts/2026-12-06-local-fixtures-match-ci.md)
+- [2026-12-06-seen-again-wake-handler.md](receipts/2026-12-06-seen-again-wake-handler.md)
+- [2026-12-06-keywords-from-issue-ops.md](receipts/2026-12-06-keywords-from-issue-ops.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
@@ -176,36 +176,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-17T23:08:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50179994488 |
-| event-search | completed | success | schedule | 2026-12-17T23:02:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50179018049 |
-| event-log | completed | success | schedule | 2026-12-17T22:45:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50176040697 |
-| hn-frontpage | completed | failure | schedule | 2026-12-17T22:43:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50175831034 |
-| heartbeat | completed | failure | schedule | 2026-12-17T22:33:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50173962976 |
-| github-status | completed | success | schedule | 2026-12-17T22:21:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50171886760 |
-| repo-pulse | completed | success | schedule | 2026-12-17T22:14:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50170640134 |
-| github-events | completed | success | schedule | 2026-12-17T22:13:38Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50170437177 |
-| build-dashboard | completed | success | schedule | 2026-12-17T22:12:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50170194827 |
-| event-search | completed | success | schedule | 2026-12-17T22:07:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50169348391 |
+| build-dashboard | in_progress |  | schedule | 2026-12-18T00:04:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50188896717 |
+| event-search | completed | success | schedule | 2026-12-17T23:58:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50188029864 |
+| heartbeat | completed | failure | schedule | 2026-12-17T23:54:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50187404346 |
+| event-log | completed | success | schedule | 2026-12-17T23:42:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50185582250 |
+| hn-frontpage | completed | failure | schedule | 2026-12-17T23:40:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50185339204 |
+| heartbeat | completed | failure | schedule | 2026-12-17T23:23:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50182607120 |
+| github-status | completed | success | schedule | 2026-12-17T23:20:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50181956107 |
+| repo-pulse | completed | success | schedule | 2026-12-17T23:13:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50180899329 |
+| github-events | completed | success | schedule | 2026-12-17T23:11:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50180505583 |
+| build-dashboard | completed | success | schedule | 2026-12-17T23:08:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50179994488 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-17 14:21:43 PST
+- Snapshot fetched: 2026-12-17 15:20:05 PST
 
 ## GitHub API budget
 
-- Core: 5000/5000 left, resets 2026-12-17 15:33:21 PST
-- GraphQL: 4994/5000 left, resets 2026-12-17 14:51:00 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-17 14:33:21 PST
+- Core: 4997/5000 left, resets 2026-12-17 16:13:42 PST
+- GraphQL: 4997/5000 left, resets 2026-12-17 16:20:08 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-17 15:54:24 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `648f31d` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-17T22:13:44Z)
+- Latest commit: `c6af77b` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-17T23:11:15Z)
 - Latest tag: none
-- Last 10 runs: 5 success / 4 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-17 14:14:54 PST
+- Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-17 15:13:44 PST
 
 ## Group A wakes
 
@@ -223,10 +223,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — 708 points
-- #2 [Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)](https://nvd.nist.gov/vuln/detail/cve-2026-127227) — 169 points
-- #3 [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) — 1129 points
-- Snapshot fetched: 2026-12-17 14:44:16 PST
+- #1 [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — 814 points
+- #2 [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) — 215 points
+- #3 [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) — 1186 points
+- Snapshot fetched: 2026-12-17 15:41:03 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -264,9 +264,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-17 14:33 PST | 34 min | fresh |
-| `data/github-events.json` | 2026-12-17 14:13 PST | 54 min | fresh |
-| `data/github-status.json` | 2026-12-17 14:21 PST | 46 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-17 14:44 PST | 24 min | fresh |
-| `data/model-inventory.json` | 2026-12-17 11:19 PST | 228 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-17 14:14 PST | 53 min | fresh |
+| `data/gh-rate.json` | 2026-12-17 15:54 PST | 10 min | fresh |
+| `data/github-events.json` | 2026-12-17 15:11 PST | 53 min | fresh |
+| `data/github-status.json` | 2026-12-17 15:20 PST | 44 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-17 15:41 PST | 23 min | fresh |
+| `data/model-inventory.json` | 2026-12-17 11:19 PST | 285 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-17 15:13 PST | 50 min | fresh |
