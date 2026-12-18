@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18 07:46:36 PST",
+  "fetched_at": "2026-12-18 07:50:15 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 50951237,
       "title": "Long Live Anna's Archive",
       "url": "https://murugappan.com/long-live-annas-archive/",
-      "score": 332
+      "score": 342
     },
     {
       "rank": 2,
       "id": 50951711,
       "title": "Contabo got pwned. How bad is it? They'd like to know too",
       "url": "https://chalmovsky.com/posts/contabo",
-      "score": 84
+      "score": 90
     },
     {
       "rank": 3,
       "id": 50952582,
       "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
       "url": "https://jessewaites.com/blog/post/robert-johnson",
-      "score": 28
+      "score": 34
     },
     {
       "rank": 4,
@@ -35,35 +35,35 @@
       "id": 50948647,
       "title": "Lies, Damned Lies, and AI Benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "score": 272
+      "score": 278
     },
     {
       "rank": 6,
       "id": 50950000,
       "title": "IP address retention by ISPs approved in Germany",
       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "score": 319
+      "score": 323
     },
     {
       "rank": 7,
       "id": 50947153,
       "title": "The Hacker News community in your city",
       "url": "https://meet.hn",
-      "score": 643
+      "score": 645
     },
     {
       "rank": 8,
       "id": 50947421,
       "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 451
+      "score": 452
     },
     {
       "rank": 9,
       "id": 50950472,
       "title": "Ask HN: Should HN have its own /meet page?",
       "url": "https://news.ycombinator.com/item?id=50950472",
-      "score": 151
+      "score": 152
     },
     {
       "rank": 10,
