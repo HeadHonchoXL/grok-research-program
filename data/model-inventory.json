@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-17 17:33 PT",
+ "fetched": "2026-12-17 23:41 PT",
  "count": 472,
  "models": [
   {
@@ -56,16 +56,16 @@
    "name": "Amazon Ergo",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.000001",
-   "completion": "0.000003"
+   "prompt": "0.00000078",
+   "completion": "0.00000234"
   },
   {
    "id": "amazon/ergo-1.0:tee",
    "name": "Amazon Ergo (TEE)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.0000006375",
-   "completion": "0.0000019875"
+   "prompt": "0.00000085",
+   "completion": "0.00000265"
   },
   {
    "id": "amazon/nova-2-lite-v1",
@@ -1008,8 +1008,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.0000000765",
-   "completion": "0.0000002295"
+   "prompt": "0.000000032878",
+   "completion": "0.000000120553"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1024,8 +1024,8 @@
    "name": "Google: Gemma 4 26B A4B  (TEE)",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.000000032",
-   "completion": "0.000000117"
+   "prompt": "0.00000004",
+   "completion": "0.000000146"
   },
   {
    "id": "google/gemma-4-31b-it",
@@ -1048,8 +1048,8 @@
    "name": "Google: Gemma 4 31B (TEE)",
    "created": 1775148486,
    "context_length": 131072,
-   "prompt": "0.000000096",
-   "completion": "0.000000296"
+   "prompt": "0.00000012",
+   "completion": "0.00000037"
   },
   {
    "id": "google/lyria-3-clip-preview",
@@ -1424,16 +1424,16 @@
    "name": "Mistral: Mistral 5 Flash",
    "created": 1797522689,
    "context_length": 1048576,
-   "prompt": "0.000000105",
-   "completion": "0.0000003"
+   "prompt": "0.000000084",
+   "completion": "0.00000024"
   },
   {
    "id": "mistralai/mistral-5-nano",
    "name": "Mistral: Mistral 5 Nano",
    "created": 1797522689,
    "context_length": 1048576,
-   "prompt": "0.0000000525",
-   "completion": "0.00000015"
+   "prompt": "0.000000042",
+   "completion": "0.00000012"
   },
   {
    "id": "mistralai/mistral-large-2512",
@@ -2744,8 +2744,8 @@
    "name": "Qwen: Qwen3.5-27B (TEE)",
    "created": 1772053810,
    "context_length": 262144,
-   "prompt": "0.00000018",
-   "completion": "0.0000015"
+   "prompt": "0.000000225",
+   "completion": "0.00000188"
   },
   {
    "id": "qwen/qwen3.5-35b-a3b",
@@ -2768,8 +2768,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.000000076",
-   "completion": "0.000000112"
+   "prompt": "0.000000085",
+   "completion": "0.000000125"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -2808,8 +2808,8 @@
    "name": "Qwen: Qwen3.6 27B (TEE)",
    "created": 1777255064,
    "context_length": 262144,
-   "prompt": "0.000000249",
-   "completion": "0.00000243"
+   "prompt": "0.00000031",
+   "completion": "0.00000304"
   },
   {
    "id": "qwen/qwen3.6-35b-a3b",
@@ -2880,8 +2880,8 @@
    "name": "Qwen: Qwen3.8 27B",
    "created": 1786722910,
    "context_length": 1024000,
-   "prompt": "0.00000045",
-   "completion": "0.000003"
+   "prompt": "0.00000004",
+   "completion": "0.00000135"
   },
   {
    "id": "qwen/qwen3.8-27b:batch",
@@ -2896,8 +2896,8 @@
    "name": "Qwen: Qwen3.8 27B (TEE)",
    "created": 1786722910,
    "context_length": 262144,
-   "prompt": "0.00000006",
-   "completion": "0.00000125"
+   "prompt": "0.000000075",
+   "completion": "0.00000156"
   },
   {
    "id": "qwen/qwen3.8-flash",
@@ -2944,16 +2944,16 @@
    "name": "Qwen: Qwen4 35B A3B",
    "created": 1796350868,
    "context_length": 1048576,
-   "prompt": "0.00000002",
-   "completion": "0.00000015"
+   "prompt": "0.00000006",
+   "completion": "0.00000036"
   },
   {
    "id": "qwen/qwen4-35b-a3b:tee",
    "name": "Qwen: Qwen4 35B A3B (TEE)",
    "created": 1796350868,
    "context_length": 1048576,
-   "prompt": "0.000000029",
-   "completion": "0.000000175"
+   "prompt": "0.000000036",
+   "completion": "0.00000022"
   },
   {
    "id": "qwen/qwen4-max",
@@ -3192,16 +3192,16 @@
    "name": "Thinking Machines: Inkling 2 Mini",
    "created": 1795227585,
    "context_length": 1048576,
-   "prompt": "0.00000006",
-   "completion": "0.00000024"
+   "prompt": "0.00000002475",
+   "completion": "0.000000099"
   },
   {
    "id": "thinkingmachines/inkling-2-mini:tee",
    "name": "Thinking Machines: Inkling 2 Mini (TEE)",
    "created": 1795227585,
    "context_length": 262144,
-   "prompt": "0.0000000241",
-   "completion": "0.0000000965"
+   "prompt": "0.00000006",
+   "completion": "0.00000024"
   },
   {
    "id": "thinkingmachines/inkling-2-small",
