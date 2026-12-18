@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18 11:00:38 PST",
+  "fetched_at": "2026-12-18 11:01:24 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 50955002,
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor/",
-      "score": 211
+      "score": 213
     },
     {
       "rank": 2,
       "id": 50951237,
       "title": "Long Live Anna's Archive",
       "url": "https://murugappan.com/long-live-annas-archive/",
-      "score": 911
+      "score": 915
     },
     {
       "rank": 3,
       "id": 50953208,
       "title": "GPT\u2011Live\u20111.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "score": 248
+      "score": 249
     },
     {
       "rank": 4,
@@ -63,14 +63,14 @@
       "id": 50948647,
       "title": "Lies, Damned Lies, and AI Benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "score": 381
+      "score": 382
     },
     {
       "rank": 10,
       "id": 50947153,
       "title": "The Hacker News community in your city",
       "url": "https://meet.hn",
-      "score": 738
+      "score": 739
     }
   ]
 }
