@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18 22:58:38 PST",
+  "fetched_at": "2026-12-18 23:03:07 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50960304,
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 400
+      "score": 404
     },
     {
       "rank": 2,
@@ -18,17 +18,17 @@
     },
     {
       "rank": 3,
-      "id": 50960211,
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "score": 161
-    },
-    {
-      "rank": 4,
       "id": 50961743,
       "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
       "url": "https://opendingo.com/research/2026-11-popular-websites",
-      "score": 32
+      "score": 37
+    },
+    {
+      "rank": 4,
+      "id": 50960211,
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "score": 162
     },
     {
       "rank": 5,
@@ -42,7 +42,7 @@
       "id": 50960937,
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
-      "score": 149
+      "score": 150
     },
     {
       "rank": 7,
@@ -53,17 +53,17 @@
     },
     {
       "rank": 8,
+      "id": 50957123,
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "score": 312
+    },
+    {
+      "rank": 9,
       "id": 50914222,
       "title": "1970s Houseplants",
       "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
       "score": 54
-    },
-    {
-      "rank": 9,
-      "id": 50957123,
-      "title": "New versions of CockroachDB are going to be closed source",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "score": 310
     },
     {
       "rank": 10,
