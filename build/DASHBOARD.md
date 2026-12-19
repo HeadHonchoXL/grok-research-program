@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-19 09:11:00 PST by scripts/build-dashboard.sh
+Generated: 2026-12-19 10:03:06 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -163,51 +163,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
-- [2026-12-06-salvage-checkoff-proof.md](receipts/2026-12-06-salvage-checkoff-proof.md)
+- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
+- [2026-12-06-ship-build-runs-fixtures.md](receipts/2026-12-06-ship-build-runs-fixtures.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
-- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
+- [2026-12-06-seen-again-wake-handler.md](receipts/2026-12-06-seen-again-wake-handler.md)
+- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-19T17:10:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50515546167 |
+| build-dashboard | in_progress |  | schedule | 2026-12-19T18:02:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50520965601 |
+| event-search | completed | success | schedule | 2026-12-19T17:58:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50520442612 |
+| heartbeat | completed | failure | schedule | 2026-12-19T17:52:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50519903875 |
+| event-log | completed | success | schedule | 2026-12-19T17:40:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50518684417 |
+| hn-frontpage | completed | failure | schedule | 2026-12-19T17:38:58Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50518500940 |
+| github-status | completed | success | schedule | 2026-12-19T17:16:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50516166500 |
+| repo-pulse | completed | success | schedule | 2026-12-19T17:13:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50515827098 |
+| github-events | completed | success | schedule | 2026-12-19T17:11:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50515678559 |
+| build-dashboard | completed | success | schedule | 2026-12-19T17:10:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50515546167 |
 | event-search | completed | success | schedule | 2026-12-19T17:05:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50515014359 |
-| heartbeat | completed | failure | schedule | 2026-12-19T17:01:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50514584321 |
-| daily-green-check | completed | success | schedule | 2026-12-19T16:51:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50513528713 |
-| event-log | completed | success | schedule | 2026-12-19T16:47:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50513165239 |
-| workflow-map | completed | success | schedule | 2026-12-19T16:47:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50513133646 |
-| hn-frontpage | completed | failure | schedule | 2026-12-19T16:46:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50513008489 |
-| heartbeat | completed | failure | schedule | 2026-12-19T16:27:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50511101740 |
-| github-status | completed | success | schedule | 2026-12-19T16:20:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50510388162 |
-| repo-pulse | completed | success | schedule | 2026-12-19T16:14:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50509710570 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-19 08:21:04 PST
+- Snapshot fetched: 2026-12-19 09:16:45 PST
 
 ## GitHub API budget
 
-- Core: 4996/5000 left, resets 2026-12-19 09:14:39 PST
-- GraphQL: 4997/5000 left, resets 2026-12-19 09:46:40 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-19 09:01:56 PST
+- Core: 5000/5000 left, resets 2026-12-19 10:52:57 PST
+- GraphQL: 5000/5000 left, resets 2026-12-19 10:52:57 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-19 09:52:58 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `cf34d5f` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-19T16:11:59Z)
+- Latest commit: `c7b8f61` data: build dashboard (github-actions[bot], 2026-12-19T17:11:02Z)
 - Latest tag: none
 - Last 10 runs: 6 success / 3 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-19 08:14:41 PST
+- Pulse fetched: 2026-12-19 09:13:33 PST
 
 ## Group A wakes
 
@@ -225,10 +225,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc) — 119 points
-- #2 [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her) — 144 points
-- #3 [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) — 533 points
-- Snapshot fetched: 2026-12-19 08:46:37 PST
+- #1 [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc) — 405 points
+- #2 [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her) — 176 points
+- #3 [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) — 763 points
+- Snapshot fetched: 2026-12-19 09:39:07 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -266,9 +266,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-19 09:01 PST | 9 min | fresh |
-| `data/github-events.json` | 2026-12-19 08:11 PST | 59 min | fresh |
-| `data/github-status.json` | 2026-12-19 08:21 PST | 49 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-19 08:46 PST | 24 min | fresh |
-| `data/model-inventory.json` | 2026-12-19 05:17 PST | 233 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-19 08:14 PST | 56 min | fresh |
+| `data/gh-rate.json` | 2026-12-19 09:52 PST | 10 min | fresh |
+| `data/github-events.json` | 2026-12-19 08:11 PST | 111 min | fresh |
+| `data/github-status.json` | 2026-12-19 09:16 PST | 46 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-19 09:39 PST | 24 min | fresh |
+| `data/model-inventory.json` | 2026-12-19 05:17 PST | 286 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-19 09:13 PST | 49 min | fresh |
