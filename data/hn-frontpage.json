@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19 13:44:02 PST",
+  "fetched_at": "2026-12-19 13:44:37 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50968353,
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
       "url": "https://news.ycombinator.com/item?id=50968353",
-      "score": 670
+      "score": 672
     },
     {
       "rank": 2,
@@ -35,21 +35,21 @@
       "id": 50966598,
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 1410
+      "score": 1412
     },
     {
       "rank": 6,
-      "id": 50965083,
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 1612
-    },
-    {
-      "rank": 7,
       "id": 50961166,
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
       "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "score": 44
+      "score": 45
+    },
+    {
+      "rank": 7,
+      "id": 50965083,
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "score": 1616
     },
     {
       "rank": 8,
