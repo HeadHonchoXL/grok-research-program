@@ -1,14 +1,14 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-18 23:26 PT
+Fetched: 2026-12-19 05:17 PT
 
-model-inventory: 477 models, +2 -0 ~9
+model-inventory: 479 models, +2 -0 ~5
 
 ## Added
 
-- prime-intellect/intellect-4 (Prime Intellect: INTELLECT-4, ctx 1048576, prompt 0.0000001, completion 0.0000004)
-- prime-intellect/intellect-4:free (Prime Intellect: INTELLECT-4 (free), ctx 1048576, prompt 0, completion 0)
+- meta/muse-glimmer-1.5 (Meta: Muse Glimmer 1.5, ctx 1048576, prompt 0.0000003, completion 0.0000012)
+- qwen/qwen4-35b-a3b:batch (Qwen: Qwen4 35B A3B (batch), ctx 1048576, prompt 0.00000003, completion 0.00000018)
 
 ## Removed
 
@@ -16,12 +16,8 @@ model-inventory: 477 models, +2 -0 ~9
 
 ## Changed under the same id (swap signal)
 
-- deepseek/deepseek-chat: prompt 0.00000032 -> 0.0000002574, completion 0.00000089 -> 0.0000010287
-- deepseek/deepseek-v4.1-flash-1214: prompt 0.00000015 -> 0.000000034, completion 0.0000006 -> 0.00000075
-- deepseek/deepseek-v4.1-flash-1214:batch: prompt 0.00000005 -> 0.000000048, completion 0.00000015 -> 0.00000019
-- google/gemma-3-27b-it: completion 0.00000045 -> 0.00000016
-- moonshotai/kimi-k3.1-pro: prompt 0.00000135 -> 0.000000207, completion 0.00000675 -> 0.0000081
-- openai/gpt-oss-120b: prompt 0.00000009 -> 0.000000037, completion 0.00000036 -> 0.00000017
-- qwen/qwen3.5-9b: prompt 0.00000006 -> 0.000000053, completion 0.000000088 -> 0.000000077
-- ~deepseek/deepseek-flash-latest: prompt 0.00000015 -> 0.000000034, completion 0.0000006 -> 0.00000075
-- ~moonshotai/kimi-pro-latest: prompt 0.00000135 -> 0.000000207, completion 0.00000675 -> 0.0000081
+- deepseek/deepseek-v4.1-flash-1214: prompt 0.000000034 -> 0.00000015, completion 0.00000075 -> 0.0000006
+- deepseek/deepseek-v4.1-flash-1214:batch: prompt 0.000000048 -> 0.00000005, completion 0.00000019 -> 0.00000015
+- qwen/qwen3.5-9b: prompt 0.000000053 -> 0.000000085, completion 0.000000077 -> 0.000000125
+- qwen/qwen3.6-35b-a3b: prompt 0.000000117 -> 0.00000012, completion 0.000000878 -> 0.0000009
+- ~deepseek/deepseek-flash-latest: prompt 0.000000034 -> 0.00000015, completion 0.00000075 -> 0.0000006
