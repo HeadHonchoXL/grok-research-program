@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-19 06:08:59 PST by scripts/build-dashboard.sh
+Generated: 2026-12-19 07:08:11 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -163,13 +163,13 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-validate-in-run-all.md](receipts/2026-12-06-validate-in-run-all.md)
+- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
-- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
+- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
+- [2026-12-06-receipts-wake-group-a.md](receipts/2026-12-06-receipts-wake-group-a.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
@@ -178,36 +178,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-19T14:08:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50497003165 |
-| event-search | completed | success | schedule | 2026-12-19T14:05:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50496633113 |
-| event-log | completed | success | schedule | 2026-12-19T13:48:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50495048629 |
-| hn-frontpage | completed | failure | schedule | 2026-12-19T13:47:02Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50494895419 |
-| heartbeat | completed | failure | schedule | 2026-12-19T13:30:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50493287273 |
-| github-status | completed | success | schedule | 2026-12-19T13:28:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50493132015 |
-| repo-pulse | completed | success | schedule | 2026-12-19T13:25:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50492812169 |
-| github-events | completed | success | schedule | 2026-12-19T13:23:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50492626951 |
-| build-dashboard | completed | success | schedule | 2026-12-19T13:21:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50492445963 |
-| event-search | completed | success | schedule | 2026-12-19T13:18:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50492142569 |
+| build-dashboard | in_progress |  | schedule | 2026-12-19T15:08:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50502903770 |
+| event-search | completed | success | schedule | 2026-12-19T15:01:30Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50502234560 |
+| heartbeat | completed | failure | schedule | 2026-12-19T14:56:37Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50501741211 |
+| event-log | completed | success | schedule | 2026-12-19T14:43:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50500499596 |
+| hn-frontpage | completed | failure | schedule | 2026-12-19T14:42:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50500398758 |
+| heartbeat | completed | failure | schedule | 2026-12-19T14:21:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50498281157 |
+| github-status | completed | success | schedule | 2026-12-19T14:16:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50497780030 |
+| repo-pulse | completed | success | schedule | 2026-12-19T14:13:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50497433245 |
+| github-events | completed | success | schedule | 2026-12-19T14:10:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50497141389 |
+| build-dashboard | completed | success | schedule | 2026-12-19T14:08:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50497003165 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-19 05:28:51 PST
+- Snapshot fetched: 2026-12-19 06:16:42 PST
 
 ## GitHub API budget
 
-- Core: 4998/5000 left, resets 2026-12-19 06:25:17 PST
-- GraphQL: 4999/5000 left, resets 2026-12-19 06:28:56 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-19 05:30:23 PST
+- Core: 5000/5000 left, resets 2026-12-19 07:56:50 PST
+- GraphQL: 4998/5000 left, resets 2026-12-19 07:43:00 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-19 06:56:50 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `dc79df8` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-19T13:23:17Z)
+- Latest commit: `6f4b7d1` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-19T14:10:19Z)
 - Latest tag: none
-- Last 10 runs: 8 success / 1 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-19 05:25:18 PST
+- Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-19 06:13:17 PST
 
 ## Group A wakes
 
@@ -225,10 +225,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) — 471 points
-- #2 [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — 1277 points
-- #3 [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/) — 80 points
-- Snapshot fetched: 2026-12-19 05:47:25 PST
+- #1 [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/) — 100 points
+- #2 [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) — 550 points
+- #3 [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/) — 95 points
+- Snapshot fetched: 2026-12-19 06:42:57 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -266,9 +266,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-19 05:30 PST | 38 min | fresh |
-| `data/github-events.json` | 2026-12-19 05:23 PST | 45 min | fresh |
-| `data/github-status.json` | 2026-12-19 05:28 PST | 40 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-19 05:47 PST | 21 min | fresh |
-| `data/model-inventory.json` | 2026-12-19 05:17 PST | 51 min | fresh |
-| `data/repo-pulse.json` | 2026-12-19 05:25 PST | 43 min | fresh |
+| `data/gh-rate.json` | 2026-12-19 06:56 PST | 11 min | fresh |
+| `data/github-events.json` | 2026-12-19 06:10 PST | 57 min | fresh |
+| `data/github-status.json` | 2026-12-19 06:16 PST | 51 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-19 06:42 PST | 25 min | fresh |
+| `data/model-inventory.json` | 2026-12-19 05:17 PST | 111 min | fresh |
+| `data/repo-pulse.json` | 2026-12-19 06:13 PST | 54 min | fresh |
