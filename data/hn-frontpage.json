@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19 07:45:00 PST",
+  "fetched_at": "2026-12-19 07:45:26 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -21,14 +21,14 @@
       "id": 50965083,
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 193
+      "score": 194
     },
     {
       "rank": 4,
       "id": 50962809,
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
       "url": "https://news.ycombinator.com/item?id=50962809",
-      "score": 647
+      "score": 649
     },
     {
       "rank": 5,
@@ -56,14 +56,14 @@
       "id": 50964854,
       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "score": 81
+      "score": 82
     },
     {
       "rank": 9,
       "id": 50957517,
       "title": "Muse Glimmer 1.5",
       "url": "https://dev.meta.ai/models/muse-glimmer",
-      "score": 656
+      "score": 657
     },
     {
       "rank": 10,
