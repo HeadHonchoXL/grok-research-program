@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-18 17:32 PT",
- "count": 475,
+ "fetched": "2026-12-18 23:26 PT",
+ "count": 477,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -480,8 +480,8 @@
    "name": "DeepSeek: DeepSeek V3",
    "created": 1735241320,
    "context_length": 163840,
-   "prompt": "0.00000032",
-   "completion": "0.00000089"
+   "prompt": "0.0000002574",
+   "completion": "0.0000010287"
   },
   {
    "id": "deepseek/deepseek-chat-v3-0324",
@@ -616,16 +616,16 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000034",
+   "completion": "0.00000075"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000005",
-   "completion": "0.00000015"
+   "prompt": "0.000000048",
+   "completion": "0.00000019"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -1017,7 +1017,7 @@
    "created": 1741756359,
    "context_length": 131072,
    "prompt": "0.00000008",
-   "completion": "0.00000045"
+   "completion": "0.00000016"
   },
   {
    "id": "google/gemma-3-4b-it",
@@ -1600,8 +1600,8 @@
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "created": 1792778188,
    "context_length": 1048576,
-   "prompt": "0.00000135",
-   "completion": "0.00000675"
+   "prompt": "0.000000207",
+   "completion": "0.0000081"
   },
   {
    "id": "moonshotai/kimi-k3.1-pro:batch",
@@ -2456,8 +2456,8 @@
    "name": "OpenAI: gpt-oss-120b",
    "created": 1754414231,
    "context_length": 131072,
-   "prompt": "0.00000009",
-   "completion": "0.00000036"
+   "prompt": "0.000000037",
+   "completion": "0.00000017"
   },
   {
    "id": "openai/gpt-oss-120b:batch",
@@ -2610,6 +2610,22 @@
    "context_length": 128000,
    "prompt": "0.000002",
    "completion": "0.000008"
+  },
+  {
+   "id": "prime-intellect/intellect-4",
+   "name": "Prime Intellect: INTELLECT-4",
+   "created": 1797646072,
+   "context_length": 1048576,
+   "prompt": "0.0000001",
+   "completion": "0.0000004"
+  },
+  {
+   "id": "prime-intellect/intellect-4:free",
+   "name": "Prime Intellect: INTELLECT-4 (free)",
+   "created": 1797646072,
+   "context_length": 1048576,
+   "prompt": "0",
+   "completion": "0"
   },
   {
    "id": "prism-ml/ternary-bonsai-2-27b",
@@ -2808,8 +2824,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.00000006",
-   "completion": "0.000000088"
+   "prompt": "0.000000053",
+   "completion": "0.000000077"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -3616,8 +3632,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000034",
+   "completion": "0.00000075"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
@@ -3704,8 +3720,8 @@
    "name": "MoonshotAI: Kimi Pro Latest",
    "created": 1796047803,
    "context_length": 1048576,
-   "prompt": "0.00000135",
-   "completion": "0.00000675"
+   "prompt": "0.000000207",
+   "completion": "0.0000081"
   },
   {
    "id": "~openai/gpt-astra-latest",
