@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-19 11:17:58 PST by scripts/build-dashboard.sh
+Generated: 2026-12-19 12:06:25 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -163,51 +163,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-sweep-stale-deleted-file.md](receipts/2026-12-06-sweep-stale-deleted-file.md)
+- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
-- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
-- [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
-- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
+- [2026-12-06-hot-skips-built-lines.md](receipts/2026-12-06-hot-skips-built-lines.md)
+- [2026-12-06-build-dashboard.md](receipts/2026-12-06-build-dashboard.md)
+- [2026-12-06-bump-test-live-issue-from-hot.md](receipts/2026-12-06-bump-test-live-issue-from-hot.md)
+- [2026-12-06-chain-child-push-race-flag.md](receipts/2026-12-06-chain-child-push-race-flag.md)
+- [2026-12-06-chain-fanout.md](receipts/2026-12-06-chain-fanout.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-19T19:17:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50528792278 |
+| build-dashboard | in_progress |  | schedule | 2026-12-19T20:06:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50533656097 |
+| event-search | completed | success | schedule | 2026-12-19T19:59:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50532989233 |
+| heartbeat | completed | failure | schedule | 2026-12-19T19:54:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50532491996 |
+| event-log | completed | success | schedule | 2026-12-19T19:43:35Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50531401970 |
+| hn-frontpage | completed | failure | schedule | 2026-12-19T19:42:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50531320598 |
+| github-status | completed | success | schedule | 2026-12-19T19:25:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50529566840 |
+| repo-pulse | completed | success | schedule | 2026-12-19T19:21:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50529152464 |
+| github-events | completed | success | schedule | 2026-12-19T19:19:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50528941053 |
+| build-dashboard | completed | success | schedule | 2026-12-19T19:17:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50528792278 |
 | event-search | completed | success | schedule | 2026-12-19T19:14:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50528458024 |
-| model-inventory | completed | success | schedule | 2026-12-19T19:13:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50528396109 |
-| heartbeat | completed | failure | schedule | 2026-12-19T19:10:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50527993290 |
-| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-19T18:54:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50526355620 |
-| github-status | completed | success | workflow_dispatch | 2026-12-19T18:53:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50526320305 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-19T18:53:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50526283590 |
-| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-19T18:53:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50526281748 |
-| github-status | completed | failure | workflow_dispatch | 2026-12-19T18:53:21Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50526279783 |
-| backlog-spec | completed | success | schedule | 2026-12-19T18:53:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50526266794 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-19 10:53:57 PST
+- Snapshot fetched: 2026-12-19 11:25:39 PST
 
 ## GitHub API budget
 
-- Core: 5000/5000 left, resets 2026-12-19 12:10:18 PST
-- GraphQL: 4978/5000 left, resets 2026-12-19 11:18:02 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-19 11:10:18 PST
+- Core: 4998/5000 left, resets 2026-12-19 12:21:21 PST
+- GraphQL: 4998/5000 left, resets 2026-12-19 12:25:45 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-19 11:54:44 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `37fd827` data: backlog spec check [skip ci] (github-actions[bot], 2026-12-19T18:53:31Z)
+- Latest commit: `b04f1e8` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-19T19:19:23Z)
 - Latest tag: none
-- Last 10 runs: 3 success / 2 failure / 0 skipped / 5 other (in progress, cancelled)
-- Pulse fetched: 2026-12-19 10:53:34 PST
+- Last 10 runs: 6 success / 3 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-19 11:21:22 PST
 
 ## Group A wakes
 
@@ -225,10 +225,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc) — 750 points
-- #2 [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) — 28 points
-- #3 [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her) — 235 points
-- Snapshot fetched: 2026-12-19 10:54:18 PST
+- #1 [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) — 983 points
+- #2 [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353) — 229 points
+- #3 [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) — 43 points
+- Snapshot fetched: 2026-12-19 11:42:58 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -236,7 +236,7 @@ Open items:
 |---|---|---|
 | `github actions` | 0 (dead) | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 8 | 2026-12-13T08:21:35-0800 |
+| `agent` | 7 | 2026-12-13T08:21:35-0800 |
 | `\bMCP\b` | 0 (dead) | never |
 | `\bLLMs?\b` | 0 (dead) | never |
 | `\bcron\b` | 0 (dead) | never |
@@ -266,9 +266,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-19 11:10 PST | 7 min | fresh |
-| `data/github-events.json` | 2026-12-19 10:06 PST | 71 min | fresh |
-| `data/github-status.json` | 2026-12-19 10:53 PST | 24 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-19 10:54 PST | 23 min | fresh |
-| `data/model-inventory.json` | 2026-12-19 11:14 PST | 3 min | fresh |
-| `data/repo-pulse.json` | 2026-12-19 10:53 PST | 24 min | fresh |
+| `data/gh-rate.json` | 2026-12-19 11:54 PST | 11 min | fresh |
+| `data/github-events.json` | 2026-12-19 11:19 PST | 47 min | fresh |
+| `data/github-status.json` | 2026-12-19 11:25 PST | 40 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-19 11:42 PST | 23 min | fresh |
+| `data/model-inventory.json` | 2026-12-19 11:14 PST | 52 min | fresh |
+| `data/repo-pulse.json` | 2026-12-19 11:21 PST | 45 min | fresh |
