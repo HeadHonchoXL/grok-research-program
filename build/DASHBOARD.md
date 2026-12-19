@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-19 03:07:26 PST by scripts/build-dashboard.sh
+Generated: 2026-12-19 04:08:03 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -163,51 +163,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
-- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
+- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
+- [2026-12-06-seen-again-wake-handler.md](receipts/2026-12-06-seen-again-wake-handler.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
-- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
+- [2026-12-06-seen-again-wake-event.md](receipts/2026-12-06-seen-again-wake-event.md)
+- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-19T11:07:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50479859526 |
-| event-search | completed | success | schedule | 2026-12-19T11:01:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50479298391 |
-| heartbeat | completed | failure | schedule | 2026-12-19T10:58:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50479042475 |
-| event-log | completed | success | schedule | 2026-12-19T10:43:27Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50477682652 |
-| hn-frontpage | completed | failure | schedule | 2026-12-19T10:42:10Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50477567538 |
-| heartbeat | completed | failure | schedule | 2026-12-19T10:28:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50476301029 |
-| github-status | completed | success | schedule | 2026-12-19T10:18:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50475439258 |
-| repo-pulse | completed | success | schedule | 2026-12-19T10:14:19Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50475027336 |
-| github-events | completed | success | schedule | 2026-12-19T10:13:11Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50474927149 |
-| build-dashboard | completed | success | schedule | 2026-12-19T10:11:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50474731193 |
+| build-dashboard | in_progress |  | schedule | 2026-12-19T12:07:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50485424786 |
+| event-search | completed | success | schedule | 2026-12-19T12:01:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50484818475 |
+| heartbeat | completed | failure | schedule | 2026-12-19T11:57:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50484434068 |
+| event-log | completed | success | schedule | 2026-12-19T11:43:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50483174411 |
+| hn-frontpage | completed | failure | schedule | 2026-12-19T11:41:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50483039237 |
+| heartbeat | completed | failure | schedule | 2026-12-19T11:27:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50481726749 |
+| github-status | completed | success | schedule | 2026-12-19T11:17:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50480794284 |
+| repo-pulse | completed | success | schedule | 2026-12-19T11:12:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50480314409 |
+| github-events | completed | success | schedule | 2026-12-19T11:10:03Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50480118605 |
+| build-dashboard | completed | success | schedule | 2026-12-19T11:07:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50479859526 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-19 02:18:55 PST
+- Snapshot fetched: 2026-12-19 03:17:29 PST
 
 ## GitHub API budget
 
-- Core: 4999/5000 left, resets 2026-12-19 03:14:40 PST
-- GraphQL: 5000/5000 left, resets 2026-12-19 03:58:54 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-19 02:58:55 PST
+- Core: 5000/5000 left, resets 2026-12-19 04:57:34 PST
+- GraphQL: 4998/5000 left, resets 2026-12-19 04:17:32 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-19 03:57:34 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `fc8999c` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-19T10:13:24Z)
+- Latest commit: `792dd3a` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-19T11:10:14Z)
 - Latest tag: none
 - Last 10 runs: 6 success / 3 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-19 02:14:40 PST
+- Pulse fetched: 2026-12-19 03:12:17 PST
 
 ## Group A wakes
 
@@ -225,10 +225,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — 1179 points
-- #2 [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) — 551 points
-- #3 [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) — 246 points
-- Snapshot fetched: 2026-12-19 02:42:27 PST
+- #1 [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) — 174 points
+- #2 [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — 1217 points
+- #3 [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) — 577 points
+- Snapshot fetched: 2026-12-19 03:42:14 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -266,9 +266,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-19 02:58 PST | 8 min | fresh |
-| `data/github-events.json` | 2026-12-19 02:13 PST | 54 min | fresh |
-| `data/github-status.json` | 2026-12-19 02:18 PST | 48 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-19 02:42 PST | 25 min | fresh |
-| `data/model-inventory.json` | 2026-12-18 23:26 PST | 221 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-19 02:14 PST | 52 min | fresh |
+| `data/gh-rate.json` | 2026-12-19 03:57 PST | 10 min | fresh |
+| `data/github-events.json` | 2026-12-19 03:10 PST | 57 min | fresh |
+| `data/github-status.json` | 2026-12-19 03:17 PST | 50 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-19 03:42 PST | 25 min | fresh |
+| `data/model-inventory.json` | 2026-12-18 23:26 PST | 281 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-19 03:12 PST | 55 min | fresh |
