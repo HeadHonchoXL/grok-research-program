@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18 17:59:14 PST",
+  "fetched_at": "2026-12-18 18:52:18 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50958822,
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "score": 236
+      "score": 287
     },
     {
       "rank": 2,
       "id": 50955002,
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor/",
-      "score": 886
+      "score": 914
     },
     {
       "rank": 3,
       "id": 50957517,
       "title": "Muse Glimmer 1.5",
       "url": "https://dev.meta.ai/models/muse-glimmer",
-      "score": 310
+      "score": 336
     },
     {
       "rank": 4,
-      "id": 50957204,
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "score": 176
-    },
-    {
-      "rank": 5,
       "id": 50960160,
       "title": "Muse Video 2",
       "url": "https://dev.meta.ai/models/muse-video",
-      "score": 16
+      "score": 46
     },
     {
-      "rank": 6,
-      "id": 50957123,
-      "title": "New versions of CockroachDB are going to be closed source",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "score": 220
-    },
-    {
-      "rank": 7,
-      "id": 50956530,
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "score": 208
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "id": 50960211,
       "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "score": 16
+      "score": 43
+    },
+    {
+      "rank": 6,
+      "id": 50957204,
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "score": 189
+    },
+    {
+      "rank": 7,
+      "id": 50960304,
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 58
+    },
+    {
+      "rank": 8,
+      "id": 50956530,
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "score": 220
     },
     {
       "rank": 9,
-      "id": 50954980,
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "url": "https://github.com/emberian/swarmholler",
-      "score": 206
+      "id": 50957123,
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "score": 235
     },
     {
       "rank": 10,
-      "id": 50956647,
-      "title": "Bongo Cat",
-      "url": "https://bongo.cat/",
-      "score": 143
+      "id": 50954980,
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "score": 216
     }
   ]
 }
