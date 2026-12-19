@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-19 08:08:54 PST by scripts/build-dashboard.sh
+Generated: 2026-12-19 09:11:00 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -163,51 +163,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
+- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
+- [2026-12-06-salvage-checkoff-proof.md](receipts/2026-12-06-salvage-checkoff-proof.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
-- [2026-12-06-ship-build-runs-fixtures.md](receipts/2026-12-06-ship-build-runs-fixtures.md)
-- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
+- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
+- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-19T16:08:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50509112558 |
-| event-search | completed | success | schedule | 2026-12-19T16:02:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50508422977 |
-| heartbeat | completed | failure | schedule | 2026-12-19T15:57:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50507905611 |
-| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-19T15:45:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50506696268 |
-| repo-pulse | completed | success | workflow_dispatch | 2026-12-19T15:44:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50506655837 |
-| hn-frontpage | completed | success | workflow_dispatch | 2026-12-19T15:44:50Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50506653927 |
-| github-status | completed | success | workflow_dispatch | 2026-12-19T15:44:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50506652071 |
-| build-chain | completed | failure | schedule | 2026-12-19T15:44:34Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50506627869 |
-| event-log | completed | success | schedule | 2026-12-19T15:43:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50506520600 |
-| hn-frontpage | completed | failure | schedule | 2026-12-19T15:41:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50506357968 |
+| build-dashboard | in_progress |  | schedule | 2026-12-19T17:10:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50515546167 |
+| event-search | completed | success | schedule | 2026-12-19T17:05:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50515014359 |
+| heartbeat | completed | failure | schedule | 2026-12-19T17:01:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50514584321 |
+| daily-green-check | completed | success | schedule | 2026-12-19T16:51:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50513528713 |
+| event-log | completed | success | schedule | 2026-12-19T16:47:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50513165239 |
+| workflow-map | completed | success | schedule | 2026-12-19T16:47:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50513133646 |
+| hn-frontpage | completed | failure | schedule | 2026-12-19T16:46:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50513008489 |
+| heartbeat | completed | failure | schedule | 2026-12-19T16:27:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50511101740 |
+| github-status | completed | success | schedule | 2026-12-19T16:20:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50510388162 |
+| repo-pulse | completed | success | schedule | 2026-12-19T16:14:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50509710570 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-19 07:44:59 PST
+- Snapshot fetched: 2026-12-19 08:21:04 PST
 
 ## GitHub API budget
 
-- Core: 4989/5000 left, resets 2026-12-19 08:13:33 PST
-- GraphQL: 4995/5000 left, resets 2026-12-19 08:45:02 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-19 07:57:36 PST
+- Core: 4996/5000 left, resets 2026-12-19 09:14:39 PST
+- GraphQL: 4997/5000 left, resets 2026-12-19 09:46:40 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-19 09:01:56 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `4979969` data: github status snapshot (github-actions[bot], 2026-12-19T15:44:59Z)
+- Latest commit: `cf34d5f` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-19T16:11:59Z)
 - Latest tag: none
-- Last 10 runs: 4 success / 2 failure / 0 skipped / 4 other (in progress, cancelled)
-- Pulse fetched: 2026-12-19 07:45:04 PST
+- Last 10 runs: 6 success / 3 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-19 08:14:41 PST
 
 ## Group A wakes
 
@@ -225,10 +225,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/) — 198 points
-- #2 [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her) — 72 points
-- #3 [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) — 194 points
-- Snapshot fetched: 2026-12-19 07:45:26 PST
+- #1 [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc) — 119 points
+- #2 [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her) — 144 points
+- #3 [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) — 533 points
+- Snapshot fetched: 2026-12-19 08:46:37 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -236,7 +236,7 @@ Open items:
 |---|---|---|
 | `github actions` | 0 (dead) | 2026-12-07T12:38:11-0800 |
 | `webhook` | 0 (dead) | never |
-| `agent` | 9 | 2026-12-13T08:21:35-0800 |
+| `agent` | 8 | 2026-12-13T08:21:35-0800 |
 | `\bMCP\b` | 0 (dead) | never |
 | `\bLLMs?\b` | 0 (dead) | never |
 | `\bcron\b` | 0 (dead) | never |
@@ -266,9 +266,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-19 07:57 PST | 11 min | fresh |
-| `data/github-events.json` | 2026-12-19 07:11 PST | 57 min | fresh |
-| `data/github-status.json` | 2026-12-19 07:44 PST | 23 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-19 07:45 PST | 23 min | fresh |
-| `data/model-inventory.json` | 2026-12-19 05:17 PST | 171 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-19 07:45 PST | 23 min | fresh |
+| `data/gh-rate.json` | 2026-12-19 09:01 PST | 9 min | fresh |
+| `data/github-events.json` | 2026-12-19 08:11 PST | 59 min | fresh |
+| `data/github-status.json` | 2026-12-19 08:21 PST | 49 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-19 08:46 PST | 24 min | fresh |
+| `data/model-inventory.json` | 2026-12-19 05:17 PST | 233 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-19 08:14 PST | 56 min | fresh |
