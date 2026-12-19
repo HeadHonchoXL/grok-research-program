@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-18 11:20 PT",
+ "fetched": "2026-12-18 17:32 PT",
  "count": 475,
  "models": [
   {
@@ -58,6 +58,14 @@
    "context_length": 1048576,
    "prompt": "0.00000078",
    "completion": "0.00000234"
+  },
+  {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)",
+   "created": 1796147413,
+   "context_length": 1048576,
+   "prompt": "0.0000005",
+   "completion": "0.0000015"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -472,8 +480,8 @@
    "name": "DeepSeek: DeepSeek V3",
    "created": 1735241320,
    "context_length": 163840,
-   "prompt": "0.0000002574",
-   "completion": "0.0000010287"
+   "prompt": "0.00000032",
+   "completion": "0.00000089"
   },
   {
    "id": "deepseek/deepseek-chat-v3-0324",
@@ -624,8 +632,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.0000006",
-   "completion": "0.00000145"
+   "prompt": "0.00000055",
+   "completion": "0.0000014"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -1009,7 +1017,7 @@
    "created": 1741756359,
    "context_length": 131072,
    "prompt": "0.00000008",
-   "completion": "0.00000016"
+   "completion": "0.00000045"
   },
   {
    "id": "google/gemma-3-4b-it",
@@ -1024,8 +1032,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.000000032878",
-   "completion": "0.000000120553"
+   "prompt": "0.00000005625",
+   "completion": "0.00000016875"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1040,8 +1048,8 @@
    "name": "Google: Gemma 4 26B A4B  (TEE)",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.00000004",
-   "completion": "0.000000146"
+   "prompt": "0.000000032",
+   "completion": "0.000000117"
   },
   {
    "id": "google/gemma-4-31b-it",
@@ -1063,9 +1071,9 @@
    "id": "google/gemma-4-31b-it:tee",
    "name": "Google: Gemma 4 31B (TEE)",
    "created": 1775148486,
-   "context_length": 131072,
-   "prompt": "0.00000012",
-   "completion": "0.00000037"
+   "context_length": 262144,
+   "prompt": "0.000000096",
+   "completion": "0.000000296"
   },
   {
    "id": "google/lyria-3-clip-preview",
@@ -1368,8 +1376,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -1592,8 +1600,8 @@
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "created": 1792778188,
    "context_length": 1048576,
-   "prompt": "0.000000207",
-   "completion": "0.0000081"
+   "prompt": "0.00000135",
+   "completion": "0.00000675"
   },
   {
    "id": "moonshotai/kimi-k3.1-pro:batch",
@@ -1610,6 +1618,14 @@
    "context_length": 1048576,
    "prompt": "0.00000228",
    "completion": "0.0000114"
+  },
+  {
+   "id": "moonshotai/kimi-k3:tee",
+   "name": "MoonshotAI: Kimi K3 (TEE)",
+   "created": 1784215858,
+   "context_length": 1048576,
+   "prompt": "0.00000185",
+   "completion": "0.0000095"
   },
   {
    "id": "morph/morph-v3-fast",
@@ -2792,8 +2808,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.000000061",
-   "completion": "0.00000009"
+   "prompt": "0.00000006",
+   "completion": "0.000000088"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -2904,8 +2920,8 @@
    "name": "Qwen: Qwen3.8 27B",
    "created": 1786722910,
    "context_length": 1024000,
-   "prompt": "0.00000004",
-   "completion": "0.00000135"
+   "prompt": "0.00000006",
+   "completion": "0.00000196"
   },
   {
    "id": "qwen/qwen3.8-27b:batch",
@@ -2968,16 +2984,16 @@
    "name": "Qwen: Qwen4 35B A3B",
    "created": 1796350868,
    "context_length": 1048576,
-   "prompt": "0.00000006",
-   "completion": "0.00000036"
+   "prompt": "0.00000002",
+   "completion": "0.00000015"
   },
   {
    "id": "qwen/qwen4-35b-a3b:tee",
    "name": "Qwen: Qwen4 35B A3B (TEE)",
    "created": 1796350868,
    "context_length": 1048576,
-   "prompt": "0.000000036",
-   "completion": "0.00000022"
+   "prompt": "0.000000029",
+   "completion": "0.000000175"
   },
   {
    "id": "qwen/qwen4-max",
@@ -3404,28 +3420,12 @@
    "completion": "0.0000087"
   },
   {
-   "id": "z-ai/glm-4.5",
-   "name": "Z.ai: GLM 4.5",
-   "created": 1753471347,
-   "context_length": 131072,
-   "prompt": "0.0000006",
-   "completion": "0.0000022"
-  },
-  {
    "id": "z-ai/glm-4.5-air",
    "name": "Z.ai: GLM 4.5 Air",
    "created": 1753471258,
    "context_length": 131072,
    "prompt": "0.0000002",
    "completion": "0.0000011"
-  },
-  {
-   "id": "z-ai/glm-4.5v",
-   "name": "Z.ai: GLM 4.5V",
-   "created": 1754922288,
-   "context_length": 65536,
-   "prompt": "0.0000006",
-   "completion": "0.0000018"
   },
   {
    "id": "z-ai/glm-4.6",
@@ -3448,8 +3448,8 @@
    "name": "Z.ai: GLM 4.7",
    "created": 1766378014,
    "context_length": 202752,
-   "prompt": "0.0000006",
-   "completion": "0.0000022"
+   "prompt": "0.0000004",
+   "completion": "0.00000175"
   },
   {
    "id": "z-ai/glm-4.7-flash",
@@ -3464,24 +3464,16 @@
    "name": "Z.ai: GLM 5",
    "created": 1770829182,
    "context_length": 204800,
-   "prompt": "0.000001",
-   "completion": "0.0000032"
-  },
-  {
-   "id": "z-ai/glm-5-turbo",
-   "name": "Z.ai: GLM 5 Turbo",
-   "created": 1773583573,
-   "context_length": 202752,
-   "prompt": "0.0000012",
-   "completion": "0.000004"
+   "prompt": "0.0000006",
+   "completion": "0.00000192"
   },
   {
    "id": "z-ai/glm-5.1",
    "name": "Z.ai: GLM 5.1",
    "created": 1775578025,
    "context_length": 204800,
-   "prompt": "0.0000014",
-   "completion": "0.0000044"
+   "prompt": "0.00000094",
+   "completion": "0.00000295"
   },
   {
    "id": "z-ai/glm-5.1:tee",
@@ -3632,8 +3624,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.0000006",
-   "completion": "0.00000145"
+   "prompt": "0.00000055",
+   "completion": "0.0000014"
   },
   {
    "id": "~deepseek/deepseek-pro-latest",
@@ -3700,12 +3692,20 @@
    "completion": "0.0000159"
   },
   {
+   "id": "~moonshotai/kimi-latest:tee",
+   "name": "MoonshotAI: Kimi Latest (TEE)",
+   "created": 1777318428,
+   "context_length": 1048576,
+   "prompt": "0.00000185",
+   "completion": "0.0000095"
+  },
+  {
    "id": "~moonshotai/kimi-pro-latest",
    "name": "MoonshotAI: Kimi Pro Latest",
    "created": 1796047803,
    "context_length": 1048576,
-   "prompt": "0.000000207",
-   "completion": "0.0000081"
+   "prompt": "0.00000135",
+   "completion": "0.00000675"
   },
   {
    "id": "~openai/gpt-astra-latest",
