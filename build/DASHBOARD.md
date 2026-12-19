@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-18 15:09:30 PST by scripts/build-dashboard.sh
+Generated: 2026-12-18 16:07:44 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -162,51 +162,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
+- [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
-- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
+- [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
-- [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
-- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
+- [2026-12-06-sticky-build-issue.md](receipts/2026-12-06-sticky-build-issue.md)
+- [2026-12-06-local-fixtures-match-ci.md](receipts/2026-12-06-local-fixtures-match-ci.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-18T23:09:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50407826346 |
+| build-dashboard | in_progress |  | schedule | 2026-12-19T00:07:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50415638537 |
+| event-search | completed | success | schedule | 2026-12-18T23:59:56Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50414623466 |
+| heartbeat | completed | failure | schedule | 2026-12-18T23:54:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50414003082 |
+| event-log | completed | success | schedule | 2026-12-18T23:41:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50412322540 |
+| hn-frontpage | completed | failure | schedule | 2026-12-18T23:40:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50412098951 |
+| github-status | completed | success | schedule | 2026-12-18T23:16:40Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50408873824 |
+| repo-pulse | completed | success | schedule | 2026-12-18T23:12:36Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50408307012 |
+| github-events | completed | success | schedule | 2026-12-18T23:10:39Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50408022584 |
+| build-dashboard | completed | success | schedule | 2026-12-18T23:09:18Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50407826346 |
 | event-search | completed | success | schedule | 2026-12-18T23:04:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50407086933 |
-| heartbeat | completed | failure | schedule | 2026-12-18T23:00:15Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50406472196 |
-| event-log | completed | success | schedule | 2026-12-18T22:44:49Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50404238672 |
-| hn-frontpage | completed | failure | schedule | 2026-12-18T22:43:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50404031086 |
-| heartbeat | completed | failure | schedule | 2026-12-18T22:28:22Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50401749669 |
-| github-status | completed | success | schedule | 2026-12-18T22:18:41Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50400258907 |
-| repo-pulse | completed | success | schedule | 2026-12-18T22:13:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50399449396 |
-| github-events | completed | success | schedule | 2026-12-18T22:12:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50399255499 |
-| build-dashboard | completed | success | schedule | 2026-12-18T22:10:08Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50398900463 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-18 14:19:06 PST
+- Snapshot fetched: 2026-12-18 15:16:50 PST
 
 ## GitHub API budget
 
-- Core: 4999/5000 left, resets 2026-12-18 15:44:59 PST
-- GraphQL: 4997/5000 left, resets 2026-12-18 15:43:38 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-18 15:00:25 PST
+- Core: 5000/5000 left, resets 2026-12-18 16:54:57 PST
+- GraphQL: 5000/5000 left, resets 2026-12-18 16:54:57 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-18 15:54:57 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `13e969f` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-18T22:12:28Z)
+- Latest commit: `a400311` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-18T23:10:48Z)
 - Latest tag: none
 - Last 10 runs: 6 success / 3 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-18 14:13:42 PST
+- Pulse fetched: 2026-12-18 15:12:46 PST
 
 ## Group A wakes
 
@@ -224,10 +224,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — 722 points
-- #2 [Muse Glimmer 30B](https://dev.meta.ai/models/muse-glimmer) — 109 points
-- #3 [Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) — 98 points
-- Snapshot fetched: 2026-12-18 14:43:33 PST
+- #1 [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — 793 points
+- #2 [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) — 191 points
+- #3 [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) — 126 points
+- Snapshot fetched: 2026-12-18 15:40:30 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -265,9 +265,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-18 15:00 PST | 9 min | fresh |
-| `data/github-events.json` | 2026-12-18 14:12 PST | 57 min | fresh |
-| `data/github-status.json` | 2026-12-18 14:19 PST | 50 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-18 14:43 PST | 26 min | fresh |
-| `data/model-inventory.json` | 2026-12-18 11:20 PST | 229 min | **STALE** |
-| `data/repo-pulse.json` | 2026-12-18 14:13 PST | 55 min | fresh |
+| `data/gh-rate.json` | 2026-12-18 15:54 PST | 12 min | fresh |
+| `data/github-events.json` | 2026-12-18 15:10 PST | 56 min | fresh |
+| `data/github-status.json` | 2026-12-18 15:16 PST | 50 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-18 15:40 PST | 27 min | fresh |
+| `data/model-inventory.json` | 2026-12-18 11:20 PST | 287 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-18 15:12 PST | 55 min | fresh |
