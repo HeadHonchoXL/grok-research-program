@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-19 05:17 PT",
+ "fetched": "2026-12-19 11:14 PT",
  "count": 479,
  "models": [
   {
@@ -616,7 +616,7 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000015",
+   "prompt": "0.000000034",
    "completion": "0.0000006"
   },
   {
@@ -1384,8 +1384,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -3648,7 +3648,7 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.00000015",
+   "prompt": "0.000000034",
    "completion": "0.0000006"
   },
   {
