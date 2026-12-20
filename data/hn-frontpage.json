@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19 23:00:01 PST",
+  "fetched_at": "2026-12-19 23:06:05 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50972876,
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
       "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "score": 240
+      "score": 247
     },
     {
       "rank": 2,
@@ -21,14 +21,14 @@
       "id": 50972208,
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
       "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "score": 200
+      "score": 203
     },
     {
       "rank": 4,
       "id": 50971112,
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 658
+      "score": 661
     },
     {
       "rank": 5,
@@ -42,14 +42,14 @@
       "id": 50965110,
       "title": "What code looks like when you're blind",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "score": 318
+      "score": 319
     },
     {
       "rank": 7,
       "id": 50961166,
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
       "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "score": 287
+      "score": 290
     },
     {
       "rank": 8,
@@ -70,7 +70,7 @@
       "id": 50934922,
       "title": "5k chariots: the largest chariot battle ever fought",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-      "score": 23
+      "score": 25
     }
   ]
 }
