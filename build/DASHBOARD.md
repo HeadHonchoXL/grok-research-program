@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-19 18:14:31 PST by scripts/build-dashboard.sh
+Generated: 2026-12-19 19:15:27 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -163,13 +163,13 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
-- [2026-12-06-run-all-own-log-names.md](receipts/2026-12-06-run-all-own-log-names.md)
+- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
+- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
-- [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
-- [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
+- [2026-12-06-unpushed-worktree-sweep.md](receipts/2026-12-06-unpushed-worktree-sweep.md)
+- [2026-12-06-repo-pulse.md](receipts/2026-12-06-repo-pulse.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
 - [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
 - [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
@@ -178,36 +178,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-20T02:14:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50569226722 |
+| build-dashboard | in_progress |  | schedule | 2026-12-20T03:15:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50574592134 |
+| event-search | completed | success | schedule | 2026-12-20T03:12:16Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50574321084 |
+| heartbeat | completed | failure | schedule | 2026-12-20T03:03:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50573539517 |
+| event-log | completed | success | schedule | 2026-12-20T02:51:47Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50572543072 |
+| hn-frontpage | completed | failure | schedule | 2026-12-20T02:50:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50572430277 |
+| github-status | completed | success | schedule | 2026-12-20T02:24:53Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50570207528 |
+| repo-pulse | completed | success | schedule | 2026-12-20T02:17:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50569564344 |
+| github-events | completed | success | schedule | 2026-12-20T02:15:41Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50569356722 |
+| build-dashboard | completed | success | schedule | 2026-12-20T02:14:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50569226722 |
 | event-search | completed | success | schedule | 2026-12-20T02:10:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50568825628 |
-| heartbeat | completed | failure | schedule | 2026-12-20T02:02:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50568082398 |
-| event-log | completed | success | schedule | 2026-12-20T01:53:59Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50567365443 |
-| hn-frontpage | completed | success | schedule | 2026-12-20T01:52:54Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50567274178 |
-| github-status | completed | success | schedule | 2026-12-20T01:36:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50565782927 |
-| repo-pulse | completed | success | schedule | 2026-12-20T01:31:43Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50565365866 |
-| github-events | completed | success | schedule | 2026-12-20T01:30:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50565236584 |
-| build-dashboard | completed | success | schedule | 2026-12-20T01:29:31Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50565152673 |
-| event-search | completed | success | schedule | 2026-12-20T01:27:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50565011852 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-19 17:36:29 PST
+- Snapshot fetched: 2026-12-19 18:25:03 PST
 
 ## GitHub API budget
 
-- Core: 4990/5000 left, resets 2026-12-19 18:12:12 PST
-- GraphQL: 4998/5000 left, resets 2026-12-19 18:36:32 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-19 18:02:17 PST
+- Core: 4995/5000 left, resets 2026-12-19 19:14:32 PST
+- GraphQL: 4998/5000 left, resets 2026-12-19 19:50:41 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-19 19:03:44 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `7c0dde3` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-20T01:30:35Z)
+- Latest commit: `b410e03` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-20T02:15:51Z)
 - Latest tag: none
-- Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-19 17:31:55 PST
+- Last 10 runs: 8 success / 1 failure / 0 skipped / 1 other (in progress, cancelled)
+- Pulse fetched: 2026-12-19 18:18:05 PST
 
 ## Group A wakes
 
@@ -225,10 +225,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) — 392 points
-- #2 [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) — 1069 points
-- #3 [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) — 205 points
-- Snapshot fetched: 2026-12-19 17:53:04 PST
+- #1 [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) — 471 points
+- #2 [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/) — 57 points
+- #3 [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) — 1146 points
+- Snapshot fetched: 2026-12-19 18:50:39 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -266,9 +266,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-19 18:02 PST | 12 min | fresh |
-| `data/github-events.json` | 2026-12-19 17:30 PST | 43 min | fresh |
-| `data/github-status.json` | 2026-12-19 17:36 PST | 38 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-19 17:53 PST | 21 min | fresh |
-| `data/model-inventory.json` | 2026-12-19 17:26 PST | 47 min | fresh |
-| `data/repo-pulse.json` | 2026-12-19 17:31 PST | 42 min | fresh |
+| `data/gh-rate.json` | 2026-12-19 19:03 PST | 11 min | fresh |
+| `data/github-events.json` | 2026-12-19 18:15 PST | 59 min | fresh |
+| `data/github-status.json` | 2026-12-19 18:25 PST | 50 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-19 18:50 PST | 24 min | fresh |
+| `data/model-inventory.json` | 2026-12-19 17:26 PST | 108 min | fresh |
+| `data/repo-pulse.json` | 2026-12-19 18:18 PST | 57 min | fresh |
