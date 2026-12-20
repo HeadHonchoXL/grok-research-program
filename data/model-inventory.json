@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-19 11:14 PT",
+ "fetched": "2026-12-19 17:26 PT",
  "count": 479,
  "models": [
   {
@@ -592,8 +592,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "created": 1792225624,
    "context_length": 1048576,
-   "prompt": "0.0000001",
-   "completion": "0.0000004"
+   "prompt": "0.000000098",
+   "completion": "0.000000294"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -1017,7 +1017,7 @@
    "created": 1741756359,
    "context_length": 131072,
    "prompt": "0.00000008",
-   "completion": "0.00000016"
+   "completion": "0.00000045"
   },
   {
    "id": "google/gemma-3-4b-it",
@@ -1384,8 +1384,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -1576,8 +1576,8 @@
    "name": "MoonshotAI: Kimi K2.5",
    "created": 1769487076,
    "context_length": 262144,
-   "prompt": "0.0000005",
-   "completion": "0.0000025"
+   "prompt": "0.0000006",
+   "completion": "0.000003"
   },
   {
    "id": "moonshotai/kimi-k2.6",
@@ -2816,8 +2816,8 @@
    "name": "Qwen: Qwen3.5-35B-A3B",
    "created": 1772053822,
    "context_length": 262144,
-   "prompt": "0.000000065",
-   "completion": "0.00000075"
+   "prompt": "0.00000015",
+   "completion": "0.000001"
   },
   {
    "id": "qwen/qwen3.5-397b-a17b",
