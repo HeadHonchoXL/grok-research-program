@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 10:58:44 PST",
+  "fetched_at": "2026-12-20 10:59:09 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,14 +14,14 @@
       "id": 50952276,
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 60
+      "score": 61
     },
     {
       "rank": 3,
       "id": 50975131,
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": "https://news.ycombinator.com/item?id=50975131",
-      "score": 324
+      "score": 325
     },
     {
       "rank": 4,
@@ -42,7 +42,7 @@
       "id": 50976255,
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
-      "score": 1144
+      "score": 1145
     },
     {
       "rank": 7,
