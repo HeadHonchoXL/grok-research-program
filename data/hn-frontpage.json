@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 07:48:57 PST",
+  "fetched_at": "2026-12-20 07:49:25 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50976255,
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
-      "score": 664
+      "score": 667
     },
     {
       "rank": 2,
@@ -56,7 +56,7 @@
       "id": 50939404,
       "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
       "url": "https://mightycamera.com/pro",
-      "score": 94
+      "score": 95
     },
     {
       "rank": 9,
@@ -70,7 +70,7 @@
       "id": 50975635,
       "title": "Cloudflare blocks users who try to avoid being fingerprinted",
       "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "score": 306
+      "score": 307
     }
   ]
 }
