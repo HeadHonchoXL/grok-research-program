@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-20 09:56:55 PST",
+  "fetched_at": "2026-12-20 10:56:09 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50978627,
-      "title": "It's already too late",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "score": 311
+      "id": 50979897,
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "score": 38
     },
     {
       "rank": 2,
-      "id": 50975131,
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "score": 278
+      "id": 50952276,
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "score": 55
     },
     {
       "rank": 3,
-      "id": 50976255,
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "score": 1038
+      "id": 50975131,
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "score": 322
     },
     {
       "rank": 4,
-      "id": 50974454,
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "score": 420
+      "id": 50976255,
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "score": 1140
     },
     {
       "rank": 5,
-      "id": 50977830,
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "score": 26
+      "id": 50977627,
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "score": 47
     },
     {
       "rank": 6,
-      "id": 50937697,
-      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
-      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "score": 109
+      "id": 50977830,
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "score": 45
     },
     {
       "rank": 7,
-      "id": 50945257,
-      "title": "We Still Need to Memorise",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "score": 209
+      "id": 50979538,
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "score": 11
     },
     {
       "rank": 8,
-      "id": 50965179,
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "score": 69
+      "id": 50974454,
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "score": 448
     },
     {
       "rank": 9,
-      "id": 50939404,
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "url": "https://mightycamera.com/pro",
-      "score": 139
+      "id": 50979750,
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "score": 9
     },
     {
       "rank": 10,
-      "id": 50940676,
-      "title": "What if the genie helped us experience beauty in code?",
-      "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
-      "score": 21
+      "id": 50937697,
+      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "score": 120
     }
   ]
 }
