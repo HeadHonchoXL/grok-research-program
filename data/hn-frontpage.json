@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19 19:53:43 PST",
+  "fetched_at": "2026-12-19 19:54:54 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 50971112,
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 542
+      "score": 543
     },
     {
       "rank": 2,
       "id": 50972693,
       "title": "Claudnt: A chatbot that refuses every request",
       "url": "https://www.daniellitt.com/research-preview/",
-      "score": 143
+      "score": 144
     },
     {
       "rank": 3,
@@ -28,21 +28,21 @@
       "id": 50972208,
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
       "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "score": 102
+      "score": 103
     },
     {
       "rank": 5,
       "id": 50972876,
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
       "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "score": 33
+      "score": 34
     },
     {
       "rank": 6,
       "id": 50935372,
       "title": "The idea was so cool I just had to try it",
       "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-      "score": 24
+      "score": 25
     },
     {
       "rank": 7,
@@ -63,7 +63,7 @@
       "id": 50961166,
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
       "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "score": 232
+      "score": 233
     },
     {
       "rank": 10,
