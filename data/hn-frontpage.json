@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19 17:12:22 PST",
+  "fetched_at": "2026-12-19 17:12:48 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,14 +14,14 @@
       "id": 50968353,
       "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
       "url": "https://news.ycombinator.com/item?id=50968353",
-      "score": 1036
+      "score": 1037
     },
     {
       "rank": 3,
       "id": 50965110,
       "title": "What code looks like when you're blind",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "score": 187
+      "score": 189
     },
     {
       "rank": 4,
@@ -42,7 +42,7 @@
       "id": 50951469,
       "title": "Notes from atop the A.I. summit",
       "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "score": 125
+      "score": 126
     },
     {
       "rank": 7,
@@ -63,7 +63,7 @@
       "id": 50965083,
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 1975
+      "score": 1976
     },
     {
       "rank": 10,
