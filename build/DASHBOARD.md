@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-20 01:14:34 PST by scripts/build-dashboard.sh
+Generated: 2026-12-20 01:48:59 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -163,51 +163,51 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
-- [2026-12-06-ship-runs-validate-first.md](receipts/2026-12-06-ship-runs-validate-first.md)
+- [2026-12-06-unshipped-sweep-uses-ship-build.md](receipts/2026-12-06-unshipped-sweep-uses-ship-build.md)
+- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
 - [2026-12-06-workflow-trigger-map.md](receipts/2026-12-06-workflow-trigger-map.md)
 - [2026-12-06-workflow-dup-key-lint.md](receipts/2026-12-06-workflow-dup-key-lint.md)
 - [2026-12-06-workflow-dup-key-check.md](receipts/2026-12-06-workflow-dup-key-check.md)
-- [2026-12-06-ship-build-runs-fixtures.md](receipts/2026-12-06-ship-build-runs-fixtures.md)
-- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
+- [2026-12-06-workflow-chain.md](receipts/2026-12-06-workflow-chain.md)
+- [2026-12-06-wake-research-cycle.md](receipts/2026-12-06-wake-research-cycle.md)
 
 ## Last 10 Actions runs
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-20T09:14:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50606287314 |
-| event-search | completed | success | schedule | 2026-12-20T09:11:29Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50605998047 |
-| event-log | completed | success | schedule | 2026-12-20T08:52:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50604232048 |
-| hn-frontpage | completed | failure | schedule | 2026-12-20T08:51:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50604145026 |
-| heartbeat | completed | failure | schedule | 2026-12-20T08:32:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50602382568 |
-| github-status | completed | success | schedule | 2026-12-20T08:29:12Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50602018902 |
-| repo-pulse | completed | success | schedule | 2026-12-20T08:25:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50601676106 |
-| github-events | completed | success | schedule | 2026-12-20T08:23:35Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50601506169 |
-| build-dashboard | completed | success | schedule | 2026-12-20T08:20:19Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50601201173 |
-| event-search | completed | success | schedule | 2026-12-20T08:14:32Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50600645308 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-20T09:48:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50609539445 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-20T09:47:53Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50609507738 |
+| repo-pulse | completed | failure | workflow_dispatch | 2026-12-20T09:47:27Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50609469483 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-20T09:47:26Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50609467470 |
+| github-status | completed | success | workflow_dispatch | 2026-12-20T09:47:25Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50609465585 |
+| build-chain | in_progress |  | schedule | 2026-12-20T09:47:13Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50609447752 |
+| event-log | completed | success | schedule | 2026-12-20T09:46:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50609345848 |
+| hn-frontpage | completed | failure | schedule | 2026-12-20T09:44:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50609184248 |
+| close-built-look-at | completed | success | schedule | 2026-12-20T09:43:20Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50609078417 |
+| heartbeat | completed | failure | schedule | 2026-12-20T09:25:57Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50607410724 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-20 00:29:21 PST
+- Snapshot fetched: 2026-12-20 01:22:52 PST
 
 ## GitHub API budget
 
-- Core: 4997/5000 left, resets 2026-12-20 00:36:40 PST
-- GraphQL: 4993/5000 left, resets 2026-12-20 00:39:25 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-20 00:33:05 PST
+- Core: 4996/5000 left, resets 2026-12-20 02:16:54 PST
+- GraphQL: 4993/5000 left, resets 2026-12-20 01:52:23 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-20 01:26:08 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `763e6d0` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-20T08:23:46Z)
+- Latest commit: `60b24f6` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-20T09:15:31Z)
 - Latest tag: none
 - Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-20 00:25:36 PST
+- Pulse fetched: 2026-12-20 01:16:55 PST
 
 ## Group A wakes
 
@@ -225,10 +225,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) — 355 points
-- #2 [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628) — 47 points
-- #3 [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) — 1434 points
-- Snapshot fetched: 2026-12-20 00:52:19 PST
+- #1 [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) — 87 points
+- #2 [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) — 385 points
+- #3 [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628) — 61 points
+- Snapshot fetched: 2026-12-20 01:44:36 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -266,9 +266,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-20 00:33 PST | 41 min | fresh |
-| `data/github-events.json` | 2026-12-20 00:23 PST | 50 min | fresh |
-| `data/github-status.json` | 2026-12-20 00:29 PST | 45 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-20 00:52 PST | 22 min | fresh |
-| `data/model-inventory.json` | 2026-12-19 23:28 PST | 105 min | fresh |
-| `data/repo-pulse.json` | 2026-12-20 00:25 PST | 49 min | fresh |
+| `data/gh-rate.json` | 2026-12-20 01:26 PST | 22 min | fresh |
+| `data/github-events.json` | 2026-12-20 01:15 PST | 33 min | fresh |
+| `data/github-status.json` | 2026-12-20 01:22 PST | 26 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-20 01:44 PST | 4 min | fresh |
+| `data/model-inventory.json` | 2026-12-19 23:28 PST | 140 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-20 01:16 PST | 32 min | fresh |
