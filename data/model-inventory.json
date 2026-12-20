@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-19 17:26 PT",
+ "fetched": "2026-12-19 23:28 PT",
  "count": 479,
  "models": [
   {
@@ -2880,8 +2880,8 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "created": 1777260255,
    "context_length": 262144,
-   "prompt": "0.00000012",
-   "completion": "0.0000009"
+   "prompt": "0.000000117",
+   "completion": "0.000000878"
   },
   {
    "id": "qwen/qwen3.6-flash",
