@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 13:56:54 PST",
+  "fetched_at": "2026-12-20 13:57:25 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -21,7 +21,7 @@
       "id": 50980867,
       "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "score": 105
+      "score": 106
     },
     {
       "rank": 4,
