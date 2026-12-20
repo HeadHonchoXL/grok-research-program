@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 06:56:06 PST",
+  "fetched_at": "2026-12-20 07:46:15 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50976255,
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
-      "score": 478
+      "score": 656
     },
     {
       "rank": 2,
       "id": 50975131,
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": "https://news.ycombinator.com/item?id=50975131",
-      "score": 167
+      "score": 200
     },
     {
       "rank": 3,
       "id": 50974454,
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "score": 305
+      "score": 344
     },
     {
       "rank": 4,
       "id": 50937697,
       "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
       "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "score": 45
+      "score": 65
     },
     {
       "rank": 5,
-      "id": 50945257,
-      "title": "We Still Need to Memorise",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "score": 129
-    },
-    {
-      "rank": 6,
-      "id": 50975293,
-      "title": "40C3 \u2013 Schedule Calendar",
-      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "score": 77
-    },
-    {
-      "rank": 7,
-      "id": 50939404,
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "url": "https://mightycamera.com/pro",
-      "score": 71
-    },
-    {
-      "rank": 8,
       "id": 50965179,
       "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
       "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "score": 20
+      "score": 37
+    },
+    {
+      "rank": 6,
+      "id": 50945257,
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "score": 153
+    },
+    {
+      "rank": 7,
+      "id": 50975293,
+      "title": "40C3 \u2013 Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "score": 96
+    },
+    {
+      "rank": 8,
+      "id": 50939404,
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "score": 93
     },
     {
       "rank": 9,
       "id": 50950128,
       "title": "Great Stalacpipe Organ",
       "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
-      "score": 41
+      "score": 53
     },
     {
       "rank": 10,
       "id": 50975635,
       "title": "Cloudflare blocks users who try to avoid being fingerprinted",
       "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "score": 240
+      "score": 302
     }
   ]
 }
