@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 13:54:59 PST",
+  "fetched_at": "2026-12-20 13:56:54 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50979897,
       "title": "3FS: High Performance Distributed Filesystem",
       "url": "https://github.com/deepseek-ai/3fs",
-      "score": 198
+      "score": 199
     },
     {
       "rank": 2,
@@ -21,14 +21,14 @@
       "id": 50980867,
       "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "score": 104
+      "score": 105
     },
     {
       "rank": 4,
       "id": 50977627,
       "title": "Ask HN: What are your predictions for 2027?",
       "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 245
+      "score": 247
     },
     {
       "rank": 5,
@@ -49,14 +49,14 @@
       "id": 50935846,
       "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
       "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "score": 54
+      "score": 55
     },
     {
       "rank": 8,
       "id": 50979538,
       "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
       "url": "https://luxir.org/",
-      "score": 68
+      "score": 70
     },
     {
       "rank": 9,
