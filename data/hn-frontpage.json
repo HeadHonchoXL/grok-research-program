@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 10:59:09 PST",
+  "fetched_at": "2026-12-20 11:46:27 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50979897,
       "title": "3FS: High Performance Distributed Filesystem",
       "url": "https://github.com/deepseek-ai/3fs",
-      "score": 41
+      "score": 112
     },
     {
       "rank": 2,
       "id": 50952276,
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 61
+      "score": 135
     },
     {
       "rank": 3,
-      "id": 50975131,
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "score": 325
-    },
-    {
-      "rank": 4,
       "id": 50979750,
       "title": "A 17 year old macOS bug",
       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "score": 11
+      "score": 45
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": 50977627,
       "title": "Ask HN: What are your predictions for 2027?",
       "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 51
+      "score": 119
+    },
+    {
+      "rank": 5,
+      "id": 50975131,
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "score": 347
     },
     {
       "rank": 6,
-      "id": 50976255,
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "score": 1145
+      "id": 50979538,
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "score": 26
     },
     {
       "rank": 7,
-      "id": 50977830,
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "score": 46
+      "id": 50976255,
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "score": 1206
     },
     {
       "rank": 8,
       "id": 50974454,
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "score": 448
+      "score": 458
     },
     {
       "rank": 9,
-      "id": 50979538,
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "url": "https://luxir.org/",
-      "score": 11
+      "id": 50977830,
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "score": 60
     },
     {
       "rank": 10,
       "id": 50937697,
       "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
       "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "score": 121
+      "score": 130
     }
   ]
 }
