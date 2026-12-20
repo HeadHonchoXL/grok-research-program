@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19 19:50:38 PST",
+  "fetched_at": "2026-12-19 19:53:43 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50971112,
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 534
+      "score": 542
     },
     {
       "rank": 2,
       "id": 50972693,
       "title": "Claudnt: A chatbot that refuses every request",
       "url": "https://www.daniellitt.com/research-preview/",
-      "score": 135
+      "score": 143
     },
     {
       "rank": 3,
       "id": 50968353,
       "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
       "url": "https://news.ycombinator.com/item?id=50968353",
-      "score": 1190
+      "score": 1194
     },
     {
       "rank": 4,
-      "id": 50972876,
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "score": 32
+      "id": 50972208,
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "score": 102
     },
     {
       "rank": 5,
+      "id": 50972876,
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "score": 33
+    },
+    {
+      "rank": 6,
+      "id": 50935372,
+      "title": "The idea was so cool I just had to try it",
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "score": 24
+    },
+    {
+      "rank": 7,
       "id": 50965110,
       "title": "What code looks like when you're blind",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
       "score": 256
     },
     {
-      "rank": 6,
+      "rank": 8,
       "id": 50955613,
       "title": "City Wikis could make the internet kinda fun again",
       "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "score": 217
-    },
-    {
-      "rank": 7,
-      "id": 50935372,
-      "title": "The idea was so cool I just had to try it",
-      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-      "score": 21
-    },
-    {
-      "rank": 8,
-      "id": 50961166,
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "score": 231
+      "score": 218
     },
     {
       "rank": 9,
+      "id": 50961166,
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "score": 232
+    },
+    {
+      "rank": 10,
       "id": 50951469,
       "title": "Notes from atop the A.I. summit",
       "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
       "score": 189
-    },
-    {
-      "rank": 10,
-      "id": 50945868,
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "url": "https://github.com/marcoarment/flame",
-      "score": 145
     }
   ]
 }
