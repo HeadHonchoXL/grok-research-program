@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-20 05:22 PT",
+ "fetched": "2026-12-20 11:17 PT",
  "count": 479,
  "models": [
   {
@@ -624,8 +624,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000005",
-   "completion": "0.00000015"
+   "prompt": "0.000000045",
+   "completion": "0.0000002"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -1024,8 +1024,8 @@
    "name": "Google: Gemma 3 4B",
    "created": 1741905510,
    "context_length": 131072,
-   "prompt": "0.00000005",
-   "completion": "0.0000001"
+   "prompt": "0.00000004",
+   "completion": "0.00000005"
   },
   {
    "id": "google/gemma-4-26b-a4b-it",
@@ -1384,8 +1384,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -2832,8 +2832,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.000000085",
-   "completion": "0.000000125"
+   "prompt": "0.000000071",
+   "completion": "0.000000105"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -2880,8 +2880,8 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "created": 1777260255,
    "context_length": 262144,
-   "prompt": "0.000000117",
-   "completion": "0.000000878"
+   "prompt": "0.00000012",
+   "completion": "0.0000009"
   },
   {
    "id": "qwen/qwen3.6-flash",
@@ -3504,16 +3504,16 @@
    "name": "Z.ai: GLM 5.1",
    "created": 1775578025,
    "context_length": 204800,
-   "prompt": "0.00000094",
-   "completion": "0.00000295"
+   "prompt": "0.000000966",
+   "completion": "0.000003036"
   },
   {
    "id": "z-ai/glm-5.1:tee",
    "name": "Z.ai: GLM 5.1 (TEE)",
    "created": 1775578025,
    "context_length": 202752,
-   "prompt": "0.00000094",
-   "completion": "0.00000295"
+   "prompt": "0.00000125",
+   "completion": "0.000004"
   },
   {
    "id": "z-ai/glm-5.2",
