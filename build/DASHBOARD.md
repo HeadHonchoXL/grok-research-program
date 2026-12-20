@@ -1,6 +1,6 @@
 # Build dashboard
 
-Generated: 2026-12-20 07:18:08 PST by scripts/build-dashboard.sh
+Generated: 2026-12-20 07:50:12 PST by scripts/build-dashboard.sh
 
 ## Backlog
 
@@ -163,8 +163,8 @@ Open items:
 
 ## Last 10 receipts
 
-- [2026-12-06-sticky-build-issue.md](receipts/2026-12-06-sticky-build-issue.md)
-- [2026-12-13-look-at-local-llm-development.md](receipts/2026-12-13-look-at-local-llm-development.md)
+- [2026-12-06-seen-again-wake-handler.md](receipts/2026-12-06-seen-again-wake-handler.md)
+- [2026-12-06-label-to-backlog-ack.md](receipts/2026-12-06-label-to-backlog-ack.md)
 - [2026-12-13-look-at-learnings-from-running.md](receipts/2026-12-13-look-at-learnings-from-running.md)
 - [2026-12-06-zz-orphan-plant.md](receipts/2026-12-06-zz-orphan-plant.md)
 - [2026-12-06-would-close-handler.md](receipts/2026-12-06-would-close-handler.md)
@@ -178,36 +178,36 @@ Open items:
 
 | Workflow | Status | Conclusion | Event | Created (UTC) | Run |
 |---|---|---|---|---|---|
-| build-dashboard | in_progress |  | schedule | 2026-12-20T15:17:52Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50642789879 |
-| event-search | completed | success | schedule | 2026-12-20T15:14:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50642443377 |
-| event-log | completed | success | schedule | 2026-12-20T14:56:00Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50640410083 |
-| hn-frontpage | completed | failure | schedule | 2026-12-20T14:55:55Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50640402287 |
-| heartbeat | completed | failure | schedule | 2026-12-20T14:39:17Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50638656574 |
-| github-status | completed | success | schedule | 2026-12-20T14:36:28Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50638373507 |
-| repo-pulse | completed | success | schedule | 2026-12-20T14:31:42Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50637866418 |
-| github-events | completed | success | schedule | 2026-12-20T14:30:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50637772054 |
-| build-dashboard | completed | success | schedule | 2026-12-20T14:29:23Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50637602219 |
-| event-search | completed | success | schedule | 2026-12-20T14:25:04Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50637162551 |
+| hn-frontpage | completed | failure | workflow_dispatch | 2026-12-20T15:49:14Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50646157541 |
+| repo-pulse | completed | success | workflow_dispatch | 2026-12-20T15:48:46Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50646116747 |
+| hn-frontpage | completed | success | workflow_dispatch | 2026-12-20T15:48:45Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50646114906 |
+| github-status | completed | success | workflow_dispatch | 2026-12-20T15:48:44Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50646113297 |
+| build-chain | in_progress |  | schedule | 2026-12-20T15:48:33Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50646097157 |
+| event-log | completed | success | schedule | 2026-12-20T15:47:24Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50645977971 |
+| hn-frontpage | completed | failure | schedule | 2026-12-20T15:46:06Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50645840856 |
+| close-built-look-at | completed | success | schedule | 2026-12-20T15:45:07Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50645731737 |
+| heartbeat | completed | failure | schedule | 2026-12-20T15:27:51Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50643872214 |
+| daily-summary | completed | success | schedule | 2026-12-20T15:27:09Z | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50643801790 |
 
 ## GitHub status
 
 - Indicator: none
 - Description: All Systems Operational
-- Snapshot fetched: 2026-12-20 06:36:37 PST
+- Snapshot fetched: 2026-12-20 07:26:39 PST
 
 ## GitHub API budget
 
-- Core: 4999/5000 left, resets 2026-12-20 07:31:55 PST
-- GraphQL: 4995/5000 left, resets 2026-12-20 06:59:30 PST
-- Token: actions GITHUB_TOKEN, fetched 2026-12-20 06:39:25 PST
+- Core: 4998/5000 left, resets 2026-12-20 07:31:55 PST
+- GraphQL: 4992/5000 left, resets 2026-12-20 08:26:43 PST
+- Token: actions GITHUB_TOKEN, fetched 2026-12-20 07:28:00 PST
 
 ## Pulse
 
 - Open issues: 163
-- Latest commit: `65e3e6c` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-20T14:31:01Z)
+- Latest commit: `0263ba9` data: github events snapshot [skip ci] (github-actions[bot], 2026-12-20T15:21:40Z)
 - Latest tag: none
 - Last 10 runs: 7 success / 2 failure / 0 skipped / 1 other (in progress, cancelled)
-- Pulse fetched: 2026-12-20 06:31:55 PST
+- Pulse fetched: 2026-12-20 07:23:12 PST
 
 ## Group A wakes
 
@@ -225,10 +225,10 @@ Open items:
 
 ### HN top 3
 
-- #1 [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) — 478 points
-- #2 [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) — 167 points
-- #3 [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) — 305 points
-- Snapshot fetched: 2026-12-20 06:56:06 PST
+- #1 [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) — 656 points
+- #2 [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) — 200 points
+- #3 [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) — 344 points
+- Snapshot fetched: 2026-12-20 07:46:15 PST
 
 ### HN keyword hits (last 7 days)
 
@@ -266,9 +266,9 @@ Open items:
 
 | File | Last committed (PT) | Age | State |
 |---|---|---|---|
-| `data/gh-rate.json` | 2026-12-20 06:39 PST | 38 min | fresh |
-| `data/github-events.json` | 2026-12-20 06:31 PST | 47 min | fresh |
-| `data/github-status.json` | 2026-12-20 06:36 PST | 41 min | fresh |
-| `data/hn-frontpage.json` | 2026-12-20 06:56 PST | 22 min | fresh |
-| `data/model-inventory.json` | 2026-12-20 05:22 PST | 116 min | fresh |
-| `data/repo-pulse.json` | 2026-12-20 06:31 PST | 46 min | fresh |
+| `data/gh-rate.json` | 2026-12-20 07:28 PST | 22 min | fresh |
+| `data/github-events.json` | 2026-12-20 07:21 PST | 28 min | fresh |
+| `data/github-status.json` | 2026-12-20 07:26 PST | 23 min | fresh |
+| `data/hn-frontpage.json` | 2026-12-20 07:46 PST | 4 min | fresh |
+| `data/model-inventory.json` | 2026-12-20 05:22 PST | 148 min | **STALE** |
+| `data/repo-pulse.json` | 2026-12-20 07:23 PST | 27 min | fresh |
