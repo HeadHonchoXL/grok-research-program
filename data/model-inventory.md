@@ -1,13 +1,14 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-20 23:54 PT
+Fetched: 2026-12-21 05:37 PT
 
-model-inventory: 480 models, +1 -0 ~7
+model-inventory: 482 models, +2 -0 ~4
 
 ## Added
 
-- thinkingmachines/inkling-2-small:tee (Thinking Machines: Inkling 2 Small (TEE), ctx 524288, prompt 0.0000003, completion 0.000001)
+- z-ai/glm-5.3:tee (Z.ai: GLM 5.3 (TEE), ctx 1048576, prompt 0.0000018, completion 0.00000575)
+- ~z-ai/glm-latest:tee (Z.ai: GLM Latest (TEE), ctx 1048576, prompt 0.0000018, completion 0.00000575)
 
 ## Removed
 
@@ -15,10 +16,7 @@ model-inventory: 480 models, +1 -0 ~7
 
 ## Changed under the same id (swap signal)
 
-- deepseek/deepseek-v4-pro: prompt 0.000000881228 -> 0.000000888188
-- deepseek/deepseek-v4.1-flash-1214:batch: completion 0.000000177 -> 0.000000191
-- google/gemma-4-26b-a4b-it: prompt 0.00000005625 -> 0.000000075, completion 0.00000016875 -> 0.000000225
-- qwen/qwen3.5-9b: prompt 0.000000075 -> 0.000000085, completion 0.00000011 -> 0.000000125
-- qwen/qwen3.6-35b-a3b: prompt 0.000000117 -> 0.00000012, completion 0.000000878 -> 0.0000009
-- qwen/qwen3.8-27b:tee: prompt 0.000000075 -> 0.00000004, completion 0.00000156 -> 0.00000125
-- z-ai/glm-5.3: prompt 0.0000000697 -> 0.0000000774, completion 0.0000014 -> 0.000001554
+- deepseek/deepseek-v4-pro-0813: prompt 0.00000132 -> 0.00000066, completion 0.00000396 -> 0.00000198
+- moonshotai/kimi-k3.1-pro: prompt 0.000000207 -> 0.0000002298, completion 0.0000081 -> 0.000008991
+- ~deepseek/deepseek-pro-latest: prompt 0.00000132 -> 0.00000066, completion 0.00000396 -> 0.00000198
+- ~moonshotai/kimi-pro-latest: prompt 0.000000207 -> 0.0000002298, completion 0.0000081 -> 0.000008991
