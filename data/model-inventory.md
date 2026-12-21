@@ -1,13 +1,13 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-20 17:56 PT
+Fetched: 2026-12-20 23:54 PT
 
-model-inventory: 479 models, +0 -0 ~12
+model-inventory: 480 models, +1 -0 ~7
 
 ## Added
 
-- none
+- thinkingmachines/inkling-2-small:tee (Thinking Machines: Inkling 2 Small (TEE), ctx 524288, prompt 0.0000003, completion 0.000001)
 
 ## Removed
 
@@ -15,15 +15,10 @@ model-inventory: 479 models, +0 -0 ~12
 
 ## Changed under the same id (swap signal)
 
-- deepseek/deepseek-v4-pro-0813: prompt 0.00000066 -> 0.00000132, completion 0.00000198 -> 0.00000396
-- deepseek/deepseek-v4.1-flash: prompt 0.00000005 -> 0.00000013, completion 0.00000048 -> 0.00000059
-- deepseek/deepseek-v4.1-flash-1214:batch: completion 0.0000002 -> 0.000000177
-- google/gemma-3-27b-it: completion 0.00000045 -> 0.00000016
-- google/gemma-3-4b-it: prompt 0.00000004 -> 0.00000005, completion 0.00000005 -> 0.0000001
-- minimax/minimax-m3.1-flash: prompt 0.000000075 -> 0.00000015, completion 0.0000003 -> 0.0000006
-- moonshotai/kimi-k2.5: prompt 0.0000005 -> 0.0000006, completion 0.0000025 -> 0.000003
-- nvidia/nemotron-3.5-lightning: prompt 0.00000002 -> 0.000000025, completion 0.000000096 -> 0.0000001
-- qwen/qwen3-235b-a22b-2507: prompt 0.00000009 -> 0.00000014, completion 0.00000055 -> 0.0000008
-- qwen/qwen3.5-9b: prompt 0.000000071 -> 0.000000075, completion 0.000000105 -> 0.00000011
-- qwen/qwen3.6-35b-a3b: prompt 0.00000012 -> 0.000000117, completion 0.0000009 -> 0.000000878
-- ~deepseek/deepseek-pro-latest: prompt 0.00000066 -> 0.00000132, completion 0.00000198 -> 0.00000396
+- deepseek/deepseek-v4-pro: prompt 0.000000881228 -> 0.000000888188
+- deepseek/deepseek-v4.1-flash-1214:batch: completion 0.000000177 -> 0.000000191
+- google/gemma-4-26b-a4b-it: prompt 0.00000005625 -> 0.000000075, completion 0.00000016875 -> 0.000000225
+- qwen/qwen3.5-9b: prompt 0.000000075 -> 0.000000085, completion 0.00000011 -> 0.000000125
+- qwen/qwen3.6-35b-a3b: prompt 0.000000117 -> 0.00000012, completion 0.000000878 -> 0.0000009
+- qwen/qwen3.8-27b:tee: prompt 0.000000075 -> 0.00000004, completion 0.00000156 -> 0.00000125
+- z-ai/glm-5.3: prompt 0.0000000697 -> 0.0000000774, completion 0.0000014 -> 0.000001554
