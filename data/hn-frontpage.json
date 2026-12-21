@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 23:35:11 PST",
+  "fetched_at": "2026-12-20 23:39:25 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,42 +7,42 @@
       "id": 50980867,
       "title": "I got a live feed of everyone's Gemini chat titles",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "score": 663
+      "score": 666
     },
     {
       "rank": 2,
       "id": 50983461,
       "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
       "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "score": 146
+      "score": 147
     },
     {
       "rank": 3,
       "id": 50977627,
       "title": "Ask HN: What are your predictions for 2027?",
       "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 508
+      "score": 509
     },
     {
       "rank": 4,
       "id": 50984048,
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "score": 434
+      "score": 441
     },
     {
       "rank": 5,
       "id": 50952276,
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 420
+      "score": 423
     },
     {
       "rank": 6,
       "id": 50951571,
       "title": "The rise and fall of hallucinated citations",
       "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
-      "score": 52
+      "score": 54
     },
     {
       "rank": 7,
