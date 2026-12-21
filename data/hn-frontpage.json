@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21 02:10:58 PST",
+  "fetched_at": "2026-12-21 02:12:43 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 50952351,
       "title": "Formal Methods Theater",
       "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "score": 84
+      "score": 85
     },
     {
       "rank": 2,
       "id": 50988234,
       "title": "Working on Servo and improving the web platform for everyone",
       "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-      "score": 7
+      "score": 8
     },
     {
       "rank": 3,
@@ -28,7 +28,7 @@
       "id": 50977627,
       "title": "Ask HN: What are your predictions for 2027?",
       "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 587
+      "score": 588
     },
     {
       "rank": 5,
@@ -49,7 +49,7 @@
       "id": 50988103,
       "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
       "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "score": 17
+      "score": 20
     },
     {
       "rank": 8,
@@ -63,7 +63,7 @@
       "id": 50984249,
       "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
       "url": "https://words.filippo.io/yubikey-agent-pqc/",
-      "score": 75
+      "score": 76
     },
     {
       "rank": 10,
