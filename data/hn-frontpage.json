@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 23:39:25 PST",
+  "fetched_at": "2026-12-20 23:40:00 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50980867,
       "title": "I got a live feed of everyone's Gemini chat titles",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "score": 666
+      "score": 667
     },
     {
       "rank": 2,
@@ -21,21 +21,21 @@
       "id": 50977627,
       "title": "Ask HN: What are your predictions for 2027?",
       "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 509
+      "score": 510
     },
     {
       "rank": 4,
       "id": 50984048,
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "score": 441
+      "score": 443
     },
     {
       "rank": 5,
       "id": 50952276,
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 423
+      "score": 424
     },
     {
       "rank": 6,
