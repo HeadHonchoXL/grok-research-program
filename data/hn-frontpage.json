@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 20:07:28 PST",
+  "fetched_at": "2026-12-20 20:20:07 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50983207,
       "title": "Goodbye, Anthropic",
       "url": "https://verne.sh/goodbye-anthropic/",
-      "score": 536
+      "score": 580
     },
     {
       "rank": 2,
       "id": 50983657,
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "score": 270
+      "score": 294
     },
     {
       "rank": 3,
       "id": 50984235,
       "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "score": 74
+      "score": 87
     },
     {
       "rank": 4,
       "id": 50984976,
       "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
       "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-      "score": 24
+      "score": 27
     },
     {
       "rank": 5,
       "id": 50980867,
       "title": "I got a live feed of everyone's Gemini chat titles",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "score": 559
+      "score": 561
     },
     {
       "rank": 6,
       "id": 50983461,
       "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
       "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "score": 94
+      "score": 98
     },
     {
       "rank": 7,
-      "id": 50952276,
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 380
-    },
-    {
-      "rank": 8,
-      "id": 50977627,
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 431
-    },
-    {
-      "rank": 9,
       "id": 50984048,
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "score": 184
+      "score": 200
+    },
+    {
+      "rank": 8,
+      "id": 50952276,
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "score": 385
+    },
+    {
+      "rank": 9,
+      "id": 50977627,
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "score": 432
     },
     {
       "rank": 10,
       "id": 50983734,
       "title": "Anthropic's developer backlash has officially broken a GitHub record",
       "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "score": 269
+      "score": 291
     }
   ]
 }
