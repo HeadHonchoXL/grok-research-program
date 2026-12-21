@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21 13:52:42 PST",
+  "fetched_at": "2026-12-21 13:53:21 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 50995718,
       "title": "Opus 5.6 and Sonnet 5.6",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "score": 664
+      "score": 666
     },
     {
       "rank": 2,
       "id": 50997088,
       "title": "Don't cancel your subscriptions, open-source your traces",
       "url": "https://www.jonat.li/writing/share-your-traces",
-      "score": 173
+      "score": 175
     },
     {
       "rank": 3,
@@ -28,7 +28,7 @@
       "id": 50997451,
       "title": "Starship Flight 16",
       "url": "https://www.spacex.com/launches/starship-flight-16",
-      "score": 67
+      "score": 68
     },
     {
       "rank": 5,
@@ -70,7 +70,7 @@
       "id": 50992330,
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "score": 228
+      "score": 229
     }
   ]
 }
