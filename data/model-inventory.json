@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-21 05:37 PT",
- "count": 482,
+ "fetched": "2026-12-21 11:23 PT",
+ "count": 485,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -568,8 +568,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.000000888188",
-   "completion": "0.0000015082"
+   "prompt": "0.00000081641",
+   "completion": "0.000001544"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -625,7 +625,7 @@
    "created": 1797250980,
    "context_length": 1048576,
    "prompt": "0.000000045",
-   "completion": "0.000000191"
+   "completion": "0.000000196"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -1032,8 +1032,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.000000075",
-   "completion": "0.000000225"
+   "prompt": "0.00000006375",
+   "completion": "0.00000019125"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1384,8 +1384,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -1618,6 +1618,14 @@
    "context_length": 1048576,
    "prompt": "0.000000372",
    "completion": "0.000005583"
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro:tee",
+   "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+   "created": 1792778188,
+   "context_length": 1048576,
+   "prompt": "0.000004",
+   "completion": "0.00002"
   },
   {
    "id": "moonshotai/kimi-k3:batch",
@@ -2832,8 +2840,8 @@
    "name": "Qwen: Qwen3.5-9B",
    "created": 1773152396,
    "context_length": 262144,
-   "prompt": "0.000000085",
-   "completion": "0.000000125"
+   "prompt": "0.000000081",
+   "completion": "0.000000119"
   },
   {
    "id": "qwen/qwen3.5-flash-02-23",
@@ -3186,6 +3194,14 @@
    "context_length": 1048576,
    "prompt": "0.000001",
    "completion": "0.0000027"
+  },
+  {
+   "id": "subquadratic/subq-savant-1.5",
+   "name": "Subquadratic: SubQ Savant 1.5",
+   "created": 1797869677,
+   "context_length": 4194304,
+   "prompt": "0.00000005",
+   "completion": "0.00000025"
   },
   {
    "id": "tencent/hy-mt2-1.8b",
@@ -3754,6 +3770,14 @@
    "context_length": 1048576,
    "prompt": "0.0000002298",
    "completion": "0.000008991"
+  },
+  {
+   "id": "~moonshotai/kimi-pro-latest:tee",
+   "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+   "created": 1796047803,
+   "context_length": 1048576,
+   "prompt": "0.000004",
+   "completion": "0.00002"
   },
   {
    "id": "~openai/gpt-astra-latest",
