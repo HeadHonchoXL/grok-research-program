@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-21 11:02:39 PST",
+  "fetched_at": "2026-12-21 11:52:37 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50993391,
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "score": 304
-    },
-    {
-      "rank": 2,
       "id": 50994244,
       "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
       "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-      "score": 54
+      "score": 325
+    },
+    {
+      "rank": 2,
+      "id": 50995718,
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "score": 129
     },
     {
       "rank": 3,
-      "id": 50994007,
-      "title": "Google Antigravity on Android and iOS",
-      "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "score": 60
+      "id": 50993391,
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "score": 393
     },
     {
       "rank": 4,
-      "id": 50992330,
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "score": 168
-    },
-    {
-      "rank": 5,
-      "id": 50993690,
-      "title": "Ask HN: So, where is all the improvement?",
-      "url": "https://news.ycombinator.com/item?id=50993690",
-      "score": 102
-    },
-    {
-      "rank": 6,
       "id": 50994725,
       "title": "Claude sabotaged latest Strata 0.2.35 release",
       "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-      "score": 60
+      "score": 187
+    },
+    {
+      "rank": 5,
+      "id": 50995436,
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "score": 98
+    },
+    {
+      "rank": 6,
+      "id": 50994007,
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "score": 122
     },
     {
       "rank": 7,
-      "id": 50990663,
-      "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "score": 256
+      "id": 50992330,
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "score": 185
     },
     {
       "rank": 8,
       "id": 50991498,
       "title": "The Anti-Singularity",
       "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-      "score": 163
-    },
-    {
-      "rank": 9,
-      "id": 50991037,
-      "title": "Darktable 5.8.0",
-      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
       "score": 175
     },
     {
+      "rank": 9,
+      "id": 50990663,
+      "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "score": 263
+    },
+    {
       "rank": 10,
-      "id": 50991112,
-      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "score": 168
+      "id": 50991037,
+      "title": "Darktable 5.8.0",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "score": 191
     }
   ]
 }
