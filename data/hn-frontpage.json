@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-20 17:43:54 PST",
+  "fetched_at": "2026-12-20 18:59:38 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 50980867,
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "score": 463
+      "id": 50983207,
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "score": 228
     },
     {
       "rank": 2,
-      "id": 50983461,
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "score": 31
+      "id": 50983657,
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "score": 112
     },
     {
       "rank": 3,
-      "id": 50952276,
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 348
+      "id": 50980867,
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "score": 529
     },
     {
       "rank": 4,
-      "id": 50977627,
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 383
+      "id": 50983461,
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "score": 66
     },
     {
       "rank": 5,
-      "id": 50982646,
-      "title": "Mixture-of-Loops Transformer",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "score": 33
+      "id": 50952276,
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "score": 365
     },
     {
       "rank": 6,
-      "id": 50982994,
-      "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
-      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
-      "score": 115
+      "id": 50977627,
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "score": 409
     },
     {
       "rank": 7,
       "id": 50983734,
       "title": "Anthropic's developer backlash has officially broken a GitHub record",
       "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "score": 59
+      "score": 180
     },
     {
       "rank": 8,
-      "id": 50983558,
-      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-      "url": "https://news.ycombinator.com/item?id=50983558",
-      "score": 30
+      "id": 50984235,
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "score": 10
     },
     {
       "rank": 9,
-      "id": 50935846,
-      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
-      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "score": 142
+      "id": 50984048,
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "score": 88
     },
     {
       "rank": 10,
-      "id": 50979750,
-      "title": "A 17 year old macOS bug",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "score": 151
+      "id": 50982646,
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "score": 46
     }
   ]
 }
