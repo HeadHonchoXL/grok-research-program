@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21 12:52:23 PST",
+  "fetched_at": "2026-12-21 13:50:27 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 50995718,
       "title": "Opus 5.6 and Sonnet 5.6",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "score": 455
+      "score": 657
     },
     {
       "rank": 2,
-      "id": 50993391,
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "score": 489
+      "id": 50997088,
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "score": 158
     },
     {
       "rank": 3,
-      "id": 50994007,
-      "title": "Google Antigravity on Android and iOS",
-      "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "score": 194
+      "id": 50993391,
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "score": 548
     },
     {
       "rank": 4,
-      "id": 50995436,
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-      "score": 157
+      "id": 50997451,
+      "title": "Starship Flight 16",
+      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "score": 61
     },
     {
       "rank": 5,
-      "id": 50995231,
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "score": 47
+      "id": 50997270,
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "url": "https://www.cgd.pt/",
+      "score": 39
     },
     {
       "rank": 6,
-      "id": 50994244,
-      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-      "score": 463
+      "id": 50994007,
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "score": 255
     },
     {
       "rank": 7,
-      "id": 50992330,
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "score": 207
+      "id": 50995231,
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "score": 68
     },
     {
       "rank": 8,
-      "id": 50960488,
-      "title": "Vending-Bench 3",
-      "url": "https://andonlabs.com/evals/vending-bench-3",
-      "score": 28
+      "id": 50996047,
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "score": 55
     },
     {
       "rank": 9,
-      "id": 50991037,
-      "title": "Darktable 5.8.0",
-      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "score": 215
+      "id": 50994244,
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "score": 533
     },
     {
       "rank": 10,
-      "id": 50990663,
-      "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "score": 285
+      "id": 50992330,
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "score": 227
     }
   ]
 }
