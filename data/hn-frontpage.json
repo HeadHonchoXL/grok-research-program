@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22 05:08:31 PST",
+  "fetched_at": "2026-12-22 05:15:41 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51002442,
       "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 924
+      "score": 943
     },
     {
       "rank": 2,
       "id": 51004044,
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "url": "https://news.ycombinator.com/item?id=51004044",
-      "score": 488
+      "score": 510
     },
     {
       "rank": 3,
       "id": 50999227,
       "title": "\"I can't give you that tokenizer\"",
       "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "score": 2354
+      "score": 2361
     },
     {
       "rank": 4,
-      "id": 51000839,
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "score": 827
-    },
-    {
-      "rank": 5,
       "id": 51005157,
       "title": "Bosch launches official heat pump APIs for local and remote access",
       "url": "https://developer.bosch-homecomfortgroup.com/",
-      "score": 43
+      "score": 49
+    },
+    {
+      "rank": 5,
+      "id": 51000839,
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "score": 833
     },
     {
       "rank": 6,
       "id": 51000756,
       "title": "Kimi K3.2 Flash",
       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "score": 715
+      "score": 717
     },
     {
       "rank": 7,
       "id": 51002896,
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 558
+      "score": 576
     },
     {
       "rank": 8,
       "id": 51002983,
       "title": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983",
-      "score": 612
+      "score": 628
     },
     {
       "rank": 9,
       "id": 50995718,
       "title": "Opus 5.6 and Sonnet 5.6",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "score": 1214
+      "score": 1219
     },
     {
       "rank": 10,
-      "id": 50999634,
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "score": 545
+      "id": 51005287,
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "score": 20
     }
   ]
 }
