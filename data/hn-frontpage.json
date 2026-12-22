@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22 11:07:20 PST",
+  "fetched_at": "2026-12-22 11:07:47 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -28,21 +28,21 @@
       "id": 51006911,
       "title": "Endometriosis: A cancer-like phenomenon",
       "url": "https://www.intechopen.com/chapters/1241764",
-      "score": 382
+      "score": 383
     },
     {
       "rank": 5,
       "id": 51002442,
       "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 1535
+      "score": 1536
     },
     {
       "rank": 6,
       "id": 51010756,
       "title": "Ask HN: Are you going to stop using Claude at work?",
       "url": "https://news.ycombinator.com/item?id=51010756",
-      "score": 75
+      "score": 77
     },
     {
       "rank": 7,
@@ -56,7 +56,7 @@
       "id": 51009951,
       "title": "Claude Opus 5.6 requires data retention by default",
       "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "score": 381
+      "score": 382
     },
     {
       "rank": 9,
