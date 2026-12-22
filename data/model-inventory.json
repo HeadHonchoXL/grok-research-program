@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-21 17:41 PT",
+ "fetched": "2026-12-21 23:43 PT",
  "count": 488,
  "models": [
   {
@@ -64,8 +64,8 @@
    "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.00000045",
-   "completion": "0.00000135"
+   "prompt": "0.0000004",
+   "completion": "0.00000125"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -641,7 +641,7 @@
    "created": 1797250980,
    "context_length": 1048576,
    "prompt": "0.000000045",
-   "completion": "0.000000196"
+   "completion": "0.000000171"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -1040,16 +1040,16 @@
    "name": "Google: Gemma 3 4B",
    "created": 1741905510,
    "context_length": 131072,
-   "prompt": "0.00000005",
-   "completion": "0.0000001"
+   "prompt": "0.00000004",
+   "completion": "0.00000005"
   },
   {
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.00000006375",
-   "completion": "0.00000019125"
+   "prompt": "0.000000075",
+   "completion": "0.000000225"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1608,8 +1608,8 @@
    "name": "MoonshotAI: Kimi K2.7 Code",
    "created": 1781266361,
    "context_length": 262144,
-   "prompt": "0.0000008892",
-   "completion": "0.0000043"
+   "prompt": "0.00000063",
+   "completion": "0.0000035"
   },
   {
    "id": "moonshotai/kimi-k3",
