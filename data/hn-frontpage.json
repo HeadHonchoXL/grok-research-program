@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-22 06:11:30 PST",
+  "fetched_at": "2026-12-22 06:59:35 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51002442,
-      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 1076
-    },
-    {
-      "rank": 2,
-      "id": 51005157,
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "score": 120
-    },
-    {
-      "rank": 3,
-      "id": 51004044,
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "score": 687
-    },
-    {
-      "rank": 4,
-      "id": 50999227,
-      "title": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "score": 2434
-    },
-    {
-      "rank": 5,
-      "id": 51000839,
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "score": 889
-    },
-    {
-      "rank": 6,
-      "id": 51002983,
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "score": 759
-    },
-    {
-      "rank": 7,
-      "id": 51002896,
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 682
-    },
-    {
-      "rank": 8,
       "id": 51006486,
       "title": "Linux on Apple Silicon M1-M6",
       "url": "https://aurorasilicon.org/",
-      "score": 28
+      "score": 131
+    },
+    {
+      "rank": 2,
+      "id": 51002442,
+      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "score": 1194
+    },
+    {
+      "rank": 3,
+      "id": 51006911,
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "score": 85
+    },
+    {
+      "rank": 4,
+      "id": 51005157,
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "score": 187
+    },
+    {
+      "rank": 5,
+      "id": 51004044,
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "score": 801
+    },
+    {
+      "rank": 6,
+      "id": 50999227,
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "score": 2493
+    },
+    {
+      "rank": 7,
+      "id": 51000839,
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "score": 949
+    },
+    {
+      "rank": 8,
+      "id": 51002983,
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "score": 859
     },
     {
       "rank": 9,
-      "id": 51000756,
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "score": 746
+      "id": 51002896,
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "score": 741
     },
     {
       "rank": 10,
-      "id": 50995718,
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "score": 1231
+      "id": 51000756,
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "score": 776
     }
   ]
 }
