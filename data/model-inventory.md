@@ -1,13 +1,13 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-21 23:43 PT
+Fetched: 2026-12-22 05:35 PT
 
-model-inventory: 488 models, +0 -0 ~5
+model-inventory: 489 models, +1 -0 ~4
 
 ## Added
 
-- none
+- particle-ai/particle-1:free (Particle AI: Particle-1 (free), ctx 1048576, prompt 0, completion 0)
 
 ## Removed
 
@@ -15,8 +15,7 @@ model-inventory: 488 models, +0 -0 ~5
 
 ## Changed under the same id (swap signal)
 
-- amazon/ergo-1.0:batch: prompt 0.00000045 -> 0.0000004, completion 0.00000135 -> 0.00000125
-- deepseek/deepseek-v4.1-flash-1214:batch: completion 0.000000196 -> 0.000000171
-- google/gemma-3-4b-it: prompt 0.00000005 -> 0.00000004, completion 0.0000001 -> 0.00000005
-- google/gemma-4-26b-a4b-it: prompt 0.00000006375 -> 0.000000075, completion 0.00000019125 -> 0.000000225
-- moonshotai/kimi-k2.7-code: prompt 0.0000008892 -> 0.00000063, completion 0.0000043 -> 0.0000035
+- amazon/ergo-1.0:batch: prompt 0.0000004 -> 0.000000403, completion 0.00000125 -> 0.000001225
+- deepseek/deepseek-v4-pro-0813: prompt 0.00000132 -> 0.00000066, completion 0.00000396 -> 0.00000198
+- deepseek/deepseek-v4.1-flash-1214:batch: completion 0.000000171 -> 0.000000194
+- ~deepseek/deepseek-pro-latest: prompt 0.00000132 -> 0.00000066, completion 0.00000396 -> 0.00000198

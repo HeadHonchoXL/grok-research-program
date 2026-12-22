@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-21 23:43 PT",
- "count": 488,
+ "fetched": "2026-12-22 05:35 PT",
+ "count": 489,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -64,8 +64,8 @@
    "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.0000004",
-   "completion": "0.00000125"
+   "prompt": "0.000000403",
+   "completion": "0.000001225"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -592,8 +592,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "created": 1786549364,
    "context_length": 1048576,
-   "prompt": "0.00000132",
-   "completion": "0.00000396"
+   "prompt": "0.00000066",
+   "completion": "0.00000198"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash",
@@ -641,7 +641,7 @@
    "created": 1797250980,
    "context_length": 1048576,
    "prompt": "0.000000045",
-   "completion": "0.000000171"
+   "completion": "0.000000194"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -2596,6 +2596,14 @@
    "completion": "0.0000005"
   },
   {
+   "id": "particle-ai/particle-1:free",
+   "name": "Particle AI: Particle-1 (free)",
+   "created": 1793207893,
+   "context_length": 1048576,
+   "prompt": "0",
+   "completion": "0"
+  },
+  {
    "id": "perceptron/perceptron-mk1",
    "name": "Perceptron: Perceptron Mk1",
    "created": 1778597029,
@@ -3720,8 +3728,8 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000132",
-   "completion": "0.00000396"
+   "prompt": "0.00000066",
+   "completion": "0.00000198"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
