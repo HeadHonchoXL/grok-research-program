@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-22 11:56:35 PST",
+  "fetched_at": "2026-12-22 12:54:18 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51008586,
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 855
+      "id": 51012156,
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 319
     },
     {
       "rank": 2,
-      "id": 51010756,
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "score": 245
+      "id": 51008586,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 979
     },
     {
       "rank": 3,
-      "id": 51010736,
-      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
-      "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
-      "score": 91
+      "id": 51012951,
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "score": 44
     },
     {
       "rank": 4,
-      "id": 51006486,
-      "title": "Linux on Apple Silicon M1-M6",
-      "url": "https://aurorasilicon.org/",
-      "score": 573
+      "id": 50998293,
+      "title": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "score": 78
     },
     {
       "rank": 5,
-      "id": 51011081,
-      "title": "Forgejo repo on Codeberg potentially compromised",
-      "url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
-      "score": 49
+      "id": 51008888,
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "score": 45
     },
     {
       "rank": 6,
-      "id": 51006911,
-      "title": "Endometriosis: A cancer-like phenomenon",
-      "url": "https://www.intechopen.com/chapters/1241764",
-      "score": 407
+      "id": 51006486,
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "score": 620
     },
     {
       "rank": 7,
       "id": 51002442,
       "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 1579
+      "score": 1617
     },
     {
       "rank": 8,
-      "id": 51010508,
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "score": 204
+      "id": 51012335,
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "score": 44
     },
     {
       "rank": 9,
-      "id": 51005157,
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "score": 388
+      "id": 51006911,
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "score": 420
     },
     {
       "rank": 10,
-      "id": 51011715,
-      "title": "Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%",
-      "url": "https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results",
-      "score": 9
+      "id": 51013015,
+      "title": "Blood \u2013 Programming Language",
+      "url": "https://github.com/anomalyco/blood",
+      "score": 20
     }
   ]
 }
