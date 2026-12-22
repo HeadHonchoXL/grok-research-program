@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21 17:19:45 PST",
+  "fetched_at": "2026-12-21 17:20:10 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 50999227,
       "title": "Opus 5.6 can't write a tokenizer",
       "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "score": 588
+      "score": 591
     },
     {
       "rank": 2,
@@ -42,14 +42,14 @@
       "id": 50999318,
       "title": "Apple Container",
       "url": "https://github.com/apple/container",
-      "score": 57
+      "score": 58
     },
     {
       "rank": 7,
       "id": 50994007,
       "title": "Google Antigravity on Android and iOS",
       "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "score": 368
+      "score": 369
     },
     {
       "rank": 8,
@@ -70,7 +70,7 @@
       "id": 50997263,
       "title": "macOS Golden Gate 27.3.1 Released",
       "url": "https://support.apple.com/en-us/150285",
-      "score": 95
+      "score": 96
     }
   ]
 }
