@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22 07:59:32 PST",
+  "fetched_at": "2026-12-22 07:59:58 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 51006486,
       "title": "Linux on Apple Silicon M1-M6",
       "url": "https://aurorasilicon.org/",
-      "score": 303
+      "score": 305
     },
     {
       "rank": 2,
       "id": 51006911,
       "title": "Endometriosis: A Cancer-Like Phenomenon",
       "url": "https://www.intechopen.com/chapters/1241764",
-      "score": 194
+      "score": 195
     },
     {
       "rank": 3,
       "id": 51002442,
       "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 1306
+      "score": 1307
     },
     {
       "rank": 4,
@@ -42,28 +42,28 @@
       "id": 51004044,
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "url": "https://news.ycombinator.com/item?id=51004044",
-      "score": 916
+      "score": 917
     },
     {
       "rank": 7,
-      "id": 50975459,
-      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "score": 38
-    },
-    {
-      "rank": 8,
       "id": 51000839,
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "score": 1009
     },
     {
+      "rank": 8,
+      "id": 50975459,
+      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "score": 38
+    },
+    {
       "rank": 9,
       "id": 51002983,
       "title": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983",
-      "score": 997
+      "score": 998
     },
     {
       "rank": 10,
