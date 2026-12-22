@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22 13:51:20 PST",
+  "fetched_at": "2026-12-22 13:52:09 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,35 +7,35 @@
       "id": 51012156,
       "title": "Starship Caught",
       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "score": 532
+      "score": 534
     },
     {
       "rank": 2,
       "id": 51012951,
       "title": "OpenRouter Introduces \"Verified ZDR\"",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 141
+      "score": 142
     },
     {
       "rank": 3,
       "id": 51008586,
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1075
+      "score": 1077
     },
     {
       "rank": 4,
       "id": 51008888,
       "title": "Tell HN: Upvote interesting stories on /newest",
       "url": "https://news.ycombinator.com/item?id=51008888",
-      "score": 171
+      "score": 175
     },
     {
       "rank": 5,
       "id": 51013474,
       "title": "AI is worse for the climate than previously known",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "score": 86
+      "score": 87
     },
     {
       "rank": 6,
@@ -49,14 +49,14 @@
       "id": 50998293,
       "title": "New York governor vetoes threat to the open web",
       "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "score": 139
+      "score": 140
     },
     {
       "rank": 8,
       "id": 51012173,
       "title": "Google got Gemini back to the frontier",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "score": 75
+      "score": 78
     },
     {
       "rank": 9,
