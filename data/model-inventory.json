@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-22 05:35 PT",
- "count": 489,
+ "fetched": "2026-12-22 11:27 PT",
+ "count": 488,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -64,8 +64,8 @@
    "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.000000403",
-   "completion": "0.000001225"
+   "prompt": "0.00000047",
+   "completion": "0.000001467"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -324,6 +324,14 @@
    "completion": "0.00002"
   },
   {
+   "id": "anthropic/claude-opus-5.6:batch",
+   "name": "Anthropic: Claude Opus 5.6 (batch)",
+   "created": 1797877359,
+   "context_length": 1000000,
+   "prompt": "0.000002",
+   "completion": "0.00001"
+  },
+  {
    "id": "anthropic/claude-opus-5:batch",
    "name": "Anthropic: Claude Opus 5 (batch)",
    "created": 1784912544,
@@ -386,6 +394,14 @@
    "context_length": 1000000,
    "prompt": "0.000002",
    "completion": "0.00001"
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6:batch",
+   "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+   "created": 1797877358,
+   "context_length": 1000000,
+   "prompt": "0.000001",
+   "completion": "0.000005"
   },
   {
    "id": "anthropic/claude-sonnet-5:batch",
@@ -584,8 +600,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.000000888188",
-   "completion": "0.0000015082"
+   "prompt": "0.00000077416",
+   "completion": "0.0000015734"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -632,8 +648,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.000000034",
-   "completion": "0.00000046"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -641,7 +657,7 @@
    "created": 1797250980,
    "context_length": 1048576,
    "prompt": "0.000000045",
-   "completion": "0.000000194"
+   "completion": "0.000000147"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -1033,7 +1049,7 @@
    "created": 1741756359,
    "context_length": 131072,
    "prompt": "0.00000008",
-   "completion": "0.00000016"
+   "completion": "0.00000045"
   },
   {
    "id": "google/gemma-3-4b-it",
@@ -1048,8 +1064,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.000000075",
-   "completion": "0.000000225"
+   "prompt": "0.00000006375",
+   "completion": "0.00000019125"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1130,14 +1146,6 @@
    "context_length": 131072,
    "prompt": "0.00000006",
    "completion": "0.00000015"
-  },
-  {
-   "id": "inclusionai/ling-3.0-flash",
-   "name": "inclusionAI: Ling 3.0 Flash",
-   "created": 1784818580,
-   "context_length": 262144,
-   "prompt": "0.000000021",
-   "completion": "0.000000063"
   },
   {
    "id": "inclusionai/ling-3.1-flash",
@@ -1400,8 +1408,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -1698,22 +1706,6 @@
    "context_length": 262144,
    "prompt": "0.0000006",
    "completion": "0.0000024"
-  },
-  {
-   "id": "nousresearch/hermes-4-405b",
-   "name": "Nous: Hermes 4 405B",
-   "created": 1756235463,
-   "context_length": 131072,
-   "prompt": "0.000001",
-   "completion": "0.000003"
-  },
-  {
-   "id": "nvidia/nemotron-3-nano-30b-a3b",
-   "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-   "created": 1765731275,
-   "context_length": 262144,
-   "prompt": "0.00000006",
-   "completion": "0.00000024"
   },
   {
    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -3196,11 +3188,11 @@
    "completion": "0"
   },
   {
-   "id": "scaledown/toolcall-fast:free",
-   "name": "ScaleDown: Toolcall Fast (free)",
+   "id": "scaledown/toolcall-fast",
+   "name": "ScaleDown: Toolcall Fast",
    "created": 1797356898,
    "context_length": 100000,
-   "prompt": "0",
+   "prompt": "0.00000004",
    "completion": "0"
   },
   {
@@ -3560,8 +3552,8 @@
    "name": "Z.ai: GLM 5.1",
    "created": 1775578025,
    "context_length": 204800,
-   "prompt": "0.000000966",
-   "completion": "0.000003036"
+   "prompt": "0.00000125",
+   "completion": "0.000004"
   },
   {
    "id": "z-ai/glm-5.1:tee",
@@ -3712,8 +3704,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.000000034",
-   "completion": "0.00000046"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
