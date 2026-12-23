@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 11:06:03 PST",
+  "fetched_at": "2026-12-23 11:06:57 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 365
+      "score": 373
     },
     {
       "rank": 2,
       "id": 51026332,
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 69
+      "score": 71
     },
     {
       "rank": 3,
       "id": 51025260,
       "title": "Beating optimized CUDA with ordinary Rust",
       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 157
+      "score": 158
     },
     {
       "rank": 4,
       "id": 51022963,
       "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "url": "https://github.com/erfanzar/inferrex",
-      "score": 242
+      "score": 244
     },
     {
       "rank": 5,
       "id": 51019938,
       "title": "Tell HN: Claude Is Stopping My Everything",
       "url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 1518
+      "score": 1520
     },
     {
       "rank": 6,
+      "id": 51026753,
+      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "score": 21
+    },
+    {
+      "rank": 7,
       "id": 51026488,
       "title": "What the hell happened to SkyMall's IP addresses?",
       "url": "https://quin.fyi/posts/skymall.html",
       "score": 31
     },
     {
-      "rank": 7,
-      "id": 51026753,
-      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
-      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "score": 20
-    },
-    {
       "rank": 8,
-      "id": 51025030,
-      "title": "Anthropic doesn't need you forever",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "score": 158
-    },
-    {
-      "rank": 9,
       "id": 51025904,
       "title": "Inference Engineering for Decision Models",
       "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
       "score": 34
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": 51022703,
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "score": 534
+      "score": 537
+    },
+    {
+      "rank": 10,
+      "id": 51025030,
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "score": 162
     }
   ]
 }
