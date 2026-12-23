@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 09:54:26 PST",
+  "fetched_at": "2026-12-23 11:00:22 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 151
+      "score": 351
     },
     {
       "rank": 2,
-      "id": 51025260,
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 84
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "score": 58
     },
     {
       "rank": 3,
-      "id": 51022963,
-      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "score": 216
+      "id": 51025260,
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "score": 153
     },
     {
       "rank": 4,
-      "id": 51019938,
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 1387
+      "id": 51022963,
+      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "score": 242
     },
     {
       "rank": 5,
-      "id": 51022703,
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "score": 414
+      "id": 51019938,
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "score": 1509
     },
     {
       "rank": 6,
-      "id": 51022690,
-      "title": "Undocumented Hacker News Features",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "score": 378
+      "id": 51026488,
+      "title": "What the hell happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "score": 30
     },
     {
       "rank": 7,
-      "id": 51025439,
-      "title": "OSS Scanner: Early results and updates",
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-      "score": 25
+      "id": 51025904,
+      "title": "Inference Engineering for Decision Models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "score": 32
     },
     {
       "rank": 8,
-      "id": 51022194,
-      "title": "The UK Web Archive: continuing our work behind the scenes",
-      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "score": 86
+      "id": 51022703,
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "score": 522
     },
     {
       "rank": 9,
-      "id": 51020354,
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "score": 440
+      "id": 51026753,
+      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "score": 16
     },
     {
       "rank": 10,
-      "id": 51019176,
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "score": 376
+      "id": 51022690,
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "score": 418
     }
   ]
 }
