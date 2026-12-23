@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 07:59:11 PST",
+  "fetched_at": "2026-12-23 07:59:37 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -21,7 +21,7 @@
       "id": 51019938,
       "title": "Tell HN: Claude Is Stopping My Everything",
       "url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 1109
+      "score": 1110
     },
     {
       "rank": 4,
@@ -35,7 +35,7 @@
       "id": 51023701,
       "title": "GLM-5.4 Weights Released",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "score": 130
+      "score": 133
     },
     {
       "rank": 6,
@@ -56,14 +56,14 @@
       "id": 51022703,
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "score": 177
+      "score": 179
     },
     {
       "rank": 9,
       "id": 51019176,
       "title": "Moonshot Kimi 3.2 Flash",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "score": 326
+      "score": 327
     },
     {
       "rank": 10,
