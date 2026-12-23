@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-23 05:34 PT",
- "count": 488,
+ "fetched": "2026-12-23 11:25 PT",
+ "count": 489,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -64,8 +64,8 @@
    "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.000000448",
-   "completion": "0.000001357"
+   "prompt": "0.000000485",
+   "completion": "0.000001466"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -600,8 +600,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.000000888188",
-   "completion": "0.0000015082"
+   "prompt": "0.00000075557",
+   "completion": "0.0000015863"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -648,8 +648,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.00000002",
+   "completion": "0.0000001"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -657,7 +657,7 @@
    "created": 1797250980,
    "context_length": 1048576,
    "prompt": "0.000000024",
-   "completion": "0.000000093"
+   "completion": "0.000000088"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -1072,8 +1072,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.000000075",
-   "completion": "0.000000225"
+   "prompt": "0.00000006375",
+   "completion": "0.00000019125"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1208,8 +1208,8 @@
    "name": "MagicPath: Juice 1",
    "created": 1797368414,
    "context_length": 32000,
-   "prompt": "0.0000032",
-   "completion": "0.0000176"
+   "prompt": "0.000004",
+   "completion": "0.000022"
   },
   {
    "id": "kt/midm-k-3.0-pro",
@@ -1416,8 +1416,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -3196,6 +3196,14 @@
    "completion": "0"
   },
   {
+   "id": "scaledown/toolcall-fast",
+   "name": "ScaleDown: Toolcall Fast",
+   "created": 1797356898,
+   "context_length": 100000,
+   "prompt": "0.00000004",
+   "completion": "0"
+  },
+  {
    "id": "scaledown/toolcall:free",
    "name": "ScaleDown: Toolcall (free)",
    "created": 1796133865,
@@ -3552,8 +3560,8 @@
    "name": "Z.ai: GLM 5.1",
    "created": 1775578025,
    "context_length": 204800,
-   "prompt": "0.000000966",
-   "completion": "0.000003036"
+   "prompt": "0.00000125",
+   "completion": "0.000004"
   },
   {
    "id": "z-ai/glm-5.1:tee",
@@ -3704,8 +3712,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.00000002",
+   "completion": "0.0000001"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
