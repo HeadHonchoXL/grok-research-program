@@ -1,6 +1,6 @@
 # Backlog spec check
 
-Updated 2026-12-23 05:15 PT. 159 unchecked items, 102 spelled out, 57 with blanks.
+Updated 2026-12-23 11:05 PT. 161 unchecked items, 102 spelled out, 59 with blanks.
 
 An item has blanks when it names no repo file to touch (files) or no "Prove it with ..." step (proof). Fill those in before building, so the builder never guesses (see build/receipts/2026-12-13-look-at-local-llm-development.md).
 
@@ -63,3 +63,5 @@ An item has blanks when it names no repo file to touch (files) or no "Prove it w
 | look-at-upload-your-agent | proof | #212 |
 | look-at-cloudflare-s-responsible | proof | #213 |
 | look-at-metr-independent-assessment | proof | #214 |
+| look-at-show-hn-inferrax | proof | #215 |
+| look-at-show-hn-tracking | proof | #216 |
