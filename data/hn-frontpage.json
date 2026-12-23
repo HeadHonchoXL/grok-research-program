@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 13:52:32 PST",
+  "fetched_at": "2026-12-23 14:49:23 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 717
+      "score": 800
     },
     {
       "rank": 2,
-      "id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 247
-    },
-    {
-      "rank": 3,
       "id": 50999769,
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 54
+      "score": 145
+    },
+    {
+      "rank": 3,
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "score": 283
     },
     {
       "rank": 4,
       "id": 51028154,
       "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
       "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "score": 73
+      "score": 97
     },
     {
       "rank": 5,
       "id": 51028780,
       "title": "Paged Out Issue #10 [pdf]",
       "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "score": 29
+      "score": 75
     },
     {
       "rank": 6,
-      "id": 51025260,
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 240
-    },
-    {
-      "rank": 7,
       "id": 51027707,
       "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "url": "https://news.ycombinator.com/item?id=51027707",
-      "score": 135
+      "score": 234
     },
     {
-      "rank": 8,
-      "id": 51028083,
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "score": 58
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "id": 51028871,
       "title": "Exercise does not cause Atrial Fibrillation in men",
       "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "score": 12
+      "score": 29
+    },
+    {
+      "rank": 8,
+      "id": 51025260,
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "score": 257
+    },
+    {
+      "rank": 9,
+      "id": 51028083,
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "score": 80
     },
     {
       "rank": 10,
-      "id": 51022963,
-      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "score": 283
+      "id": 51028661,
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "url": "https://hexagonmath.org/2612.06298v1",
+      "score": 34
     }
   ]
 }
