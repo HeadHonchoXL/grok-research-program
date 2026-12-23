@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-22 23:42 PT",
+ "fetched": "2026-12-23 05:34 PT",
  "count": 488,
  "models": [
   {
@@ -608,8 +608,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "created": 1786549364,
    "context_length": 1048576,
-   "prompt": "0.00000132",
-   "completion": "0.00000396"
+   "prompt": "0.00000066",
+   "completion": "0.00000198"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash",
@@ -648,16 +648,16 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.000000019",
-   "completion": "0.00000013"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.000000033",
-   "completion": "0.000000127"
+   "prompt": "0.000000024",
+   "completion": "0.000000093"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -1064,8 +1064,8 @@
    "name": "Google: Gemma 3 4B",
    "created": 1741905510,
    "context_length": 131072,
-   "prompt": "0.00000004",
-   "completion": "0.00000005"
+   "prompt": "0.00000005",
+   "completion": "0.0000001"
   },
   {
    "id": "google/gemma-4-26b-a4b-it",
@@ -3704,8 +3704,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.000000019",
-   "completion": "0.00000013"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
@@ -3720,8 +3720,8 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000132",
-   "completion": "0.00000396"
+   "prompt": "0.00000066",
+   "completion": "0.00000198"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
