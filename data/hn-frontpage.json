@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 13:51:42 PST",
+  "fetched_at": "2026-12-23 13:52:32 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 715
+      "score": 717
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 50999769,
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 52
+      "score": 54
     },
     {
       "rank": 4,
@@ -32,17 +32,17 @@
     },
     {
       "rank": 5,
-      "id": 51025260,
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 239
-    },
-    {
-      "rank": 6,
       "id": 51028780,
       "title": "Paged Out Issue #10 [pdf]",
       "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "score": 28
+      "score": 29
+    },
+    {
+      "rank": 6,
+      "id": 51025260,
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "score": 240
     },
     {
       "rank": 7,
@@ -70,7 +70,7 @@
       "id": 51022963,
       "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "url": "https://github.com/erfanzar/inferrex",
-      "score": 282
+      "score": 283
     }
   ]
 }
