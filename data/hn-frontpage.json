@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 13:49:02 PST",
+  "fetched_at": "2026-12-23 13:51:42 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,49 +7,49 @@
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 709
+      "score": 715
     },
     {
       "rank": 2,
       "id": 51026332,
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 245
+      "score": 247
     },
     {
       "rank": 3,
       "id": 50999769,
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 46
+      "score": 52
     },
     {
       "rank": 4,
       "id": 51028154,
       "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
       "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "score": 72
+      "score": 73
     },
     {
       "rank": 5,
       "id": 51025260,
       "title": "Beating optimized CUDA with ordinary Rust",
       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 237
+      "score": 239
     },
     {
       "rank": 6,
       "id": 51028780,
       "title": "Paged Out Issue #10 [pdf]",
       "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "score": 27
+      "score": 28
     },
     {
       "rank": 7,
       "id": 51027707,
       "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "url": "https://news.ycombinator.com/item?id=51027707",
-      "score": 133
+      "score": 135
     },
     {
       "rank": 8,
