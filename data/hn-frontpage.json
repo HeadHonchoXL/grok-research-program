@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 05:15:30 PST",
+  "fetched_at": "2026-12-23 05:16:18 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51019938,
       "title": "Tell HN: Claude Is Stopping My Everything",
       "url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 651
+      "score": 653
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 51020354,
       "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "url": "https://news.ycombinator.com/item?id=51020354",
-      "score": 199
+      "score": 201
     },
     {
       "rank": 4,
@@ -35,28 +35,28 @@
       "id": 51020661,
       "title": "The PhD System in Mathematics",
       "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "score": 72
+      "score": 73
     },
     {
       "rank": 6,
-      "id": 51019482,
-      "title": "Baldur's Gate II",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "score": 148
-    },
-    {
-      "rank": 7,
       "id": 51021542,
       "title": "Ask HN: What is your experience with DeepSeek harness?",
       "url": "https://news.ycombinator.com/item?id=51021542",
-      "score": 41
+      "score": 42
+    },
+    {
+      "rank": 7,
+      "id": 51019482,
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "score": 149
     },
     {
       "rank": 8,
       "id": 51019777,
       "title": "Microsoft's 1.4B Buildings",
       "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "score": 111
+      "score": 112
     },
     {
       "rank": 9,
