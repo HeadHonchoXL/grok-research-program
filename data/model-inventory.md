@@ -1,31 +1,31 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-22 11:27 PT
+Fetched: 2026-12-22 17:42 PT
 
-model-inventory: 488 models, +3 -4 ~9
+model-inventory: 487 models, +0 -1 ~14
 
 ## Added
 
-- anthropic/claude-opus-5.6:batch (Anthropic: Claude Opus 5.6 (batch), ctx 1000000, prompt 0.000002, completion 0.00001)
-- anthropic/claude-sonnet-5.6:batch (Anthropic: Claude Sonnet 5.6 (batch), ctx 1000000, prompt 0.000001, completion 0.000005)
-- scaledown/toolcall-fast (ScaleDown: Toolcall Fast, ctx 100000, prompt 0.00000004, completion 0)
+- none
 
 ## Removed
 
-- inclusionai/ling-3.0-flash
-- nousresearch/hermes-4-405b
-- nvidia/nemotron-3-nano-30b-a3b
-- scaledown/toolcall-fast:free
+- scaledown/toolcall-fast
 
 ## Changed under the same id (swap signal)
 
-- amazon/ergo-1.0:batch: prompt 0.000000403 -> 0.00000047, completion 0.000001225 -> 0.000001467
-- deepseek/deepseek-v4-pro: prompt 0.000000888188 -> 0.00000077416, completion 0.0000015082 -> 0.0000015734
-- deepseek/deepseek-v4.1-flash-1214: prompt 0.000000034 -> 0.00000015, completion 0.00000046 -> 0.0000006
-- deepseek/deepseek-v4.1-flash-1214:batch: completion 0.000000194 -> 0.000000147
-- google/gemma-3-27b-it: completion 0.00000016 -> 0.00000045
-- google/gemma-4-26b-a4b-it: prompt 0.000000075 -> 0.00000006375, completion 0.000000225 -> 0.00000019125
-- minimax/minimax-m3.1-flash: prompt 0.00000015 -> 0.000000075, completion 0.0000006 -> 0.0000003
-- z-ai/glm-5.1: prompt 0.000000966 -> 0.00000125, completion 0.000003036 -> 0.000004
-- ~deepseek/deepseek-flash-latest: prompt 0.000000034 -> 0.00000015, completion 0.00000046 -> 0.0000006
+- amazon/ergo-1.0:batch: prompt 0.00000047 -> 0.000000448, completion 0.000001467 -> 0.000001357
+- deepseek/deepseek-v4-pro: prompt 0.00000077416 -> 0.000000888188, completion 0.0000015734 -> 0.0000015082
+- deepseek/deepseek-v4-pro-0813: prompt 0.00000066 -> 0.00000132, completion 0.00000198 -> 0.00000396
+- deepseek/deepseek-v4.1-flash-1214: prompt 0.00000015 -> 0.0000003, completion 0.0000006 -> 0.0000012
+- deepseek/deepseek-v4.1-flash-1214:batch: prompt 0.000000045 -> 0.00000004, completion 0.000000147 -> 0.000000155
+- google/gemma-3-27b-it: completion 0.00000045 -> 0.00000016
+- minimax/minimax-m3.1-flash: prompt 0.000000075 -> 0.00000015, completion 0.0000003 -> 0.0000006
+- openai/gpt-5.6-sol: prompt 0.000005 -> 0.0000055, completion 0.00003 -> 0.000033
+- qwen/qwen3-next-80b-a3b-instruct: prompt 0.0000001 -> 0.00000009
+- qwen/qwen3.5-35b-a3b: prompt 0.000000065 -> 0.00000015, completion 0.00000075 -> 0.000001
+- z-ai/glm-5.1: prompt 0.00000125 -> 0.000000966, completion 0.000004 -> 0.000003036
+- z-ai/glm-5.2: prompt 0.00000062 -> 0.00000061306, completion 0.00000242 -> 0.00000192676
+- ~deepseek/deepseek-flash-latest: prompt 0.00000015 -> 0.0000003, completion 0.0000006 -> 0.0000012
+- ~deepseek/deepseek-pro-latest: prompt 0.00000066 -> 0.00000132, completion 0.00000198 -> 0.00000396
