@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-22 21:56:36 PST",
+  "fetched_at": "2026-12-22 23:18:04 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51012156,
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "score": 1302
-    },
-    {
-      "rank": 2,
-      "id": 51008888,
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "score": 677
-    },
-    {
-      "rank": 3,
       "id": 51018472,
       "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "score": 33
+      "score": 114
+    },
+    {
+      "rank": 2,
+      "id": 51012156,
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 1372
+    },
+    {
+      "rank": 3,
+      "id": 51008888,
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "score": 723
     },
     {
       "rank": 4,
       "id": 51008586,
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1415
+      "score": 1451
     },
     {
       "rank": 5,
       "id": 51012951,
       "title": "OpenRouter Introduces \"Verified ZDR\"",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 422
+      "score": 445
     },
     {
       "rank": 6,
-      "id": 51016411,
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "score": 330
+      "id": 51019266,
+      "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "score": 18
     },
     {
       "rank": 7,
-      "id": 51014479,
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
-      "score": 231
+      "id": 51016411,
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "score": 402
     },
     {
       "rank": 8,
-      "id": 50998293,
-      "title": "New York governor vetoes threat to the open web",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "score": 388
+      "id": 51014479,
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "score": 262
     },
     {
       "rank": 9,
-      "id": 50984879,
-      "title": "We're probably looking at the end of running \"stable versions\"",
-      "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-      "score": 33
+      "id": 50998293,
+      "title": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "score": 417
     },
     {
       "rank": 10,
-      "id": 51017768,
-      "title": "The bitter lesson is still upon us",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "score": 49
+      "id": 51019090,
+      "title": "Happy Birthday, London Underground",
+      "url": "https://plus.maths.org/happy-birthday-london-underground",
+      "score": 13
     }
   ]
 }
