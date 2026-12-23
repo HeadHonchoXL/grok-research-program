@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 12:51:37 PST",
+  "fetched_at": "2026-12-23 13:49:02 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 594
+      "score": 709
     },
     {
       "rank": 2,
       "id": 51026332,
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 191
+      "score": 245
     },
     {
       "rank": 3,
-      "id": 51025260,
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 216
+      "id": 50999769,
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "score": 46
     },
     {
       "rank": 4,
       "id": 51028154,
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
       "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "score": 27
+      "score": 72
     },
     {
       "rank": 5,
-      "id": 51022963,
-      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "score": 269
+      "id": 51025260,
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "score": 237
     },
     {
       "rank": 6,
-      "id": 51026488,
-      "title": "What happened to SkyMall's IP addresses?",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "score": 68
+      "id": 51028780,
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "score": 27
     },
     {
       "rank": 7,
-      "id": 51028083,
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "score": 19
+      "id": 51027707,
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "score": 133
     },
     {
       "rank": 8,
-      "id": 51025904,
-      "title": "Inference engineering for decision models",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "score": 71
+      "id": 51028083,
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "score": 58
     },
     {
       "rank": 9,
-      "id": 51027650,
-      "title": "The Technobenedictine Way",
-      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+      "id": 51028871,
+      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
       "score": 12
     },
     {
       "rank": 10,
-      "id": 51011192,
-      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-      "url": "https://github.com/manurueda/dardo",
-      "score": 30
+      "id": 51022963,
+      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "score": 282
     }
   ]
 }
