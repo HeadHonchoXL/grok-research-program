@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 03:52:14 PST",
+  "fetched_at": "2026-12-23 05:09:42 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51019938,
       "title": "Tell HN: Claude Is Stopping My Everything",
       "url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 349
+      "score": 635
     },
     {
       "rank": 2,
       "id": 51019176,
       "title": "Moonshot Kimi 3.2 Flash",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "score": 204
+      "score": 242
     },
     {
       "rank": 3,
-      "id": 51008888,
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "score": 894
-    },
-    {
-      "rank": 4,
       "id": 51020354,
       "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "url": "https://news.ycombinator.com/item?id=51020354",
-      "score": 125
+      "score": 194
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": 51018472,
       "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "score": 218
+      "score": 247
+    },
+    {
+      "rank": 5,
+      "id": 51020661,
+      "title": "The PhD System in Mathematics",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "score": 69
     },
     {
       "rank": 6,
       "id": 51019482,
       "title": "Baldur's Gate II",
       "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "score": 114
+      "score": 146
     },
     {
       "rank": 7,
-      "id": 51020661,
-      "title": "The PhD System in Mathematics",
-      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "score": 43
+      "id": 51021542,
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "score": 39
     },
     {
       "rank": 8,
       "id": 51019777,
       "title": "Microsoft's 1.4B Buildings",
       "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "score": 78
+      "score": 109
     },
     {
       "rank": 9,
-      "id": 51021197,
-      "title": "Are We Starting to Talk Like Chatbots?",
-      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
-      "score": 19
+      "id": 51022222,
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "score": 4
     },
     {
       "rank": 10,
-      "id": 51012951,
-      "title": "Verified ZDR",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 492
+      "id": 51019417,
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "score": 99
     }
   ]
 }
