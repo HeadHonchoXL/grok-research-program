@@ -1,31 +1,27 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-22 17:42 PT
+Fetched: 2026-12-22 23:42 PT
 
-model-inventory: 487 models, +0 -1 ~14
+model-inventory: 488 models, +1 -0 ~10
 
 ## Added
 
-- none
+- google/gemini-nano-banana-3:batch (Google: Nano Banana 3 (batch), ctx 131072, prompt 0.00000075, completion 0.00000375)
 
 ## Removed
 
-- scaledown/toolcall-fast
+- none
 
 ## Changed under the same id (swap signal)
 
-- amazon/ergo-1.0:batch: prompt 0.00000047 -> 0.000000448, completion 0.000001467 -> 0.000001357
-- deepseek/deepseek-v4-pro: prompt 0.00000077416 -> 0.000000888188, completion 0.0000015734 -> 0.0000015082
-- deepseek/deepseek-v4-pro-0813: prompt 0.00000066 -> 0.00000132, completion 0.00000198 -> 0.00000396
-- deepseek/deepseek-v4.1-flash-1214: prompt 0.00000015 -> 0.0000003, completion 0.0000006 -> 0.0000012
-- deepseek/deepseek-v4.1-flash-1214:batch: prompt 0.000000045 -> 0.00000004, completion 0.000000147 -> 0.000000155
-- google/gemma-3-27b-it: completion 0.00000045 -> 0.00000016
-- minimax/minimax-m3.1-flash: prompt 0.000000075 -> 0.00000015, completion 0.0000003 -> 0.0000006
-- openai/gpt-5.6-sol: prompt 0.000005 -> 0.0000055, completion 0.00003 -> 0.000033
-- qwen/qwen3-next-80b-a3b-instruct: prompt 0.0000001 -> 0.00000009
-- qwen/qwen3.5-35b-a3b: prompt 0.000000065 -> 0.00000015, completion 0.00000075 -> 0.000001
-- z-ai/glm-5.1: prompt 0.00000125 -> 0.000000966, completion 0.000004 -> 0.000003036
-- z-ai/glm-5.2: prompt 0.00000062 -> 0.00000061306, completion 0.00000242 -> 0.00000192676
-- ~deepseek/deepseek-flash-latest: prompt 0.00000015 -> 0.0000003, completion 0.0000006 -> 0.0000012
-- ~deepseek/deepseek-pro-latest: prompt 0.00000066 -> 0.00000132, completion 0.00000198 -> 0.00000396
+- deepseek/deepseek-v4.1-flash-1214: prompt 0.0000003 -> 0.000000019, completion 0.0000012 -> 0.00000013
+- deepseek/deepseek-v4.1-flash-1214:batch: prompt 0.00000004 -> 0.000000033, completion 0.000000155 -> 0.000000127
+- google/gemma-4-26b-a4b-it: prompt 0.00000006375 -> 0.000000075, completion 0.00000019125 -> 0.000000225
+- moonshotai/kimi-k3.1-pro: prompt 0.0000002298 -> 0.0000003, completion 0.000008991 -> 0.000008
+- thinkingmachines/inkling-2-mini: prompt 0.00000002475 -> 0.00000006, completion 0.000000099 -> 0.00000024
+- z-ai/glm-5.2: prompt 0.00000061306 -> 0.00000062, completion 0.00000192676 -> 0.00000242
+- z-ai/glm-5.3-flash: prompt 0.00000011 -> 0.000000075, completion 0.0000006 -> 0.00000025
+- ~deepseek/deepseek-flash-latest: prompt 0.0000003 -> 0.000000019, completion 0.0000012 -> 0.00000013
+- ~moonshotai/kimi-pro-latest: prompt 0.0000002298 -> 0.0000003, completion 0.000008991 -> 0.000008
+- ~z-ai/glm-flash-latest: prompt 0.00000011 -> 0.000000075, completion 0.0000006 -> 0.00000025
