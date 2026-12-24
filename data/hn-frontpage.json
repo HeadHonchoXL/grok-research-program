@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24 13:50:32 PST",
+  "fetched_at": "2026-12-24 13:50:52 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,28 +7,28 @@
       "id": 51042083,
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
       "url": "https://github.com/openai/codex/issues/70477",
-      "score": 213
+      "score": 215
     },
     {
       "rank": 2,
       "id": 51027595,
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 626
+      "score": 627
     },
     {
       "rank": 3,
       "id": 50991550,
       "title": "Getting Started with Open Models",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "score": 335
+      "score": 338
     },
     {
       "rank": 4,
       "id": 51039008,
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "score": 343
+      "score": 344
     },
     {
       "rank": 5,
@@ -70,7 +70,7 @@
       "id": 51028723,
       "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
       "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "score": 85
+      "score": 86
     }
   ]
 }
