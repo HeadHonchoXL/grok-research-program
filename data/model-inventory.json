@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-23 17:41 PT",
- "count": 489,
+ "fetched": "2026-12-23 23:42 PT",
+ "count": 490,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -64,8 +64,8 @@
    "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.000000485",
-   "completion": "0.000001466"
+   "prompt": "0.0000005",
+   "completion": "0.00000133"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -648,8 +648,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.000000012",
-   "completion": "0.00000012"
+   "prompt": "0.00000002",
+   "completion": "0.0000001"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1072,8 +1072,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.00000006375",
-   "completion": "0.00000019125"
+   "prompt": "0.000000075",
+   "completion": "0.000000225"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1736,8 +1736,8 @@
    "name": "NVIDIA: Nemotron 3 Ultra",
    "created": 1780551208,
    "context_length": 262144,
-   "prompt": "0.00000025",
-   "completion": "0.000002"
+   "prompt": "0.0000003",
+   "completion": "0.0000012"
   },
   {
    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -3272,8 +3272,16 @@
    "name": "Tencent: Hy4 flash",
    "created": 1794838706,
    "context_length": 1048576,
-   "prompt": "0.00000007",
-   "completion": "0.000000281"
+   "prompt": "0.000000035",
+   "completion": "0.0000001405"
+  },
+  {
+   "id": "tencent/hy4.1-flash",
+   "name": "Tencent: Hy4.1 flash",
+   "created": 1798084902,
+   "context_length": 1048576,
+   "prompt": "0.000000035",
+   "completion": "0.0000001405"
   },
   {
    "id": "thedrummer/cydonia-24b-v4.1",
@@ -3712,8 +3720,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.000000012",
-   "completion": "0.00000012"
+   "prompt": "0.00000002",
+   "completion": "0.0000001"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
