@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-23 19:05:46 PST",
+  "fetched_at": "2026-12-23 19:59:11 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51032133,
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "score": 44
-    },
-    {
-      "rank": 2,
       "id": 50999769,
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 462
+      "score": 482
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 961
+      "score": 977
     },
     {
-      "rank": 4,
-      "id": 51030873,
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "score": 261
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "id": 51030446,
       "title": "I Stand with ASML",
       "url": "https://lithowar.com/stand-with-asml/",
-      "score": 111
+      "score": 135
+    },
+    {
+      "rank": 4,
+      "id": 51032133,
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "score": 124
+    },
+    {
+      "rank": 5,
+      "id": 51030873,
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "score": 299
     },
     {
       "rank": 6,
-      "id": 51030851,
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "score": 130
+      "id": 51010247,
+      "title": "The PalmPilot was a software wonderland\u2013no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "score": 32
     },
     {
       "rank": 7,
-      "id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 362
+      "id": 51030851,
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "score": 154
     },
     {
       "rank": 8,
-      "id": 51029028,
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "score": 131
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "score": 372
     },
     {
       "rank": 9,
-      "id": 51028154,
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "score": 140
+      "id": 51029028,
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "score": 147
     },
     {
       "rank": 10,
-      "id": 51027707,
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "score": 469
+      "id": 51031812,
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "score": 51
     }
   ]
 }
