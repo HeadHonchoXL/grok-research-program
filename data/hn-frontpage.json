@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 17:19:41 PST",
+  "fetched_at": "2026-12-23 17:20:07 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51030873,
       "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
       "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "score": 119
+      "score": 122
     },
     {
       "rank": 2,
@@ -56,7 +56,7 @@
       "id": 51030851,
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "url": "https://devin.ai/blog/neon-vs-opus",
-      "score": 60
+      "score": 61
     },
     {
       "rank": 9,
