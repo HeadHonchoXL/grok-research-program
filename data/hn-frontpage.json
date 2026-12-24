@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 17:13:26 PST",
+  "fetched_at": "2026-12-23 17:19:41 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51030873,
       "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
       "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "score": 110
+      "score": 119
     },
     {
       "rank": 2,
       "id": 50999769,
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 368
+      "score": 374
     },
     {
       "rank": 3,
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 919
+      "score": 922
     },
     {
       "rank": 4,
+      "id": 51030446,
+      "title": "I Stand with ASML",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "score": 54
+    },
+    {
+      "rank": 5,
       "id": 51026332,
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "score": 336
     },
     {
-      "rank": 5,
-      "id": 51030446,
-      "title": "I Stand with ASML",
-      "url": "https://lithowar.com/stand-with-asml/",
-      "score": 49
-    },
-    {
       "rank": 6,
-      "id": 51030851,
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "score": 56
+      "id": 51031390,
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "score": 16
     },
     {
       "rank": 7,
       "id": 51029028,
       "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
       "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "score": 88
+      "score": 91
     },
     {
       "rank": 8,
-      "id": 51027707,
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "score": 396
+      "id": 51030851,
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "score": 60
     },
     {
       "rank": 9,
-      "id": 51028154,
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "score": 129
+      "id": 51027707,
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "score": 399
     },
     {
       "rank": 10,
-      "id": 51028780,
-      "title": "Paged Out Issue #10 [pdf]",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "score": 132
+      "id": 51028154,
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "score": 130
     }
   ]
 }
