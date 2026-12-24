@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24 12:50:56 PST",
+  "fetched_at": "2026-12-24 13:47:34 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51027595,
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 474
+      "score": 623
     },
     {
       "rank": 2,
-      "id": 50991550,
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "score": 234
-    },
-    {
-      "rank": 3,
-      "id": 51039008,
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "score": 318
-    },
-    {
-      "rank": 4,
       "id": 51042083,
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
       "url": "https://github.com/openai/codex/issues/70477",
-      "score": 53
+      "score": 207
+    },
+    {
+      "rank": 3,
+      "id": 50991550,
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "score": 330
+    },
+    {
+      "rank": 4,
+      "id": 51039008,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "score": 343
     },
     {
       "rank": 5,
-      "id": 51040075,
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "score": 120
+      "id": 51042528,
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "score": 33
     },
     {
       "rank": 6,
-      "id": 51028540,
-      "title": "Show HN: Say Sans \u2013 see how English sounds",
-      "url": "https://adam.am/saysans/",
-      "score": 86
+      "id": 51040075,
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "score": 140
     },
     {
       "rank": 7,
       "id": 51036098,
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "score": 498
+      "score": 548
     },
     {
       "rank": 8,
-      "id": 51041097,
-      "title": "An Ode to Header Files",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "score": 65
-    },
-    {
-      "rank": 9,
       "id": 51030842,
       "title": "The hard problem of consciousness doesn't correlate with anything",
       "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "score": 73
+      "score": 105
+    },
+    {
+      "rank": 9,
+      "id": 51028540,
+      "title": "Show HN: Say Sans \u2013 see how English sounds",
+      "url": "https://adam.am/saysans/",
+      "score": 110
     },
     {
       "rank": 10,
       "id": 51028723,
       "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
       "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "score": 64
+      "score": 85
     }
   ]
 }
