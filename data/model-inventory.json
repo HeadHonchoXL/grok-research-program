@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-23 11:25 PT",
+ "fetched": "2026-12-23 17:41 PT",
  "count": 489,
  "models": [
   {
@@ -600,16 +600,16 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000075557",
-   "completion": "0.0000015863"
+   "prompt": "0.00000089",
+   "completion": "0.0000015016"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "created": 1786549364,
    "context_length": 1048576,
-   "prompt": "0.00000066",
-   "completion": "0.00000198"
+   "prompt": "0.00000132",
+   "completion": "0.00000396"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash",
@@ -640,32 +640,32 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
    "created": 1792225624,
    "context_length": 1048576,
-   "prompt": "0.0000003",
-   "completion": "0.0000012"
+   "prompt": "0.00000021",
+   "completion": "0.0000011"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000002",
-   "completion": "0.0000001"
+   "prompt": "0.000000012",
+   "completion": "0.00000012"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.000000024",
-   "completion": "0.000000088"
+   "prompt": "0.000000035",
+   "completion": "0.000000133"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000055",
-   "completion": "0.0000014"
+   "prompt": "0.00000021",
+   "completion": "0.0000011"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -1416,8 +1416,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -1736,8 +1736,8 @@
    "name": "NVIDIA: Nemotron 3 Ultra",
    "created": 1780551208,
    "context_length": 262144,
-   "prompt": "0.0000003",
-   "completion": "0.0000012"
+   "prompt": "0.00000025",
+   "completion": "0.000002"
   },
   {
    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -2856,7 +2856,7 @@
    "name": "Qwen: Qwen3.5-35B-A3B",
    "created": 1772053822,
    "context_length": 262144,
-   "prompt": "0.00000015",
+   "prompt": "0.00000014",
    "completion": "0.000001"
   },
   {
@@ -3312,8 +3312,8 @@
    "name": "Thinking Machines: Inkling 2 Mini",
    "created": 1795227585,
    "context_length": 1048576,
-   "prompt": "0.00000006",
-   "completion": "0.00000024"
+   "prompt": "0.00000002475",
+   "completion": "0.000000099"
   },
   {
    "id": "thinkingmachines/inkling-2-mini:tee",
@@ -3560,8 +3560,8 @@
    "name": "Z.ai: GLM 5.1",
    "created": 1775578025,
    "context_length": 204800,
-   "prompt": "0.00000125",
-   "completion": "0.000004"
+   "prompt": "0.000000966",
+   "completion": "0.000003036"
   },
   {
    "id": "z-ai/glm-5.1:tee",
@@ -3712,24 +3712,24 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.00000002",
-   "completion": "0.0000001"
+   "prompt": "0.000000012",
+   "completion": "0.00000012"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
    "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.00000055",
-   "completion": "0.0000014"
+   "prompt": "0.00000021",
+   "completion": "0.0000011"
   },
   {
    "id": "~deepseek/deepseek-pro-latest",
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000066",
-   "completion": "0.00000198"
+   "prompt": "0.00000132",
+   "completion": "0.00000396"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
