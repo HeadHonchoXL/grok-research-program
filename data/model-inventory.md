@@ -1,23 +1,22 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-23 23:42 PT
+Fetched: 2026-12-24 05:33 PT
 
-model-inventory: 490 models, +1 -0 ~6
+model-inventory: 489 models, +0 -1 ~5
 
 ## Added
 
-- tencent/hy4.1-flash (Tencent: Hy4.1 flash, ctx 1048576, prompt 0.000000035, completion 0.0000001405)
+- none
 
 ## Removed
 
-- none
+- thinkingmachines/inkling-small
 
 ## Changed under the same id (swap signal)
 
-- amazon/ergo-1.0:batch: prompt 0.000000485 -> 0.0000005, completion 0.000001466 -> 0.00000133
-- deepseek/deepseek-v4.1-flash-1214: prompt 0.000000012 -> 0.00000002, completion 0.00000012 -> 0.0000001
-- google/gemma-4-26b-a4b-it: prompt 0.00000006375 -> 0.000000075, completion 0.00000019125 -> 0.000000225
-- nvidia/nemotron-3-ultra-550b-a55b: prompt 0.00000025 -> 0.0000003, completion 0.000002 -> 0.0000012
-- tencent/hy4-flash: prompt 0.00000007 -> 0.000000035, completion 0.000000281 -> 0.0000001405
-- ~deepseek/deepseek-flash-latest: prompt 0.000000012 -> 0.00000002, completion 0.00000012 -> 0.0000001
+- amazon/ergo-1.0:batch: prompt 0.0000005 -> 0.000000485, completion 0.00000133 -> 0.000001466
+- deepseek/deepseek-v4-pro-0813: prompt 0.00000132 -> 0.00000066, completion 0.00000396 -> 0.00000198
+- deepseek/deepseek-v4.1-flash-1214:batch: prompt 0.000000035 -> 0.00000003, completion 0.000000133 -> 0.000000115
+- meta-llama/llama-3.1-8b-instruct: prompt 0.00000005 -> 0.00000002, completion 0.00000008 -> 0.00000004
+- ~deepseek/deepseek-pro-latest: prompt 0.00000132 -> 0.00000066, completion 0.00000396 -> 0.00000198

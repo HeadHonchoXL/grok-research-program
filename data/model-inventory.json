@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-23 23:42 PT",
- "count": 490,
+ "fetched": "2026-12-24 05:33 PT",
+ "count": 489,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -64,8 +64,8 @@
    "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.0000005",
-   "completion": "0.00000133"
+   "prompt": "0.000000485",
+   "completion": "0.000001466"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -608,8 +608,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "created": 1786549364,
    "context_length": 1048576,
-   "prompt": "0.00000132",
-   "completion": "0.00000396"
+   "prompt": "0.00000066",
+   "completion": "0.00000198"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash",
@@ -656,8 +656,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.000000035",
-   "completion": "0.000000133"
+   "prompt": "0.00000003",
+   "completion": "0.000000115"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -1256,8 +1256,8 @@
    "name": "Meta: Llama 3.1 8B Instruct",
    "created": 1721692800,
    "context_length": 131072,
-   "prompt": "0.00000005",
-   "completion": "0.00000008"
+   "prompt": "0.00000002",
+   "completion": "0.00000004"
   },
   {
    "id": "meta-llama/llama-3.2-3b-instruct",
@@ -3348,14 +3348,6 @@
    "completion": "0.000001"
   },
   {
-   "id": "thinkingmachines/inkling-small",
-   "name": "Thinking Machines: Inkling Small",
-   "created": 1785443117,
-   "context_length": 524288,
-   "prompt": "0.00000045",
-   "completion": "0.0000012"
-  },
-  {
    "id": "thinkingmachines/inkling-small:batch",
    "name": "Thinking Machines: Inkling Small (batch)",
    "created": 1785443117,
@@ -3736,8 +3728,8 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000132",
-   "completion": "0.00000396"
+   "prompt": "0.00000066",
+   "completion": "0.00000198"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
