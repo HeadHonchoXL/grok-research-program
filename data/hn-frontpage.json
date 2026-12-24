@@ -1,27 +1,27 @@
 {
-  "fetched_at": "2026-12-24 13:47:34 PST",
+  "fetched_at": "2026-12-24 13:50:32 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51027595,
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 623
-    },
-    {
-      "rank": 2,
       "id": 51042083,
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
       "url": "https://github.com/openai/codex/issues/70477",
-      "score": 207
+      "score": 213
+    },
+    {
+      "rank": 2,
+      "id": 51027595,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 626
     },
     {
       "rank": 3,
       "id": 50991550,
       "title": "Getting Started with Open Models",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "score": 330
+      "score": 335
     },
     {
       "rank": 4,
@@ -35,14 +35,14 @@
       "id": 51042528,
       "title": "Roc is sans-io",
       "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "score": 33
+      "score": 34
     },
     {
       "rank": 6,
       "id": 51040075,
       "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
       "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "score": 140
+      "score": 141
     },
     {
       "rank": 7,
@@ -63,7 +63,7 @@
       "id": 51028540,
       "title": "Show HN: Say Sans \u2013 see how English sounds",
       "url": "https://adam.am/saysans/",
-      "score": 110
+      "score": 111
     },
     {
       "rank": 10,
