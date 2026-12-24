@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-24 08:57:03 PST",
+  "fetched_at": "2026-12-24 09:50:21 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51036197,
-      "title": "Judge bans Meta glasses in the Netherlands",
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "score": 1103
-    },
-    {
-      "rank": 2,
       "id": 51036170,
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "score": 689
+      "score": 794
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": 51039008,
       "title": "The Hackintosh Is Back",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "score": 112
+      "score": 183
+    },
+    {
+      "rank": 3,
+      "id": 51036098,
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "score": 316
     },
     {
       "rank": 4,
-      "id": 51039205,
-      "title": "Merry Christmas!",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "score": 153
-    },
-    {
-      "rank": 5,
-      "id": 51036267,
-      "title": "Meta Glasses Banned in the Netherlands",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "score": 536
-    },
-    {
-      "rank": 6,
-      "id": 51039208,
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "score": 46
-    },
-    {
-      "rank": 7,
       "id": 51033885,
       "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
       "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "score": 593
+      "score": 621
     },
     {
-      "rank": 8,
+      "rank": 5,
       "id": 51037432,
       "title": "Loyal Puli 1.5",
       "url": "https://loyal.ai/puli1.5",
-      "score": 111
+      "score": 125
     },
     {
-      "rank": 9,
+      "rank": 6,
+      "id": 51039205,
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "score": 292
+    },
+    {
+      "rank": 7,
+      "id": 51039208,
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "score": 81
+    },
+    {
+      "rank": 8,
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 1247
+      "score": 1262
+    },
+    {
+      "rank": 9,
+      "id": 51034783,
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "score": 233
     },
     {
       "rank": 10,
       "id": 51035653,
       "title": "New technology can diagnose four deadly diseases in an hour with little blood",
       "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "score": 136
+      "score": 147
     }
   ]
 }
