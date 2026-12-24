@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 19:59:11 PST",
+  "fetched_at": "2026-12-23 20:02:49 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,35 +7,35 @@
       "id": 50999769,
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 482
+      "score": 485
     },
     {
       "rank": 2,
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 977
+      "score": 978
     },
     {
       "rank": 3,
       "id": 51030446,
       "title": "I Stand with ASML",
       "url": "https://lithowar.com/stand-with-asml/",
-      "score": 135
+      "score": 136
     },
     {
       "rank": 4,
-      "id": 51032133,
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "score": 124
-    },
-    {
-      "rank": 5,
       "id": 51030873,
       "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
       "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "score": 299
+      "score": 301
+    },
+    {
+      "rank": 5,
+      "id": 51032133,
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "score": 129
     },
     {
       "rank": 6,
@@ -56,14 +56,14 @@
       "id": 51026332,
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 372
+      "score": 373
     },
     {
       "rank": 9,
       "id": 51029028,
       "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
       "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "score": 147
+      "score": 148
     },
     {
       "rank": 10,
