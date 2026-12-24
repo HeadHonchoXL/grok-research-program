@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-24 05:33 PT",
+ "fetched": "2026-12-24 11:20 PT",
  "count": 489,
  "models": [
   {
@@ -600,8 +600,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000089",
-   "completion": "0.0000015016"
+   "prompt": "0.00000087894",
+   "completion": "0.0000015146"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -656,8 +656,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000003",
-   "completion": "0.000000115"
+   "prompt": "0.000000025",
+   "completion": "0.00000015"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -1072,8 +1072,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.000000075",
-   "completion": "0.000000225"
+   "prompt": "0.00000006375",
+   "completion": "0.00000019125"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1416,8 +1416,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -1672,8 +1672,8 @@
    "name": "MoonshotAI: Kimi K3 (TEE)",
    "created": 1784215858,
    "context_length": 1048576,
-   "prompt": "0.00000185",
-   "completion": "0.0000095"
+   "prompt": "0.0000023",
+   "completion": "0.000012"
   },
   {
    "id": "morph/morph-v3-fast",
@@ -3792,8 +3792,8 @@
    "name": "MoonshotAI: Kimi Latest (TEE)",
    "created": 1777318428,
    "context_length": 1048576,
-   "prompt": "0.00000185",
-   "completion": "0.0000095"
+   "prompt": "0.0000023",
+   "completion": "0.000012"
   },
   {
    "id": "~moonshotai/kimi-pro-latest",

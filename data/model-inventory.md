@@ -1,9 +1,9 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-24 05:33 PT
+Fetched: 2026-12-24 11:20 PT
 
-model-inventory: 489 models, +0 -1 ~5
+model-inventory: 489 models, +0 -0 ~6
 
 ## Added
 
@@ -11,12 +11,13 @@ model-inventory: 489 models, +0 -1 ~5
 
 ## Removed
 
-- thinkingmachines/inkling-small
+- none
 
 ## Changed under the same id (swap signal)
 
-- amazon/ergo-1.0:batch: prompt 0.0000005 -> 0.000000485, completion 0.00000133 -> 0.000001466
-- deepseek/deepseek-v4-pro-0813: prompt 0.00000132 -> 0.00000066, completion 0.00000396 -> 0.00000198
-- deepseek/deepseek-v4.1-flash-1214:batch: prompt 0.000000035 -> 0.00000003, completion 0.000000133 -> 0.000000115
-- meta-llama/llama-3.1-8b-instruct: prompt 0.00000005 -> 0.00000002, completion 0.00000008 -> 0.00000004
-- ~deepseek/deepseek-pro-latest: prompt 0.00000132 -> 0.00000066, completion 0.00000396 -> 0.00000198
+- deepseek/deepseek-v4-pro: prompt 0.00000089 -> 0.00000087894, completion 0.0000015016 -> 0.0000015146
+- deepseek/deepseek-v4.1-flash-1214:batch: prompt 0.00000003 -> 0.000000025, completion 0.000000115 -> 0.00000015
+- google/gemma-4-26b-a4b-it: prompt 0.000000075 -> 0.00000006375, completion 0.000000225 -> 0.00000019125
+- minimax/minimax-m3.1-flash: prompt 0.00000015 -> 0.000000075, completion 0.0000006 -> 0.0000003
+- moonshotai/kimi-k3:tee: prompt 0.00000185 -> 0.0000023, completion 0.0000095 -> 0.000012
+- ~moonshotai/kimi-latest:tee: prompt 0.00000185 -> 0.0000023, completion 0.0000095 -> 0.000012
