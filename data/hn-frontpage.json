@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 01:57:55 PST",
+  "fetched_at": "2026-12-25 01:58:20 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51027595,
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 1554
+      "score": 1555
     },
     {
       "rank": 2,
@@ -35,7 +35,7 @@
       "id": 51041924,
       "title": "Backdoor in upstream anacron since Dec 2025",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "score": 541
+      "score": 542
     },
     {
       "rank": 6,
@@ -70,7 +70,7 @@
       "id": 51039205,
       "title": "Tell HN: Merry Christmas",
       "url": "https://news.ycombinator.com/item?id=51039205",
-      "score": 1326
+      "score": 1327
     }
   ]
 }
