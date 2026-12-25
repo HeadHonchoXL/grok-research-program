@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-24 11:20 PT",
+ "fetched": "2026-12-24 17:40 PT",
  "count": 489,
  "models": [
   {
@@ -600,16 +600,16 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000087894",
-   "completion": "0.0000015146"
+   "prompt": "0.00000089",
+   "completion": "0.0000015069"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "created": 1786549364,
    "context_length": 1048576,
-   "prompt": "0.00000066",
-   "completion": "0.00000198"
+   "prompt": "0.00000132",
+   "completion": "0.00000396"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash",
@@ -648,8 +648,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000002",
-   "completion": "0.0000001"
+   "prompt": "0.00000001",
+   "completion": "0.00000012"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1416,8 +1416,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -3584,8 +3584,8 @@
    "name": "Z.ai: GLM 5.3",
    "created": 1787086655,
    "context_length": 1048576,
-   "prompt": "0.0000000774",
-   "completion": "0.000001554"
+   "prompt": "0.00000045",
+   "completion": "0.000002"
   },
   {
    "id": "z-ai/glm-5.3-flash",
@@ -3712,8 +3712,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.00000002",
-   "completion": "0.0000001"
+   "prompt": "0.00000001",
+   "completion": "0.00000012"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
@@ -3728,8 +3728,8 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "created": 1789399174,
    "context_length": 1048576,
-   "prompt": "0.00000066",
-   "completion": "0.00000198"
+   "prompt": "0.00000132",
+   "completion": "0.00000396"
   },
   {
    "id": "~deepseek/deepseek-v4-flash-latest",
