@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24 23:24:15 PST",
+  "fetched_at": "2026-12-24 23:25:00 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,7 +14,7 @@
       "id": 51046440,
       "title": "Opus had silently removed full protein sequences from our mutation SFT data",
       "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "score": 235
+      "score": 236
     },
     {
       "rank": 3,
@@ -63,7 +63,7 @@
       "id": 51039205,
       "title": "Tell HN: Merry Christmas",
       "url": "https://news.ycombinator.com/item?id=51039205",
-      "score": 1199
+      "score": 1200
     },
     {
       "rank": 10,
