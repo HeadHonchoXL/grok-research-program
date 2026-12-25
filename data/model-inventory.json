@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-25 05:28 PT",
- "count": 489,
+ "fetched": "2026-12-25 11:18 PT",
+ "count": 490,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -616,16 +616,16 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "created": 1789021285,
    "context_length": 1048576,
-   "prompt": "0.00000013",
-   "completion": "0.00000059"
+   "prompt": "0.00000005",
+   "completion": "0.00000024"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "created": 1792225624,
    "context_length": 1048576,
-   "prompt": "0.000000098",
-   "completion": "0.000000294"
+   "prompt": "0.00000004",
+   "completion": "0.0000003"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -648,8 +648,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.000000013",
-   "completion": "0.00000021"
+   "prompt": "0.00000002",
+   "completion": "0.0000001"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1072,8 +1072,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.000000075",
-   "completion": "0.000000225"
+   "prompt": "0.00000005625",
+   "completion": "0.00000016875"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1416,8 +1416,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -1658,6 +1658,14 @@
    "context_length": 1048576,
    "prompt": "0.000004",
    "completion": "0.00002"
+  },
+  {
+   "id": "moonshotai/kimi-k3.2-flash",
+   "name": "MoonshotAI: Kimi K3.2 Flash",
+   "created": 1798207066,
+   "context_length": 1048576,
+   "prompt": "0.0000003",
+   "completion": "0.0000012"
   },
   {
    "id": "moonshotai/kimi-k3:batch",
@@ -3712,8 +3720,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.000000013",
-   "completion": "0.00000021"
+   "prompt": "0.00000002",
+   "completion": "0.0000001"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
