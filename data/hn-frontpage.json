@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 13:47:57 PST",
+  "fetched_at": "2026-12-25 13:49:01 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51052051,
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 391
+      "score": 393
     },
     {
       "rank": 2,
@@ -63,14 +63,14 @@
       "id": 51049398,
       "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
-      "score": 524
+      "score": 526
     },
     {
       "rank": 10,
-      "id": 51053961,
-      "title": "/visualize (open-source skill to visualize anything)",
-      "url": "https://aaryan1524.github.io/Visualize/",
-      "score": 14
+      "id": 51051890,
+      "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "score": 39
     }
   ]
 }
