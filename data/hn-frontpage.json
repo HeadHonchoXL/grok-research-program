@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24 17:20:22 PST",
+  "fetched_at": "2026-12-24 17:21:29 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,7 +14,7 @@
       "id": 50991550,
       "title": "Getting Started with Open Models",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "score": 662
+      "score": 663
     },
     {
       "rank": 3,
@@ -28,14 +28,14 @@
       "id": 51043148,
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "url": "https://calif.io/research/airdrop",
-      "score": 116
+      "score": 118
     },
     {
       "rank": 5,
       "id": 51039008,
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "score": 405
+      "score": 406
     },
     {
       "rank": 6,
