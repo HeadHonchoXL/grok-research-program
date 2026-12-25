@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24 21:03:52 PST",
+  "fetched_at": "2026-12-24 22:00:02 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51027595,
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 1251
+      "score": 1319
     },
     {
       "rank": 2,
       "id": 51045612,
       "title": "What's New in Ruby 4.1",
       "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "score": 60
+      "score": 80
     },
     {
       "rank": 3,
       "id": 50991550,
       "title": "Getting Started with Open Models",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "score": 859
+      "score": 896
     },
     {
       "rank": 4,
       "id": 51041924,
       "title": "Backdoor in upstream anacron since Dec 2025",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "score": 418
+      "score": 444
     },
     {
       "rank": 5,
-      "id": 51043148,
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "score": 209
-    },
-    {
-      "rank": 6,
       "id": 51045551,
       "title": "Zerotier Data Security Incident",
       "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "score": 42
+      "score": 61
+    },
+    {
+      "rank": 6,
+      "id": 51043148,
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "score": 232
     },
     {
       "rank": 7,
       "id": 51039205,
       "title": "Tell HN: Merry Christmas",
       "url": "https://news.ycombinator.com/item?id=51039205",
-      "score": 1077
+      "score": 1139
     },
     {
       "rank": 8,
       "id": 51039008,
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "score": 455
+      "score": 466
     },
     {
       "rank": 9,
       "id": 51036098,
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "score": 736
+      "score": 751
     },
     {
       "rank": 10,
-      "id": 51030842,
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "score": 218
+      "id": 51046440,
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "score": 17
     }
   ]
 }
