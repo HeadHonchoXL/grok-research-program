@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 02:54:02 PST",
+  "fetched_at": "2026-12-25 03:48:31 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51027595,
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 1604
+      "score": 1646
     },
     {
       "rank": 2,
       "id": 51046440,
       "title": "Opus had silently removed full protein sequences from our mutation SFT data",
       "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "score": 675
+      "score": 777
     },
     {
       "rank": 3,
       "id": 50991550,
       "title": "Getting Started with Open Models",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "score": 1111
+      "score": 1161
     },
     {
       "rank": 4,
       "id": 51045612,
       "title": "What's New in Ruby 4.1",
       "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "score": 173
+      "score": 190
     },
     {
       "rank": 5,
       "id": 51041924,
       "title": "Backdoor in upstream anacron since Dec 2025",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "score": 563
+      "score": 581
     },
     {
       "rank": 6,
       "id": 51043148,
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "url": "https://calif.io/research/airdrop",
-      "score": 325
+      "score": 343
     },
     {
       "rank": 7,
-      "id": 51046821,
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
-      "score": 42
-    },
-    {
-      "rank": 8,
       "id": 51039205,
       "title": "Tell HN: Merry Christmas",
       "url": "https://news.ycombinator.com/item?id=51039205",
-      "score": 1373
+      "score": 1392
     },
     {
-      "rank": 9,
-      "id": 51045551,
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "score": 122
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "id": 51036098,
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "score": 861
+      "score": 879
+    },
+    {
+      "rank": 9,
+      "id": 51046821,
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "url": "https://regolith-desktop.com/",
+      "score": 47
+    },
+    {
+      "rank": 10,
+      "id": 51039008,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "score": 508
     }
   ]
 }
