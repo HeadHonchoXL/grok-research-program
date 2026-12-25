@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 13:45:09 PST",
+  "fetched_at": "2026-12-25 13:47:57 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,28 +7,28 @@
       "id": 51052051,
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 387
+      "score": 391
     },
     {
       "rank": 2,
       "id": 51053272,
       "title": "I Built a Ruby Compiler",
       "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "score": 46
+      "score": 47
     },
     {
       "rank": 3,
       "id": 51050669,
       "title": "Inference Cooperative",
       "url": "https://docs.inference.coop/",
-      "score": 216
+      "score": 220
     },
     {
       "rank": 4,
       "id": 51052363,
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "score": 47
+      "score": 48
     },
     {
       "rank": 5,
@@ -39,38 +39,38 @@
     },
     {
       "rank": 6,
-      "id": 51052301,
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "score": 74
-    },
-    {
-      "rank": 7,
       "id": 51049767,
       "title": "Post-Millennium Problem 1",
       "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "score": 27
+      "score": 31
+    },
+    {
+      "rank": 7,
+      "id": 51052301,
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "score": 78
     },
     {
       "rank": 8,
-      "id": 51049398,
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "score": 523
-    },
-    {
-      "rank": 9,
       "id": 51053511,
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "url": "https://github.com/daedlock/hyperbox",
-      "score": 22
+      "score": 24
+    },
+    {
+      "rank": 9,
+      "id": 51049398,
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "score": 524
     },
     {
       "rank": 10,
-      "id": 51050196,
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "score": 446
+      "id": 51053961,
+      "title": "/visualize (open-source skill to visualize anything)",
+      "url": "https://aaryan1524.github.io/Visualize/",
+      "score": 14
     }
   ]
 }
