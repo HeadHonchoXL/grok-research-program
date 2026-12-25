@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 07:54:27 PST",
+  "fetched_at": "2026-12-25 07:55:05 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 51050196,
       "title": "Found a backdoor on my NixOS laptop",
       "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "score": 112
+      "score": 114
     },
     {
       "rank": 2,
       "id": 51049398,
       "title": "The Grug Brained Developer",
       "url": "https://grugbrain.dev/",
-      "score": 273
+      "score": 274
     },
     {
       "rank": 3,
@@ -49,14 +49,14 @@
       "id": 51048937,
       "title": "Opus disagreed with my decisions changed my project and lied about it",
       "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "score": 412
+      "score": 413
     },
     {
       "rank": 8,
       "id": 51027595,
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 1804
+      "score": 1805
     },
     {
       "rank": 9,
