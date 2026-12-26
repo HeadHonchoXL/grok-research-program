@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 19:57:51 PST",
+  "fetched_at": "2026-12-25 19:58:42 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 51052051,
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 826
+      "score": 827
     },
     {
       "rank": 2,
       "id": 51053147,
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "url": "https://news.ycombinator.com/item?id=51053147",
-      "score": 227
+      "score": 228
     },
     {
       "rank": 3,
@@ -67,10 +67,10 @@
     },
     {
       "rank": 10,
-      "id": 51056331,
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "score": 8
+      "id": 51049398,
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "score": 598
     }
   ]
 }
