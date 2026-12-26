@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 20:55:01 PST",
+  "fetched_at": "2026-12-25 21:50:38 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51052051,
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 867
+      "score": 906
     },
     {
       "rank": 2,
       "id": 51053147,
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "url": "https://news.ycombinator.com/item?id=51053147",
-      "score": 261
+      "score": 285
     },
     {
       "rank": 3,
       "id": 51055742,
       "title": "Thin NbP wires outperform copper in computer chips",
       "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "score": 31
+      "score": 48
     },
     {
       "rank": 4,
-      "id": 51050669,
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "score": 322
+      "id": 51054158,
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "score": 187
     },
     {
       "rank": 5,
-      "id": 51052363,
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "score": 148
+      "id": 51050669,
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "score": 332
     },
     {
       "rank": 6,
-      "id": 51054657,
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "score": 73
+      "id": 51052363,
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "score": 151
     },
     {
       "rank": 7,
-      "id": 51053272,
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "score": 120
+      "id": 51057482,
+      "title": "Goodbye, Indie Hacking",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "score": 43
     },
     {
       "rank": 8,
-      "id": 51056331,
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "score": 21
+      "id": 51054657,
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "score": 79
     },
     {
       "rank": 9,
-      "id": 51053511,
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "score": 144
+      "id": 51046184,
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "score": 143
     },
     {
       "rank": 10,
-      "id": 51056536,
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "url": "https://mindstalk.net/vinge/vinge-sing.html",
-      "score": 13
+      "id": 51049398,
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "score": 617
     }
   ]
 }
