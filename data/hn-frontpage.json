@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-26 07:46:11 PST",
+  "fetched_at": "2026-12-26 08:45:53 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51062125,
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "score": 19
+      "id": 51062875,
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "score": 52
     },
     {
       "rank": 2,
-      "id": 51061402,
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "url": "https://status.gem.com",
-      "score": 31
+      "id": 51061881,
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "score": 198
     },
     {
       "rank": 3,
-      "id": 51060641,
-      "title": "Simpler, Faster, Alternative to Nix",
-      "url": "https://namios.dev/#",
-      "score": 150
+      "id": 51062716,
+      "title": "Global Blackboard service outage due to security incident",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "score": 13
     },
     {
       "rank": 4,
-      "id": 51059526,
-      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "score": 158
+      "id": 51061402,
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "score": 48
     },
     {
       "rank": 5,
-      "id": 51052051,
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 1300
+      "id": 51062162,
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "score": 120
     },
     {
       "rank": 6,
-      "id": 51060623,
-      "title": "Lost our home in Georgia to eminent domain for a data center",
-      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-      "score": 181
+      "id": 51060641,
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "score": 183
     },
     {
       "rank": 7,
-      "id": 51054158,
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "score": 736
+      "id": 51059526,
+      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "score": 173
     },
     {
       "rank": 8,
-      "id": 51053147,
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "score": 532
+      "id": 51062125,
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "score": 108
     },
     {
       "rank": 9,
-      "id": 51061295,
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "score": 38
+      "id": 51052051,
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "score": 1315
     },
     {
       "rank": 10,
-      "id": 51062008,
-      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "score": 24
+      "id": 51061126,
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "score": 64
     }
   ]
 }
