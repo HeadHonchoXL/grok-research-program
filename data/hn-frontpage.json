@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26 06:44:16 PST",
+  "fetched_at": "2026-12-26 07:42:24 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51060641,
       "title": "Simpler, Faster, Alternative to Nix",
       "url": "https://namios.dev/#",
-      "score": 96
+      "score": 145
     },
     {
       "rank": 2,
-      "id": 51059526,
-      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "score": 129
+      "id": 51061402,
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "score": 29
     },
     {
       "rank": 3,
-      "id": 51060623,
-      "title": "Lost our home in Georgia to eminent domain for a data center",
-      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-      "score": 93
+      "id": 51062125,
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "score": 11
     },
     {
       "rank": 4,
-      "id": 51052051,
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 1277
+      "id": 51059526,
+      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "score": 154
     },
     {
       "rank": 5,
-      "id": 51061126,
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "score": 18
+      "id": 51052051,
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "score": 1298
     },
     {
       "rank": 6,
-      "id": 51053147,
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "score": 513
+      "id": 51060623,
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "score": 176
     },
     {
       "rank": 7,
       "id": 51054158,
       "title": "End of an Era",
       "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "score": 676
+      "score": 730
     },
     {
       "rank": 8,
-      "id": 51060935,
-      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
-      "score": 34
+      "id": 51053147,
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "score": 532
     },
     {
       "rank": 9,
-      "id": 51058181,
-      "title": "Happy Eyeballs v3 in Firefox",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "score": 112
+      "id": 51061126,
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "score": 38
     },
     {
       "rank": 10,
-      "id": 51058956,
-      "title": "Glibc cbrt is not monotonic",
-      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-      "score": 40
+      "id": 51061295,
+      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+      "score": 32
     }
   ]
 }
