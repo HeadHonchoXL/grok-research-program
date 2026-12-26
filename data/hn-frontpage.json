@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-26 05:51:25 PST",
+  "fetched_at": "2026-12-26 06:44:16 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51059526,
-      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "score": 109
-    },
-    {
-      "rank": 2,
       "id": 51060641,
       "title": "Simpler, Faster, Alternative to Nix",
       "url": "https://namios.dev/#",
-      "score": 29
+      "score": 96
+    },
+    {
+      "rank": 2,
+      "id": 51059526,
+      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "score": 129
     },
     {
       "rank": 3,
-      "id": 51052051,
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 1261
+      "id": 51060623,
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "score": 93
     },
     {
       "rank": 4,
-      "id": 51053147,
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "score": 494
+      "id": 51052051,
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "score": 1277
     },
     {
       "rank": 5,
-      "id": 51054158,
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "score": 617
+      "id": 51061126,
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "score": 18
     },
     {
       "rank": 6,
-      "id": 51058181,
-      "title": "Happy Eyeballs v3 in Firefox",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "score": 102
+      "id": 51053147,
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "score": 513
     },
     {
       "rank": 7,
-      "id": 51058956,
-      "title": "Glibc cbrt is not monotonic",
-      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-      "score": 27
+      "id": 51054158,
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "score": 676
     },
     {
       "rank": 8,
-      "id": 51055742,
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "score": 107
+      "id": 51060935,
+      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+      "score": 34
     },
     {
       "rank": 9,
-      "id": 51060154,
-      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-      "url": "https://9mothers.com/careers",
-      "score": 1
+      "id": 51058181,
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "score": 112
     },
     {
       "rank": 10,
-      "id": 51050669,
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "score": 396
+      "id": 51058956,
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "score": 40
     }
   ]
 }
