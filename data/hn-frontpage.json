@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26 01:50:31 PST",
+  "fetched_at": "2026-12-26 01:51:05 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,7 +14,7 @@
       "id": 51058181,
       "title": "Happy Eyeballs v3 in Firefox",
       "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "score": 28
+      "score": 29
     },
     {
       "rank": 3,
@@ -70,7 +70,7 @@
       "id": 51046184,
       "title": "A proposal for a new KDE design system",
       "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "score": 201
+      "score": 203
     }
   ]
 }
