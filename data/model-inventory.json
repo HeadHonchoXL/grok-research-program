@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-25 17:35 PT",
- "count": 490,
+ "fetched": "2026-12-25 23:33 PT",
+ "count": 491,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -616,8 +616,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "created": 1789021285,
    "context_length": 1048576,
-   "prompt": "0.00000005",
-   "completion": "0.00000024"
+   "prompt": "0.00000013",
+   "completion": "0.00000059"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -1096,8 +1096,8 @@
    "name": "Google: Gemma 4 31B",
    "created": 1775148486,
    "context_length": 262144,
-   "prompt": "0.000000089",
-   "completion": "0.000000148"
+   "prompt": "0.000000069",
+   "completion": "0.000000116"
   },
   {
    "id": "google/gemma-4-31b-it:free",
@@ -3290,6 +3290,14 @@
    "context_length": 1048576,
    "prompt": "0.000000035",
    "completion": "0.0000001405"
+  },
+  {
+   "id": "tencent/hy4.1-flash:tee",
+   "name": "Tencent: Hy4.1 flash (TEE)",
+   "created": 1798084902,
+   "context_length": 1048576,
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "thedrummer/cydonia-24b-v4.1",
