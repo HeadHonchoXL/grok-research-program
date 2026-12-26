@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 17:11:28 PST",
+  "fetched_at": "2026-12-25 17:16:52 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,49 +7,49 @@
       "id": 51052051,
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 696
+      "score": 701
     },
     {
       "rank": 2,
       "id": 51053147,
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "url": "https://news.ycombinator.com/item?id=51053147",
-      "score": 136
+      "score": 141
     },
     {
       "rank": 3,
       "id": 51054657,
       "title": "150 Years of the Telephone",
       "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "score": 41
+      "score": 44
     },
     {
       "rank": 4,
       "id": 51052363,
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "score": 116
+      "score": 118
     },
     {
       "rank": 5,
       "id": 51050669,
       "title": "Inference Cooperative",
       "url": "https://docs.inference.coop/",
-      "score": 285
+      "score": 287
     },
     {
       "rank": 6,
       "id": 51055600,
       "title": "Bash is the only tool a coding agent needs",
       "url": "https://ytimesy.com/blog/bash-only",
-      "score": 7
+      "score": 9
     },
     {
       "rank": 7,
       "id": 51053511,
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "url": "https://github.com/daedlock/hyperbox",
-      "score": 105
+      "score": 107
     },
     {
       "rank": 8,
@@ -70,7 +70,7 @@
       "id": 51054983,
       "title": "Evil Attractor States in LLMs",
       "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "score": 20
+      "score": 24
     }
   ]
 }
