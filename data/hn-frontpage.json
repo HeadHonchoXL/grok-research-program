@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26 05:00:00 PST",
+  "fetched_at": "2026-12-26 05:00:27 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -21,21 +21,21 @@
       "id": 51053147,
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "url": "https://news.ycombinator.com/item?id=51053147",
-      "score": 475
+      "score": 476
     },
     {
       "rank": 4,
       "id": 51054158,
       "title": "End of an Era",
       "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "score": 562
+      "score": 563
     },
     {
       "rank": 5,
       "id": 51058181,
       "title": "Happy Eyeballs v3 in Firefox",
       "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "score": 94
+      "score": 95
     },
     {
       "rank": 6,
@@ -46,17 +46,17 @@
     },
     {
       "rank": 7,
-      "id": 51058031,
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "score": 94
-    },
-    {
-      "rank": 8,
       "id": 51060154,
       "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
       "url": "https://9mothers.com/careers",
       "score": 1
+    },
+    {
+      "rank": 8,
+      "id": 51058031,
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "score": 94
     },
     {
       "rank": 9,
