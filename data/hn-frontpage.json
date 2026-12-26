@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 15:41:47 PST",
+  "fetched_at": "2026-12-25 17:11:28 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51052051,
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 585
+      "score": 696
     },
     {
       "rank": 2,
-      "id": 51054657,
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "score": 20
-    },
-    {
-      "rank": 3,
       "id": 51053147,
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "url": "https://news.ycombinator.com/item?id=51053147",
-      "score": 69
+      "score": 136
+    },
+    {
+      "rank": 3,
+      "id": 51054657,
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "score": 41
     },
     {
       "rank": 4,
       "id": 51052363,
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "score": 89
+      "score": 116
     },
     {
       "rank": 5,
       "id": 51050669,
       "title": "Inference Cooperative",
       "url": "https://docs.inference.coop/",
-      "score": 263
+      "score": 285
     },
     {
       "rank": 6,
-      "id": 51053272,
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "score": 72
+      "id": 51055600,
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "score": 7
     },
     {
       "rank": 7,
-      "id": 51054158,
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "score": 39
-    },
-    {
-      "rank": 8,
       "id": 51053511,
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "url": "https://github.com/daedlock/hyperbox",
-      "score": 83
+      "score": 105
+    },
+    {
+      "rank": 8,
+      "id": 51053272,
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "score": 89
     },
     {
       "rank": 9,
       "id": 51051998,
       "title": "World's largest telescope dome perform its first half-turn",
       "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "score": 53
+      "score": 70
     },
     {
       "rank": 10,
-      "id": 51049767,
-      "title": "Post-Millennium Problem 1",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "score": 78
+      "id": 51054983,
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "score": 20
     }
   ]
 }
