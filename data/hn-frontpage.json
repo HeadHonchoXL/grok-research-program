@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 19:54:57 PST",
+  "fetched_at": "2026-12-25 19:57:51 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 51052051,
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 825
+      "score": 826
     },
     {
       "rank": 2,
       "id": 51053147,
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "url": "https://news.ycombinator.com/item?id=51053147",
-      "score": 225
+      "score": 227
     },
     {
       "rank": 3,
@@ -32,17 +32,17 @@
     },
     {
       "rank": 5,
-      "id": 51055742,
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "score": 17
-    },
-    {
-      "rank": 6,
       "id": 51052363,
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "score": 135
+    },
+    {
+      "rank": 6,
+      "id": 51055742,
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "score": 17
     },
     {
       "rank": 7,
