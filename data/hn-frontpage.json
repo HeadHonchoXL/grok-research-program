@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 10:53:34 PST",
+  "fetched_at": "2026-12-27 10:56:30 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 51075712,
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 136
+      "score": 139
     },
     {
       "rank": 2,
       "id": 51074546,
       "title": "Pulling Up the Ladder, Locking Down the Future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 218
+      "score": 223
     },
     {
       "rank": 3,
@@ -35,14 +35,14 @@
       "id": 51073734,
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "url": "https://tinyapps.org/",
-      "score": 201
+      "score": 202
     },
     {
       "rank": 6,
       "id": 51074580,
       "title": "Model_Citizens: 40th Chaos Communication Congress",
       "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "score": 102
+      "score": 104
     },
     {
       "rank": 7,
@@ -56,7 +56,7 @@
       "id": 51035710,
       "title": "I spent 4 days trying to fake a human mouse",
       "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "score": 249
+      "score": 250
     },
     {
       "rank": 9,
@@ -70,7 +70,7 @@
       "id": 51071146,
       "title": "Dav1d 1.6.0 Concorde",
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "score": 235
+      "score": 236
     }
   ]
 }
