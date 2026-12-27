@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-26 23:59:24 PST",
+  "fetched_at": "2026-12-27 00:53:11 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51062875,
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 976
-    },
-    {
-      "rank": 2,
       "id": 51071146,
       "title": "Dav1d 1.6.0 Concorde",
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "score": 22
+      "score": 67
+    },
+    {
+      "rank": 2,
+      "id": 51062875,
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "score": 1001
     },
     {
       "rank": 3,
       "id": 51065904,
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 227
+      "score": 257
     },
     {
       "rank": 4,
       "id": 51071138,
       "title": "Stryker \u2013 What is mutation testing?",
       "url": "https://stryker-mutator.io/docs/",
-      "score": 21
+      "score": 33
     },
     {
       "rank": 5,
       "id": 51070087,
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "score": 67
+      "score": 83
     },
     {
       "rank": 6,
       "id": 51033495,
       "title": "Revisiting Windows NT circa April 1991",
       "url": "https://www.pcjs.org/blog/2026/12/21/",
-      "score": 42
+      "score": 51
     },
     {
       "rank": 7,
-      "id": 51035138,
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "score": 18
-    },
-    {
-      "rank": 8,
-      "id": 51070392,
-      "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "score": 43
-    },
-    {
-      "rank": 9,
       "id": 51070142,
       "title": "Dither is a programming language for creative coding",
       "url": "https://dither-lang.netlify.app/",
-      "score": 58
+      "score": 71
+    },
+    {
+      "rank": 8,
+      "id": 51035138,
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "score": 29
+    },
+    {
+      "rank": 9,
+      "id": 51070459,
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "score": 31
     },
     {
       "rank": 10,
-      "id": 51061881,
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 1621
+      "id": 51070392,
+      "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "score": 52
     }
   ]
 }
