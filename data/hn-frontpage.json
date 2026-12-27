@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 04:58:50 PST",
+  "fetched_at": "2026-12-27 05:03:25 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 51072633,
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
       "url": "https://eprint.iacr.org/2026/3595",
-      "score": 111
+      "score": 116
     },
     {
       "rank": 2,
       "id": 51072336,
       "title": "Asahi Linux Progress Linux 7.4",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "score": 105
+      "score": 110
     },
     {
       "rank": 3,
@@ -35,7 +35,7 @@
       "id": 51065904,
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 384
+      "score": 388
     },
     {
       "rank": 6,
@@ -49,21 +49,21 @@
       "id": 51072023,
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
-      "score": 166
+      "score": 171
     },
     {
       "rank": 8,
+      "id": 51072509,
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "score": 12
+    },
+    {
+      "rank": 9,
       "id": 51070087,
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "score": 121
-    },
-    {
-      "rank": 9,
-      "id": 51072509,
-      "title": "He was one of the World's most wanted men. So he bought a west African country",
-      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-      "score": 10
     },
     {
       "rank": 10,
