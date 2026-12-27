@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 10:56:30 PST",
+  "fetched_at": "2026-12-27 10:56:55 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 51075712,
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 139
+      "score": 141
     },
     {
       "rank": 2,
       "id": 51074546,
       "title": "Pulling Up the Ladder, Locking Down the Future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 223
+      "score": 226
     },
     {
       "rank": 3,
@@ -28,7 +28,7 @@
       "id": 51072633,
       "title": "New Collision Attacks on SHA-512",
       "url": "https://eprint.iacr.org/2026/3595",
-      "score": 413
+      "score": 414
     },
     {
       "rank": 5,
@@ -42,7 +42,7 @@
       "id": 51074580,
       "title": "Model_Citizens: 40th Chaos Communication Congress",
       "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "score": 104
+      "score": 105
     },
     {
       "rank": 7,
@@ -63,7 +63,7 @@
       "id": 51036693,
       "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
       "url": "https://github.com/LewisOrton/tailremote",
-      "score": 70
+      "score": 71
     },
     {
       "rank": 10,
