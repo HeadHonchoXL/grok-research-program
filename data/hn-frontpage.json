@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 13:46:16 PST",
+  "fetched_at": "2026-12-27 13:46:42 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51074546,
       "title": "Pulling Up the Ladder, Locking Down the Future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 540
+      "score": 542
     },
     {
       "rank": 2,
