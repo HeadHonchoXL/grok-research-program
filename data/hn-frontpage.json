@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 01:52:36 PST",
+  "fetched_at": "2026-12-27 01:53:42 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51071146,
       "title": "Dav1d 1.6.0 Concorde",
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "score": 104
+      "score": 105
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 51065904,
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 299
+      "score": 300
     },
     {
       "rank": 4,
@@ -49,7 +49,7 @@
       "id": 51070142,
       "title": "Dither is a programming language for creative coding",
       "url": "https://dither-lang.netlify.app/",
-      "score": 86
+      "score": 88
     },
     {
       "rank": 8,
