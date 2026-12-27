@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26 20:00:42 PST",
+  "fetched_at": "2026-12-26 20:01:35 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,14 +14,14 @@
       "id": 51065904,
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 45
+      "score": 46
     },
     {
       "rank": 3,
       "id": 51061881,
       "title": "Tell HN: Everyone is building something and no one is using anything",
       "url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 1437
+      "score": 1438
     },
     {
       "rank": 4,
@@ -42,7 +42,7 @@
       "id": 51069516,
       "title": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
       "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "score": 11
+      "score": 12
     },
     {
       "rank": 7,
