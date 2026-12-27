@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-27 07:46:48 PST",
+  "fetched_at": "2026-12-27 08:46:17 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51074534,
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "score": 49
-    },
-    {
-      "rank": 2,
       "id": 51072633,
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
       "url": "https://eprint.iacr.org/2026/3595",
-      "score": 272
+      "score": 327
+    },
+    {
+      "rank": 2,
+      "id": 51073598,
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "score": 115
     },
     {
       "rank": 3,
       "id": 51073734,
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "url": "https://tinyapps.org/",
-      "score": 55
+      "score": 113
     },
     {
       "rank": 4,
-      "id": 51073598,
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "score": 44
+      "id": 51074580,
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "score": 42
     },
     {
       "rank": 5,
       "id": 51072336,
       "title": "Asahi Linux Progress Linux 7.4",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "score": 227
+      "score": 270
     },
     {
       "rank": 6,
-      "id": 51035710,
-      "title": "I spent 4 days trying to fake a human mouse",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "score": 166
-    },
-    {
-      "rank": 7,
-      "id": 51036693,
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "score": 29
-    },
-    {
-      "rank": 8,
       "id": 51072509,
       "title": "He was one of the World's most wanted men. So he bought a west African country",
       "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-      "score": 101
+      "score": 145
+    },
+    {
+      "rank": 7,
+      "id": 51074176,
+      "title": "Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "score": 25
+    },
+    {
+      "rank": 8,
+      "id": 51035710,
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "score": 195
     },
     {
       "rank": 9,
-      "id": 51073273,
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "url": "https://news.ycombinator.com/item?id=51073273",
-      "score": 97
+      "id": 51036693,
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "score": 39
     },
     {
       "rank": 10,
       "id": 51071146,
       "title": "Dav1d 1.6.0 Concorde",
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "score": 204
+      "score": 218
     }
   ]
 }
