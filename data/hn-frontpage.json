@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 05:03:25 PST",
+  "fetched_at": "2026-12-27 05:03:56 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51072633,
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
       "url": "https://eprint.iacr.org/2026/3595",
-      "score": 116
+      "score": 117
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 51071146,
       "title": "Dav1d 1.6.0 Concorde",
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "score": 169
+      "score": 170
     },
     {
       "rank": 4,
@@ -49,7 +49,7 @@
       "id": 51072023,
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
-      "score": 171
+      "score": 172
     },
     {
       "rank": 8,
@@ -70,7 +70,7 @@
       "id": 51035138,
       "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
       "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "score": 82
+      "score": 83
     }
   ]
 }
