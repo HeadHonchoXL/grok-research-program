@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 07:46:02 PST",
+  "fetched_at": "2026-12-27 07:46:48 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -28,7 +28,7 @@
       "id": 51073598,
       "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "score": 43
+      "score": 44
     },
     {
       "rank": 5,
@@ -42,7 +42,7 @@
       "id": 51035710,
       "title": "I spent 4 days trying to fake a human mouse",
       "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "score": 165
+      "score": 166
     },
     {
       "rank": 7,
