@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 10:56:55 PST",
+  "fetched_at": "2026-12-27 11:45:25 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51075712,
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 141
+      "score": 212
     },
     {
       "rank": 2,
       "id": 51074546,
       "title": "Pulling Up the Ladder, Locking Down the Future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 226
+      "score": 323
     },
     {
       "rank": 3,
       "id": 51073598,
       "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "score": 226
+      "score": 250
     },
     {
       "rank": 4,
       "id": 51072633,
       "title": "New Collision Attacks on SHA-512",
       "url": "https://eprint.iacr.org/2026/3595",
-      "score": 414
+      "score": 431
     },
     {
       "rank": 5,
       "id": 51073734,
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "url": "https://tinyapps.org/",
-      "score": 202
+      "score": 222
     },
     {
       "rank": 6,
       "id": 51074580,
       "title": "Model_Citizens: 40th Chaos Communication Congress",
       "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "score": 105
+      "score": 124
     },
     {
       "rank": 7,
       "id": 51072336,
       "title": "Asahi Linux Progress Linux 7.4",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "score": 341
+      "score": 360
     },
     {
       "rank": 8,
-      "id": 51035710,
-      "title": "I spent 4 days trying to fake a human mouse",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "score": 250
+      "id": 51024725,
+      "title": "Predictive store forwarding on Zen 3",
+      "url": "https://hexrat.cc/pages/blog/2026_12_23",
+      "score": 21
     },
     {
       "rank": 9,
-      "id": 51036693,
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "score": 71
+      "id": 51076855,
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "score": 32
     },
     {
       "rank": 10,
-      "id": 51071146,
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "score": 236
+      "id": 51035710,
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "score": 272
     }
   ]
 }
