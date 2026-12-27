@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-26 11:13 PT",
- "count": 493,
+ "fetched": "2026-12-26 17:35 PT",
+ "count": 495,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -64,8 +64,8 @@
    "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.0000005",
-   "completion": "0.000001286"
+   "prompt": "0.000000485",
+   "completion": "0.000001466"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -564,6 +564,14 @@
    "completion": "0.00000041"
   },
   {
+   "id": "deepseek/deepseek-v3.2:tee",
+   "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+   "created": 1764594642,
+   "context_length": 163840,
+   "prompt": "0.00000026",
+   "completion": "0.00000042"
+  },
+  {
    "id": "deepseek/deepseek-v4-flash",
    "name": "DeepSeek: DeepSeek V4 Flash 0423",
    "created": 1777000666,
@@ -624,8 +632,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "created": 1792225624,
    "context_length": 1048576,
-   "prompt": "0.000000045",
-   "completion": "0.00000025"
+   "prompt": "0.00000004",
+   "completion": "0.0000003"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -640,8 +648,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
    "created": 1792225624,
    "context_length": 1048576,
-   "prompt": "0.00000021",
-   "completion": "0.0000011"
+   "prompt": "0.0000003",
+   "completion": "0.0000012"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -1057,7 +1065,7 @@
    "created": 1741756359,
    "context_length": 131072,
    "prompt": "0.00000008",
-   "completion": "0.00000016"
+   "completion": "0.00000045"
   },
   {
    "id": "google/gemma-3-4b-it",
@@ -1416,8 +1424,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -2516,6 +2524,14 @@
    "completion": "0.000000136"
   },
   {
+   "id": "openai/gpt-oss-120b:tee",
+   "name": "OpenAI: gpt-oss-120b (TEE)",
+   "created": 1754414231,
+   "context_length": 131072,
+   "prompt": "0.00000009",
+   "completion": "0.00000036"
+  },
+  {
    "id": "openai/gpt-oss-20b",
    "name": "OpenAI: gpt-oss-20b",
    "created": 1754414229,
@@ -3016,8 +3032,8 @@
    "name": "Qwen: Qwen3.8 27B",
    "created": 1786722910,
    "context_length": 1024000,
-   "prompt": "0.00000006",
-   "completion": "0.00000196"
+   "prompt": "0.00000004",
+   "completion": "0.0000023"
   },
   {
    "id": "qwen/qwen3.8-27b:batch",
