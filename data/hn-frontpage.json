@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26 19:58:11 PST",
+  "fetched_at": "2026-12-26 20:00:42 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,42 +7,42 @@
       "id": 51062875,
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 850
+      "score": 852
     },
     {
       "rank": 2,
       "id": 51065904,
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 42
+      "score": 45
     },
     {
       "rank": 3,
+      "id": 51061881,
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "score": 1437
+    },
+    {
+      "rank": 4,
       "id": 51066798,
       "title": "Is buffer overflow detection already clean in Qwen3-32B?",
       "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
       "score": 136
     },
     {
-      "rank": 4,
-      "id": 51061881,
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 1434
-    },
-    {
       "rank": 5,
       "id": 51066416,
       "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
       "url": "https://ukpirateradio.co.uk/",
-      "score": 144
+      "score": 146
     },
     {
       "rank": 6,
       "id": 51069516,
       "title": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
       "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "score": 10
+      "score": 11
     },
     {
       "rank": 7,
@@ -56,7 +56,7 @@
       "id": 51069573,
       "title": "Show HN: An ESP32 Car Gauge",
       "url": "https://github.com/zhengnanli/round-gauge",
-      "score": 19
+      "score": 20
     },
     {
       "rank": 9,
@@ -70,7 +70,7 @@
       "id": 51069669,
       "title": "Ask HN: How Would AI Smell?",
       "url": "https://news.ycombinator.com/item?id=51069669",
-      "score": 20
+      "score": 22
     }
   ]
 }
