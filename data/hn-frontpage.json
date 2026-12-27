@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26 17:11:54 PST",
+  "fetched_at": "2026-12-26 17:16:58 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,28 +7,28 @@
       "id": 51062875,
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 760
+      "score": 764
     },
     {
       "rank": 2,
       "id": 51066798,
       "title": "Is buffer overflow detection already clean in Qwen3-32B?",
       "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "score": 110
+      "score": 111
     },
     {
       "rank": 3,
       "id": 51066416,
       "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
       "url": "https://ukpirateradio.co.uk/",
-      "score": 124
+      "score": 126
     },
     {
       "rank": 4,
       "id": 51061881,
       "title": "Tell HN: Everyone is building something and no one is using anything",
       "url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 1260
+      "score": 1269
     },
     {
       "rank": 5,
@@ -39,38 +39,38 @@
     },
     {
       "rank": 6,
-      "id": 51066178,
-      "title": "C/C++: Faster Than Light Compiler",
-      "url": "https://rysana.com/ftlc",
-      "score": 109
-    },
-    {
-      "rank": 7,
       "id": 51068052,
       "title": "The Art of the Holzhausen",
       "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-      "score": 22
+      "score": 23
+    },
+    {
+      "rank": 7,
+      "id": 51066178,
+      "title": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "score": 110
     },
     {
       "rank": 8,
       "id": 51057952,
       "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
       "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "score": 159
+      "score": 160
     },
     {
       "rank": 9,
       "id": 51063954,
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "score": 138
+      "score": 140
     },
     {
       "rank": 10,
       "id": 51061657,
       "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "score": 256
+      "score": 258
     }
   ]
 }
