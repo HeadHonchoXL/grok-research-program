@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 13:49:06 PST",
+  "fetched_at": "2026-12-28 13:52:32 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,42 +7,42 @@
       "id": 51093837,
       "title": "Time to DeClaude",
       "url": "https://de-claude.net/",
-      "score": 324
+      "score": 340
     },
     {
       "rank": 2,
       "id": 51093501,
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "score": 282
+      "score": 288
     },
     {
       "rank": 3,
       "id": 51093851,
       "title": "Check if Claude's trojan ran on your device",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 207
+      "score": 211
     },
     {
       "rank": 4,
       "id": 51092981,
       "title": "What will enter the public domain in 2027?",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "score": 147
+      "score": 148
     },
     {
       "rank": 5,
       "id": 51090336,
       "title": "Claymation with Three.js",
       "url": "https://github.com/fournarin/claymation",
-      "score": 462
+      "score": 464
     },
     {
       "rank": 6,
       "id": 51090466,
       "title": "Major breach of Ansible's official registry",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "score": 327
+      "score": 328
     },
     {
       "rank": 7,
@@ -56,21 +56,21 @@
       "id": 51093131,
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 74
+      "score": 79
     },
     {
       "rank": 9,
       "id": 51087429,
       "title": "OpenSSH 10.7",
       "url": "https://www.openssh.org/releasenotes.html",
-      "score": 455
+      "score": 456
     },
     {
       "rank": 10,
       "id": 51093092,
       "title": "Old cRPGs on a Cheap Plastic Handheld",
       "url": "https://max.engineer/miyoo-flip-crpgs",
-      "score": 39
+      "score": 41
     }
   ]
 }
