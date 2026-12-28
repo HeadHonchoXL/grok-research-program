@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 13:52:32 PST",
+  "fetched_at": "2026-12-28 13:52:57 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 51093837,
       "title": "Time to DeClaude",
       "url": "https://de-claude.net/",
-      "score": 340
+      "score": 347
     },
     {
       "rank": 2,
       "id": 51093501,
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "score": 288
+      "score": 289
     },
     {
       "rank": 3,
       "id": 51093851,
       "title": "Check if Claude's trojan ran on your device",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 211
+      "score": 213
     },
     {
       "rank": 4,
@@ -35,7 +35,7 @@
       "id": 51090336,
       "title": "Claymation with Three.js",
       "url": "https://github.com/fournarin/claymation",
-      "score": 464
+      "score": 465
     },
     {
       "rank": 6,
@@ -56,7 +56,7 @@
       "id": 51093131,
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 79
+      "score": 81
     },
     {
       "rank": 9,
