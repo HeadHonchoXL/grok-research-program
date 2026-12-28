@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 07:59:38 PST",
+  "fetched_at": "2026-12-28 08:00:35 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51087429,
       "title": "OpenSSH 10.7 Released",
       "url": "https://www.openssh.org/releasenotes.html",
-      "score": 226
+      "score": 227
     },
     {
       "rank": 2,
@@ -28,14 +28,14 @@
       "id": 51086990,
       "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
       "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "score": 89
+      "score": 90
     },
     {
       "rank": 5,
       "id": 51086611,
       "title": "Anthropic is stealing researchers' work worldwide\u2013and banning their accounts",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "score": 527
+      "score": 529
     },
     {
       "rank": 6,
@@ -49,7 +49,7 @@
       "id": 51081074,
       "title": "Writing Leads to Thinking",
       "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 633
+      "score": 634
     },
     {
       "rank": 8,
