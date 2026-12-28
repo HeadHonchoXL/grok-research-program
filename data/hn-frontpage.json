@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 02:15:38 PST",
+  "fetched_at": "2026-12-28 02:16:34 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51083345,
       "title": "I'm Exhausted",
       "url": "https://news.ycombinator.com/item?id=51083345",
-      "score": 399
+      "score": 401
     },
     {
       "rank": 2,
@@ -39,17 +39,17 @@
     },
     {
       "rank": 6,
+      "id": 51080837,
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 1459
+    },
+    {
+      "rank": 7,
       "id": 51083908,
       "title": "Playing Chess with Astra and Fable",
       "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
       "score": 41
-    },
-    {
-      "rank": 7,
-      "id": 51080837,
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 1456
     },
     {
       "rank": 8,
@@ -63,7 +63,7 @@
       "id": 51084326,
       "title": "US Has Attacked Cuba",
       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "score": 53
+      "score": 57
     },
     {
       "rank": 10,
