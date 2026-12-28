@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-28 01:13:20 PST",
+  "fetched_at": "2026-12-28 02:15:11 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51081074,
-      "title": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 347
-    },
-    {
-      "rank": 2,
       "id": 51083345,
       "title": "I'm Exhausted",
       "url": "https://news.ycombinator.com/item?id=51083345",
-      "score": 130
+      "score": 397
+    },
+    {
+      "rank": 2,
+      "id": 51081074,
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "score": 411
     },
     {
       "rank": 3,
       "id": 51080048,
       "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
       "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 477
+      "score": 512
     },
     {
       "rank": 4,
-      "id": 51074546,
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1436
+      "id": 51084032,
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "score": 32
     },
     {
       "rank": 5,
-      "id": 51081476,
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "url": "https://it.arizona.edu/incident",
-      "score": 92
+      "id": 51074546,
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "score": 1475
     },
     {
       "rank": 6,
-      "id": 51080837,
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 1297
-    },
-    {
-      "rank": 7,
-      "id": 51079983,
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
-      "score": 150
-    },
-    {
-      "rank": 8,
       "id": 51083908,
       "title": "Playing Chess with Astra and Fable",
       "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-      "score": 13
+      "score": 41
+    },
+    {
+      "rank": 7,
+      "id": 51080837,
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 1455
+    },
+    {
+      "rank": 8,
+      "id": 51081476,
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "score": 99
     },
     {
       "rank": 9,
-      "id": 51080177,
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "score": 114
+      "id": 51084326,
+      "title": "US Has Attacked Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "score": 52
     },
     {
       "rank": 10,
-      "id": 51081936,
-      "title": "FM Radio Cartridge for Game Boy",
-      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "score": 85
+      "id": 51038736,
+      "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
+      "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
+      "score": 21
     }
   ]
 }
