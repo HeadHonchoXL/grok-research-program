@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 06:21:18 PST",
+  "fetched_at": "2026-12-28 07:57:29 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51087429,
       "title": "OpenSSH 10.7 Released",
       "url": "https://www.openssh.org/releasenotes.html",
-      "score": 81
+      "score": 223
     },
     {
       "rank": 2,
-      "id": 51083345,
-      "title": "I'm Exhausted",
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "score": 1366
-    },
-    {
-      "rank": 3,
       "id": 51086663,
       "title": "SomebodyGPT \u2013 Humans Replace AI",
       "url": "https://somebodygpt.com/",
-      "score": 86
+      "score": 221
+    },
+    {
+      "rank": 3,
+      "id": 51083345,
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "score": 1698
     },
     {
       "rank": 4,
       "id": 51086990,
       "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
       "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "score": 28
+      "score": 88
     },
     {
       "rank": 5,
-      "id": 51081074,
-      "title": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 569
+      "id": 51086611,
+      "title": "Anthropic is stealing researchers' work worldwide\u2013and banning their accounts",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "score": 513
     },
     {
       "rank": 6,
-      "id": 51080048,
-      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 629
+      "id": 51036649,
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "score": 39
     },
     {
       "rank": 7,
-      "id": 51084462,
-      "title": "NetHack 5.0.1",
-      "url": "https://www.nethack.org/common/index.html",
-      "score": 92
+      "id": 51088919,
+      "title": "Yann LeCun \"Give me one example where you think I was wrong.\"",
+      "url": "https://yann.ml/",
+      "score": 19
     },
     {
       "rank": 8,
-      "id": 51084032,
-      "title": "Joining Thinking Machines",
-      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-      "score": 109
+      "id": 51081074,
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "score": 633
     },
     {
       "rank": 9,
-      "id": 51085372,
-      "title": "I Give Up on Games",
-      "url": "https://ivysly.com/blog/i-give-up-on-games",
-      "score": 276
-    },
-    {
-      "rank": 10,
       "id": 51086720,
       "title": "FastAPI now supports MCP (powered by FastMCP)",
       "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "score": 27
+      "score": 76
+    },
+    {
+      "rank": 10,
+      "id": 51080048,
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "score": 660
     }
   ]
 }
