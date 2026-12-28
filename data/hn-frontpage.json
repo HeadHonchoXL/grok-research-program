@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 09:54:16 PST",
+  "fetched_at": "2026-12-28 10:59:36 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51090336,
       "title": "Claymation with Three.js",
       "url": "https://github.com/fournarin/claymation",
-      "score": 123
+      "score": 259
     },
     {
       "rank": 2,
-      "id": 51087429,
-      "title": "OpenSSH 10.7",
-      "url": "https://www.openssh.org/releasenotes.html",
-      "score": 341
+      "id": 51090466,
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "score": 127
     },
     {
       "rank": 3,
-      "id": 51086990,
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "score": 154
+      "id": 51087429,
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "score": 389
     },
     {
       "rank": 4,
-      "id": 51036649,
-      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-      "score": 93
+      "id": 51086990,
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "score": 196
     },
     {
       "rank": 5,
-      "id": 51086611,
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "score": 1031
+      "id": 51036649,
+      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "score": 125
     },
     {
       "rank": 6,
-      "id": 51089265,
-      "title": "QBasically",
-      "url": "https://www.qbasically.com/",
-      "score": 71
+      "id": 51086611,
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "score": 1243
     },
     {
       "rank": 7,
-      "id": 51089303,
-      "title": "Magic the Gathering and D&D staff have unionized",
-      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
-      "score": 167
+      "id": 51089265,
+      "title": "QBasically",
+      "url": "https://www.qbasically.com/",
+      "score": 102
     },
     {
       "rank": 8,
       "id": 51081074,
       "title": "Writing Leads to Thinking",
       "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 707
+      "score": 734
     },
     {
       "rank": 9,
-      "id": 51090466,
-      "title": "Major Breach of Ansible's Official Registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "score": 14
-    },
-    {
-      "rank": 10,
       "id": 51086720,
       "title": "FastAPI now supports MCP (powered by FastMCP)",
       "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "score": 116
+      "score": 131
+    },
+    {
+      "rank": 10,
+      "id": 51090522,
+      "title": "File descriptors with strings attached",
+      "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+      "score": 10
     }
   ]
 }
