@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 02:15:11 PST",
+  "fetched_at": "2026-12-28 02:15:38 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51083345,
       "title": "I'm Exhausted",
       "url": "https://news.ycombinator.com/item?id=51083345",
-      "score": 397
+      "score": 399
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 51080048,
       "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
       "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 512
+      "score": 513
     },
     {
       "rank": 4,
@@ -49,7 +49,7 @@
       "id": 51080837,
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 1455
+      "score": 1456
     },
     {
       "rank": 8,
@@ -63,7 +63,7 @@
       "id": 51084326,
       "title": "US Has Attacked Cuba",
       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "score": 52
+      "score": 53
     },
     {
       "rank": 10,
