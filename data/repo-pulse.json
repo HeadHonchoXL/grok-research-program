@@ -1,21 +1,61 @@
 {
-  "fetched_at": "2026-12-27 20:13:08 PST",
+  "fetched_at": "2026-12-27 20:50:31 PST",
   "repo": "HeadHonchoXL/grok-research-program",
   "open_issues": 166,
   "open_issues_and_prs": 166,
   "latest_commit": {
-    "sha": "2f668593b5636ab27a9702b04511e0eecfa5bf83",
-    "message": "data: hn frontpage snapshot",
+    "sha": "c544ea3f5d44983b46cd12ac61bece6c2bdd6477",
+    "message": "data: github events snapshot [skip ci]",
     "author": "github-actions[bot]",
-    "date": "2026-12-28T04:12:50Z"
+    "date": "2026-12-28T04:47:27Z"
   },
   "latest_tag": null,
   "last_runs": [
     {
-      "id": 52222426535,
+      "id": 52227057846,
       "workflow": "repo-pulse",
       "status": "in_progress",
       "conclusion": "",
+      "created_at": "2026-12-28T04:50:20Z",
+      "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52227057846"
+    },
+    {
+      "id": 52226677903,
+      "workflow": "github-events",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T04:47:05Z",
+      "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52226677903"
+    },
+    {
+      "id": 52226383249,
+      "workflow": "build-dashboard",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-28T04:44:44Z",
+      "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52226383249"
+    },
+    {
+      "id": 52225715040,
+      "workflow": "event-search",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T04:39:13Z",
+      "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52225715040"
+    },
+    {
+      "id": 52222522763,
+      "workflow": "hn-frontpage",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-28T04:13:26Z",
+      "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52222522763"
+    },
+    {
+      "id": 52222426535,
+      "workflow": "repo-pulse",
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-28T04:12:40Z",
       "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52222426535"
     },
@@ -38,8 +78,8 @@
     {
       "id": 52222401407,
       "workflow": "build-chain",
-      "status": "in_progress",
-      "conclusion": "",
+      "status": "completed",
+      "conclusion": "failure",
       "created_at": "2026-12-28T04:12:29Z",
       "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52222401407"
     },
@@ -50,46 +90,6 @@
       "conclusion": "success",
       "created_at": "2026-12-28T04:09:35Z",
       "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52222038736"
-    },
-    {
-      "id": 52221732044,
-      "workflow": "label-to-backlog",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-28T04:07:04Z",
-      "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52221732044"
-    },
-    {
-      "id": 52221692015,
-      "workflow": "hn-frontpage",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-28T04:06:44Z",
-      "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52221692015"
-    },
-    {
-      "id": 52221449685,
-      "workflow": "close-built-look-at",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-28T04:04:45Z",
-      "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52221449685"
-    },
-    {
-      "id": 52219415676,
-      "workflow": "heartbeat",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-28T03:47:22Z",
-      "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52219415676"
-    },
-    {
-      "id": 52218926188,
-      "workflow": "github-status",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-28T03:43:18Z",
-      "url": "https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52218926188"
     }
   ]
 }
