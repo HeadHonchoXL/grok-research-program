@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 17:26:46 PST",
+  "fetched_at": "2026-12-27 18:58:10 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51080048,
       "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
       "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 20
+      "score": 147
     },
     {
       "rank": 2,
-      "id": 51074546,
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1018
+      "id": 51080871,
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "score": 128
     },
     {
       "rank": 3,
-      "id": 51075712,
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 455
+      "id": 51074546,
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "score": 1117
     },
     {
       "rank": 4,
-      "id": 51045308,
-      "title": "Everything I know about arithmetic tensor geometry",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "score": 121
+      "id": 51079983,
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "score": 61
     },
     {
       "rank": 5,
-      "id": 51072633,
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "score": 548
+      "id": 51075712,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "score": 478
     },
     {
       "rank": 6,
-      "id": 51073598,
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "score": 351
+      "id": 51079811,
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "score": 28
     },
     {
       "rank": 7,
-      "id": 51073734,
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "score": 325
+      "id": 51079804,
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "score": 31
     },
     {
       "rank": 8,
-      "id": 51074580,
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "score": 222
+      "id": 51072633,
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "score": 558
     },
     {
       "rank": 9,
-      "id": 51079836,
-      "title": "Open Source Is Broken",
-      "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
-      "score": 10
+      "id": 51045308,
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "score": 138
     },
     {
       "rank": 10,
-      "id": 51080089,
-      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-      "score": 47
+      "id": 51061178,
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+      "score": 7
     }
   ]
 }
