@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 17:26:10 PST",
+  "fetched_at": "2026-12-27 17:26:46 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 51080048,
       "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
       "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 19
+      "score": 20
     },
     {
       "rank": 2,
       "id": 51074546,
       "title": "Pulling up the ladder, locking down the future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1017
+      "score": 1018
     },
     {
       "rank": 3,
@@ -70,7 +70,7 @@
       "id": 51080089,
       "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
       "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-      "score": 44
+      "score": 47
     }
   ]
 }
