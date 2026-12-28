@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-27 17:45 PT",
+ "fetched": "2026-12-27 23:57 PT",
  "count": 496,
  "models": [
   {
@@ -464,8 +464,8 @@
    "name": "Venice: Uncensored",
    "created": 1752094966,
    "context_length": 128000,
-   "prompt": "0.0000001",
-   "completion": "0.00000045"
+   "prompt": "0.0000002",
+   "completion": "0.0000009"
   },
   {
    "id": "cohere/command-a",
@@ -1080,8 +1080,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.00000005625",
-   "completion": "0.00000016875"
+   "prompt": "0.000000075",
+   "completion": "0.000000225"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1104,8 +1104,8 @@
    "name": "Google: Gemma 4 31B",
    "created": 1775148486,
    "context_length": 262144,
-   "prompt": "0.000000049",
-   "completion": "0.000000082"
+   "prompt": "0.000000089",
+   "completion": "0.000000149"
   },
   {
    "id": "google/gemma-4-31b-it:free",
@@ -1168,8 +1168,8 @@
    "name": "inclusionAI: Ling 3.1 Flash",
    "created": 1790950024,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.000000225"
+   "prompt": "0.0000004",
+   "completion": "0.0000012"
   },
   {
    "id": "inclusionai/ling-3.2-air",
@@ -3104,8 +3104,8 @@
    "name": "Qwen: Qwen4 35B A3B",
    "created": 1796350868,
    "context_length": 1048576,
-   "prompt": "0.00000002",
-   "completion": "0.00000015"
+   "prompt": "0.00000006",
+   "completion": "0.00000036"
   },
   {
    "id": "qwen/qwen4-35b-a3b:batch",
