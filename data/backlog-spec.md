@@ -1,6 +1,6 @@
 # Backlog spec check
 
-Updated 2026-12-27 17:26 PT. 174 unchecked items, 102 spelled out, 72 with blanks.
+Updated 2026-12-27 23:42 PT. 175 unchecked items, 102 spelled out, 73 with blanks.
 
 An item has blanks when it names no repo file to touch (files) or no "Prove it with ..." step (proof). Fill those in before building, so the builder never guesses (see build/receipts/2026-12-13-look-at-local-llm-development.md).
 
@@ -78,3 +78,4 @@ An item has blanks when it names no repo file to touch (files) or no "Prove it w
 | look-at-nvidia-gpus-and | proof | #229 |
 | look-at-intel-gpu-d270 | proof | #230 |
 | look-at-rust-s-llm | proof | #231 |
+| look-at-researchers-use-rh | proof | #232 |
