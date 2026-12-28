@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-27 23:57 PT",
- "count": 496,
+ "fetched": "2026-12-28 05:40 PT",
+ "count": 491,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -218,14 +218,6 @@
    "context_length": 200000,
    "prompt": "0.000015",
    "completion": "0.000075"
-  },
-  {
-   "id": "anthropic/claude-opus-4.1:batch",
-   "name": "Anthropic: Claude Opus 4.1 (batch)",
-   "created": 1754411591,
-   "context_length": 200000,
-   "prompt": "0.0000075",
-   "completion": "0.0000375"
   },
   {
    "id": "anthropic/claude-opus-4.5",
@@ -632,8 +624,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "created": 1792225624,
    "context_length": 1048576,
-   "prompt": "0.000000098",
-   "completion": "0.000000294"
+   "prompt": "0.00000004",
+   "completion": "0.0000003"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -664,8 +656,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.000000023",
-   "completion": "0.000000135"
+   "prompt": "0.000000024",
+   "completion": "0.000000143"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -716,14 +708,6 @@
    "completion": "0.0000004"
   },
   {
-   "id": "google/gemini-2.5-pro-preview",
-   "name": "Google: Gemini 2.5 Pro Preview 06-05",
-   "created": 1749137257,
-   "context_length": 1048576,
-   "prompt": "0.00000125",
-   "completion": "0.00001"
-  },
-  {
    "id": "google/gemini-3-flash-preview",
    "name": "Google: Gemini 3 Flash Preview",
    "created": 1765987078,
@@ -748,26 +732,10 @@
    "completion": "0.000012"
   },
   {
-   "id": "google/gemini-3-pro-image-preview",
-   "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-   "created": 1763653797,
-   "context_length": 65536,
-   "prompt": "0.000002",
-   "completion": "0.000012"
-  },
-  {
    "id": "google/gemini-3.1-flash-image",
    "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
    "created": 1781754065,
    "context_length": 131072,
-   "prompt": "0.0000005",
-   "completion": "0.000003"
-  },
-  {
-   "id": "google/gemini-3.1-flash-image-preview",
-   "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-   "created": 1772119558,
-   "context_length": 65536,
    "prompt": "0.0000005",
    "completion": "0.000003"
   },
@@ -794,14 +762,6 @@
    "context_length": 65536,
    "prompt": "0.000000125",
    "completion": "0.00000075"
-  },
-  {
-   "id": "google/gemini-3.1-flash-lite-preview",
-   "name": "Google: Gemini 3.1 Flash Lite Preview",
-   "created": 1772512673,
-   "context_length": 1048576,
-   "prompt": "0.00000025",
-   "completion": "0.0000015"
   },
   {
    "id": "google/gemini-3.1-flash-lite:batch",
@@ -1104,8 +1064,8 @@
    "name": "Google: Gemma 4 31B",
    "created": 1775148486,
    "context_length": 262144,
-   "prompt": "0.000000089",
-   "completion": "0.000000149"
+   "prompt": "0.000000085",
+   "completion": "0.000000142"
   },
   {
    "id": "google/gemma-4-31b-it:free",
@@ -1328,7 +1288,7 @@
    "name": "Meta: Muse Glimmer 1.5",
    "created": 1797630757,
    "context_length": 1048576,
-   "prompt": "0.00000029",
+   "prompt": "0.0000003",
    "completion": "0.0000012"
   },
   {
@@ -3104,8 +3064,8 @@
    "name": "Qwen: Qwen4 35B A3B",
    "created": 1796350868,
    "context_length": 1048576,
-   "prompt": "0.00000006",
-   "completion": "0.00000036"
+   "prompt": "0.00000002",
+   "completion": "0.00000015"
   },
   {
    "id": "qwen/qwen4-35b-a3b:batch",
