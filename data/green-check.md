@@ -1,36 +1,36 @@
 # Daily green check
 
-Generated: 2026-12-27 08:51:07 PST by scripts/green-check.sh (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52140483749)
+Generated: 2026-12-28 09:05:22 PST by scripts/green-check.sh (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52343524515)
 
-Window: runs created since 2026-12-26T16:51:07Z (last 24 hours).
+Window: runs created since 2026-12-27T17:05:22Z (last 24 hours).
 
 Not green: 13
 
 | Workflow | File | State | Runs (24h) | Successes (24h) | Verdict | Evidence |
 |---|---|---|---|---|---|---|
-| backlog-spec | `backlog-spec.yml` | active | 4 | 3 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52073413740) 2026-12-27T07:11:43Z |
-| build-chain | `build-chain.yml` | active | 8 | 0 | NOT GREEN | last run: failure ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52132402573)) |
+| backlog-spec | `backlog-spec.yml` | active | 4 | 4 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52303513254) 2026-12-28T13:20:03Z |
+| build-chain | `build-chain.yml` | active | 8 | 0 | NOT GREEN | last run: failure ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52331633853)) |
 | build-ci | `build-ci.yml` | active | 0 | 0 | NOT GREEN | last run: failure ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862349)) |
-| build-dashboard | `build-dashboard.yml` | active | 24 | 0 | NOT GREEN | last run: failure ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52135649829)) |
-| close-built-look-at | `close-built-look-at.yml` | active | 8 | 8 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52131963521) 2026-12-27T15:42:08Z |
-| daily-green-check | `daily-green-check.yml` | active | 1 | 0 | green | this run (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52140483749) |
-| daily-summary | `daily-summary.yml` | active | 1 | 1 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52129540981) 2026-12-27T15:22:41Z |
-| dead-keywords | `dead-keywords.yml` | active | 0 | 0 | NOT GREEN | last run: failure ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/50847657935)) |
+| build-dashboard | `build-dashboard.yml` | active | 21 | 0 | NOT GREEN | last run: failure ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52337108606)) |
+| close-built-look-at | `close-built-look-at.yml` | active | 8 | 8 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52331123198) 2026-12-28T15:56:15Z |
+| daily-green-check | `daily-green-check.yml` | active | 1 | 0 | green | this run (https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52343524515) |
+| daily-summary | `daily-summary.yml` | active | 1 | 1 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52327906713) 2026-12-28T15:38:11Z |
+| dead-keywords | `dead-keywords.yml` | active | 1 | 0 | NOT GREEN | last run: failure ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52339064800)) |
 | event-ask | `event-ask.yml` | active | 0 | 0 | NOT GREEN | last run: skipped ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148852882)) |
-| event-log | `event-log.yml` | active | 24 | 24 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52140047771) 2026-12-27T16:47:24Z |
-| event-search | `event-search.yml` | active | 23 | 23 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52134852134) 2026-12-27T16:05:34Z |
-| github-events | `github-events.yml` | active | 24 | 24 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52136008904) 2026-12-27T16:14:49Z |
-| github-status | `github-status.yml` | active | 32 | 32 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52136948041) 2026-12-27T16:22:15Z |
-| heartbeat | `heartbeat.yml` | active | 31 | 0 | NOT GREEN | last run: failure ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52134125551)) |
-| hn-frontpage | `hn-frontpage.yml` | active | 40 | 9 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52132423934) 2026-12-27T15:45:53Z |
+| event-log | `event-log.yml` | active | 19 | 19 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52342849566) 2026-12-28T17:01:26Z |
+| event-search | `event-search.yml` | active | 19 | 19 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52335969667) 2026-12-28T16:22:56Z |
+| github-events | `github-events.yml` | active | 20 | 20 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52337308647) 2026-12-28T16:30:20Z |
+| github-status | `github-status.yml` | active | 32 | 31 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52338596152) 2026-12-28T16:37:23Z |
+| heartbeat | `heartbeat.yml` | active | 27 | 0 | NOT GREEN | last run: failure ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52339088789)) |
+| hn-frontpage | `hn-frontpage.yml` | active | 35 | 4 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52274027999) 2026-12-28T10:16:23Z |
 | issue-ops-build | `issue-ops-build.yml` | active | 0 | 0 | NOT GREEN | last run: skipped ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148852914)) |
 | issue-ops-keyword | `issue-ops-keyword.yml` | active | 0 | 0 | NOT GREEN | last run: skipped ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148852864)) |
-| label-to-backlog | `label-to-backlog.yml` | active | 3 | 0 | NOT GREEN | last run: failure ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52139923387)) |
-| model-inventory | `model-inventory.yml` | active | 4 | 4 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52115248130) 2026-12-27T13:25:07Z |
+| label-to-backlog | `label-to-backlog.yml` | active | 2 | 0 | NOT GREEN | last run: failure ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52314113443)) |
+| model-inventory | `model-inventory.yml` | active | 4 | 4 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52306963264) 2026-12-28T13:40:27Z |
 | receipts-wake-group-a | `receipts-wake-group-a.yml` | active | 0 | 0 | NOT GREEN | last run: success ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862362)) |
-| repo-pulse | `repo-pulse.yml` | active | 37 | 32 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52136225841) 2026-12-27T16:16:30Z |
-| research-cycle | `research-cycle.yml` | active | 4 | 4 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52108404599) 2026-12-27T12:27:15Z |
+| repo-pulse | `repo-pulse.yml` | active | 28 | 28 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52337467864) 2026-12-28T16:31:10Z |
+| research-cycle | `research-cycle.yml` | active | 4 | 4 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52296768472) 2026-12-28T12:39:12Z |
 | sticky-build-issue | `sticky-build-issue.yml` | active | 0 | 0 | NOT GREEN | last run: success ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/49148862326)) |
 | test-dispatch | `test-dispatch.yml` | active | 0 | 0 | NOT GREEN | last run: skipped ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47688755117)) |
 | wake-research-cycle | `wake-research-cycle.yml` | active | 0 | 0 | NOT GREEN | last run: success ([run](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/47689606269)) |
-| workflow-map | `workflow-map.yml` | active | 1 | 1 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52140079646) 2026-12-27T16:47:41Z |
+| workflow-map | `workflow-map.yml` | active | 1 | 1 | green | [latest success](https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52342885496) 2026-12-28T17:01:38Z |
