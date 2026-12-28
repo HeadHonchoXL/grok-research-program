@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-27 21:19:00 PST",
+  "fetched_at": "2026-12-27 23:38:52 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51080048,
-      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 300
-    },
-    {
-      "rank": 2,
       "id": 51081074,
       "title": "Writing Leads to Thinking",
       "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 87
+      "score": 237
+    },
+    {
+      "rank": 2,
+      "id": 51080048,
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "score": 410
     },
     {
       "rank": 3,
       "id": 51074546,
       "title": "Pulling up the ladder, locking down the future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1263
+      "score": 1374
     },
     {
       "rank": 4,
-      "id": 51080837,
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 593
-    },
-    {
-      "rank": 5,
-      "id": 51079983,
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
-      "score": 106
-    },
-    {
-      "rank": 6,
-      "id": 51080177,
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "score": 47
-    },
-    {
-      "rank": 7,
-      "id": 51079804,
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "score": 80
-    },
-    {
-      "rank": 8,
-      "id": 51075712,
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 521
-    },
-    {
-      "rank": 9,
-      "id": 51080492,
-      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-      "url": "https://arxiv.org/abs/2612.32252",
-      "score": 57
-    },
-    {
-      "rank": 10,
       "id": 51081476,
       "title": "University of Arizona Systems Down After Cybersecurity Incident",
       "url": "https://it.arizona.edu/incident",
-      "score": 15
+      "score": 69
+    },
+    {
+      "rank": 5,
+      "id": 51080837,
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 1023
+    },
+    {
+      "rank": 6,
+      "id": 51081936,
+      "title": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "score": 53
+    },
+    {
+      "rank": 7,
+      "id": 51079983,
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "score": 130
+    },
+    {
+      "rank": 8,
+      "id": 51080177,
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "score": 94
+    },
+    {
+      "rank": 9,
+      "id": 51079804,
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "score": 113
+    },
+    {
+      "rank": 10,
+      "id": 51075712,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "score": 547
     }
   ]
 }
