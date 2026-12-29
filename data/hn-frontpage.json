@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29 05:14:46 PST",
+  "fetched_at": "2026-12-29 05:15:19 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -21,14 +21,14 @@
       "id": 51097445,
       "title": "Removing a fraud prevention test from Claude",
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 828
+      "score": 829
     },
     {
       "rank": 4,
       "id": 51101985,
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "score": 136
+      "score": 137
     },
     {
       "rank": 5,
@@ -39,17 +39,17 @@
     },
     {
       "rank": 6,
+      "id": 51046697,
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "url": "https://github.com/ReBIOS-Project/ReBIOS",
+      "score": 32
+    },
+    {
+      "rank": 7,
       "id": 51093131,
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "score": 722
-    },
-    {
-      "rank": 7,
-      "id": 51046697,
-      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "url": "https://github.com/ReBIOS-Project/ReBIOS",
-      "score": 30
     },
     {
       "rank": 8,
