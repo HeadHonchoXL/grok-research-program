@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29 01:59:25 PST",
+  "fetched_at": "2026-12-29 02:02:41 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 51097445,
       "title": "Removing a fraud prevention test from Claude",
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 626
+      "score": 631
     },
     {
       "rank": 2,
       "id": 51097527,
       "title": "OpenRouter for Uncensored Models",
       "url": "https://openuncensored.com",
-      "score": 301
+      "score": 304
     },
     {
       "rank": 3,
       "id": 51093131,
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 607
+      "score": 611
     },
     {
       "rank": 4,
@@ -42,7 +42,7 @@
       "id": 51097400,
       "title": "Humane",
       "url": "https://www.yanirnulman.com/humane",
-      "score": 223
+      "score": 224
     },
     {
       "rank": 7,
@@ -63,7 +63,7 @@
       "id": 51095312,
       "title": "The recovery of the Morris Worm's original source code, after 38 years",
       "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "score": 225
+      "score": 226
     },
     {
       "rank": 10,
