@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29 14:44:43 PST",
+  "fetched_at": "2026-12-29 15:45:41 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51109070,
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 424
+      "score": 542
     },
     {
       "rank": 2,
       "id": 51109767,
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767",
-      "score": 117
+      "score": 194
     },
     {
       "rank": 3,
       "id": 51104011,
       "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 1408
+      "score": 1461
     },
     {
       "rank": 4,
-      "id": 51106419,
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "score": 489
+      "id": 51110905,
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "score": 130
     },
     {
       "rank": 5,
-      "id": 51109304,
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "score": 97
+      "id": 51106419,
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "score": 533
     },
     {
       "rank": 6,
       "id": 51106581,
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "score": 62
+      "score": 108
     },
     {
       "rank": 7,
-      "id": 51108394,
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "score": 104
+      "id": 51109304,
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "score": 122
     },
     {
       "rank": 8,
-      "id": 51101111,
-      "title": "I have been working on P vs. NP for 35 years",
-      "url": "https://twitter.com/LH/status/2137695738570449094",
-      "score": 50
-    },
-    {
-      "rank": 9,
       "id": 51098506,
       "title": "A \u00a36 radar motion sensor that detects people through a closed door",
       "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "score": 18
+      "score": 42
+    },
+    {
+      "rank": 9,
+      "id": 51108394,
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "score": 120
     },
     {
       "rank": 10,
-      "id": 51099258,
-      "title": "EWM \u2013 Emacs Wayland Manager",
-      "url": "https://codeberg.org/ezemtsov/ewm",
-      "score": 67
+      "id": 51110347,
+      "title": "String operations are evil, pick a better data structure instead",
+      "url": "https://boppreh.com/strings",
+      "score": 39
     }
   ]
 }
