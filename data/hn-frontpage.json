@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-28 15:49:54 PST",
+  "fetched_at": "2026-12-28 17:58:45 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51093837,
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
-      "score": 871
-    },
-    {
-      "rank": 2,
-      "id": 51093501,
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "score": 483
-    },
-    {
-      "rank": 3,
       "id": 51093851,
       "title": "Check if Claude's trojan ran on your device",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 498
+      "score": 687
     },
     {
-      "rank": 4,
-      "id": 51093899,
-      "title": "Fraude \u2013 Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "score": 240
+      "rank": 2,
+      "id": 51097384,
+      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+      "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+      "score": 16
     },
     {
-      "rank": 5,
-      "id": 51092981,
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "score": 233
-    },
-    {
-      "rank": 6,
+      "rank": 3,
       "id": 51090336,
       "title": "Claymation with Three.js",
       "url": "https://github.com/fournarin/claymation",
-      "score": 542
+      "score": 596
+    },
+    {
+      "rank": 4,
+      "id": 51092981,
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "score": 291
+    },
+    {
+      "rank": 5,
+      "id": 51097345,
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "score": 18
+    },
+    {
+      "rank": 6,
+      "id": 51093837,
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "score": 1226
     },
     {
       "rank": 7,
       "id": 51090466,
       "title": "Major breach of Ansible's official registry",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "score": 408
+      "score": 440
     },
     {
       "rank": 8,
       "id": 51093131,
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 207
+      "score": 290
     },
     {
       "rank": 9,
-      "id": 51093891,
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "score": 83
+      "id": 51093501,
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "score": 608
     },
     {
       "rank": 10,
-      "id": 51095595,
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "url": "https://www.petervijeh.com/projects/cuba-strike",
-      "score": 49
+      "id": 51095312,
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "score": 80
     }
   ]
 }
