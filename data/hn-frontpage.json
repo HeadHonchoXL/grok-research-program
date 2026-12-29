@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-29 12:53:42 PST",
+  "fetched_at": "2026-12-29 13:51:12 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51104011,
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 1279
-    },
-    {
-      "rank": 2,
       "id": 51109070,
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 89
+      "score": 256
+    },
+    {
+      "rank": 2,
+      "id": 51104011,
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "score": 1352
     },
     {
       "rank": 3,
       "id": 51106419,
       "title": "Europe's Electricity, Live",
       "url": "https://380kv.eu/",
-      "score": 376
+      "score": 445
     },
     {
       "rank": 4,
-      "id": 51108402,
-      "title": "SBCL 2.7.0 Released",
-      "url": "https://sbcl.org/news.html#2.7.0",
-      "score": 67
+      "id": 51109767,
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "score": 33
     },
     {
       "rank": 5,
-      "id": 51105330,
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "score": 342
-    },
-    {
-      "rank": 6,
       "id": 51109304,
       "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "score": 19
+      "score": 55
     },
     {
-      "rank": 7,
-      "id": 51102198,
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "score": 653
-    },
-    {
-      "rank": 8,
-      "id": 51107845,
-      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "score": 365
-    },
-    {
-      "rank": 9,
-      "id": 51106023,
-      "title": "Building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "score": 177
-    },
-    {
-      "rank": 10,
+      "rank": 6,
       "id": 51108394,
       "title": "We have forgotten that privacy is a means, not a goal [video]",
       "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "score": 34
+      "score": 76
+    },
+    {
+      "rank": 7,
+      "id": 51105330,
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "score": 378
+    },
+    {
+      "rank": 8,
+      "id": 51106023,
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "score": 203
+    },
+    {
+      "rank": 9,
+      "id": 51104263,
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "score": 234
+    },
+    {
+      "rank": 10,
+      "id": 51109261,
+      "title": "5.4M Solar Panels",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "score": 32
     }
   ]
 }
