@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29 07:59:47 PST",
+  "fetched_at": "2026-12-29 08:00:20 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 51104011,
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 469
+      "score": 471
     },
     {
       "rank": 2,
       "id": 51102198,
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "score": 419
+      "score": 420
     },
     {
       "rank": 3,
@@ -56,7 +56,7 @@
       "id": 51097445,
       "title": "Removing a fraud prevention test from Claude",
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 966
+      "score": 968
     },
     {
       "rank": 9,
