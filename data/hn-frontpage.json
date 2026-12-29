@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29 13:54:07 PST",
+  "fetched_at": "2026-12-29 13:54:42 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 51109070,
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 277
+      "score": 280
     },
     {
       "rank": 2,
       "id": 51104011,
       "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 1359
+      "score": 1360
     },
     {
       "rank": 3,
@@ -28,7 +28,7 @@
       "id": 51106419,
       "title": "Europe's Electricity, Live",
       "url": "https://380kv.eu/",
-      "score": 450
+      "score": 451
     },
     {
       "rank": 5,
@@ -42,7 +42,7 @@
       "id": 51108394,
       "title": "We have forgotten that privacy is a means, not a goal [video]",
       "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "score": 78
+      "score": 80
     },
     {
       "rank": 7,
@@ -56,7 +56,7 @@
       "id": 51106023,
       "title": "Small, quirky, needy: building language models from scratch [video]",
       "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "score": 207
+      "score": 209
     },
     {
       "rank": 9,
@@ -70,7 +70,7 @@
       "id": 51106581,
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "score": 26
+      "score": 27
     }
   ]
 }
