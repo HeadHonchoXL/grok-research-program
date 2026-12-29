@@ -1,9 +1,9 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-28 23:50 PT
+Fetched: 2026-12-29 05:36 PT
 
-model-inventory: 491 models, +0 -0 ~5
+model-inventory: 491 models, +0 -0 ~2
 
 ## Added
 
@@ -15,8 +15,5 @@ model-inventory: 491 models, +0 -0 ~5
 
 ## Changed under the same id (swap signal)
 
-- deepseek/deepseek-v4.1-flash-1214: prompt 0.00000002 -> 0.000000015, completion 0.0000001 -> 0.00000006
-- deepseek/deepseek-v4.1-flash-1214:batch: prompt 0.000000023 -> 0.000000038
-- google/gemma-4-26b-a4b-it: prompt 0.00000006375 -> 0.000000075, completion 0.00000019125 -> 0.000000225
-- google/gemma-4-31b-it: prompt 0.00000008 -> 0.000000063, completion 0.000000133 -> 0.000000106
-- ~deepseek/deepseek-flash-latest: prompt 0.00000002 -> 0.000000015, completion 0.0000001 -> 0.00000006
+- google/gemma-4-31b-it: prompt 0.000000063 -> 0.000000083, completion 0.000000106 -> 0.000000139
+- thinkingmachines/inkling-2-small: prompt 0.00000015 -> 0.00000019, completion 0.0000005 -> 0.0000015

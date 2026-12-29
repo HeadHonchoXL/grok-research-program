@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-28 23:50 PT",
+ "fetched": "2026-12-29 05:36 PT",
  "count": 491,
  "models": [
   {
@@ -1064,8 +1064,8 @@
    "name": "Google: Gemma 4 31B",
    "created": 1775148486,
    "context_length": 262144,
-   "prompt": "0.000000063",
-   "completion": "0.000000106"
+   "prompt": "0.000000083",
+   "completion": "0.000000139"
   },
   {
    "id": "google/gemma-4-31b-it:free",
@@ -3360,8 +3360,8 @@
    "name": "Thinking Machines: Inkling 2 Small",
    "created": 1794261847,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000005"
+   "prompt": "0.00000019",
+   "completion": "0.0000015"
   },
   {
    "id": "thinkingmachines/inkling-2-small:tee",
