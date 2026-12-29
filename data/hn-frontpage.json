@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 21:08:35 PST",
+  "fetched_at": "2026-12-28 21:57:44 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51098769,
       "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
       "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "score": 31
+      "score": 170
     },
     {
       "rank": 2,
       "id": 51097445,
       "title": "Removing a fraud prevention test from Claude",
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 209
+      "score": 290
     },
     {
       "rank": 3,
-      "id": 51097400,
-      "title": "Humane",
-      "url": "https://www.yanirnulman.com/humane",
-      "score": 116
+      "id": 51099356,
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "score": 19
     },
     {
       "rank": 4,
-      "id": 51098444,
-      "title": "A rare look inside the shuttered San Francisco Centre mall",
-      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
-      "score": 39
-    },
-    {
-      "rank": 5,
-      "id": 51090336,
-      "title": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation",
-      "score": 730
-    },
-    {
-      "rank": 6,
-      "id": 51092981,
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "score": 374
-    },
-    {
-      "rank": 7,
-      "id": 51093131,
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 403
-    },
-    {
-      "rank": 8,
-      "id": 51090466,
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "score": 505
-    },
-    {
-      "rank": 9,
-      "id": 51095312,
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "score": 163
-    },
-    {
-      "rank": 10,
       "id": 51071582,
       "title": "NetBSD: The operating system that refuses to retire",
       "url": "https://yespress.io/netbsd",
-      "score": 14
+      "score": 35
+    },
+    {
+      "rank": 5,
+      "id": 51097400,
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "score": 131
+    },
+    {
+      "rank": 6,
+      "id": 51090336,
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "score": 748
+    },
+    {
+      "rank": 7,
+      "id": 51092981,
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "score": 384
+    },
+    {
+      "rank": 8,
+      "id": 51093131,
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "score": 432
+    },
+    {
+      "rank": 9,
+      "id": 51090466,
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "score": 519
+    },
+    {
+      "rank": 10,
+      "id": 51097527,
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "score": 87
     }
   ]
 }
