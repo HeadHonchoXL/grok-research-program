@@ -1,7 +1,7 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-28 18:37 PT
+Fetched: 2026-12-28 23:50 PT
 
 model-inventory: 491 models, +0 -0 ~5
 
@@ -15,8 +15,8 @@ model-inventory: 491 models, +0 -0 ~5
 
 ## Changed under the same id (swap signal)
 
-- cognitivecomputations/dolphin-mistral-24b-venice-edition: prompt 0.0000002 -> 0.0000001, completion 0.0000009 -> 0.00000045
-- deepseek/deepseek-v4-pro: prompt 0.0000008688 -> 0.00000089, completion 0.0000015217 -> 0.0000015069
-- google/gemma-4-31b-it: prompt 0.0000002 -> 0.00000008, completion 0.0000004 -> 0.000000133
-- minimax/minimax-m3.1-flash: prompt 0.000000075 -> 0.00000015, completion 0.0000003 -> 0.0000006
-- qwen/qwen3-235b-a22b-2507: prompt 0.00000014 -> 0.00000009, completion 0.0000008 -> 0.00000055
+- deepseek/deepseek-v4.1-flash-1214: prompt 0.00000002 -> 0.000000015, completion 0.0000001 -> 0.00000006
+- deepseek/deepseek-v4.1-flash-1214:batch: prompt 0.000000023 -> 0.000000038
+- google/gemma-4-26b-a4b-it: prompt 0.00000006375 -> 0.000000075, completion 0.00000019125 -> 0.000000225
+- google/gemma-4-31b-it: prompt 0.00000008 -> 0.000000063, completion 0.000000133 -> 0.000000106
+- ~deepseek/deepseek-flash-latest: prompt 0.00000002 -> 0.000000015, completion 0.0000001 -> 0.00000006
