@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-28 11:24 PT",
+ "fetched": "2026-12-28 18:37 PT",
  "count": 491,
  "models": [
   {
@@ -456,8 +456,8 @@
    "name": "Venice: Uncensored",
    "created": 1752094966,
    "context_length": 128000,
-   "prompt": "0.0000002",
-   "completion": "0.0000009"
+   "prompt": "0.0000001",
+   "completion": "0.00000045"
   },
   {
    "id": "cohere/command-a",
@@ -600,8 +600,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.0000008688",
-   "completion": "0.0000015217"
+   "prompt": "0.00000089",
+   "completion": "0.0000015069"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -1064,8 +1064,8 @@
    "name": "Google: Gemma 4 31B",
    "created": 1775148486,
    "context_length": 262144,
-   "prompt": "0.0000002",
-   "completion": "0.0000004"
+   "prompt": "0.00000008",
+   "completion": "0.000000133"
   },
   {
    "id": "google/gemma-4-31b-it:free",
@@ -1392,8 +1392,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -2728,8 +2728,8 @@
    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
    "created": 1753119555,
    "context_length": 262144,
-   "prompt": "0.00000014",
-   "completion": "0.0000008"
+   "prompt": "0.00000009",
+   "completion": "0.00000055"
   },
   {
    "id": "qwen/qwen3-30b-a3b",
