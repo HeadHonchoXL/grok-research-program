@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29 11:09:01 PST",
+  "fetched_at": "2026-12-29 11:09:54 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 51104011,
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 1058
+      "score": 1061
     },
     {
       "rank": 2,
       "id": 51106419,
       "title": "Europe's Electricity, Live",
       "url": "https://380kv.eu/",
-      "score": 224
+      "score": 225
     },
     {
       "rank": 3,
@@ -63,7 +63,7 @@
       "id": 51104148,
       "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
       "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "score": 631
+      "score": 633
     },
     {
       "rank": 10,
