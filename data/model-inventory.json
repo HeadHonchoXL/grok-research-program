@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-29 05:36 PT",
+ "fetched": "2026-12-29 11:28 PT",
  "count": 491,
  "models": [
   {
@@ -600,7 +600,7 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000089",
+   "prompt": "0.00000087894",
    "completion": "0.0000015069"
   },
   {
@@ -1040,8 +1040,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.000000075",
-   "completion": "0.000000225"
+   "prompt": "0.00000006375",
+   "completion": "0.00000019125"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1392,8 +1392,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -3064,8 +3064,8 @@
    "name": "Qwen: Qwen4 35B A3B",
    "created": 1796350868,
    "context_length": 1048576,
-   "prompt": "0.00000002",
-   "completion": "0.00000015"
+   "prompt": "0.00000006",
+   "completion": "0.00000036"
   },
   {
    "id": "qwen/qwen4-35b-a3b:batch",
