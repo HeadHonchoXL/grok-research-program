@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 18:02:22 PST",
+  "fetched_at": "2026-12-28 18:03:05 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -49,28 +49,28 @@
       "id": 51093851,
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 689
+      "score": 690
     },
     {
       "rank": 8,
       "id": 51093501,
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "score": 613
+      "score": 614
     },
     {
       "rank": 9,
+      "id": 51095312,
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "score": 82
+    },
+    {
+      "rank": 10,
       "id": 51069475,
       "title": "Lockfree Programming: A Mental Model",
       "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
       "score": 42
-    },
-    {
-      "rank": 10,
-      "id": 51095312,
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "score": 81
     }
   ]
 }
