@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 23:30:17 PST",
+  "fetched_at": "2026-12-28 23:35:42 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,56 +7,56 @@
       "id": 51099528,
       "title": "AI Is Making Everything Sound the Same",
       "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-      "score": 79
+      "score": 85
     },
     {
       "rank": 2,
       "id": 51097445,
       "title": "Removing a fraud prevention test from Claude",
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 418
+      "score": 422
     },
     {
       "rank": 3,
-      "id": 51099356,
-      "title": "rm -rf /usr (2011)",
-      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "score": 47
-    },
-    {
-      "rank": 4,
       "id": 51097527,
       "title": "OpenRouter for Uncensored Models",
       "url": "https://openuncensored.com",
-      "score": 151
+      "score": 154
+    },
+    {
+      "rank": 4,
+      "id": 51099356,
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "score": 49
     },
     {
       "rank": 5,
       "id": 51090336,
       "title": "Claymation with Three.js",
       "url": "https://github.com/fournarin/claymation",
-      "score": 786
+      "score": 787
     },
     {
       "rank": 6,
       "id": 51097400,
       "title": "Humane",
       "url": "https://www.yanirnulman.com/humane",
-      "score": 169
+      "score": 171
     },
     {
       "rank": 7,
       "id": 51092981,
       "title": "What will enter the public domain in 2027?",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "score": 416
+      "score": 418
     },
     {
       "rank": 8,
       "id": 51093131,
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 497
+      "score": 500
     },
     {
       "rank": 9,
@@ -70,7 +70,7 @@
       "id": 51090466,
       "title": "Major breach of Ansible's official registry",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "score": 536
+      "score": 537
     }
   ]
 }
