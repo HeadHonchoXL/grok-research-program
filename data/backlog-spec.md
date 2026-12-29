@@ -1,6 +1,6 @@
 # Backlog spec check
 
-Updated 2026-12-28 18:02 PT. 176 unchecked items, 102 spelled out, 74 with blanks.
+Updated 2026-12-28 23:35 PT. 177 unchecked items, 102 spelled out, 75 with blanks.
 
 An item has blanks when it names no repo file to touch (files) or no "Prove it with ..." step (proof). Fill those in before building, so the builder never guesses (see build/receipts/2026-12-13-look-at-local-llm-development.md).
 
@@ -80,3 +80,4 @@ An item has blanks when it names no repo file to touch (files) or no "Prove it w
 | look-at-rust-s-llm | proof | #231 |
 | look-at-researchers-use-rh | proof | #232 |
 | look-at-fastapi-now-supports | proof | #233 |
+| look-at-openrouter-for-uncensored | proof | #234 |
