@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29 23:24:28 PST",
+  "fetched_at": "2026-12-29 23:25:19 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51109070,
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 1015
+      "score": 1016
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 51109767,
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767",
-      "score": 502
+      "score": 503
     },
     {
       "rank": 4,
@@ -49,21 +49,21 @@
       "id": 51114459,
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "score": 202
+      "score": 205
     },
     {
       "rank": 8,
       "id": 51106581,
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "score": 275
+      "score": 276
     },
     {
       "rank": 9,
       "id": 51105149,
       "title": "The next wave of software innovation will come from removing layers",
       "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "score": 226
+      "score": 227
     },
     {
       "rank": 10,
