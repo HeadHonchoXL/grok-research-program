@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30 01:59:11 PST",
+  "fetched_at": "2026-12-30 01:59:48 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -21,7 +21,7 @@
       "id": 51109070,
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 1128
+      "score": 1131
     },
     {
       "rank": 4,
@@ -42,14 +42,14 @@
       "id": 51109767,
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767",
-      "score": 571
+      "score": 572
     },
     {
       "rank": 7,
       "id": 51114459,
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "score": 463
+      "score": 466
     },
     {
       "rank": 8,
@@ -63,7 +63,7 @@
       "id": 51106419,
       "title": "Europe's Electricity, Live",
       "url": "https://380kv.eu/",
-      "score": 732
+      "score": 733
     },
     {
       "rank": 10,
