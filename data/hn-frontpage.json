@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30 05:11:56 PST",
+  "fetched_at": "2026-12-30 05:12:26 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -28,14 +28,14 @@
       "id": 51102019,
       "title": "Why is it so hard to buy things that work?",
       "url": "https://danluu.com/nothing-works/",
-      "score": 41
+      "score": 43
     },
     {
       "rank": 5,
       "id": 51115843,
       "title": "A fast, formally verified, and trustworthy Wasm compiler",
       "url": "https://arxiv.org/abs/2612.42643",
-      "score": 101
+      "score": 102
     },
     {
       "rank": 6,
@@ -63,7 +63,7 @@
       "id": 51114459,
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "score": 734
+      "score": 736
     },
     {
       "rank": 10,
