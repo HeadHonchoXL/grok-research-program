@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-30 05:31 PT",
+ "fetched": "2026-12-30 11:27 PT",
  "count": 491,
  "models": [
   {
@@ -600,8 +600,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.0000009",
-   "completion": "0.0000017"
+   "prompt": "0.00000089908",
+   "completion": "0.00000179816"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -1064,8 +1064,8 @@
    "name": "Google: Gemma 4 31B",
    "created": 1775148486,
    "context_length": 262144,
-   "prompt": "0.000000061",
-   "completion": "0.000000103"
+   "prompt": "0.000000087",
+   "completion": "0.000000146"
   },
   {
    "id": "google/gemma-4-31b-it:free",
@@ -1392,8 +1392,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
