@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29 17:11:07 PST",
+  "fetched_at": "2026-12-29 17:17:11 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51109070,
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 685
+      "score": 691
     },
     {
       "rank": 2,
       "id": 51111927,
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "score": 86
+      "score": 90
     },
     {
       "rank": 3,
       "id": 51109767,
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767",
-      "score": 266
+      "score": 270
     },
     {
       "rank": 4,
       "id": 51104011,
       "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 1514
+      "score": 1515
     },
     {
       "rank": 5,
       "id": 51110905,
       "title": "Why is everyone making the same game?",
       "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "score": 246
+      "score": 255
     },
     {
       "rank": 6,
       "id": 51106419,
       "title": "Europe's Electricity, Live",
       "url": "https://380kv.eu/",
-      "score": 575
+      "score": 576
     },
     {
       "rank": 7,
       "id": 51106581,
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "score": 142
+      "score": 149
     },
     {
       "rank": 8,
       "id": 51100388,
       "title": "Building a joyful and extensive font-testing machine",
       "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
-      "score": 22
+      "score": 23
     },
     {
       "rank": 9,
       "id": 51109304,
       "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "score": 151
+      "score": 152
     },
     {
       "rank": 10,
       "id": 51098506,
       "title": "A \u00a36 radar motion sensor that detects people through a closed door",
       "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "score": 63
+      "score": 65
     }
   ]
 }
