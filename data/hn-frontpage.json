@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29 20:06:42 PST",
+  "fetched_at": "2026-12-29 20:07:08 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51109070,
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 851
+      "score": 852
     },
     {
       "rank": 2,
@@ -49,7 +49,7 @@
       "id": 51110905,
       "title": "Why is everyone making the same game?",
       "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "score": 383
+      "score": 384
     },
     {
       "rank": 8,
