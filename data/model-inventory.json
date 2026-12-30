@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-29 11:28 PT",
+ "fetched": "2026-12-29 17:39 PT",
  "count": 491,
  "models": [
   {
@@ -64,8 +64,8 @@
    "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.0000005",
-   "completion": "0.000001337"
+   "prompt": "0.000000467",
+   "completion": "0.000001366"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -600,7 +600,7 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000087894",
+   "prompt": "0.00000089",
    "completion": "0.0000015069"
   },
   {
@@ -648,8 +648,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.000000015",
-   "completion": "0.00000006"
+   "prompt": "0.0000003",
+   "completion": "0.0000012"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1392,8 +1392,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -3288,8 +3288,8 @@
    "name": "Tencent: Hy4 flash",
    "created": 1794838706,
    "context_length": 1048576,
-   "prompt": "0.000000035",
-   "completion": "0.0000001405"
+   "prompt": "0.00000005",
+   "completion": "0.0000002"
   },
   {
    "id": "tencent/hy4.1-flash",
@@ -3600,16 +3600,16 @@
    "name": "Z.ai: GLM 5.2",
    "created": 1781631930,
    "context_length": 1048576,
-   "prompt": "0.00000062",
-   "completion": "0.00000242"
+   "prompt": "0.000000065",
+   "completion": "0.0000052"
   },
   {
    "id": "z-ai/glm-5.3",
    "name": "Z.ai: GLM 5.3",
    "created": 1787086655,
    "context_length": 1048576,
-   "prompt": "0.00000045",
-   "completion": "0.000002"
+   "prompt": "0.0000000774",
+   "completion": "0.000001554"
   },
   {
    "id": "z-ai/glm-5.3-flash",
@@ -3736,8 +3736,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.000000015",
-   "completion": "0.00000006"
+   "prompt": "0.0000003",
+   "completion": "0.0000012"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",

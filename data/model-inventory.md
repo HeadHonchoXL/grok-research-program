@@ -1,9 +1,9 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-29 11:28 PT
+Fetched: 2026-12-29 17:39 PT
 
-model-inventory: 491 models, +0 -0 ~4
+model-inventory: 491 models, +0 -0 ~8
 
 ## Added
 
@@ -15,7 +15,11 @@ model-inventory: 491 models, +0 -0 ~4
 
 ## Changed under the same id (swap signal)
 
-- deepseek/deepseek-v4-pro: prompt 0.00000089 -> 0.00000087894
-- google/gemma-4-26b-a4b-it: prompt 0.000000075 -> 0.00000006375, completion 0.000000225 -> 0.00000019125
-- minimax/minimax-m3.1-flash: prompt 0.00000015 -> 0.000000075, completion 0.0000006 -> 0.0000003
-- qwen/qwen4-35b-a3b: prompt 0.00000002 -> 0.00000006, completion 0.00000015 -> 0.00000036
+- amazon/ergo-1.0:batch: prompt 0.0000005 -> 0.000000467, completion 0.000001337 -> 0.000001366
+- deepseek/deepseek-v4-pro: prompt 0.00000087894 -> 0.00000089
+- deepseek/deepseek-v4.1-flash-1214: prompt 0.000000015 -> 0.0000003, completion 0.00000006 -> 0.0000012
+- minimax/minimax-m3.1-flash: prompt 0.000000075 -> 0.00000015, completion 0.0000003 -> 0.0000006
+- tencent/hy4-flash: prompt 0.000000035 -> 0.00000005, completion 0.0000001405 -> 0.0000002
+- z-ai/glm-5.2: prompt 0.00000062 -> 0.000000065, completion 0.00000242 -> 0.0000052
+- z-ai/glm-5.3: prompt 0.00000045 -> 0.0000000774, completion 0.000002 -> 0.000001554
+- ~deepseek/deepseek-flash-latest: prompt 0.000000015 -> 0.0000003, completion 0.00000006 -> 0.0000012
