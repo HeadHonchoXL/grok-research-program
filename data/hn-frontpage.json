@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30 07:57:08 PST",
+  "fetched_at": "2026-12-30 07:59:32 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,7 +7,7 @@
       "id": 51090202,
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "url": "https://news.ycombinator.com/item?id=51090202",
-      "score": 755
+      "score": 758
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "id": 51118740,
       "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
       "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "score": 52
+      "score": 53
     },
     {
       "rank": 4,
@@ -42,28 +42,28 @@
       "id": 51077779,
       "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
       "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "score": 67
+      "score": 68
     },
     {
       "rank": 7,
       "id": 51104448,
       "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
       "url": "https://github.com/xorvoid/sectorc",
-      "score": 20
+      "score": 23
     },
     {
       "rank": 8,
       "id": 51109767,
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767",
-      "score": 711
+      "score": 712
     },
     {
       "rank": 9,
       "id": 51115843,
       "title": "A fast, formally verified, and trustworthy Wasm compiler",
       "url": "https://arxiv.org/abs/2612.42643",
-      "score": 141
+      "score": 142
     },
     {
       "rank": 10,
