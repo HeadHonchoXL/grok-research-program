@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30 10:59:42 PST",
+  "fetched_at": "2026-12-30 11:05:14 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,56 +7,56 @@
       "id": 51120999,
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 432
+      "score": 440
     },
     {
       "rank": 2,
       "id": 51121758,
       "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
       "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "score": 119
+      "score": 131
     },
     {
       "rank": 3,
       "id": 51120884,
       "title": "How LLMs work, an intuitive and visual guide",
       "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 264
+      "score": 268
     },
     {
       "rank": 4,
       "id": 51121362,
       "title": "Embracing USB-C",
       "url": "https://chuck.is/usb-c/",
-      "score": 120
+      "score": 125
     },
     {
       "rank": 5,
       "id": 51090202,
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "url": "https://news.ycombinator.com/item?id=51090202",
-      "score": 937
+      "score": 942
     },
     {
       "rank": 6,
       "id": 51120843,
       "title": "Shrooms.md \u2013 recreational drugs for your agent",
       "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 105
+      "score": 111
     },
     {
       "rank": 7,
       "id": 51121682,
       "title": "Software Isn't Having a Comeback. Cybersecurity Is",
       "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
-      "score": 35
+      "score": 39
     },
     {
       "rank": 8,
       "id": 51117176,
       "title": "Show HN: Websites that closed for the holidays for security reasons",
       "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "score": 314
+      "score": 316
     },
     {
       "rank": 9,
