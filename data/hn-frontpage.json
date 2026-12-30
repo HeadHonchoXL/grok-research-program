@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29 20:01:21 PST",
+  "fetched_at": "2026-12-29 20:06:42 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -14,14 +14,14 @@
       "id": 51109767,
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767",
-      "score": 376
+      "score": 382
     },
     {
       "rank": 3,
       "id": 51111927,
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "score": 181
+      "score": 183
     },
     {
       "rank": 4,
@@ -35,21 +35,21 @@
       "id": 51106581,
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "score": 212
+      "score": 213
     },
     {
       "rank": 6,
       "id": 51106419,
       "title": "Europe's Electricity, Live",
       "url": "https://380kv.eu/",
-      "score": 622
+      "score": 623
     },
     {
       "rank": 7,
       "id": 51110905,
       "title": "Why is everyone making the same game?",
       "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "score": 379
+      "score": 383
     },
     {
       "rank": 8,
@@ -63,7 +63,7 @@
       "id": 51113632,
       "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "score": 30
+      "score": 32
     },
     {
       "rank": 10,
