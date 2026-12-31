@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31 07:58:20 PST",
+  "fetched_at": "2026-12-31 07:59:36 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 51133672,
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 239
+      "score": 249
     },
     {
       "rank": 2,
       "id": 51130170,
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 965
+      "score": 968
     },
     {
       "rank": 3,
       "id": 51132881,
       "title": "\"Good Enough\" Local Inference on Mac",
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "score": 67
+      "score": 68
     },
     {
       "rank": 4,
@@ -32,17 +32,17 @@
     },
     {
       "rank": 5,
-      "id": 51133521,
-      "title": "Home Assistant, beyond the light switch",
-      "url": "https://dr-knz.net/ha/",
-      "score": 32
-    },
-    {
-      "rank": 6,
       "id": 51131787,
       "title": "Performance Prompts",
       "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "score": 120
+    },
+    {
+      "rank": 6,
+      "id": 51133521,
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "score": 33
     },
     {
       "rank": 7,
@@ -56,21 +56,21 @@
       "id": 51130763,
       "title": "Tell HN: Happy New Year",
       "url": "https://news.ycombinator.com/item?id=51130763",
-      "score": 385
+      "score": 387
     },
     {
       "rank": 9,
+      "id": 51132243,
+      "title": "Maybe We're All a Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "score": 46
+    },
+    {
+      "rank": 10,
       "id": 51103500,
       "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
       "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
       "score": 17
-    },
-    {
-      "rank": 10,
-      "id": 51132243,
-      "title": "Maybe We're All a Bit Liable?",
-      "url": "https://leejo.github.io/2026/12/31/liability/",
-      "score": 45
     }
   ]
 }
