@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31 10:55:54 PST",
+  "fetched_at": "2026-12-31 10:58:51 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 51133672,
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 927
+      "score": 936
     },
     {
       "rank": 2,
       "id": 51135759,
       "title": "Most frontier labs are tracking you, and you cannot stop them",
       "url": "https://awfulaitools.com/blog",
-      "score": 259
+      "score": 264
     },
     {
       "rank": 3,
       "id": 51130170,
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 1253
+      "score": 1256
     },
     {
       "rank": 4,
@@ -35,14 +35,14 @@
       "id": 51133629,
       "title": "Niri 26.12 Released",
       "url": "https://lwn.net/Articles/1117144/",
-      "score": 117
+      "score": 118
     },
     {
       "rank": 6,
       "id": 51132881,
       "title": "\"Good Enough\" Local Inference on Mac",
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "score": 159
+      "score": 161
     },
     {
       "rank": 7,
@@ -56,14 +56,14 @@
       "id": 51103500,
       "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
       "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "score": 78
+      "score": 79
     },
     {
       "rank": 9,
       "id": 51130763,
       "title": "Tell HN: Happy New Year",
       "url": "https://news.ycombinator.com/item?id=51130763",
-      "score": 533
+      "score": 534
     },
     {
       "rank": 10,
