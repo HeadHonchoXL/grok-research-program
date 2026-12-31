@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31 05:10:10 PST",
+  "fetched_at": "2026-12-31 05:10:59 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -56,14 +56,14 @@
       "id": 51130327,
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "score": 260
+      "score": 261
     },
     {
       "rank": 9,
       "id": 51129845,
       "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
       "url": "https://github.com/sunmodza/picgrep",
-      "score": 77
+      "score": 78
     },
     {
       "rank": 10,
