@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31 07:56:20 PST",
+  "fetched_at": "2026-12-31 07:58:20 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,35 +7,35 @@
       "id": 51133672,
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 233
+      "score": 239
     },
     {
       "rank": 2,
       "id": 51130170,
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 959
+      "score": 965
     },
     {
       "rank": 3,
       "id": 51132881,
       "title": "\"Good Enough\" Local Inference on Mac",
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "score": 66
+      "score": 67
     },
     {
       "rank": 4,
-      "id": 51133521,
-      "title": "Home Assistant, beyond the light switch",
-      "url": "https://dr-knz.net/ha/",
-      "score": 31
-    },
-    {
-      "rank": 5,
       "id": 51133629,
       "title": "Niri 26.12 Released",
       "url": "https://lwn.net/Articles/1117144/",
-      "score": 25
+      "score": 26
+    },
+    {
+      "rank": 5,
+      "id": 51133521,
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "score": 32
     },
     {
       "rank": 6,
