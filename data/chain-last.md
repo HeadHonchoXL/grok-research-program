@@ -1,15 +1,15 @@
 # Last workflow chain (fan-out)
 
-- Started (UTC): 2026-12-31T15:58:07Z
-- Finished: 2026-12-31 07:58:31 PST
-- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52995075553
+- Started (UTC): 2026-12-31T18:58:38Z
+- Finished: 2026-12-31 11:00:09 PST
+- Parent run: https://github.com/HeadHonchoXL/grok-research-program/actions/runs/53021265032
 - Children: 3
 - Overall: failure
 
 | Workflow | Run | Status | Conclusion | Duration | Redispatch |
 |---|---|---|---|---|---|
-| `github-status.yml` | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52995089309 | completed | success | 12s | - |
-| `hn-frontpage.yml` | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52995092168 | completed | success | 15s | - |
-| `repo-pulse.yml` | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52995095388 | completed | push-race | 15s | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52995150011 (success) |
-| `fixture-dispatch` | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/52995243358 | completed | FAIL | 37s | - |
+| `github-status.yml` | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/53021286840 | completed | success | 12s | - |
+| `hn-frontpage.yml` | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/53021289662 | completed | success | 13s | - |
+| `repo-pulse.yml` | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/53021292539 | completed | success | 85s | - |
+| `fixture-dispatch` | https://github.com/HeadHonchoXL/grok-research-program/actions/runs/53021490737 | completed | FAIL | 32s | - |
 
