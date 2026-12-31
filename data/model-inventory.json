@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-31 05:32 PT",
- "count": 488,
+ "fetched": "2026-12-31 11:18 PT",
+ "count": 489,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -64,8 +64,8 @@
    "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.000000468",
-   "completion": "0.000001403"
+   "prompt": "0.00000044",
+   "completion": "0.000001317"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -1032,8 +1032,8 @@
    "name": "Google: Gemma 3 4B",
    "created": 1741905510,
    "context_length": 131072,
-   "prompt": "0.00000004",
-   "completion": "0.00000005"
+   "prompt": "0.00000005",
+   "completion": "0.0000001"
   },
   {
    "id": "google/gemma-4-26b-a4b-it",
@@ -1064,8 +1064,8 @@
    "name": "Google: Gemma 4 31B",
    "created": 1775148486,
    "context_length": 262144,
-   "prompt": "0.000000059",
-   "completion": "0.000000098"
+   "prompt": "0.000000079",
+   "completion": "0.000000132"
   },
   {
    "id": "google/gemma-4-31b-it:free",
@@ -1384,8 +1384,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -3668,6 +3668,14 @@
    "completion": "0.0000044"
   },
   {
+   "id": "z-ai/glm-5.4:tee",
+   "name": "Z.ai: GLM 5.4 (TEE)",
+   "created": 1796186836,
+   "context_length": 262144,
+   "prompt": "0.0000014",
+   "completion": "0.0000044"
+  },
+  {
    "id": "z-ai/glm-5v-turbo",
    "name": "Z.ai: GLM 5V Turbo",
    "created": 1775061458,
@@ -3903,9 +3911,9 @@
    "id": "~z-ai/glm-latest:tee",
    "name": "Z.ai: GLM Latest (TEE)",
    "created": 1787151053,
-   "context_length": 1048576,
-   "prompt": "0.0000018",
-   "completion": "0.00000575"
+   "context_length": 262144,
+   "prompt": "0.0000014",
+   "completion": "0.0000044"
   }
  ]
 }
