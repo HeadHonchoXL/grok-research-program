@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31 13:49:42 PST",
+  "fetched_at": "2026-12-31 13:50:35 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,35 +7,35 @@
       "id": 51136885,
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "score": 291
+      "score": 293
     },
     {
       "rank": 2,
       "id": 51134890,
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 458
+      "score": 459
     },
     {
       "rank": 3,
       "id": 51138528,
       "title": "Grok 5",
       "url": "https://spacexsi.com/news/grok-5",
-      "score": 270
+      "score": 272
     },
     {
       "rank": 4,
-      "id": 51138194,
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "score": 24
-    },
-    {
-      "rank": 5,
       "id": 51133672,
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 1184
+      "score": 1185
+    },
+    {
+      "rank": 5,
+      "id": 51138194,
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "score": 25
     },
     {
       "rank": 6,
@@ -49,7 +49,7 @@
       "id": 51137522,
       "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
       "url": "https://orlp.net/blog/anchorsort/",
-      "score": 55
+      "score": 56
     },
     {
       "rank": 8,
@@ -70,7 +70,7 @@
       "id": 51138850,
       "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
       "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "score": 33
+      "score": 34
     }
   ]
 }
