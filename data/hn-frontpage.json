@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2026-12-31 12:50:14 PST",
+  "fetched_at": "2026-12-31 13:46:55 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51134890,
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 383
-    },
-    {
-      "rank": 2,
       "id": 51136885,
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "score": 163
+      "score": 284
+    },
+    {
+      "rank": 2,
+      "id": 51134890,
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 452
     },
     {
       "rank": 3,
-      "id": 51133672,
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 1126
+      "id": 51138528,
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "score": 256
     },
     {
       "rank": 4,
-      "id": 51137522,
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "url": "https://orlp.net/blog/anchorsort/",
-      "score": 34
+      "id": 51133672,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "score": 1180
     },
     {
       "rank": 5,
-      "id": 51135159,
-      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "score": 106
-    },
-    {
-      "rank": 6,
       "id": 51138194,
       "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
       "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "score": 10
+      "score": 22
+    },
+    {
+      "rank": 6,
+      "id": 51135159,
+      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "score": 119
     },
     {
       "rank": 7,
-      "id": 51133629,
-      "title": "Niri 26.12 Released",
-      "url": "https://lwn.net/Articles/1117144/",
-      "score": 142
+      "id": 51137522,
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "score": 55
     },
     {
       "rank": 8,
       "id": 51132881,
       "title": "\"Good Enough\" Local Inference on Mac",
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "score": 204
+      "score": 218
     },
     {
       "rank": 9,
-      "id": 51137603,
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "score": 16
+      "id": 51133629,
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "score": 153
     },
     {
       "rank": 10,
       "id": 51131787,
       "title": "Performance Prompts",
       "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "score": 253
+      "score": 266
     }
   ]
 }
