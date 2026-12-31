@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30 20:05:09 PST",
+  "fetched_at": "2026-12-30 20:05:43 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,14 +7,14 @@
       "id": 51125724,
       "title": "NIST \u2013 Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "score": 398
+      "score": 399
     },
     {
       "rank": 2,
       "id": 51120999,
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 994
+      "score": 995
     },
     {
       "rank": 3,
@@ -70,7 +70,7 @@
       "id": 51116563,
       "title": "Why I love Julia",
       "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "score": 84
+      "score": 85
     }
   ]
 }
