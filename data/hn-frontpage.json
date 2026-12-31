@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30 23:28:04 PST",
+  "fetched_at": "2026-12-30 23:29:09 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -21,7 +21,7 @@
       "id": 51120884,
       "title": "How LLMs work, an intuitive and visual guide",
       "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 938
+      "score": 939
     },
     {
       "rank": 4,
@@ -35,7 +35,7 @@
       "id": 51120843,
       "title": "Shrooms.md \u2013 recreational drugs for your agent",
       "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 508
+      "score": 509
     },
     {
       "rank": 6,
