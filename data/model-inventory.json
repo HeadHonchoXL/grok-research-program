@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-30 11:27 PT",
+ "fetched": "2026-12-30 17:35 PT",
  "count": 491,
  "models": [
   {
@@ -64,8 +64,8 @@
    "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.000000496",
-   "completion": "0.000001451"
+   "prompt": "0.000000458",
+   "completion": "0.000001338"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -600,8 +600,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "created": 1777000679,
    "context_length": 1048576,
-   "prompt": "0.00000089908",
-   "completion": "0.00000179816"
+   "prompt": "0.0000009",
+   "completion": "0.0000017"
   },
   {
    "id": "deepseek/deepseek-v4-pro-0813",
@@ -648,8 +648,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.0000003",
+   "completion": "0.0000012"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1032,8 +1032,8 @@
    "name": "Google: Gemma 3 4B",
    "created": 1741905510,
    "context_length": 131072,
-   "prompt": "0.00000005",
-   "completion": "0.0000001"
+   "prompt": "0.00000004",
+   "completion": "0.00000005"
   },
   {
    "id": "google/gemma-4-26b-a4b-it",
@@ -1392,8 +1392,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.000000075",
-   "completion": "0.0000003"
+   "prompt": "0.00000015",
+   "completion": "0.0000006"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -3008,8 +3008,8 @@
    "name": "Qwen: Qwen3.8 27B (batch)",
    "created": 1786722910,
    "context_length": 262144,
-   "prompt": "0.00000016",
-   "completion": "0.000002"
+   "prompt": "0.00000012",
+   "completion": "0.0000015"
   },
   {
    "id": "qwen/qwen3.8-27b:tee",
@@ -3736,8 +3736,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.0000003",
+   "completion": "0.0000012"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
