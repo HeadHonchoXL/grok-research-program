@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30 17:14:12 PST",
+  "fetched_at": "2026-12-30 17:15:19 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "id": 51125724,
       "title": "NIST \u2013 Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "score": 239
+      "score": 240
     },
     {
       "rank": 2,
       "id": 51120999,
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 891
+      "score": 893
     },
     {
       "rank": 3,
       "id": 51120884,
       "title": "How LLMs work, an intuitive and visual guide",
       "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 720
+      "score": 722
     },
     {
       "rank": 4,
@@ -35,7 +35,7 @@
       "id": 51125212,
       "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
       "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "score": 92
+      "score": 93
     },
     {
       "rank": 6,
@@ -49,14 +49,14 @@
       "id": 51121362,
       "title": "Down the USB-C rabbit hole",
       "url": "https://chuck.is/usb-c/",
-      "score": 303
+      "score": 304
     },
     {
       "rank": 8,
       "id": 51120843,
       "title": "Shrooms.md \u2013 recreational drugs for your agent",
       "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 389
+      "score": 390
     },
     {
       "rank": 9,
