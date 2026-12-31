@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31 05:10:59 PST",
+  "fetched_at": "2026-12-31 06:07:18 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51130170,
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 580
+      "score": 709
     },
     {
       "rank": 2,
-      "id": 51130763,
-      "title": "Tell HN: Happy New Year",
-      "url": "https://news.ycombinator.com/item?id=51130763",
-      "score": 228
+      "id": 51132740,
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "score": 13
     },
     {
       "rank": 3,
-      "id": 51131787,
-      "title": "Performance Prompts",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "score": 21
+      "id": 51130763,
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "score": 305
     },
     {
       "rank": 4,
-      "id": 51129807,
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "score": 107
+      "id": 51131916,
+      "title": "4chan has now banned real pornography site-wide",
+      "url": "https://news.ycombinator.com/item?id=51131916",
+      "score": 82
     },
     {
       "rank": 5,
-      "id": 51130541,
-      "title": "ARTEX attacks and how to stop them",
-      "url": "https://stopartex.com/ttps",
-      "score": 60
+      "id": 51131787,
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "score": 59
     },
     {
       "rank": 6,
-      "id": 51125724,
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "score": 628
+      "id": 51129807,
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "score": 126
     },
     {
       "rank": 7,
-      "id": 51120999,
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 1199
+      "id": 51125724,
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "score": 635
     },
     {
       "rank": 8,
-      "id": 51130327,
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "score": 261
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "score": 1219
     },
     {
       "rank": 9,
       "id": 51129845,
       "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
       "url": "https://github.com/sunmodza/picgrep",
-      "score": 78
+      "score": 102
     },
     {
       "rank": 10,
-      "id": 51131263,
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "score": 84
+      "id": 51130541,
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps",
+      "score": 78
     }
   ]
 }
