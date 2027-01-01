@@ -1,6 +1,6 @@
 # Workflow trigger map
 
-Generated: 2026-12-31 08:58 PT by scripts/workflow-map.py (26 workflows)
+Generated: 2027-01-01 08:55 PT by scripts/workflow-map.py (26 workflows)
 
 | Workflow | Triggers | Schedules | POSTs to (secret URL) | Dispatches / calls | Other secrets |
 |---|---|---|---|---|---|
