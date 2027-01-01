@@ -1,9 +1,9 @@
 # Model inventory
 
 Source: https://openrouter.ai/api/v1/models
-Fetched: 2026-12-31 17:45 PT
+Fetched: 2026-12-31 23:45 PT
 
-model-inventory: 489 models, +0 -0 ~7
+model-inventory: 489 models, +0 -0 ~5
 
 ## Added
 
@@ -15,10 +15,8 @@ model-inventory: 489 models, +0 -0 ~7
 
 ## Changed under the same id (swap signal)
 
-- deepseek/deepseek-v4.1-flash: prompt 0.00000013 -> 0.00000005, completion 0.00000059 -> 0.00000024
-- google/gemma-3-4b-it: prompt 0.00000005 -> 0.00000004, completion 0.0000001 -> 0.00000005
-- google/gemma-4-26b-a4b-it: prompt 0.0000000455 -> 0.000000032878, completion 0.000000221 -> 0.000000120553
-- meta-llama/llama-3.1-8b-instruct: prompt 0.00000002 -> 0.00000005, completion 0.00000004 -> 0.00000008
-- minimax/minimax-m3.1-flash: prompt 0.000000075 -> 0.00000015, completion 0.0000003 -> 0.0000006
-- qwen/qwen3.5-27b: prompt 0.00000026 -> 0.000000195, completion 0.0000026 -> 0.00000156
-- qwen/qwen3.6-27b: prompt 0.00000045 -> 0.00000032
+- amazon/ergo-1.0:batch: prompt 0.00000044 -> 0.000000409, completion 0.000001317 -> 0.000001226
+- deepseek/deepseek-v4.1-flash: prompt 0.00000005 -> 0.00000013, completion 0.00000024 -> 0.00000059
+- deepseek/deepseek-v4.1-flash-1214: prompt 0.00000015 -> 0.00000003, completion 0.0000006 -> 0.00000012
+- openai/gpt-oss-safeguard-20b: prompt 0.00000017 -> 0.00000007, completion 0.00000036 -> 0.0000002
+- ~deepseek/deepseek-flash-latest: prompt 0.00000015 -> 0.00000003, completion 0.0000006 -> 0.00000012

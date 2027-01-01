@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2026-12-31 17:45 PT",
+ "fetched": "2026-12-31 23:45 PT",
  "count": 489,
  "models": [
   {
@@ -64,8 +64,8 @@
    "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576,
-   "prompt": "0.00000044",
-   "completion": "0.000001317"
+   "prompt": "0.000000409",
+   "completion": "0.000001226"
   },
   {
    "id": "amazon/ergo-1.0:tee",
@@ -616,8 +616,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "created": 1789021285,
    "context_length": 1048576,
-   "prompt": "0.00000005",
-   "completion": "0.00000024"
+   "prompt": "0.00000013",
+   "completion": "0.00000059"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -648,8 +648,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.00000003",
+   "completion": "0.00000012"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -2496,8 +2496,8 @@
    "name": "OpenAI: gpt-oss-safeguard-20b",
    "created": 1761752836,
    "context_length": 131072,
-   "prompt": "0.00000017",
-   "completion": "0.00000036"
+   "prompt": "0.00000007",
+   "completion": "0.0000002"
   },
   {
    "id": "openrouter/auto",
@@ -3720,8 +3720,8 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "created": 1789399150,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.00000003",
+   "completion": "0.00000012"
   },
   {
    "id": "~deepseek/deepseek-flash-latest:tee",
