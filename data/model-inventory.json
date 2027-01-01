@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2027-01-01 05:31 PT",
- "count": 489,
+ "fetched": "2027-01-01 11:20 PT",
+ "count": 490,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -1040,8 +1040,8 @@
    "name": "Google: Gemma 4 26B A4B ",
    "created": 1775227989,
    "context_length": 262144,
-   "prompt": "0.000000032878",
-   "completion": "0.000000120553"
+   "prompt": "0.0000000455",
+   "completion": "0.000000221"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -1064,8 +1064,8 @@
    "name": "Google: Gemma 4 31B",
    "created": 1775148486,
    "context_length": 262144,
-   "prompt": "0.000000059",
-   "completion": "0.000000098"
+   "prompt": "0.000000079",
+   "completion": "0.000000132"
   },
   {
    "id": "google/gemma-4-31b-it:free",
@@ -1384,8 +1384,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "context_length": 1048576,
-   "prompt": "0.00000015",
-   "completion": "0.0000006"
+   "prompt": "0.000000075",
+   "completion": "0.0000003"
   },
   {
    "id": "minimax/minimax-m3:batch",
@@ -1440,16 +1440,16 @@
    "name": "Mistral: Mistral 5 Flash",
    "created": 1797522689,
    "context_length": 1048576,
-   "prompt": "0.000000084",
-   "completion": "0.00000024"
+   "prompt": "0.000000168",
+   "completion": "0.00000048"
   },
   {
    "id": "mistralai/mistral-5-nano",
    "name": "Mistral: Mistral 5 Nano",
    "created": 1797522689,
    "context_length": 1048576,
-   "prompt": "0.000000042",
-   "completion": "0.00000012"
+   "prompt": "0.000000084",
+   "completion": "0.00000024"
   },
   {
    "id": "mistralai/mistral-large-2512",
@@ -3130,6 +3130,14 @@
    "context_length": 131072,
    "prompt": "0.0000002",
    "completion": "0.0000006"
+  },
+  {
+   "id": "river/river-1-base",
+   "name": "River: River-1 Base",
+   "created": 1798811598,
+   "context_length": 1048576,
+   "prompt": "0.000001",
+   "completion": "0.000005"
   },
   {
    "id": "sakana/fugu-max",
