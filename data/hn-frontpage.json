@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2027-01-01 07:58:39 PST",
+  "fetched_at": "2027-01-01 08:54:32 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51146184,
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "score": 377
-    },
-    {
-      "rank": 2,
       "id": 51147543,
       "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "score": 47
+      "score": 178
+    },
+    {
+      "rank": 2,
+      "id": 51146184,
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "score": 464
     },
     {
       "rank": 3,
-      "id": 51143884,
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "score": 841
-    },
-    {
-      "rank": 4,
       "id": 51147905,
       "title": "The frustrations of Show HN in the AI age",
       "url": "https://timjansen.id/p/feed/post/21",
-      "score": 10
+      "score": 84
+    },
+    {
+      "rank": 4,
+      "id": 51143884,
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "score": 912
     },
     {
       "rank": 5,
-      "id": 51137492,
-      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "score": 849
-    },
-    {
-      "rank": 6,
       "id": 51147592,
       "title": "Public Domain Day 2027 in Literature",
       "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "score": 20
+      "score": 58
+    },
+    {
+      "rank": 6,
+      "id": 51137492,
+      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "score": 903
     },
     {
       "rank": 7,
-      "id": 51145835,
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "score": 242
+      "id": 51148099,
+      "title": "Functor, Applicative, Monad",
+      "url": "https://vitez.me/functor-applicative-monad",
+      "score": 22
     },
     {
       "rank": 8,
-      "id": 51143406,
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "score": 400
+      "id": 51148479,
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "score": 14
     },
     {
       "rank": 9,
-      "id": 51144190,
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-      "score": 227
+      "id": 51143406,
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "score": 450
     },
     {
       "rank": 10,
-      "id": 51147474,
-      "title": "No Trace Project",
-      "url": "https://www.notrace.how/",
-      "score": 20
+      "id": 51145835,
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "score": 299
     }
   ]
 }
