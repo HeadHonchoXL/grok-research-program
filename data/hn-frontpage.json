@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01 07:55:42 PST",
+  "fetched_at": "2027-01-01 07:57:49 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51146184,
       "title": "localhost has automatic subdomains",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "score": 369
+      "score": 375
     },
     {
       "rank": 2,
       "id": 51147543,
       "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "score": 37
+      "score": 46
     },
     {
       "rank": 3,
       "id": 51143884,
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
       "url": "https://github.com/openai/codex/issues/71902",
-      "score": 838
+      "score": 840
     },
     {
       "rank": 4,
-      "id": 51137492,
-      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "score": 847
+      "id": 51147905,
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 10
     },
     {
       "rank": 5,
+      "id": 51137492,
+      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "score": 848
+    },
+    {
+      "rank": 6,
       "id": 51147592,
       "title": "Public Domain Day 2027 in Literature",
       "url": "https://standardebooks.org/blog/public-domain-day-2027",
       "score": 20
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": 51145835,
       "title": "Tell HN: You can't ever change your Anthropic email",
       "url": "https://news.ycombinator.com/item?id=51145835",
-      "score": 241
+      "score": 242
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": 51143406,
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
       "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
       "score": 398
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": 51144190,
       "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
       "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
       "score": 227
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": 51146010,
       "title": "How not to release historic source code (2024)",
       "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
       "score": 66
-    },
-    {
-      "rank": 10,
-      "id": 51136885,
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "score": 972
     }
   ]
 }
