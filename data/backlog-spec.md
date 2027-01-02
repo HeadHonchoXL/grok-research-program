@@ -1,6 +1,6 @@
 # Backlog spec check
 
-Updated 2027-01-01 23:11 PT. 181 unchecked items, 102 spelled out, 79 with blanks.
+Updated 2027-01-02 04:59 PT. 182 unchecked items, 102 spelled out, 80 with blanks.
 
 An item has blanks when it names no repo file to touch (files) or no "Prove it with ..." step (proof). Fill those in before building, so the builder never guesses (see build/receipts/2026-12-13-look-at-local-llm-development.md).
 
@@ -85,3 +85,4 @@ An item has blanks when it names no repo file to touch (files) or no "Prove it w
 | look-at-how-llms-work | proof | #236 |
 | look-at-tell-hn-travis | proof | #238 |
 | look-at-fil-c-s | proof | #239 |
+| look-at-teaching-novice-computing | proof | #240 |
