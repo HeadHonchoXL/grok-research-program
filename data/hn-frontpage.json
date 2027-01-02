@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01 23:12:10 PST",
+  "fetched_at": "2027-01-01 23:59:48 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51155532,
       "title": "Stewart Brand has died",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-      "score": 384
+      "score": 421
     },
     {
       "rank": 2,
       "id": 51156201,
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "url": "https://ghost.hack.build",
-      "score": 103
+      "score": 123
     },
     {
       "rank": 3,
       "id": 51147014,
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "url": "https://news.ycombinator.com/item?id=51147014",
-      "score": 469
+      "score": 492
     },
     {
       "rank": 4,
-      "id": 51154827,
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "score": 181
+      "id": 51156787,
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "score": 49
     },
     {
       "rank": 5,
-      "id": 51148915,
-      "title": "TRELLIS.3",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "score": 772
+      "id": 51154827,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 204
     },
     {
       "rank": 6,
       "id": 51122560,
       "title": "3D printing: How we print our own server parts",
       "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "score": 44
+      "score": 67
     },
     {
       "rank": 7,
-      "id": 51156396,
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
-      "score": 27
+      "id": 51148915,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 781
     },
     {
       "rank": 8,
-      "id": 51092557,
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "score": 214
-    },
-    {
-      "rank": 9,
       "id": 51146566,
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
       "url": "https://ooopsie.dev/",
-      "score": 220
+      "score": 227
+    },
+    {
+      "rank": 9,
+      "id": 51092557,
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "score": 226
     },
     {
       "rank": 10,
-      "id": 51151577,
-      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "score": 213
+      "id": 51156396,
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "score": 37
     }
   ]
 }
