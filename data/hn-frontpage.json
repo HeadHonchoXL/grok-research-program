@@ -1,76 +1,76 @@
 {
-  "fetched_at": "2027-01-02 05:00:19 PST",
+  "fetched_at": "2027-01-02 05:52:45 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
       "rank": 1,
-      "id": 51155532,
-      "title": "Stewart Brand has died",
-      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-      "score": 621
+      "id": 51159838,
+      "title": "CoMaps release 2026.12.27 \u2013 Indoor maps",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "score": 25
     },
     {
       "rank": 2,
-      "id": 51159124,
-      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
-      "url": "https://data.pewdiepie.com/",
-      "score": 67
+      "id": 51155532,
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "score": 661
     },
     {
       "rank": 3,
-      "id": 51156787,
-      "title": "Blood language: More sweat and tears than proper benchmarking",
-      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
-      "score": 400
+      "id": 51159201,
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "url": "https://42-decks.vercel.app/",
+      "score": 47
     },
     {
       "rank": 4,
-      "id": 51157653,
-      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
-      "url": "https://font.subf.dev/?v=8",
-      "score": 127
+      "id": 51156787,
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "score": 454
     },
     {
       "rank": 5,
-      "id": 51159069,
-      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
-      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
-      "score": 21
+      "id": 51159712,
+      "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.50838",
+      "score": 13
     },
     {
       "rank": 6,
-      "id": 51147014,
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "score": 609
+      "id": 51157653,
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "score": 145
     },
     {
       "rank": 7,
-      "id": 51156201,
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "url": "https://ghost.hack.build",
-      "score": 216
+      "id": 51159124,
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "score": 115
     },
     {
       "rank": 8,
-      "id": 51122560,
-      "title": "3D printing: How we print our own server parts",
-      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "score": 179
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "score": 629
     },
     {
       "rank": 9,
-      "id": 51154827,
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "score": 315
+      "id": 51159069,
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "score": 34
     },
     {
       "rank": 10,
-      "id": 51148915,
-      "title": "TRELLIS.3",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "score": 828
+      "id": 51156201,
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "score": 237
     }
   ]
 }
