@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02 03:41:46 PST",
+  "fetched_at": "2027-01-02 04:57:02 PST",
   "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
   "stories": [
     {
@@ -7,70 +7,70 @@
       "id": 51155532,
       "title": "Stewart Brand has died",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-      "score": 573
+      "score": 620
     },
     {
       "rank": 2,
-      "id": 51156787,
-      "title": "Blood language: More sweat and tears than proper benchmarking",
-      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
-      "score": 310
+      "id": 51159124,
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "score": 67
     },
     {
       "rank": 3,
-      "id": 51157653,
-      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
-      "url": "https://font.subf.dev/?v=8",
-      "score": 90
+      "id": 51156787,
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "score": 397
     },
     {
       "rank": 4,
-      "id": 51147014,
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "score": 587
+      "id": 51157653,
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "score": 126
     },
     {
       "rank": 5,
-      "id": 51156201,
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "url": "https://ghost.hack.build",
-      "score": 198
+      "id": 51159069,
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "score": 19
     },
     {
       "rank": 6,
-      "id": 51122560,
-      "title": "3D printing: How we print our own server parts",
-      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "score": 153
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "score": 609
     },
     {
       "rank": 7,
-      "id": 51154827,
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "score": 290
+      "id": 51156201,
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "score": 216
     },
     {
       "rank": 8,
-      "id": 51148915,
-      "title": "TRELLIS.3",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "score": 814
+      "id": 51122560,
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "score": 178
     },
     {
       "rank": 9,
-      "id": 51130398,
-      "title": "How many hours does it take to make a friend?",
-      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
-      "score": 70
+      "id": 51154827,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 314
     },
     {
       "rank": 10,
-      "id": 51126426,
-      "title": "My 250-kilowatt home radar system",
-      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
-      "score": 80
+      "id": 51148915,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 828
     }
   ]
 }
