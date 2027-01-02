@@ -1,7 +1,7 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetched": "2027-01-01 17:34 PT",
- "count": 490,
+ "fetched": "2027-01-01 23:31 PT",
+ "count": 491,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -616,8 +616,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "created": 1789021285,
    "context_length": 1048576,
-   "prompt": "0.00000005",
-   "completion": "0.00000024"
+   "prompt": "0.00000013",
+   "completion": "0.00000059"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -1064,8 +1064,8 @@
    "name": "Google: Gemma 4 31B",
    "created": 1775148486,
    "context_length": 262144,
-   "prompt": "0.000000079",
-   "completion": "0.000000132"
+   "prompt": "0.000000059",
+   "completion": "0.000000098"
   },
   {
    "id": "google/gemma-4-31b-it:free",
@@ -3386,6 +3386,14 @@
    "context_length": 524288,
    "prompt": "0.00000003",
    "completion": "0.00000012"
+  },
+  {
+   "id": "upstage/solar-mini4",
+   "name": "Upstage: Solar Mini 4",
+   "created": 1790160358,
+   "context_length": 524288,
+   "prompt": "0.00000005",
+   "completion": "0.0000002"
   },
   {
    "id": "upstage/solar-pro-4-contributor",
